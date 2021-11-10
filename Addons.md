@@ -41,6 +41,7 @@
 ### Other ADDONS
 - 3D Print Toolbox (Find and clean up bad geo)
 - Copy Attributes Menu (Copy any attribute from one object to another)
+- Send2Unreal
 
 ### Sort me in! ADDONS
 - Auto Mirror
