@@ -1,4 +1,4 @@
-## Info 
+## Outdated
 I don't use this anymore but a general workspace file for everything located under configs/generalWorkspace.blend
 
 ### Voxel Remesh
