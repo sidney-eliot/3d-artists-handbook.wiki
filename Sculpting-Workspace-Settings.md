@@ -1,4 +1,5 @@
-## I don't use this anymore but a general workspace file for everything located under configs/generalWorkspace.blend
+## Info 
+I don't use this anymore but a general workspace file for everything located under configs/generalWorkspace.blend
 
 ### Voxel Remesh
 - DON'T USE DYNTOPO, I used it for about 2 months and then noticed that Voxel Remesh is so so much better. I admit, I was also using relative detail which maid it much worse       but still Voxel Remesh is the way to go.
