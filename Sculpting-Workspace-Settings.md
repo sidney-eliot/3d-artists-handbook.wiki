@@ -4,7 +4,7 @@ I don't use this anymore. My main workspace file is located under configs/genera
 ### Voxel Remesh
 - DON'T USE DYNTOPO, I used it for about 2 months and then noticed that Voxel Remesh is so so much better. I admit, I was also using relative detail which maid it much worse       but still Voxel Remesh is the way to go.
 
-- Under Voxel Remesh set a resolution for a human modeI usualy go with a resolution of 0.01 (depending on how good your pc is) and while sculpting use the Hotkey Strg + R to       remesh(you will be using this hotkey alot).
+- Under Voxel Remesh set a resolution for a human modeI usualy go with a resolution of 0.01 (depending on how good your pc is) and while sculpting use the Hotkey Ctrl + R to       remesh(you will be using this hotkey alot).
 
 Temp edit: I don't agree with this anymore
 
@@ -23,7 +23,7 @@ Temp edit: I don't agree with this anymore
 
 ### Make the GUI cleaner
   - Window>Toggle Windowed Fullscreen
-  - Strg+Space
+  - Ctrl + Space
   - N
   - Viewport Gizmos>Navigate
   - Viewport Overlays > Text Info
@@ -40,7 +40,7 @@ Temp edit: I don't agree with this anymore
   - For Annotations turn on Placement: Surface
   - Under Overlays turn on Statistics, Annotations.
   - Turn on x mirror.
-  - Mask the neck and then invert the mask with Strg + I.
+  - Mask the neck and then invert the mask with Ctrl + I.
   - Make blender always start with these settings
  ----
 ### Brushes
