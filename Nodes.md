@@ -1,17 +1,17 @@
-# Essential Nodes
+## Essential Nodes
 
-#### Emission
+### Emission
 
-#### Principled Hair BSDF
--Allways use for hair
+### Principled Hair BSDF
+- Allways use for hair
 
-#### Mix Shader
+### Mix Shader
 - Takes to shaders and decides which is used more or less
 - Works with black and white data for example Fresnel node
 
-#### Fresnel
+### Fresnel
 
-#### Principled BSDF (Standard node)
+### Principled BSDF (Standard node)
 - Base Color -> Color
 - Subsurface -> Subsurface scattering
 - Specular ->
@@ -32,44 +32,44 @@
 - Tangent -> Controls the tangent for the Anisotropic layer
 ![image](https://user-images.githubusercontent.com/85735034/127783221-c8f4deda-9cb5-4e93-86fd-b0e5f0d02ce1.png)
 
-#### Principled Volume
+### Principled Volume
 - Used for smoke
 
-#### Subsurface Scattering
+### Subsurface Scattering
 - Used for ski, wacs, marble
 
-#### Gradient Texture
+### Gradient Texture
 
-#### Image Texture
+### Image Texture
 - Used to project a video or image to a surface
 
-#### Noise Texture
+### Noise Texture
 
-#### Bright/ Contrast
+### Bright/ Contrast
 
-#### Hue Saturation Value
+### Hue Saturation Value
 
-#### Invert
+### Invert
 
-#### RGB Curves
--Color rorrect R/G/B channels
+### RGB Curves
+- Color rorrect R/G/B channels
 
-#### Mapping
--Change Location/Rotation/Scale of Texture on model
+### Mapping
+- Change Location/Rotation/Scale of Texture on model
 
 ## Converter Nodes
 
-#### Clamp
-- set minimum and maximum values
-- used for when exaple the darks are to dark, one can clamp the lowest dark value
+### Clamp
+- Set minimum and maximum values
+- Used for when exaple the darks are to dark, one can clamp the lowest dark value
 
-#### Color Ramp
+### Color Ramp
 -
 
-#### Seperate RGB/ Combine RGB
--allows one to remove a color channel or manipulate a single color channel
+### Seperate RGB/ Combine RGB
+- Allows one to remove a color channel or manipulate a single color channel
 
-#### Seperate HSV/ Combine HSV
+### Seperate HSV/ Combine HSV
 
-#### Math
--used for conversion of values
+### Math
+- Used for conversion of values
