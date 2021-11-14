@@ -31,3 +31,7 @@
 7. Add Shrinkwrap mod to gird. Snap Mode: Outside surface, Target: Target Object 
 8. Turn on face snap. Snap With: Median, Align Rotation to Target. And place the grid on the target surface
 9. Add DataTransfer mod on Object. Source: Target Object, Vertex Group: vertex group from 3., Face Corner Data: Custom Normals
+
+### Re-create a sphere from a single vertex
+1. Add Screw mod. Angle: 180°, Axis: Depends
+2. Add Screw mod. Angle: 360°, Axis: Depends(not the one from screw 1)
