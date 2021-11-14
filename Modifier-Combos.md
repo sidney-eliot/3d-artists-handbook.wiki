@@ -1,4 +1,4 @@
-### Clean surface transition
+### Snap one object to another with clean surface transition
 <details>
 <summary>Example</summary>
 
