@@ -6,11 +6,10 @@
 </details>
 
 1. Make sure the origin is at the point where the object should connect with the target object
-2. Extrude outwards at the connection point
-3. Add a 4 segment bevel at the lowest corner
-4. Make a vertex group and assign every edge loop a different weight. Starting a the most outer loop with a weight of 1. Second most outer a weight of 0.8 and so on. After assigning weight 0.2 stop.
-5. Add shrinkwrap mod. Snap mode: Outside surface, Target: Target Object, Vertex Group: vertex group from 4.
-6. Add DataTransfer mod. Source: Target Object, Vertex Group: vertex group from 4., Face Corner Data: Custom Normals
+2. Extrude outwards at the connection point. And add a 4 segment bevel at the lowest corner
+3. Make a vertex group and assign every edge loop a different weight. Starting a the most outer loop with a weight of 1. Second most outer a weight of 0.8 and so on. After assigning weight 0.2 stop.
+4. Add shrinkwrap mod. Snap mode: Outside surface, Target: Target Object, Vertex Group: vertex group from 4.
+5. Add DataTransfer mod. Source: Target Object, Vertex Group: vertex group from 4., Face Corner Data: Custom Normals
 
 
 ### Bend object along surface
@@ -19,3 +18,11 @@
 
 ![Bend object along surface](https://i.imgur.com/xAZci9M.png)
 </details>
+
+1. Make sure the origin is at the point where the object should connect with the target object
+2. Extrude outwards at the connection point. And add a 4 segment bevel at the lowest corner
+3. Make a vertex group and assign every edge loop a different weight. Starting a the most outer loop with a weight of 1. Second most outer a weight of 
+0.8 and so on. After assigning weight 0.2 stop.
+4. Set cursor to object origin. Add a grid, and turn on wireframe for that object. Then press F9 and adjust the grid topo density. The more curve the target has the more dense the gird has to be.
+5. Add a surface deform mod to the object. Target: Grid, Click Bind.
+6. Apply scale and rotation for grid, object and parent object to grid
