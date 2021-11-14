@@ -33,5 +33,10 @@
 9. Add DataTransfer mod on Object. Source: Target Object, Vertex Group: vertex group from 3., Face Corner Data: Custom Normals
 
 ### Recreate a sphere from a single vertex
+
+How to do it with a vertex that is on the level of the origin and at one of the 90 degree angles:
 1. Add Screw mod. Angle: 180°, Axis: Depends
 2. Add Screw mod. Angle: 360°, Axis: Depends(not the one from screw 1)
+
+How to recreate a sphere with a random vertex from the sphere:
+To recreate a sphere the Axis, Axis Object mod settings must be correct, applying scale and rotation is also sometimes needed
