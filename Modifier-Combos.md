@@ -14,7 +14,7 @@
 
 
 
-### Bend object along surface
+### Bend object along other objects surface
 <details>
 <summary>Example</summary>
 
