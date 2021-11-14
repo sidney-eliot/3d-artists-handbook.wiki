@@ -39,4 +39,5 @@ How to do it with a vertex that is on the level of the origin and at one of the 
 2. Add Screw mod. Angle: 360°, Axis: Depends(not the one from screw 1)
 
 How to recreate a sphere with a random vertex from the sphere:
-To recreate a sphere the Axis, Axis Object mod settings must be correct, applying scale and rotation is also sometimes needed
+
+To recreate a sphere you need the mods from above and the Axis, Axis Object mod settings must be correct, applying scale and rotation is also sometimes needed
