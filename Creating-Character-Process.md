@@ -1,4 +1,4 @@
-### Workflow Summary
+## Workflow Summary
 - Sculpt body and head without any details as 2 separate Objects
 - Retopologize body and head as one piece
 - Use multires on base mesh and add details
@@ -7,7 +7,7 @@
 - Make cloths, hair, eyes, jaw
 - Rigging
 
-### Basic Body Shape
+## Basic Body Shape
 
 ## Hair type 1
 (Default Hair Particle System)
