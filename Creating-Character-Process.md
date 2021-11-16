@@ -24,7 +24,8 @@ Children:
 -Change Clump and roughness
 
 ## Skin
-Set Principled BSDF to Random Walk
+Set Principled BSDF Sub Surface Scatter mode to Random Walk
+For Eevee turn on Subsurface refraction in the material settings
 
 ### Skin Method 1
 1. Add Subsurface Scattering with noise
