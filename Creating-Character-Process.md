@@ -26,5 +26,4 @@ Children:
 ## Skin
 Method 1
 1. Add subsurface Scattering
-https://i.imgur.com/MCz7Yg6.png
-
+<img src="https://i.imgur.com/MCz7Yg6.png" height="300">
