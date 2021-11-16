@@ -24,7 +24,7 @@ Children:
 -Change Clump and roughness
 
 ## Skin
-Method 1
+### Skin Method 1
 1. Add Subsurface Scattering with noise
     <details>
     <summary>Nodes</summary>
@@ -45,5 +45,10 @@ Method 1
     </details>
 
 4. Add roughness based off of base color
-blob:https://imgur.com/88f6d39d-a473-4b85-a75f-51e35395f6d9
+    <details>
+    <summary>Nodes</summary>
 
+    <img src="https://i.imgur.com/lYOiAm7.png">
+    </details>
+
+### Skin Method 2
