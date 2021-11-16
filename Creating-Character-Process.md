@@ -24,6 +24,8 @@ Children:
 -Change Clump and roughness
 
 ## Skin
+Set Principled BSDF to Random Walk
+
 ### Skin Method 1
 1. Add Subsurface Scattering with noise
     <details>
