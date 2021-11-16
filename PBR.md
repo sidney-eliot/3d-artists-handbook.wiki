@@ -87,7 +87,7 @@ more info: Use multiply and hue/ Saturation value nodes
 ```
 ### Metallic Map
 ```
-known as: Metallic, Metalnes, Metal
+known as: Metallic, Metalness, Metal
 contains: black(0) to white(255) (gray scale)
 controls: Reflectiveness
 more info: White is fully metallic and black is not metallic  
