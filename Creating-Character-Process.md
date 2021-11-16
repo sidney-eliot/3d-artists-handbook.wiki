@@ -52,3 +52,5 @@ Children:
     </details>
 
 ### Skin Method 2
+1.
+https://i.imgur.com/jnBpYgV.png
