@@ -31,9 +31,16 @@ Method 1
 
     <img src="https://i.imgur.com/MCz7Yg6.png" height="300">
     </details>
-2. Add base color variation
+2. Add base color texture
     <details>
     <summary>Nodes</summary>
 
     <img src="https://i.imgur.com/xHPRf4i.png" height="300">
     </details>
+3. Add bump based of of base color
+    <details>
+    <summary>Nodes</summary>
+
+    <img src="https://i.imgur.com/qdMmztX.png" height="300">
+    </details>
+
