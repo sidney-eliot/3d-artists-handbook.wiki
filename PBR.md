@@ -137,11 +137,9 @@ more info: Outdated map, was split into Albedo map and ambient occlusion map
 ```
 more info: Outdated map, was used with the specular workflow which has been retired by the metallic workflow
 ```
-<details>
-<summary>Map example steup</summary>
 
 <img src="https://i.imgur.com/WYEEBeo.png" height="700">
-<details>
+
 
 
 
