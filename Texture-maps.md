@@ -59,7 +59,7 @@ more info: Outdated map, was split into Albedo map and ambient occlusion map
 more info: Outdated map, was used with the specular workflow which has been retired by the metallic workflow
 ```
 
-## Texture map setup
+## Texture map node setup
 Mostly you will want flat materials (textures that don't manipulate the mesh), however sometimes one wants the textures to manipulate the mesh. The following 3 textures node setups are in blender.
 
 ### Flat Material
@@ -88,5 +88,9 @@ Subdivide mesh
 ```
 Extra Cycles setting: Materials Properties>Settings>Displacement
 
+## The making of texture maps
+Res: 512, 1024, 2048, 4096, 8192, 16384
 
-512, 1024, 2048, 4096, 8192, 16384
+- Painting: Substance Painter, Quixel Mixer, Marmoset Toolbag, 3D Coat, PS/CSP/..., Blender texture painting
+- Procedural: Substance Designer, Blender nodes, Material Maker
+- Other: Materialize, Marmoset Toolbag
