@@ -140,7 +140,7 @@ more info: Outdated map, was used with the specular workflow which has been reti
 
 <img src="https://i.imgur.com/WYEEBeo.png" height="700">
 
-
+# The making of maps
 
 
 
