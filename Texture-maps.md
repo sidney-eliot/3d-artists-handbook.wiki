@@ -87,3 +87,6 @@ Height map -> Displacement node -> Material Output
 Subdivide mesh
 ```
 Extra Cycles setting: Materials Properties>Settings>Displacement
+
+
+512, 1024, 2048, 4096, 8192, 16384
