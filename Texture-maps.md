@@ -59,28 +59,31 @@ more info: Outdated map, was split into Albedo map and ambient occlusion map
 more info: Outdated map, was used with the specular workflow which has been retired by the metallic workflow
 ```
 
-<img src="https://i.imgur.com/WYEEBeo.png" height="700">
+## Texture map setup
+Mostly you will want flat materials (textures that don't manipulate the mesh), however sometimes one wants the textures to manipulate the mesh. The following 3 textures node setups are in blender.
 
-Mostly you will want flat textures, textures that don't manipulate the mesh, however sometimes one want the textures to manipulate the mesh. The following 3 textures node setups are in blender.
 ### Flat Material
+<img src="https://i.imgur.com/WYEEBeo.png" height="600">
 
-### Material with height
+### Geometry displacement material
 ```
-Base Color map -> “
+Base Color map -> Principled BSDF
 Metallic map -> “
 Roughness map -> “
 Normal map -> “
 Subdivide mesh
-Displace modifier (select the height map and change strength)
-Extra Cycels setting: Materials Properties>Settings>Displacement
+Add displace modifier (select the height map and change strength)
 ```
+Extra Cycles setting: Materials Properties>Settings>Displacement
 
-### Material with height
+
+### Geometry displacement material with a height map
 ```
-Base Color map -> “
+Base Color map -> Principled BSDF
 Metallic map -> “
 Roughness map -> “
 Normal map -> “
 Height map -> Displacement node -> Material Output 
 Subdivide mesh
 ```
+Extra Cycles setting: Materials Properties>Settings>Displacement
