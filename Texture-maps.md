@@ -1,1 +1,62 @@
-theory 
+## PBR metallic workflow
+### Base Color Map
+```
+known as: Color, Base Color, Albedo , Metallic Albedo
+contains: sRGB colors
+controls: All the base colors
+more info: Use multiply and hue/ Saturation value nodes
+```
+### Metallic Map
+```
+known as: Metallic, Metalness, Metal
+contains: black(0) to white(255) (gray scale)
+controls: Reflectiveness
+more info: White is fully metallic and black is not metallic  
+```
+### Roughness Map
+```
+known as: Roughness, Glossy(inverted), Smoothness(inverted), Micro Surface  
+contains: Black(0) to white(255) (gray scale)
+controls:
+more info: White is rough and black is shiny  
+```
+### Normal Map
+```
+known as: Normal
+contains: RGB colors
+controls: Each color controls the X,Y & Z axis
+more info: Doesn’t alter geo
+```
+### Height Map
+```
+known as: Height, Displacement, Bump
+contains: Black(0) to white(255) (gray scale)
+controls: High and low points of geometry
+more info: Modifies geo, needs high poly geo, often combined with normal map
+```
+### Ambient Occlusion Map
+```
+known as: AO, Ambient Occlusion
+contains: 
+controls: Lighting info
+more info: Used in game engines, the AO map can be combined with he albedo map 
+```
+### OTHER MAPS
+### Bump Map
+```
+contains: Black(0) to white(255) (gray scale)
+controls: 
+more info: Outdated map, Black is lowest point of geo and white is peak of the geo, doesn’t alter geo, a worse version of normal map(using only gray scale instead of RGB 3d space colors)
+```
+### Diffuse Map
+```
+known as: Diffuse, Diffuse Albedo
+controls: All base colors and shading
+more info: Outdated map, was split into Albedo map and ambient occlusion map
+```
+### Specular
+```
+more info: Outdated map, was used with the specular workflow which has been retired by the metallic workflow
+```
+
+<img src="https://i.imgur.com/WYEEBeo.png" height="700">
