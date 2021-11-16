@@ -25,7 +25,7 @@ Children:
 
 ## Skin
 Method 1
-1. Add Subsurface Scattering
+1. Add Subsurface Scattering with noise
     <details>
     <summary>Nodes</summary>
 
