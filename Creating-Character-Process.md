@@ -29,7 +29,7 @@ Method 1
     <details>
     <summary>Nodes</summary>
 
-    <img src="https://i.imgur.com/MCz7Yg6.png" height="300">
+    <img src="https://i.imgur.com/MCz7Yg6.png" width="300">
     </details>
 2. Add base color texture
     <details>
