@@ -52,5 +52,10 @@ Children:
     </details>
 
 ### Skin Method 2
-1.
-https://i.imgur.com/jnBpYgV.png
+1. Create a vertex color and in vertex paint mode under Paint select Dirty Vertex Colors. Change the Blur iterations to something between 3 and 5.
+    <details>
+    <summary>Nodes</summary>
+
+    <img src="https://i.imgur.com/G23Q9AQ.png">
+    </details>
+
