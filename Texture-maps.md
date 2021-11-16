@@ -98,9 +98,10 @@ Res: 512, 1024, 2048, 4096, 8192, 16384
 ### Making Base Color Map
 Important things to know:
 - The color map should not contain any shadows or ambient occlusion
-
 <details>
-<summary>Comparison</summary>
+<summary>Example</summary>
+
 Left Bad | Right Good
+
 <img src="https://i.imgur.com/xuSHJsS.jpg" height="250">
 </details>
