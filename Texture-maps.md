@@ -88,7 +88,8 @@ Subdivide mesh
 ```
 Extra Cycles setting: Materials Properties>Settings>Displacement
 
-## The making of texture maps
+## The making of texture maps from photographs
+## The making of texture maps from scratch
 Res: 512, 1024, 2048, 4096, 8192, 16384
 
 - Painting: Substance Painter, Quixel Mixer, Marmoset Toolbag, 3D Coat, PS/CSP/..., Blender texture painting
@@ -98,10 +99,10 @@ Res: 512, 1024, 2048, 4096, 8192, 16384
 ### Making Base Color Map
 Important things to know:
 - The color map should not contain any shadows or ambient occlusion
-<details>
-<summary>Example</summary>
+    <details>
+    <summary>Example</summary>
 
-Left Bad | Right Good
+    Left Bad | Right Good
 
-<img src="https://i.imgur.com/xuSHJsS.jpg" height="250">
-</details>
+    <img src="https://i.imgur.com/xuSHJsS.jpg" height="250">
+    </details>
