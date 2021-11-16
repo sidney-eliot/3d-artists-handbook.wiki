@@ -25,5 +25,11 @@ Children:
 
 ## Skin
 Method 1
-1. Add subsurface Scattering
+1. Add Subsurface Scattering
+<details>
+<summary>Nodes</summary>
+
+Left Bad | Right Good
+
 <img src="https://i.imgur.com/MCz7Yg6.png" height="300">
+</details>
