@@ -60,3 +60,27 @@ more info: Outdated map, was used with the specular workflow which has been reti
 ```
 
 <img src="https://i.imgur.com/WYEEBeo.png" height="700">
+
+Mostly you will want flat textures, textures that don't manipulate the mesh, however sometimes one want the textures to manipulate the mesh. The following 3 textures node setups are in blender.
+### Flat Material
+
+### Material with height
+```
+Base Color map -> “
+Metallic map -> “
+Roughness map -> “
+Normal map -> “
+Subdivide mesh
+Displace modifier (select the height map and change strength)
+Extra Cycels setting: Materials Properties>Settings>Displacement
+```
+
+### Material with height
+```
+Base Color map -> “
+Metallic map -> “
+Roughness map -> “
+Normal map -> “
+Height map -> Displacement node -> Material Output 
+Subdivide mesh
+```
