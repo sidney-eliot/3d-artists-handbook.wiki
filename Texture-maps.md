@@ -94,3 +94,8 @@ Res: 512, 1024, 2048, 4096, 8192, 16384
 - Painting: Substance Painter, Quixel Mixer, Marmoset Toolbag, 3D Coat, PS/CSP/..., Blender texture painting
 - Procedural: Substance Designer, Blender nodes, Material Maker
 - Other: Materialize, Marmoset Toolbag
+
+### Making Base Color Map
+Important things to know:
+- The color map should not contain any shadows or ambient occlusion
+https://i.imgur.com/xuSHJsS.jpg
