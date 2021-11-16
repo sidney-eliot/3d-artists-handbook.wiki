@@ -87,7 +87,7 @@ more info: Use multiply and hue/ Saturation value nodes
 ```
 ### Metallic Map
 ```
-known as: Metallic, Metal
+known as: Metallic, Metalnes, Metal
 contains: black(0) to white(255) (gray scale)
 controls: Reflectiveness
 more info: White is fully metallic and black is not metallic  
@@ -137,7 +137,11 @@ more info: Outdated map, was split into Albedo map and ambient occlusion map
 ```
 more info: Outdated map, was used with the specular workflow which has been retired by the metallic workflow
 ```
-<img src="https://i.imgur.com/WYEEBeo.png" height="400">
+<details>
+<summary>Map example steup</summary>
+
+<img src="https://i.imgur.com/WYEEBeo.png" height="700">
+<details>
 
 
 
