@@ -29,18 +29,21 @@ Method 1
     <details>
     <summary>Nodes</summary>
 
-    <img src="https://i.imgur.com/MCz7Yg6.png" width="300">
+    <img src="https://i.imgur.com/MCz7Yg6.png">
     </details>
 2. Add base color texture
     <details>
     <summary>Nodes</summary>
 
-    <img src="https://i.imgur.com/xHPRf4i.png" height="300">
+    <img src="https://i.imgur.com/xHPRf4i.png">
     </details>
-3. Add bump based of of base color
+3. Add bump based off of base color
     <details>
     <summary>Nodes</summary>
 
-    <img src="https://i.imgur.com/qdMmztX.png" height="300">
+    <img src="https://i.imgur.com/qdMmztX.png">
     </details>
+
+4. Add roughness based off of base color
+blob:https://imgur.com/88f6d39d-a473-4b85-a75f-51e35395f6d9
 
