@@ -31,3 +31,9 @@ Method 1
 
     <img src="https://i.imgur.com/MCz7Yg6.png" height="300">
     </details>
+2. Add base color variation
+    <details>
+    <summary>Nodes</summary>
+
+    <img src="https://i.imgur.com/A4aCwMC.png" height="300">
+    </details>
