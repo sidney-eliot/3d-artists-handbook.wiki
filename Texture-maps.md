@@ -88,7 +88,8 @@ Subdivide mesh
 ```
 Extra Cycles setting: Materials Properties>Settings>Displacement
 
-## The making of texture maps from photographs
+
+
 ## The making of texture maps from scratch
 Res: 512, 1024, 2048, 4096, 8192, 16384
 
@@ -98,7 +99,12 @@ Res: 512, 1024, 2048, 4096, 8192, 16384
 
 ### Making Base Color Map
 Important things to know:
-- The color map should not contain any shadows or ambient occlusion
+
+
+## The making of texture maps from photographs
+
+### Making Base Color Map
+- The color map should not contain any shadows or ambient occlusion. So the first step is to remove them.
     <details>
     <summary>Example</summary>
 
@@ -106,3 +112,10 @@ Important things to know:
 
     <img src="https://i.imgur.com/xuSHJsS.jpg" height="250">
     </details>
+
+#### Method 1
+- Make an inverted Luminance Map of the Image, Desaturate it and invert it.
+- Clone the layer and use the “Soft Light” blend mode on that layer.
+
+#### Method 2
+
