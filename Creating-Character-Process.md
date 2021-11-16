@@ -35,5 +35,5 @@ Method 1
     <details>
     <summary>Nodes</summary>
 
-    <img src="https://i.imgur.com/e84q2mc.png" height="300">
+    <img src="https://i.imgur.com/xHPRf4i.png" height="300">
     </details>
