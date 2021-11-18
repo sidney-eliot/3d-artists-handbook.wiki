@@ -120,3 +120,9 @@ Left Bad | Right Good
 
 ### Making Base Color Map
 Important things to know:
+
+
+### Making Normal Map
+
+Baking: 
+- object1_low/ object1_high
