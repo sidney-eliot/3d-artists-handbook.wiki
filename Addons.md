@@ -85,7 +85,16 @@
 # Addon guides
 
 ### UV Pack Master
+
+#### Better pack results
+Enable Heuristic
+
 #### Stack same meshes
 - Align Similar
 - Lock Overlapping: Exact or Any Part
+- Pack
+
+#### UV Unwrap onto any texture ratio/ size
+- Add Texture and UV unwrap object
+- Under Non-Square Packing enable use texture ratio and click adjust islands to texture
 - Pack
