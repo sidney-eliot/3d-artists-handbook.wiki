@@ -83,3 +83,9 @@
 - UV Pack Master
 
 # Addon guides
+
+### UV Pack Master
+#### Stack same meshes
+- Align Similar
+- Lock Overlapping: Exact or Any Part
+- Pack
