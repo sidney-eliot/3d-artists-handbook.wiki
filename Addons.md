@@ -114,3 +114,8 @@
 - Select UVs
 - Under Pixel Margin set Pixel Margin to 10 and Pixel padding to 1
 - Pack
+
+#### Define rotation step per island
+- Under Rotation Step enable it
+- Show rotation to view, G is default and reset will put it back to g
+- Select island enter rotation step value and set rotation
