@@ -82,3 +82,4 @@
 - Animiade
 - UV Pack Master
 
+# Addon guides
