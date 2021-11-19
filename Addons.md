@@ -86,8 +86,9 @@
 
 ### UV Pack Master
 
-#### Better pack results
-Enable Heuristic
+#### General
+- Enable Heuristic for better pack results
+- Click validate UVs to find UV errors
 
 #### Stack same meshes
 - Align Similar
@@ -97,4 +98,14 @@ Enable Heuristic
 #### UV Unwrap onto any texture ratio/ size
 - Add Texture and UV unwrap object
 - Under Non-Square Packing enable use texture ratio and click adjust islands to texture
+- Pack
+
+#### Add new islands to a UV already packed
+- Under Advanced options enable pack to others
+- Select the new UV island
+- Pack
+
+#### Pack UVs across multiple UDIMs
+- Under Packing Box Set packing box to UDIM tile and use the arrows to navigate across tiles
+- Select the UVs you want to pack on a UDIM
 - Pack
