@@ -109,3 +109,8 @@
 - Under Packing Box Set packing box to UDIM tile and use the arrows to navigate across tiles
 - Select the UVs you want to pack on a UDIM
 - Pack
+
+#### Padding between UVs
+- Select UVs
+- Under Pixel Margin set Pixel Margin to 10 and Pixel padding to 1
+- Pack
