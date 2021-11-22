@@ -126,3 +126,14 @@ Important things to know:
 
 Baking: 
 - object1_low/ object1_high
+
+
+
+Roughness: Draw white for more rough and black for more smooth
+Opacity: 
+Eevee blend mode:
+Alpha Clip: Only has on and off state
+Alpha Hashed: Able to have gradient transparency. Highest performance cost and noisy.
+
+Alpha Hashed: Full shadow or no shadow
+Alpha Clip: Can have a more nuanced shadow with light partially coming through. Highest performance cost and noisy.
