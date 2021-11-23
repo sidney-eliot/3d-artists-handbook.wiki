@@ -24,7 +24,7 @@ Ambient Occlusion
 ![Ambient Occlusion](https://i.imgur.com/z6Id944.png)
 </details>
 
-## Ray Tracing
+## Ray Tracing: Ray Traced Shadows/ Reflection/ Lighting
 Ray Tracing is a rendering method that simulates the physical behavior of light rays. It allows accurate rendering of things like shadows, reflections, highlights, and bounced light. However ray tracing doesn't make everything better and sometimes it's good to turn off ray traced shadows and light and only keep ray traced reflections on.
 
 
@@ -108,3 +108,7 @@ Blurs out things that are farther away from the focus point that is parented to 
 <img src="https://i.imgur.com/VBovAic.png" width="700">
 
 </details>
+
+## DLSS
+DLSS or Deep learning super sampling machine-learning and temporal image upscaling technology. Using deep learning to upscale lower-resolution images.
+Only for Nvidia graphics cards.
