@@ -79,8 +79,8 @@ Not having Motion Blur on can lead to more eye strain, and can even give you mot
 ## Subsurface Scattering
 - Vital for fleshy characters
 
-## Volumetric effects: Volumetric lighting, Volumetric Fog 
-- Volumetric lighting or God rays let's beams of light shining across the environment
+## Volumetric effects: Volumetric Lighting, Volumetric Fog 
+- Volumetric Lighting or God Rays let's beams of light shining across the environment
   <details>
   <summary>Example</summary>
 
@@ -88,7 +88,7 @@ Not having Motion Blur on can lead to more eye strain, and can even give you mot
 
   </details>
 
-- Volumetric Fog is used for fog, clouds, dust, smoke, or any airborne material capable of partial occlusionand. Has a great synergy with volumetric lighting
+- Volumetric Fog is used for fog, clouds, dust, smoke, or any airborne material capable of partial occlusionand. Has a great synergy with Volumetric Lighting
 
 ## Chromatic Aberration
 - When a lens fails to focus all the colors into a single point, causing an ever so slight color shift on the edges of some objects
@@ -100,7 +100,7 @@ Not having Motion Blur on can lead to more eye strain, and can even give you mot
 
 </details>
 
-## Depth of field
+## Depth of Field
 Blurs out things that are farther away from the focus point that is parented to camera at a defined distance. 
 <details>
 <summary>Example</summary>
