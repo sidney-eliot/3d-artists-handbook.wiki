@@ -2,7 +2,19 @@
 
 ## Ambient Occlusion
 
-## Ray tracing
+## Ray Tracing
+Ray Tracing is a rendering method that simulates the physical behavior of light rays. It allows accurate rendering of things like shadows, reflections, highlights, and bounced light. However ray tracing doesn't make everything better and sometimes it's good to turn off ray traced shadows and light and only keep ray traced reflections on.
+
+
+<details>
+<summary>Example</summary>
+
+<img src="https://i.imgur.com/x9vLt9I.png" width="800">
+<img src="https://i.imgur.com/N7phljH.png" width="800">
+<p> Example of ray tracing making lighting and shadows worse</p>
+<img src=https://i.imgur.com/bcqJDR8.png" width="800">
+
+</details>
 
 ## Anisotropic filtering
 Anisotropic or AF is a method of enhancing the image quality of textures on surfaces that are at oblique viewing angles with respect to the camera
