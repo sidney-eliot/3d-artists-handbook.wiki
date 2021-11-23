@@ -80,7 +80,7 @@ Not having Motion Blur on can lead to more eye strain, and can even give you mot
 - Vital for fleshy characters
 
 ## Volumetric light
-God rays
+Or God rays let's beams of light shining across the environment
 <details>
 <summary>Example</summary>
 
