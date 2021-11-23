@@ -60,3 +60,6 @@ A technique for reusing screen-space data to calculate reflections. Used for mor
 - Transparent materials are air, water, clear glass, plastic wrap. With transparent objects almost all light passes directly through them. 
 - Translucent materials are frosted glass, sunglasses, notebook paper lampshade. Translucent objects allow some light to travel through them. 
 - Mostly one can't see whats behind translucent object but can clearly see whats behind transparent objects
+
+## Bloom
+Bloom or light bloom/ glow is a rendering technique to reproduce artifacts of real-world cameras. It produces fringes or feathers of light extending from the borders of bright areas in an image, contributing to the illusion of an extremely bright light overwhelming the camera or eye capturing the scene.
