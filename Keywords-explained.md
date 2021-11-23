@@ -38,7 +38,7 @@ Ray Tracing is a rendering method that simulates the physical behavior of light 
 
 </details>
 
-## Anisotropic filtering
+## Anisotropic Filtering
 Anisotropic or AF is a method of enhancing the image quality of textures on surfaces that are at oblique viewing angles with respect to the camera
 Like bilinear and trilinear filtering, anisotropic filtering eliminates aliasing effects.
 <details>
