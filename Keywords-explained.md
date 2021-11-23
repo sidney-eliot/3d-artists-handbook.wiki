@@ -114,4 +114,4 @@ DLSS or Deep learning super sampling machine-learning and temporal image upscali
 Only for Nvidia graphics cards.
 
 ## Anti Aliasing
-Removes aliasing effect. Aliasing is the appearance of jagged edges in a rasterized image (image rendered using pixels).
+Removes aliasing effect. Aliasing is the appearance of jagged edges in a rasterized image (image rendered using pixels). Samples the pixels around the edges and uses them to blend away the appearance of jagged edges.
