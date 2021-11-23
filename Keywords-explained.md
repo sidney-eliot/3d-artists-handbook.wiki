@@ -97,3 +97,12 @@ Or God rays let's beams of light shining across the environment
 <img src="https://i.imgur.com/ftXvlyB.png" width="700">
 
 </details>
+
+## Depth of field
+Blurs out things that are farther away from the focus point that is parented to camera at a defined distance. 
+<details>
+<summary>Example</summary>
+
+<img src="https://i.imgur.com/VBovAic.png" width="700">
+
+</details>
