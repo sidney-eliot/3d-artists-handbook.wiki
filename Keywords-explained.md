@@ -63,3 +63,7 @@ A technique for reusing screen-space data to calculate reflections. Used for mor
 
 ## Bloom
 Bloom or light bloom/ glow is a rendering technique to reproduce artifacts of real-world cameras. It produces fringes or feathers of light extending from the borders of bright areas in an image, contributing to the illusion of an extremely bright light overwhelming the camera or eye capturing the scene.
+
+## Motion Blur
+Portrays the illusion of speed or movement blurring the objects. Tends to remove temporal aliasing effects. Is also used in static renders.
+Not having Motion Blur on can lead to more eye strain, and can even give you motion sickness. It can also  increase the visual quality.
