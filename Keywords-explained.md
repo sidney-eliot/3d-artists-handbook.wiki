@@ -79,7 +79,7 @@ Not having Motion Blur on can lead to more eye strain, and can even give you mot
 ## Subsurface Scattering
 - Vital for fleshy characters
 
-## Volumetric effects: Volumetric Lighting, Volumetric Fog 
+## Volumetric effects: Volumetric Lighting/ Fog 
 - Volumetric Lighting or God Rays let's beams of light shining across the environment
   <details>
   <summary>Example</summary>
@@ -112,3 +112,6 @@ Blurs out things that are farther away from the focus point that is parented to 
 ## DLSS
 DLSS or Deep learning super sampling machine-learning and temporal image upscaling technology. Using deep learning to upscale lower-resolution images.
 Only for Nvidia graphics cards.
+
+## Anti Aliasing
+Removes aliasing effect. Aliasing is the appearance of jagged edges in a rasterized image (image rendered using pixels).
