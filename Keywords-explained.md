@@ -67,3 +67,33 @@ Bloom or light bloom/ glow is a rendering technique to reproduce artifacts of re
 ## Motion Blur
 Portrays the illusion of speed or movement blurring the objects. Tends to remove temporal aliasing effects. Is also used in static renders.
 Not having Motion Blur on can lead to more eye strain, and can even give you motion sickness. It can also  increase the visual quality.
+
+## Lens Flare
+<details>
+<summary>Example</summary>
+
+<img src="https://i.imgur.com/bRmiQYC.png" width="400">
+
+</details>
+
+## Subsurface Scattering
+- Vital for fleshy characters
+
+## Volumetric light
+God rays
+<details>
+<summary>Example</summary>
+
+<img src="https://i.imgur.com/awBOT8H.png" width="500">
+
+</details>
+
+## Chromatic Aberration
+- When a lens fails to focus all the colors into a single point, causing an ever so slight color shift on the edges of some objects
+- A color fringing or distortion
+<details>
+<summary>Example</summary>
+
+<img src="https://i.imgur.com/ftXvlyB.png" width="700">
+
+</details>
