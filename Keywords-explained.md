@@ -2,6 +2,13 @@
 
 ## Ambient Occlusion
 
+<details>
+<summary>Example</summary>
+
+<img src="https://i.imgur.com/tdmMtT4.png" width="800">
+
+</details>
+
 ## Ray Tracing
 Ray Tracing is a rendering method that simulates the physical behavior of light rays. It allows accurate rendering of things like shadows, reflections, highlights, and bounced light. However ray tracing doesn't make everything better and sometimes it's good to turn off ray traced shadows and light and only keep ray traced reflections on.
 
