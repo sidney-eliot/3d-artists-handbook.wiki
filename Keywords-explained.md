@@ -46,3 +46,17 @@ Like bilinear and trilinear filtering, anisotropic filtering eliminates aliasing
 
 <img src="https://i.imgur.com/x1FPwwa.png">
 </details>
+
+## Screen Space Refraction
+- Adds local reflections to the objects
+- Helps Glass, plastic, water, and other transparent/translucent materials.
+- Similar to screen space reflection. Screen Space Reflections and Ambient Occlusion are not compatible with Screen Space Refraction. And are disabled on surfaces that use it.
+
+
+## Screen Space Reflection
+A technique for reusing screen-space data to calculate reflections. Used for more subtle reflections like wet surfaces or puddles.
+
+## Transparent and Translucent
+- Transparent materials are air, water, clear glass, plastic wrap. With transparent objects almost all light passes directly through them. 
+- Translucent materials are frosted glass, sunglasses, notebook paper lampshade. Translucent objects allow some light to travel through them. 
+- Mostly one can't see whats behind translucent object but can clearly see whats behind transparent objects
