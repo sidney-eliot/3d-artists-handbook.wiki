@@ -83,6 +83,7 @@
 - X Muscles system
 - Animiade
 - UV Pack Master
+- Ivy Gen
 
 # Addon guides
 
