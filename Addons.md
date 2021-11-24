@@ -20,6 +20,8 @@
 - Safe Ngon (Boolean cleanup)
 - Attach Align (Great snapping tool)
 - Bygen (Organic modeling)
+- Smart Fill
+- Smart Select
 
 ### Rigging ADDONS
 - Auto Rig Pro (ultimate rigging addon)
