@@ -3,7 +3,7 @@ These textures are for the PBR metallic workflow. This texture workflow has repl
 
 ### Base Color Map
 ```
-known as: Color, Base Color, Albedo , Metallic Albedo
+known as: Color, Base Color, Albedo, Diffuse , Metallic Albedo
 contains: sRGB colors
 controls: All the base colors
 more info: Use multiply and hue/ Saturation value nodes
@@ -38,7 +38,7 @@ more info: Modifies geo, needs high poly geo, often combined with normal map
 ```
 ### Ambient Occlusion Map
 ```
-known as: AO, Ambient Occlusion
+known as: AO, Ambient Occlusion, Occlusion
 contains: 
 controls: Lighting info
 more info: Used in game engines, the AO map can be combined with he albedo map 
