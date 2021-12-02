@@ -6,6 +6,8 @@
 - Turbo squid (one of the worst html sites I've come across)
 - Nexus mods (reverse engineering mods with tools)
 
+Links to guides: 
+- https://steamcommunity.com/sharedfiles/filedetails/?id=1942326922
 
 
 ### Porting Skyrim SE to Blender
