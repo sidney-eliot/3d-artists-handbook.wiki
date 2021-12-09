@@ -5,8 +5,8 @@
 2. Set Viewport Visibility to In Front
 3. Align bones in edit mode and make sure x mirror is on
 3.1. If you don't want to rig the face delete all face bones including the face bone hiding in the head bone
-4. Then make sure the character and the rig both have at least scale applied but if possible all transforms and the origin at the world origin
-5. In Object Mode in the Object Data Properties Tab Generate the rig (This will generate another irg called rig and a WGTS collection)
+4. Then make sure the character and the rig both have at least scale applied but if possible all transforms and the origins are at the world origin
+5. Select rig and in Object Mode in the Object Data Properties Tab Generate the rig (This will generate another rig called rig and a WGTS collection)
     <details>
     <summary>Possible Errors</summary>
     Bone spine disjoint: <br/>
@@ -19,10 +19,19 @@
     Apply transforms before generating rig 
 
     </details>
+6. Select Character and everything else that should be influenced by the rig and select the rig last then Make Automatic Weights with Set Parent To Menu 
+
 6. Turn off IK stretch for arms legs and head
 7. Delete the entire WGTS_rig collection
 
 
+
+
+<details>
+<summary>Outliner layout</summary>
+
+<img src="https://i.imgur.com/t5zPIhe.png" >
+</details>
 
 <details>
 <summary>Rigify Rig</summary>
