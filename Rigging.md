@@ -22,6 +22,12 @@
 6. Turn off IK stretch for arms legs and head
 7. Delete the entire WGTS_rig collection
 
-https://i.imgur.com/0fjB3iw.png
+
+
+<details>
+<summary>Rigify Rig</summary>
+
+<img src="https://i.imgur.com/0fjB3iw.png" >
+</details>
 
 ## With Auto Rig Pro
