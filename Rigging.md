@@ -27,7 +27,7 @@
 <details>
 <summary>Rigify Rig</summary>
 
-<img src="https://i.imgur.com/6lZynqX.png" >
+<img src="https://i.imgur.com/KpzVEZ9.png" >
 </details>
 
 ## With Auto Rig Pro
