@@ -1,3 +1,47 @@
+## Color Space
+```
+sRGB:
+```
+```
+Raw:
+```
+```
+Non-Color:
+- Use for images that don't actually contain color data.
+```
+```
+Linear ACES:
+```
+```
+Linear:
+- Best for rendering and compositing
+- Corresponds more closely to nature
+- Do not directly correspond to human perception/ display devices
+```
+```
+Filmic Log
+```
+
+## File Formats
+```
+OpenEXR:
+- No data loss(scene)
+- Can store linear color space
+- Suitable to store renders that can later be composited
+```
+```
+HDR
+```
+```
+PNG
+```
+```
+JPG
+```
+```
+TGA
+```
+
 ## Texture maps
 These textures are for the PBR metallic workflow. This texture workflow has replaced the outdated specular workflow. The specular workflow should not be used however when using materials one can still come across this outdated workflow so it isn't bad to know how it works, it also is quite easy to convert a specular workflow material to a metallic workflow material.
 
