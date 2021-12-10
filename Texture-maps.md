@@ -14,6 +14,7 @@ Linear ACES:
 ```
 ```
 Linear:
+- Used for EXR
 - Best for rendering and compositing
 - Corresponds more closely to nature
 - Do not directly correspond to human perception/ display devices
@@ -26,7 +27,7 @@ Filmic Log
 ```
 OpenEXR:
 - No data loss(scene)
-- Can store linear color space
+- Stores image in linear color space
 - Suitable to store renders that can later be composited
 ```
 ```
@@ -64,14 +65,15 @@ more info: White is fully metallic and black is not metallic
 known as: Roughness, Glossy(inverted), Smoothness(inverted), Micro Surface  
 contains: Black(0) to white(255) (gray scale)
 controls:
-more info: White is rough and black is shiny  
+more info: White is rough and black is shiny
+color space: Non-color
 ```
 ### Normal Map
 ```
 known as: Normal
-contains: RGB colors
-controls: Each color controls the X,Y & Z axis
-more info: Doesn’t alter geo
+contains: Vectors and Offsets
+controls: Vectors control the X,Y & Z axis
+more info: Fakes geo displacement
 ```
 ### Height Map
 ```
