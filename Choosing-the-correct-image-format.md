@@ -10,7 +10,7 @@ Compression:
 So lossless compression, a high (enough) compression ratio and fast encoding would therefore be preferable. Lossy makes sense to use if size is important and quality loss isn't a concern.
 
 Alpha (Straight vs. Premultiplied):
-- Another area where image formats differ is the alpha. Some image formats don't support it at all and those that do use either unassociated alpha (also called straight alpha) or associated alpha (also called premultiplied alpha).  PNG uses unassociated alpha, OpenEXR associated alpha. While unassociated alpha allows to store occlusion ("transparency") it cannot model pixels that are simultaneously emissive and semi-transparent which associated alpha can. This is why the latter is suitable for VFX/Compositing and the others are not. For more information see the following answer by Troy Sobotka.
+- Another area where image formats differ is the alpha. Some image formats don't support it at all and those that do use either unassociated alpha (also called straight alpha) or associated alpha (also called premultiplied alpha). ,. While unassociated alpha allows to store occlusion ("transparency") it cannot model pixels that are simultaneously emissive and semi-transparent which associated alpha can. This is why the latter is suitable for VFX/Compositing and the others are not. For more information see the following answer by Troy Sobotka.
 
 Encoding Performance:
 - d
@@ -20,6 +20,7 @@ EXR(OpenEXR):
 - No data loss(scene)
 - Stores image in linear color space
 - Suitable to store renders that can later be composited
+- OpenEXR associated alpha
 ```
 ```
 HDR (Radiance HDR):
@@ -27,6 +28,7 @@ HDR (Radiance HDR):
 ```
 PNG
 -  PNG, as you noticed, is notoriously slow and has a poor compression ratio.
+-  PNG uses unassociated alpha
 ```
 ```
 JPG
@@ -38,3 +40,10 @@ TGA
 JPEG
 - JPEG for instance doesn't have an alpha channel,
 ```
+
+
+
+LINKS
+https://blender.stackexchange.com/questions/148231/what-image-format-encodes-the-fastest-or-at-least-faster-png-is-too-slow
+https://devtalk.blender.org/t/why-are-there-options-for-non-color-and-raw-color-spaces-for-image-textures-arent-they-the-same/9991/8
+https://www.exr-io.com/features/
