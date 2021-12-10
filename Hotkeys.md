@@ -103,6 +103,7 @@
 |9|Orbit 180°
 |^|Hide all non selected objects
 |Ctrl + Alt + Q |Quad View
+|Alt + Z|Transparent Mode
 
 ## Animation
 |Hotkey|Name               
