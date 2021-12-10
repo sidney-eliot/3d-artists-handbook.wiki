@@ -1,3 +1,29 @@
+## File Formats
+Factors: 
+Bit Depth
+Compression
+Alpha (Straight vs. Premultiplied)
+Encoding Performance
+
+```
+EXR(OpenEXR):
+- No data loss(scene)
+- Stores image in linear color space
+- Suitable to store renders that can later be composited
+```
+```
+HDR
+```
+```
+PNG
+```
+```
+JPG
+```
+```
+TGA
+```
+
 ## Color Space
 ```
 sRGB:
@@ -21,26 +47,6 @@ Linear:
 ```
 ```
 Filmic Log
-```
-
-## File Formats
-```
-OpenEXR:
-- No data loss(scene)
-- Stores image in linear color space
-- Suitable to store renders that can later be composited
-```
-```
-HDR
-```
-```
-PNG
-```
-```
-JPG
-```
-```
-TGA
 ```
 
 ## Texture maps
