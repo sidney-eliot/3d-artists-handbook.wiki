@@ -36,7 +36,7 @@
 - Used for smoke
 
 ### Subsurface Scattering
-- Used for ski, wacs, marble
+- Used for skin, wacs, marble, milk
 
 ### Gradient Texture
 
