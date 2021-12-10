@@ -132,6 +132,7 @@
 Ctrl + Tab 
 uncategorized
 Shift + Tab = Magnet
+F1 = Open documentation
 
 ---
 # ADDON Hotkeys
