@@ -97,11 +97,12 @@
 |6|Orbit Left
 |7|Orbit Right
 |Ctrl + 4|Pan View Up
-|Ctrl +  5|Pan View Down
-|Ctrl +  6|Pan View Left
-|Ctrl +  7|Pan View Right
+|Ctrl + 5|Pan View Down
+|Ctrl + 6|Pan View Left
+|Ctrl + 7|Pan View Right
 |9|Orbit 180°
 |^|Hide all non selected objects
+|Ctrl + Alt + Q |Quad View
 
 ## Animation
 |Hotkey|Name               
