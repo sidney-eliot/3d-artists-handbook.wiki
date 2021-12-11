@@ -7,8 +7,18 @@ Compression:
 
 So lossless compression, a high (enough) compression ratio and fast encoding would therefore be preferable. Lossy makes sense to use if size is important and quality loss isn't a concern.
 
-Alpha (Straight vs. Premultiplied):
-- Another area where image formats differ is the alpha. Some image formats don't support it at all and those that do use either unassociated alpha (also called straight alpha) or associated alpha (also called premultiplied alpha). ,. While unassociated alpha allows to store occlusion ("transparency") it cannot model pixels that are simultaneously emissive and semi-transparent which associated alpha can. This is why the latter is suitable for VFX/Compositing and the others are not. For more information see the following answer by Troy Sobotka.
+
+Alpha:
+No Alpha (Occlusion/ Transparency)
+
+Unassociated alpha (also called straight alpha):
+    - Can't model pixels that are simultaneously emissive and semi-transparent
+
+Associated alpha (also called premultiplied alpha):
+    - Can store pixels that are simultaneously emissive and semi-transparent
+    - Suitable for VFX/Compositing
+
+
 
 Encoding Performance:
 - d
@@ -38,9 +48,12 @@ TGA
 JPEG
 - JPEG for instance doesn't have an alpha channel,
 ```
+```
 DDS
 ```
+```
 TIF
+```
 ```
 BMP
 ```
