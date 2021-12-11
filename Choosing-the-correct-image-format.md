@@ -35,6 +35,7 @@ EXR(OpenEXR):
 - Associated alpha
 - Stores all render passes
 - Best for compositing 
+- Codes piz
 ```
 ```
 HDR (Radiance HDR):
@@ -64,7 +65,10 @@ TIF
 BMP
 ```
 
-
+Save Speeds (8k)
+PNG 150 sec
+TGA
+EXR Radiance 0.5 sec
 
 LINKS
 https://blender.stackexchange.com/questions/148231/what-image-format-encodes-the-fastest-or-at-least-faster-png-is-too-slow
