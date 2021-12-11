@@ -38,6 +38,12 @@ TGA
 JPEG
 - JPEG for instance doesn't have an alpha channel,
 ```
+DDS
+```
+TIF
+```
+BMP
+```
 
 
 
