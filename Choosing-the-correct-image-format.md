@@ -9,14 +9,15 @@ So lossless compression, a high (enough) compression ratio and fast encoding wou
 
 
 Alpha:
+
 No Alpha (Occlusion/ Transparency)
 
 Unassociated alpha (also called straight alpha):
-    - Can't model pixels that are simultaneously emissive and semi-transparent
+- Can't model pixels that are simultaneously emissive and semi-transparent
 
 Associated alpha (also called premultiplied alpha):
-    - Can store pixels that are simultaneously emissive and semi-transparent
-    - Suitable for VFX/Compositing
+- Can store pixels that are simultaneously emissive and semi-transparent
+- Suitable for VFX/Compositing
 
 
 
@@ -29,6 +30,11 @@ EXR(OpenEXR):
 - Stores image in linear color space
 - Suitable to store renders that can later be composited
 - OpenEXR associated alpha
+- Supports 32-bit depth
+- Lossless and lossy codecs
+- Associated alpha
+- Stores all render passes
+- Best for compositing 
 ```
 ```
 HDR (Radiance HDR):
