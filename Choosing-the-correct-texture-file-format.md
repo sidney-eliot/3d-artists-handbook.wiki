@@ -40,5 +40,7 @@ Games where size is not important but quality is:
 
 ## LINKS
 https://blender.stackexchange.com/questions/148231/what-image-format-encodes-the-fastest-or-at-least-faster-png-is-too-slow
+
 https://devtalk.blender.org/t/why-are-there-options-for-non-color-and-raw-color-spaces-for-image-textures-arent-they-the-same/9991/8
+
 https://www.exr-io.com/features/
