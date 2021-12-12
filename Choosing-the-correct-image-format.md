@@ -21,12 +21,16 @@ Associated alpha (also called premultiplied alpha or matted alpha):
 https://i.imgur.com/9KgTJ1c.png
 
 ## Conclusion:
-For all where size is not important but quality is:
 
 For all where size is not important but quality is:
+- Open EXR (PIZ)
+
+For all where size is not important but quality is:
+- Open EXR (PIZ)
 
 Non game stuff where size is not important but quality is:
- 
+- Open EXR (PIZ)
+
 Games where quality is not important but size is:
 
 Games where size is not important but quality is:
