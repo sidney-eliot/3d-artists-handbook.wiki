@@ -27,7 +27,7 @@ For all where size is not important but quality is:
 - Open EXR (PIZ)
 
 For all where size is not important but quality is:
-- Open EXR (PIZ)
+- Open EXR (DWAA)
 
 Non game stuff where size is not important but quality is:
 - Open EXR (PIZ)
