@@ -35,7 +35,7 @@ EXR(OpenEXR):
 - Associated alpha
 - Stores all render passes
 - Best for compositing 
-- Codes piz
+- Best lossless codec is PIZ and best lossy codec is DWAA. PIZ saves twice as fast as PXR24 but is 5 times as big.
 ```
 ```
 HDR (Radiance HDR):
@@ -69,6 +69,15 @@ Save Speeds (8k)
 PNG 150 sec
 TGA
 EXR Radiance 0.5 sec
+
+Save Sizes (16k)
+PNG 650mb (compression 100)
+Open EXR 350mb (PIZ lossless)
+Open EXR 100mb (DWAA lossy)
+Tiff 600mb
+JPEG 100mb
+HDR Radiance 400mb
+BMP 400mb
 
 LINKS
 https://blender.stackexchange.com/questions/148231/what-image-format-encodes-the-fastest-or-at-least-faster-png-is-too-slow
