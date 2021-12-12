@@ -9,8 +9,6 @@ So lossless compression, a high (enough) compression ratio and fast encoding wou
 
 
 ### Alpha (Occlusion/ Transparency/ Opacity):
-No Alpha 
-
 Unassociated alpha (also called straight alpha or unmatted alpha):
 - Can't model pixels that are simultaneously emissive and semi-transparent
 
