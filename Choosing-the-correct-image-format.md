@@ -18,6 +18,8 @@ Associated alpha (also called premultiplied alpha or matted alpha):
 
 <img src="https://i.imgur.com/9KgTJ1c.png">
 
+https://i.imgur.com/9KgTJ1c.png
+
 ## Conclusion:
 For all where size is not important but quality is:
 
