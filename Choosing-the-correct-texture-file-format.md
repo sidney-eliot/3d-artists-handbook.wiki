@@ -16,6 +16,7 @@ Associated alpha (also called premultiplied alpha or matted alpha):
 - Can store pixels that are simultaneously emissive and semi-transparent
 - Suitable for VFX/Compositing
 
+## Comparison
 <img src="https://i.imgur.com/9KgTJ1c.png">
 
 https://i.imgur.com/9KgTJ1c.png
