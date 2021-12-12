@@ -16,6 +16,16 @@ Associated alpha (also called premultiplied alpha or matted alpha):
 - Can store pixels that are simultaneously emissive and semi-transparent
 - Suitable for VFX/Compositing
 
+## Conclusion:
+Non game stuff where size is not important but quality is:
+
+Non game stuff where size is not important but quality is:
+ 
+Games where quality is not important but size is:
+
+Games where size is not important but quality is:
+
+
 
 LINKS
 https://blender.stackexchange.com/questions/148231/what-image-format-encodes-the-fastest-or-at-least-faster-png-is-too-slow
