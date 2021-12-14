@@ -1,17 +1,26 @@
-Best formats:
+## Best formats:
+
 Open EXR:
 - HDR and linear
 - Small size
+- Fast render time
 - Premultiplied Alpha
-- 16 Bit(acceptable quality and increases render times) | 32 bit
-PIZ lossles compression | DWAA lossy compression
+- All render passes
+- 16bit (acceptable quality) | 32bit (increased render time) 
+- PIZ lossless compression (bigger but better quality) | DWAA lossy compression (smaller but worse quality)
 
 TGA: 
-- Not HDR nor linear
 - Small size
 - Straight Alpha
-16 bit includes RGB channels (acceptable quality and increases render times) | 24 Bit includes RGBA channels | 32 bit includes RGB channels
-Raw (no compression) | Lossless REL compression (works best on logos and cartoons)
+- 16bit RGBA (acceptable quality) | 24bit RGB (no alpha) | 32bit RGBA (increased render time) 
+- Raw (no compression) | Lossless REL compression (works best on logos and cartoons)
+
+PNG: 
+- Small size
+- Extremely slow render time
+- Straight Alpha
+- 16bit RGBA | 24bit RGB (no alpha) | 32bit RGBA
+- RAW | Lossless compression | Lossy compression
 
 
 
@@ -23,7 +32,6 @@ Raw (no compression) | Lossless REL compression (works best on logos and cartoon
 - Compression speeds up save times. Compression can be lossless or lossy. Lossless allows to reconstruct the original values as is. Lossy compression leverages that the human perception doesn't notice slight quality degradation. It can therefore reach higher compression ratios. Lossless vs lossy does not influence the save speed.
 
 So lossless compression, a high (enough) compression ratio and fast encoding would therefore be preferable. Lossy makes sense to use if size is important and quality loss isn't a concern.
-
 
 ### Alpha (Occlusion/ Transparency/ Opacity):
 Unassociated alpha (also called straight alpha or unmatted alpha):
@@ -37,24 +45,6 @@ Associated alpha (also called premultiplied alpha or matted alpha):
 <img src="https://i.imgur.com/9KgTJ1c.png">
 
 https://i.imgur.com/9KgTJ1c.png
-
-## Conclusion:
-
-For all where size is not important but quality is:
-- Open EXR (PIZ)
-
-For all where size is not important but quality is:
-- Open EXR (DWAA)
-
-Non game stuff where size is not important but quality is:
-- Open EXR (PIZ)
-
-Games where quality is not important but size is:
-
-Games where size is not important but quality is:
-
-
-
 
 ## LINKS
 https://blender.stackexchange.com/questions/148231/what-image-format-encodes-the-fastest-or-at-least-faster-png-is-too-slow
