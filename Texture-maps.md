@@ -9,14 +9,14 @@ Raw:
 ```
 ```
 Non-Color:
-- Use for images that don't actually contain color data.
+- Used for images that don't actually contain color data
 ```
 ```
 Linear ACES:
 ```
 ```
 Linear:
-- Used for EXR
+- Used for EXR images
 - Best for rendering and compositing
 - Corresponds more closely to nature
 - Do not directly correspond to human perception/ display devices
