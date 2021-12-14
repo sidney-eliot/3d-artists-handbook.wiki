@@ -1,3 +1,20 @@
+Best formats:
+Open EXR:
+- HDR and linear
+- Small size
+- Premultiplied Alpha
+- 16 Bit(acceptable quality and increases render times) | 32 bit
+PIZ lossles compression | DWAA lossy compression
+
+TGA: 
+- Not HDR nor linear
+- Small size
+- Straight Alpha
+16 bit includes RGB channels (acceptable quality and increases render times) | 24 Bit includes RGBA channels | 32 bit includes RGB channels
+Raw (no compression) | Lossless REL compression (works best on logos and cartoons)
+
+
+
 ## Factors: 
 ### Bit Depth:
 - Determines how much information the image can actually hold, which directly influences the dynamic range your image can have. Naturally if you render the frames you don't want to discard a majority of the information, therefore a higher bit depth is desirable. 
@@ -36,22 +53,6 @@ Games where quality is not important but size is:
 
 Games where size is not important but quality is:
 
-
-Best file formats
-
-Open EXR:
-- HDR and linear
-- Small size
-- Premultiplied Alpha
-- 16 Bit(inreases render times | 32 bit
-PIZ lossles compression | DWAA lossy compression
-
-TGA: 
-- Not HDR nor linear
-- Small size
-- Straight Alpha
-24 Bit includes RGBA channels | 32 bit includes RGB channels
-Raw |Lossless REL compression(works best on logos and cartoons)
 
 
 
