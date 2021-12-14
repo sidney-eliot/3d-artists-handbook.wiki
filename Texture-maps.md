@@ -1,28 +1,4 @@
-## Color Space
-```
-sRGB:
-```
-```
-Raw:
-```
-```
-Non-Color:
-- Used for images that don't actually contain color data
-```
-```
-Linear ACES:
-```
-```
-Linear:
-- Used for EXR images
-- Best for rendering and compositing
-- Corresponds more closely to nature
-- Do not directly correspond to human perception/ display devices
-```
-```
-Filmic Log
-```
-
+# Texture Maps
 ## Overview
 These textures are for the PBR metallic workflow. This texture workflow has replaced the outdated specular workflow. The specular workflow should not be used however when using materials one can still come across this outdated workflow so it isn't bad to know how it works, it also is quite easy to convert a specular workflow material to a metallic workflow material.
 
@@ -86,7 +62,12 @@ more info: Outdated map, was split into Albedo map and ambient occlusion map
 ```
 more info: Outdated map, was used with the specular workflow which has been retired by the metallic workflow
 ```
-
+### Opacity
+```
+known as: Opacity, Alpha, Transparency
+controls: Alpha black is transparent and white is opaque or when the texture has alpha then alpha is transparent and no alpha is opaque.
+more info:
+```
 ---
 
 # Texture map node setup
@@ -147,3 +128,28 @@ Left Bad | Right Good
 ### Making Base Color Map
 - Chose a resolution (that has a factor of 2: 1, 2, 4,...)
 - UV wnwrap the object
+
+# Color Space
+```
+sRGB:
+```
+```
+Raw:
+```
+```
+Non-Color:
+- Used for images that don't actually contain color data
+```
+```
+Linear ACES:
+```
+```
+Linear:
+- Used for EXR images
+- Best for rendering and compositing
+- Corresponds more closely to nature
+- Do not directly correspond to human perception/ display devices
+```
+```
+Filmic Log
+```
