@@ -37,6 +37,23 @@ Games where quality is not important but size is:
 Games where size is not important but quality is:
 
 
+Best file formats
+
+Open EXR:
+- HDR and linear
+- Small size
+- Premultiplied Alpha
+- 16 Bit(inreases render times | 32 bit
+PIZ lossles compression | DWAA lossy compression
+
+TGA: 
+- Not HDR nor linear
+- Small size
+- Straight Alpha
+24 Bit includes RGBA channels | 32 bit includes RGB channels
+Raw |Lossless REL compression(works best on logos and cartoons)
+
+
 
 ## LINKS
 https://blender.stackexchange.com/questions/148231/what-image-format-encodes-the-fastest-or-at-least-faster-png-is-too-slow
@@ -44,3 +61,5 @@ https://blender.stackexchange.com/questions/148231/what-image-format-encodes-the
 https://devtalk.blender.org/t/why-are-there-options-for-non-color-and-raw-color-spaces-for-image-textures-arent-they-the-same/9991/8
 
 https://www.exr-io.com/features/
+
+https://www.pluralsight.com/blog/film-games/vfx-file-formats-you-need-to-know
