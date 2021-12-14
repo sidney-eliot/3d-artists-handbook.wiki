@@ -1,5 +1,3 @@
-
-
 ## Color Space
 ```
 sRGB:
@@ -25,7 +23,7 @@ Linear:
 Filmic Log
 ```
 
-## Texture maps
+## Overview
 These textures are for the PBR metallic workflow. This texture workflow has replaced the outdated specular workflow. The specular workflow should not be used however when using materials one can still come across this outdated workflow so it isn't bad to know how it works, it also is quite easy to convert a specular workflow material to a metallic workflow material.
 
 ### Base Color Map
