@@ -1,4 +1,4 @@
-## Workflow Summary
+# Workflow Summary
 - Sculpt body and head without any details as 2 separate Objects
 - Retopologize body and head as one piece
 - Use multires on base mesh and add details
@@ -6,10 +6,9 @@
 - Bake a texture out of the multires and textures
 - Make cloths, hair, eyes, jaw
 - Rigging
-
-## Basic Body Shape
-
-## Hair type 1
+---
+# Hair
+## Particle System Hair
 (Default Hair Particle System)
 
 - Add part of head to vertex group
@@ -23,11 +22,16 @@
 Children:
 -Change Clump and roughness
 
-## Skin
+## Hair Cards
+
+## Stylized Hair
+---
+# Skin
+## With Nodes
 - Set Principled BSDF Sub Surface Scatter mode to Random Walk
 - For Eevee turn on Subsurface refraction in the material settings
 
-### Skin Method 1
+### Node Skin Method 1
 1. Add Subsurface Scattering with noise
     <details>
     <summary>Nodes</summary>
@@ -54,7 +58,7 @@ Children:
     <img src="https://i.imgur.com/lYOiAm7.png">
     </details>
 
-### Skin Method 2
+### Node Skin Method 2
 1. Create a vertex color and in vertex paint mode under Paint select Dirty Vertex Colors. Change the Blur iterations to something between 3 and 5.
     <details>
     <summary>Nodes</summary>
@@ -62,3 +66,4 @@ Children:
     <img src="https://i.imgur.com/G23Q9AQ.png">
     </details>
 
+## Sculpted Skin
