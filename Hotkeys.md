@@ -43,6 +43,12 @@
 |Alt + N|Normals Menu
 |U|UV Menu (select everything)
 |P|Separate Menu
+|Shift + G|Selection Menu (Different in object and edit mode)
+|Ctrl + P|Parent Menu
+|Alt + P|Unparent Menu
+|Ctrl + L|Link/Data Transfer Menu
+|M|Collection Move Menu
+|I|Keframe Menu
 
 ## Selecting
 |Hotkey|Name    
@@ -59,7 +65,6 @@
 |Ctrl + -|Select Less
 |W|Cycle through selection tools
 |Ctrl + I|Inverts current selection
-|Shift + G|???
 |Select>Checker Deselect|Checker Deselect
 |Select>Select Random|Select Random (click again to select more)
 |B + LMB + Shift|Remove from selection
@@ -121,6 +126,7 @@
 |M|Add Marker
 |Ctrl+M|Rename Marker
 |P|Set Preview range
+|Alt + I|Delete Keyframe
 |Alt + P|Remove Preview range
 |Ctrl + Alt + P|Auto preview range
 |L|Select linked Keyframes
