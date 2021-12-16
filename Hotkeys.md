@@ -86,11 +86,12 @@ Some essential key binds are remapped. The config file can be found under the co
 |Q|Quick Access
 |Ctrl + Alt + Space|Fullscreen
 
-## Cursor
+## Cursor/ Origin
 |Hotkey|Name               
 |:-:|:-:
 |Shift + S|Cursor Menu (Being Object Mode and Edit Mode makes this do different things)
 |Shift + C|Cursor to Center
+|Ctrl + Alt + X | Origin to selected (Blender Pie Menu addon needs to be on)
 
 ## View
 |Hotkey|Name             
