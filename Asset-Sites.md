@@ -6,8 +6,15 @@
 - Smutbase (nsfw)
 - Turbo squid (one of the worst html sites I've come across)
 - Nexus mods (reverse engineering mods with tools)
+- Quixel Megascans
+- Blenderkit
+- 3d Model Haven (Not many right now but will grow, high quality models)
+- CG Trader
+- Threedscans (3d scan statuses)
+- Blend Swap
 
-Links to guides: 
+Links:
+- https://www.magic-mark.com/best-ressources-for-3d-artists-textures-hdris-and-objects/#hdris
 - https://steamcommunity.com/sharedfiles/filedetails/?id=1942326922
 
 
