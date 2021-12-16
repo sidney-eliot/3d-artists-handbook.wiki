@@ -197,7 +197,7 @@ F1 = Open documentation
 |G/ S/ R|Move/ Scale / Rotate
 
 
-## Mesh Mashine
+## Mesh Machine
 |Hotkey|Name
 |:-:|:-:|
 |Y|Acces
