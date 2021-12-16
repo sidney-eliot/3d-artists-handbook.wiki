@@ -141,6 +141,13 @@ Some essential key binds are remapped. The config file can be found under the co
 |Shift + E|Extrapolation mode
 |Tab|Lock/Unlock Channel
 
+## Geometry Nodes
+|Shift + F + RMB|Merge Node Routes
+|Alt + LMB|Soft Remove Node
+|X|Delete Node
+|Ctrl + X|Soft Delete Node
+
+
 Ctrl + Tab 
 uncategorized
 Shift + Tab = Magnet
