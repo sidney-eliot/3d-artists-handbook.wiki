@@ -142,10 +142,15 @@ Some essential key binds are remapped. The config file can be found under the co
 |Tab|Lock/Unlock Channel
 
 ## Geometry Nodes
+|Hotkey|Name               
+|:-:|:-:
 |Shift + F + RMB|Merge Node Routes
 |Alt + LMB|Soft Remove Node
 |X|Delete Node
 |Ctrl + X|Soft Delete Node
+|Ctrl + G|Create node group
+|Tab|Enter/ Leave node group
+|Alt + Shift|Plug node into output node
 
 
 Ctrl + Tab 
