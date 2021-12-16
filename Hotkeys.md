@@ -72,7 +72,7 @@
 ## Camera
 |Hotkey|Name    
 |:-:|:-:
-|Pos1|Make Camera fill viewport
+|???|Make Camera fill viewport
 |0|View from camera perspective
 |Ctrl + Alt + 0|Move camera to view
 
