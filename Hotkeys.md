@@ -1,3 +1,5 @@
+Some essential key binds are remapped. The config file can be found under the code tab of this repo.
+
 ## Move
 |Hotkey|Name    
 |:-:|:-:
