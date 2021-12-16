@@ -49,7 +49,9 @@
 |:-:|:-:
 |A|Select everything
 |AA|Deselect everything
-|L|Select Liked (Ctrl + L)
+|L|Select Linked
+|Ctrl + L|Select Linked of every selected item
+|Shift + L|Deselect Linked
 |Alt + Left Click|Select the entire Loop Cut you clicked
 |Shift + G|Select Similar
 |Ctrl + Alt|
