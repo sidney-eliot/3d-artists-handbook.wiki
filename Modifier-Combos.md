@@ -64,5 +64,4 @@ To recreate a sphere you need the mods from above and the Axis, Axis Object mod 
 1. Add Edge Split mod
 2. Add Solidify mod
 
-Other Mods that help get this effect
-Sub D, Bevel, Shrink Wrap
+Other Mods that help get this effect: Sub D, Bevel, Shrink Wrap
