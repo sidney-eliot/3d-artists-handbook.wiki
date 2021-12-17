@@ -2,7 +2,7 @@
 <details>
 <summary>Example</summary>
 
-![Clean surface transition](https://i.imgur.com/U6qiK9u.png)
+![1](https://i.imgur.com/U6qiK9u.png)
 </details>
 
 1. Make sure the origin is at the point where the object should connect with the target object
@@ -18,7 +18,7 @@
 <details>
 <summary>Example</summary>
 
-![Bend object along surface](https://i.imgur.com/xAZci9M.png)
+![2](https://i.imgur.com/xAZci9M.png)
 </details>
 
 1. Make sure the origin is at the point where the object should connect with the target object
@@ -46,7 +46,7 @@ To recreate a sphere you need the mods from above and the Axis, Axis Object mod 
 <details>
 <summary>Example</summary>
 
-![Creases](https://i.imgur.com/qNrzuLN.png)
+![3](https://i.imgur.com/qNrzuLN.png)
 </details>
 
 1. Mark desired edge sharp
@@ -58,7 +58,7 @@ To recreate a sphere you need the mods from above and the Axis, Axis Object mod 
 <details>
 <summary>Example</summary>
 
-![Creases](https://imgur.com/BjdIjU3)
+![4](https://i.imgur.com/BjdIjU3.png)
 </details>
 
 1. Add Edge Split mod
