@@ -53,3 +53,16 @@ To recreate a sphere you need the mods from above and the Axis, Axis Object mod 
 2. Add Edge Split mod
 3. Add Solidify mod
 4. Add Bevel mod
+
+### Interesting Skin Clothing Effect
+<details>
+<summary>Example</summary>
+
+![Creases](https://imgur.com/BjdIjU3)
+</details>
+
+1. Add Edge Split mod
+2. Add Solidify mod
+
+Other Mods that help get this effect
+Sub D, Bevel, Shrink Wrap
