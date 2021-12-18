@@ -27,3 +27,11 @@ Links:
     - Open in paint.net and and save as png
 - .jslot
     - Used to store character slider values
+
+### Porting UE game assets to Blender
+
+https://www.youtube.com/watch?v=Xz7iiMJJkAc
+
+https://www.gildor.org/projects/umodel/compat
+https://www.gildor.org/en/projects/umodel
+
