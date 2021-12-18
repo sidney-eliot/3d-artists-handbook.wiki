@@ -30,9 +30,9 @@ Links:
 
 ### Porting UE game assets to Blender
 
-https://www.youtube.com/watch?v=Xz7iiMJJkAc
+Videos: https://www.youtube.com/watch?v=Xz7iiMJJkAc
 
-https://www.gildor.org/projects/umodel/compat
+UE Viewer: https://www.gildor.org/en/projects/umodel
 
-https://www.gildor.org/en/projects/umodel
+UE Viewer Table: https://www.gildor.org/projects/umodel/compat
 
