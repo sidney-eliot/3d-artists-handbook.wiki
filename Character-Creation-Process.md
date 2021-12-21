@@ -58,6 +58,7 @@ Children:
     <img src="https://i.imgur.com/lYOiAm7.png">
     </details>
 
+https://www.youtube.com/watch?v=tiuNm7ZD9qw&list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu
 ### Node Skin Method 2
 1. Create a vertex color and in vertex paint mode under Paint select Dirty Vertex Colors. Change the Blur iterations to something between 3 and 5.
     <details>
