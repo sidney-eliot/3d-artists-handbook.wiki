@@ -16,11 +16,6 @@ Children:
 ## Hair Cards
 
 ## Stylized Hair
----
-# Skin
-## With Nodes
-- Set Principled BSDF Sub Surface Scatter mode to Random Walk
-- For Eevee turn on Subsurface refraction in the material settings
 
 https://www.youtube.com/watch?v=tiuNm7ZD9qw&list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu
 
