@@ -23,7 +23,7 @@ Children:
 - Under the curve geometry bevel profile set it to the circle curve object
 - To change the hair shape edit the circle curve in edit mode
 - Ctrl + T to change rotation, Alt + S to change scale, Alt + S + 0 for perfect tip
-- Keep curve resolution around 3 and use sub d mod
+- Lower Curve and circle curve resolution to around 3 and use sub d mod on the hair curve
 
 https://www.youtube.com/watch?v=tiuNm7ZD9qw&list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu
 
