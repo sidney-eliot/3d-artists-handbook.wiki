@@ -11,11 +11,15 @@
 (Distance: The distance to keep from the Emitter)
 
 Children:
--Change Clump and roughness
+- Change Clump and roughness
+- Enable Curve Handles
+- Add Circle Curve rotate on x by 90° (When scaling apply scale, but do not apply rotation or location)
+- Under the curve geometry bevel profile set it to the circle curve object
 
 ## Hair Cards
 
 ## Stylized Hair
+1. To control the hair one can use bezier curves or path curves
 
 https://www.youtube.com/watch?v=tiuNm7ZD9qw&list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu
 
