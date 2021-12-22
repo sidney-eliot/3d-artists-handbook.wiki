@@ -26,4 +26,8 @@ Children:
 
 https://www.youtube.com/watch?v=tiuNm7ZD9qw&list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu
 
+## Summary 
+Particle Hair is by far the most difficult and time consuming it also is unusable for games. However it is useful for making hair cards so it has it's purpose. Between The two other methods both are the same difficulty and it depends on what style one want's.
+
+
 # XGen
