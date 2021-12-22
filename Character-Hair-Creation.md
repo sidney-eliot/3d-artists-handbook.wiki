@@ -15,6 +15,7 @@ Children:
 - Enable Curve Handles
 - Add Circle Curve rotate on x by 90° (When scaling apply scale, but do not apply rotation or location)
 - Under the curve geometry bevel profile set it to the circle curve object
+- To change the hair shape edit the circle curve in edit mode
 
 ## Hair Cards
 
