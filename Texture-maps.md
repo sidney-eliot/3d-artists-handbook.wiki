@@ -108,7 +108,7 @@ Res: 512, 1024, 2048, 4096, 8192, 16384
 - Procedural: Substance Designer, Blender nodes, Material Maker
 - Other: Materialize, Marmoset Toolbag
 
-### Making Base Color Map using a photograph
+### Making Base Color Map using a photography
 The color map should not contain any shadows or ambient occlusion. Every photograph contains this so the first step is to remove them.
 
 <details>
