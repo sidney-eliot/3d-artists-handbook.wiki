@@ -1,4 +1,9 @@
+## What Bit depth
+If the texture is only for one object or a texture atlas does not influence which bit depth to choose. Generally 8bit is often not enough 16bit is the sweat spot but sometimes 32bit is desired. 
 
+## 
+
+## What extension to use
 
 
 ## Links
