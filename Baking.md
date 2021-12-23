@@ -1,6 +1,6 @@
 TLDR: For non game stuff use 32 bit and for games 16 or 8, note that they get exponentially bigger. 
 
-In depth: 
+In depth: [Link Text](WikiPage)
 
 ## Links
 https://marmoset.co/posts/toolbag-baking-tutorial/
