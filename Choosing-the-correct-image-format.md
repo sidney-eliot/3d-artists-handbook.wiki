@@ -14,6 +14,7 @@ TGA:
 - Straight Alpha
 - 16bit RGBA (acceptable quality) | 24bit RGB (no alpha) | 32bit RGBA (increased render time) 
 - Raw (no compression) | Lossless REL compression (works best on logos and cartoons)
+- Marmoset Toolbag only supports 8bit
 
 PNG: 
 - Small size
