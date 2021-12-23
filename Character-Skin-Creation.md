@@ -1,3 +1,5 @@
+## Sculpted Skin
+
 ## With Nodes
 - Set Principled BSDF Sub Surface Scatter mode to Random Walk
 - For Eevee turn on Subsurface refraction in the material settings
@@ -36,5 +38,3 @@
 
     <img src="https://i.imgur.com/G23Q9AQ.png">
     </details>
-
-## Sculpted Skin
