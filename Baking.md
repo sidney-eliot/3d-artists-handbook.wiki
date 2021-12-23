@@ -1,13 +1,14 @@
-TLDR: For non game stuff use 32 bit and for games 16 or 8, note that they get exponentially bigger. 
-
 In depth: [Choosing image page](Choosing-the-correct-image-format)
+
+Best way to bake normals for every situation
+
+Use 32bit Open EXR if the software doesn't support that use 32 bit PNG make sure the image is made of floats and not bytes in blender this is visible behind the channels. If 32 bit channels is the desired depth than you are done if not open it in PS or CSP and change mode from 32bits to desired bit depth make sure to switch the method to Exposure and Gamma. This downresing will result in terrible dithering, which can be easily be removed. PS: Use the color bucket with the color R:128 G:128 B:255, a tolerance of 10, Anti-alias off, contiguous off. Then color fill the flat space which is blue.
+
 
 ## Links
 https://marmoset.co/posts/toolbag-baking-tutorial/
 
-## Sort in
-
-Image is made of floats or bytes, floats doesnt round up or down and is thus more acurate and better for normal maps
+## Sort this in
 
 
 The trick to getting clean edges is as follows
