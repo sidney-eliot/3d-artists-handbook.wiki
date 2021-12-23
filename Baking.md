@@ -1,6 +1,14 @@
 ## What Bit depth
-If the texture is only for one object or a texture atlas does not influence which bit depth to choose. Generally 8bit is often not enough 16bit is the sweat spot but sometimes 32bit is desired. For non game stuff use 32 bit and for games 16 or 8, note that they get exponentially bigger
+If the texture is only for one object or a texture atlas does not influence which bit depth to choose. Generally 8bit is often not enough 16bit is the sweat spot but sometimes 32bit is desired. For non game stuff use 32 bit and for games 16 or 8, note that they get exponentially bigger.
 
+Maximum amount of unique values per channel:
+
+1bit integer: 2 Values                      
+8bit Integer: 256 Values x1
+16bit Integer/Float: 65,536 Values x250
+32bit Integer/Float: 4,294,967,295 Values x15000000
+
+So 16 bit is 250 times bigger than 8 bit and 32bit is 15 million times bigger than 16 bit
 ## 
 
 ## What extension to use
