@@ -23,7 +23,8 @@ PNG:
 - 16bit RGBA | 24bit RGB (no alpha) | 32bit RGBA
 - RAW | Lossless compression | Lossy compression
 
-
+## Software support
+Marmoset: TGA(8bit), PNG(8bit, 16bit), PSD (8bit, 16bit, 32bit)
 
 # Factors 
 ### Bit Depth:
