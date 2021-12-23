@@ -29,6 +29,8 @@ PNG:
 ### Bit Depth:
 Determines how much information the image can actually hold, which directly influences the dynamic range your image can have. Naturally if you render the frames you don't want to discard a majority of the information, therefore a higher bit depth is desirable. Higher bit depths come with increased render time and bigger file size. Often one can tell if there is a alpha channel by looking at the bit depth (8bit RGBA|16bit RGBA|24bit RGB|32bit RGBA). For example a 32bit depth images mostly have 8bit Red channel, 8bit Green channel, 8bit Blue channel and 8bit Alpha channel.
 
+If the texture is only for one object or a texture atlas does not influence which bit depth to choose. Also note that the bit depth gets exponentially bigger.
+
 Maximum amount of unique values per channel:
 - 1bit integer: 2 Values                      
 - 8bit Integer: 256 Values
