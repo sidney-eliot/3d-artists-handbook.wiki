@@ -30,11 +30,10 @@ PNG:
 Determines how much information the image can actually hold, which directly influences the dynamic range your image can have. Naturally if you render the frames you don't want to discard a majority of the information, therefore a higher bit depth is desirable. Higher bit depths come with increased render time and bigger file size. Often one can tell if there is a alpha channel by looking at the bit depth (8bit RGBA|16bit RGBA|24bit RGB|32bit RGBA). For example a 32bit depth images mostly have 8bit Red channel, 8bit Green channel, 8bit Blue channel and 8bit Alpha channel.
 
 Maximum amount of unique values per channel:
+- 1bit integer: 2 Values
 - 8bit Integer: 256 Values
-- 16bit Integer: 65536 Values
-- 32bit Integer: 4294967295 Values
-- 16bit Float: 65536 Values
-- 32bit Float: 4261412864 Values
+- 16bit Integer/Float: 65,536 Values
+- 32bit Integer/Float: 4,294,967,295 Values
 
 ### Compression/ Encoding:
 Compression can be lossless or lossy. Lossless allows to reconstruct the original values as is. Lossy compression leverages that the human perception doesn't notice slight quality degradation. It can therefore reach higher compression ratios. Lossless vs lossy does not influence the save speed but compression speeds up save time. 
