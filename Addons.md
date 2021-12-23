@@ -39,6 +39,7 @@
 
 ### Clothing ADDONS
 - Simply Cloth Pro
+- Simply Wrap Pro
 
 ### Other ADDONS
 - 3D Print Toolbox (Find and clean up bad geo)
