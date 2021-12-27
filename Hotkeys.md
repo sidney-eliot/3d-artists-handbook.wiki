@@ -84,7 +84,8 @@ Some essential key binds are remapped. The config file can be found under the co
 |F1|Help
 |F2|Rename
 |Q|Quick Access
-|Ctrl + Alt + Space|Fullscreen
+Ctrl + Space|Maximize Window but keep menus
+|Ctrl + Alt + Space|Maximize Window
 
 ## Cursor/ Origin
 |Hotkey|Name               
