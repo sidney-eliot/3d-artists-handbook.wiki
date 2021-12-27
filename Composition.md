@@ -1,7 +1,7 @@
-## Focal Element/ Emphasis
+# Focal Element/ Emphasis
 The order at which the eye looks at the different elements of the artwork.
 Can be achieved through:
- / 
+
 - Colors/ Saturation/ Contrasts 
 - Placement
 - Energy Lines/ Guiding Lines 
@@ -10,29 +10,15 @@ Can be achieved through:
 - Motion
 - Faces/ Figures
 - Framing
-- Geometry
+- Geometric shapes
 
-### Colors/ Saturation/ Contrasts 
+## Colors/ Saturation/ Contrasts 
 Bolder colors for more important things and duller/ muted color for unimportant things. If the entire piece is very dark then lighter colors will draw attention and when it is very light darker colors will draw attention
 
-### Placement
+## Placement
 Golden rules
 
-### Negative Space
-Positive space is subject or point of interest and negative space is the surrounding area. More negative space gives image to space to breath and less negative space makes it more claustrophobic.
-
-### Energy Lines/ Guiding Lines 
-Found in the pose of the character
-<details>
-<summary>Example</summary>
-<img src="https://i.imgur.com/fp8rsQ4.png" width="800">
-
-
-</details>
-
----
-
-## Golden mean
+### Golden Ratio/ Golden Mean
 Having important points at the ratio of 1 to one edge and 1.68 to the opposite edge
 <details>
 <summary>Example</summary>
@@ -43,7 +29,7 @@ Having important points at the ratio of 1 to one edge and 1.68 to the opposite e
 
 </details>
 
-## Rule of Thirds
+### Rule of Thirds
 <details>
 <summary>Example</summary>
 
@@ -51,9 +37,30 @@ Having important points at the ratio of 1 to one edge and 1.68 to the opposite e
 <img src="https://i.imgur.com/qmofSZD.png" width="800">
 <img src="https://i.imgur.com/iYAG6Vl.jpg" width="800">
 <img src="https://i.imgur.com/51PSmWe.png" width="800">
+</details>
+
+### Pyramid
+
+### Symetry
+
+### Full Frame
+
+
+## Negative Space
+Positive space is subject or point of interest and negative space is the surrounding area. More negative space gives image to space to breath and less negative space makes it more claustrophobic.
+
+## Energy Lines/ Guiding Lines 
+Found in the pose of the character. Or roads, rivers 
+<details>
+<summary>Example</summary>
+<img src="https://i.imgur.com/fp8rsQ4.png" width="800">
+<img src="https://i.imgur.com/Dj5PXk2.pngg" width="800">
+
 
 
 </details>
+
+---
 
 
 ## Other
@@ -68,10 +75,21 @@ Having important points at the ratio of 1 to one edge and 1.68 to the opposite e
 <img src="https://i.imgur.com/8P490Ot.png" width="800">
 <img src="https://i.imgur.com/vFrHluc.png" width="800">
 <img src="https://i.imgur.com/Q2ALWdU.png" width="800">
+<img src="https://i.imgur.com/VWdLqxD.png" width="800">
+
 
 
 </details>
 
+## Bad example
+<details>
+<summary>Example</summary>
+
+<img src="https://i.imgur.com/nMLf2gc.png" width="800">
+</details>
+
+## Links
+- https://www.youtube.com/watch?v=O8i7OKbWmRM
 ---
 
 ## Tilt Shift Camera
@@ -88,7 +106,3 @@ Links:
 <img src="https://i.imgur.com/QISDvat.png">
 <img src="https://i.imgur.com/aNHOA12.png">
 </details>
-
-
-Links:
-- https://www.youtube.com/watch?v=O8i7OKbWmRM
