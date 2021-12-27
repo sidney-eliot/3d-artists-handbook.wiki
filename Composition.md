@@ -109,7 +109,25 @@ Found in the pose of the character. Or roads, rivers
 
 ## Links
 - https://www.youtube.com/watch?v=O8i7OKbWmRM
----
+
+# Balance
+Some elements in an image create weight and need to be balanced by other elements. A way to find these points is to turn up the contrast and blur.
+Elements that create weight:
+- Colors/ Saturation/ Contrasts 
+- Size
+- Faces/ Figures
+
+<details>
+<summary>Good Example</summary>
+
+<img src="https://i.imgur.com/kIpRJ56.png" width="800">
+</details>
+
+<details>
+<summary>Bad Example</summary>
+
+<img src="https://i.imgur.com/kIpRJ56.png" width="800">
+</details>
 
 ## Tilt Shift Camera
 Used to get straight lines in renders and for panoramas. It can also be done in compositing but that's a worst case scenario. To do it the camera has to be at an 90° angle, then change the shift amount on the desired axis in the camera tab.
