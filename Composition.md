@@ -20,9 +20,20 @@ Links:
 <summary>Example</summary>
 <img src="https://i.imgur.com/Kn6DNJb.jpg">
 <img src="https://i.imgur.com/GAHenZk.jpg">
-<img src="https://i.imgur.com/QISDvat.png">
-<img src="https://i.imgur.com/aNHOA12.png">
+<img src="https://i.imgur.com/74gmyAZ.png">
+
 </details>
 
 ## Rule of thirds
 
+
+## Other
+https://i.imgur.com/chrQhpp.jpg
+https://i.imgur.com/3QaTKJG.jpg
+https://i.imgur.com/0zzCoJO.jpg
+https://i.imgur.com/8NwNpaO.jpg
+https://i.imgur.com/3v0f7XT.jpg
+https://i.imgur.com/qmofSZD.png
+https://i.imgur.com/SdnzW5H.png
+https://i.imgur.com/8P490Ot.png
+https://i.imgur.com/V1sNuVS.png
