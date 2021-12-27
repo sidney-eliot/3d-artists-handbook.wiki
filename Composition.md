@@ -15,30 +15,36 @@ Links:
 
 
 
-## Golden rule 
+## Golden ratio
 <details>
 <summary>Example</summary>
 <img src="https://i.imgur.com/Kn6DNJb.jpg">
 <img src="https://i.imgur.com/GAHenZk.jpg">
 <img src="https://i.imgur.com/74gmyAZ.png">
+<img src="https://i.imgur.com/8NwNpaO.jpg">
 
 </details>
 
 ## Rule of thirds
+<details>
+<summary>Example</summary>
 
+<img src="https://i.imgur.com/V1sNuVS.png">
+<img src="https://i.imgur.com/qmofSZD.png">
+</details>
 
 ## Other
+<details>
+<summary>Example</summary>
+
 <img src="https://i.imgur.com/chrQhpp.jpg">
 <img src="https://i.imgur.com/3QaTKJG.jpg">
 <img src="https://i.imgur.com/0zzCoJO.jpg">
-
-<img src="https://i.imgur.com/8NwNpaO.jpg">
 <img src="https://i.imgur.com/3v0f7XT.jpg">
-<img src="https://i.imgur.com/qmofSZD.png">
-
 <img src="https://i.imgur.com/SdnzW5H.png">
 <img src="https://i.imgur.com/8P490Ot.png">
-<img src="https://i.imgur.com/V1sNuVS.png">
+</details>
+
 
 
 
