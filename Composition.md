@@ -16,6 +16,7 @@ Links:
 
 
 ## Golden ratio
+Having important points at the ratio of 1 to one edge and 1.68 to the opposite edge
 <details>
 <summary>Example</summary>
 <img src="https://i.imgur.com/Kn6DNJb.jpg" width="800">
