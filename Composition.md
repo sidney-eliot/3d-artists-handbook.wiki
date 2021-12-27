@@ -32,7 +32,8 @@ Links:
 <img src="https://i.imgur.com/V1sNuVS.png" width="800">
 <img src="https://i.imgur.com/qmofSZD.png" width="800">
 <img src="https://i.imgur.com/iYAG6Vl.jpg" width="800">
-https://i.imgur.com/51PSmWe.png
+<img src="https://i.imgur.com/51PSmWe.png" width="800">
+
 
 </details>
 
