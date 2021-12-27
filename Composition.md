@@ -38,6 +38,28 @@ Having important points at the ratio of 1 to one edge and 1.68 to the opposite e
 
 </details>
 
+## Emphasis
+The order at which the eye looks at the different elements of the artwork.
+Can be achieved through contrasts/ colors, Placement, energy lines, negative space.
+
+### Contrasts/ colors
+Bolder colors for more important things and duller/ muted color for unimportant things. If the entire piece is very dark then lighter colors will draw attention and when it is very light darker colors will draw attention
+
+### Placement
+Golden rules
+
+### Negative space
+Positive space is subject or point of interest and negative space is the surrounding area. More negative space gives image to space to breath and less negative space makes it more claustrophobic.
+
+### Energy lines 
+Found in the pose of the character
+<details>
+<summary>Example</summary>
+<img src="https://i.imgur.com/fp8rsQ4.png" width="800">
+
+
+</details>
+
 ## Other
 <details>
 <summary>Example</summary>
