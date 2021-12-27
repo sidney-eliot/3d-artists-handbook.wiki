@@ -40,6 +40,12 @@ Having important points at the ratio of 1 to one edge and 1.68 to the opposite e
 </details>
 
 ### Pyramid
+Good for characters.
+<details>
+<summary>Example</summary>
+
+<img src="https://i.imgur.com/lXnPERU.png" width="800">
+</details>
 
 ### Symetry
 
