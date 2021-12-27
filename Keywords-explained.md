@@ -115,3 +115,12 @@ Only for Nvidia graphics cards.
 
 ## Anti-Aliasing
 Removes aliasing effect. Aliasing is the appearance of jagged edges in a rasterized image (image rendered using pixels). Samples the pixels around the edges and uses them to blend away the appearance of jagged edges.
+
+## Tilt Shift Camera
+https://youtu.be/gvV5sINKnT8?t=102
+<details>
+<summary>Example</summary>
+<img src="https://i.imgur.com/mu9BKud.png">
+<img src="https://i.imgur.com/rn26Dwo.png">
+
+</details>
