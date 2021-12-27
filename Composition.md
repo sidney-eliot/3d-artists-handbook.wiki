@@ -28,6 +28,8 @@ Links:
 
 
 ## Other
+<img src="https://i.imgur.com/74gmyAZ.png">
+<img src="https://i.imgur.com/74gmyAZ.png">
 https://i.imgur.com/chrQhpp.jpg
 https://i.imgur.com/3QaTKJG.jpg
 https://i.imgur.com/0zzCoJO.jpg
