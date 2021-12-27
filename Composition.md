@@ -1,8 +1,18 @@
 ## Focal Element/ Emphasis
 The order at which the eye looks at the different elements of the artwork.
-Can be achieved through contrasts/ colors, Placement, energy lines, negative space.
+Can be achieved through:
+ / 
+- Colors/ Saturation/ Contrasts 
+- Placement
+- Energy Lines/ Guiding Lines 
+- Negative Space
+- Camera Focus
+- Motion
+- Faces/ Figures
+- Framing
+- Geometry
 
-### Contrasts/ Colors
+### Colors/ Saturation/ Contrasts 
 Bolder colors for more important things and duller/ muted color for unimportant things. If the entire piece is very dark then lighter colors will draw attention and when it is very light darker colors will draw attention
 
 ### Placement
@@ -11,7 +21,7 @@ Golden rules
 ### Negative Space
 Positive space is subject or point of interest and negative space is the surrounding area. More negative space gives image to space to breath and less negative space makes it more claustrophobic.
 
-### Energy Lines 
+### Energy Lines/ Guiding Lines 
 Found in the pose of the character
 <details>
 <summary>Example</summary>
@@ -74,3 +84,7 @@ Links:
 <img src="https://i.imgur.com/QISDvat.png">
 <img src="https://i.imgur.com/aNHOA12.png">
 </details>
+
+
+Links:
+- https://www.youtube.com/watch?v=O8i7OKbWmRM
