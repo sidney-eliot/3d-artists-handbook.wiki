@@ -75,11 +75,8 @@ Found in the pose of the character. Or roads, rivers
 <img src="https://i.imgur.com/fp8rsQ4.png" width="800">
 <img src="https://i.imgur.com/Dj5PXk2.pngg" width="800">
 
-
-
 </details>
 
----
 
 
 ## Other
@@ -95,9 +92,6 @@ Found in the pose of the character. Or roads, rivers
 <img src="https://i.imgur.com/vFrHluc.png" width="800">
 <img src="https://i.imgur.com/Q2ALWdU.png" width="800">
 <img src="https://i.imgur.com/VWdLqxD.png" width="800">
-
-
-
 </details>
 
 ## Bad example
@@ -118,15 +112,18 @@ Elements that create weight:
 - Faces/ Figures
 
 <details>
-<summary>Good Example</summary>
+<summary>Balanced</summary>
 
 <img src="https://i.imgur.com/kIpRJ56.png" width="800">
+<img src="https://i.imgur.com/17FiBPi.png" width="800">
+
 </details>
 
 <details>
-<summary>Bad Example</summary>
+<summary>Unbalanced</summary>
 
-<img src="https://i.imgur.com/kIpRJ56.png" width="800">
+<img src="https://i.imgur.com/rE78cSp.png" width="800">
+<img src="https://i.imgur.com/VabRnAc.png" width="800">
 </details>
 
 ## Tilt Shift Camera
