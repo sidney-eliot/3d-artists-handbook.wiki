@@ -35,8 +35,8 @@ more info: Fakes geo displacement
 ```
 known as: Height, Displacement, Bump
 contains: Black(0) to white(255) (gray scale)
-controls: High and low points of geometry
-more info: Modifies geo, needs high poly geo, often combined with normal map
+controls: High and low points of geometry(white high, black low)
+more info: Has 3 workflows Modifies geo, needs high poly geo, often combined with normal map
 ```
 ### Ambient Occlusion Map
 ```
