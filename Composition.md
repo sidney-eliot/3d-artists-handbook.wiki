@@ -66,6 +66,10 @@ Having important points at the ratio of 1 to one edge and 1.68 to the opposite e
 <img src="https://i.imgur.com/3v0f7XT.jpg" width="800">
 <img src="https://i.imgur.com/SdnzW5H.png" width="800">
 <img src="https://i.imgur.com/8P490Ot.png" width="800">
+<img src="https://i.imgur.com/vFrHluc.png" width="800">
+<img src="https://i.imgur.com/Q2ALWdU.png" width="800">
+
+
 </details>
 
 ---
