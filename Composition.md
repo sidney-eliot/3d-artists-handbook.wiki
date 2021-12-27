@@ -28,14 +28,22 @@ Links:
 
 
 ## Other
-<img src="https://i.imgur.com/74gmyAZ.png">
-<img src="https://i.imgur.com/74gmyAZ.png">
-https://i.imgur.com/chrQhpp.jpg
-https://i.imgur.com/3QaTKJG.jpg
-https://i.imgur.com/0zzCoJO.jpg
-https://i.imgur.com/8NwNpaO.jpg
-https://i.imgur.com/3v0f7XT.jpg
-https://i.imgur.com/qmofSZD.png
-https://i.imgur.com/SdnzW5H.png
-https://i.imgur.com/8P490Ot.png
-https://i.imgur.com/V1sNuVS.png
+<img src="https://i.imgur.com/chrQhpp.jpg">
+<img src="https://i.imgur.com/3QaTKJG.jpg">
+<img src="https://i.imgur.com/0zzCoJO.jpg">
+
+<img src="https://i.imgur.com/8NwNpaO.jpg">
+<img src="https://i.imgur.com/3v0f7XT.jpg">
+<img src="https://i.imgur.com/qmofSZD.png">
+
+<img src="https://i.imgur.com/SdnzW5H.png">
+<img src="https://i.imgur.com/8P490Ot.png">
+<img src="https://i.imgur.com/V1sNuVS.png">
+
+
+
+
+
+
+
+
