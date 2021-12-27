@@ -45,12 +45,25 @@ Good for characters.
 <summary>Example</summary>
 
 <img src="https://i.imgur.com/lXnPERU.png" width="800">
+<img src="https://i.imgur.com/4jXTWym.png" width="800">
+
 </details>
 
 ### Symetry
+<details>
+<summary>Example</summary>
+
+<img src="https://i.imgur.com/r9A1m46.png" width="800">
+<img src="https://i.imgur.com/24iSvf4.png" width="800">
+
+</details>
 
 ### Full Frame
+<details>
+<summary>Example</summary>
 
+<img src="https://i.imgur.com/ianL7dF.png" width="800">
+</details>
 
 ## Negative Space
 Positive space is subject or point of interest and negative space is the surrounding area. More negative space gives image to space to breath and less negative space makes it more claustrophobic.
