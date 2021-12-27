@@ -117,6 +117,8 @@ Only for Nvidia graphics cards.
 Removes aliasing effect. Aliasing is the appearance of jagged edges in a rasterized image (image rendered using pixels). Samples the pixels around the edges and uses them to blend away the appearance of jagged edges.
 
 ## Tilt Shift Camera
+Used to get straight lines in renders. It can also be done in compositing but that's a worst case.
+
 https://youtu.be/gvV5sINKnT8?t=102
 <details>
 <summary>Example</summary>
