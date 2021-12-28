@@ -13,6 +13,14 @@ Can be achieved through:
 - Framing
 - Geometric shapes
 
+<details>
+<summary>Links</summary>
+
+- https://www.youtube.com/watch?v=JuEkb6FNptE
+- https://www.youtube.com/watch?v=O8i7OKbWmRM
+- https://www.youtube.com/watch?v=Zbi_XUtb1Mk
+</details>
+
 ## Colors/ Saturation/ Contrasts 
 Bolder colors for more important things and duller/ muted color for unimportant things. If the entire piece is very dark then lighter colors will draw attention and when it is very light darker colors will draw attention
 
@@ -118,9 +126,6 @@ Found in the pose of the character. Or roads, rivers
 <img src="https://i.imgur.com/nMLf2gc.png" width="800">
 </details>
 
-## Links
-- https://www.youtube.com/watch?v=O8i7OKbWmRM
-- https://www.youtube.com/watch?v=Zbi_XUtb1Mk
 
 # Balance
 Some elements in an image create weight and need to be balanced by other elements. A way to find these points is to turn up the contrast and blur.
@@ -144,15 +149,18 @@ Elements that create weight:
 ## Tilt Shift Camera
 Used to get straight lines in renders and for panoramas. It can also be done in compositing but that's a worst case scenario. To do it the camera has to be at an 90° angle, then change the shift amount on the desired axis in the camera tab.
 
-Links:
-- https://www.youtube.com/watch?v=OeAXYgMwbyw
-- https://youtu.be/gvV5sINKnT8?t=102
-- https://www.youtube.com/watch?v=JuEkb6FNptE
-
 <details>
 <summary>Example</summary>
 <img src="https://i.imgur.com/mu9BKud.png">
 <img src="https://i.imgur.com/rn26Dwo.png">
 <img src="https://i.imgur.com/QISDvat.png">
 <img src="https://i.imgur.com/aNHOA12.png">
+</details>
+
+<details>
+<summary>Links</summary>
+
+- https://www.youtube.com/watch?v=OeAXYgMwbyw
+- https://youtu.be/gvV5sINKnT8?t=102
+- https://www.youtube.com/watch?v=JuEkb6FNptE
 </details>
