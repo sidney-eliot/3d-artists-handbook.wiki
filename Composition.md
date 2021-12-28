@@ -17,6 +17,7 @@ Can be achieved through:
 <summary>Links</summary>
 
 - https://www.youtube.com/watch?v=JuEkb6FNptE
+- https://www.youtube.com/watch?v=VArISvUuyr0
 - https://www.youtube.com/watch?v=O8i7OKbWmRM
 - https://www.youtube.com/watch?v=Zbi_XUtb1Mk
 </details>
@@ -146,7 +147,7 @@ Elements that create weight:
 <img src="https://i.imgur.com/VabRnAc.png" width="800">
 </details>
 
-## Tilt Shift Camera
+# Tilt Shift Camera
 Used to get straight lines in renders and for panoramas. It can also be done in compositing but that's a worst case scenario. To do it the camera has to be at an 90° angle, then change the shift amount on the desired axis in the camera tab.
 
 <details>
