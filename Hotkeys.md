@@ -153,7 +153,7 @@ Ctrl + Space|Maximize Window but keep menus
 |Tab|Enter/ Leave node group
 |Alt + Shift|Plug node into output node
 
-
+|Alt + R|Reload Textures
 Ctrl + Tab 
 uncategorized
 Shift + Tab = Magnet
