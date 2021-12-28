@@ -16,8 +16,6 @@ Can be achieved through:
 Bolder colors for more important things and duller/ muted color for unimportant things. If the entire piece is very dark then lighter colors will draw attention and when it is very light darker colors will draw attention
 
 ## Placement
-Golden rules
-
 ### Golden Ratio/ Golden Mean
 Having important points at the ratio of 1 to one edge and 1.68 to the opposite edge
 <details>
@@ -26,13 +24,18 @@ Having important points at the ratio of 1 to one edge and 1.68 to the opposite e
 <img src="https://i.imgur.com/GAHenZk.jpg" width="800">
 <img src="https://i.imgur.com/74gmyAZ.png" width="800">
 <img src="https://i.imgur.com/8NwNpaO.jpg" width="800">
-
 </details>
 
 ### Rule of Thirds
+Rule of thirds is not just used to place important points, but also to determine other things like for example:
+- Surfaces where light hits vs shadows
+- How much skin of the character should be revealed
+- Ratio between shiny and non reflective materials
+- Ratio of one color vs another color
+
+1/3 stands out more than the 2/3.
 <details>
 <summary>Example</summary>
-
 <img src="https://i.imgur.com/V1sNuVS.png" width="800">
 <img src="https://i.imgur.com/qmofSZD.png" width="800">
 <img src="https://i.imgur.com/iYAG6Vl.jpg" width="800">
@@ -43,25 +46,20 @@ Having important points at the ratio of 1 to one edge and 1.68 to the opposite e
 Good for characters.
 <details>
 <summary>Example</summary>
-
 <img src="https://i.imgur.com/lXnPERU.png" width="800">
 <img src="https://i.imgur.com/4jXTWym.png" width="800">
-
 </details>
 
 ### Symetry
 <details>
 <summary>Example</summary>
-
 <img src="https://i.imgur.com/r9A1m46.png" width="800">
 <img src="https://i.imgur.com/24iSvf4.png" width="800">
-
 </details>
 
 ### Full Frame
 <details>
 <summary>Example</summary>
-
 <img src="https://i.imgur.com/ianL7dF.png" width="800">
 </details>
 
@@ -73,16 +71,24 @@ Found in the pose of the character. Or roads, rivers
 <details>
 <summary>Example</summary>
 <img src="https://i.imgur.com/fp8rsQ4.png" width="800">
-<img src="https://i.imgur.com/Dj5PXk2.pngg" width="800">
-
+<img src="https://i.imgur.com/Dj5PXk2.png" width="800">
 </details>
 
+## Framing
+- Vignettes
+- Big windows
+- Openings to the sky among dense buildings
+- Dense trees at the left and right leading to a point in the middle
 
+<details>
+<summary>Example</summary>
+<img src="https://i.imgur.com/LmGfllD.png" width="800">
+</details>
 
 ## Other
 <details>
 <summary>Example</summary>
-
+<img src="https://i.imgur.com/UbH2d8e.png" width="800">
 <img src="https://i.imgur.com/chrQhpp.jpg" width="800">
 <img src="https://i.imgur.com/3QaTKJG.jpg" width="800">
 <img src="https://i.imgur.com/0zzCoJO.jpg" width="800">
@@ -97,12 +103,12 @@ Found in the pose of the character. Or roads, rivers
 ## Bad example
 <details>
 <summary>Example</summary>
-
 <img src="https://i.imgur.com/nMLf2gc.png" width="800">
 </details>
 
 ## Links
 - https://www.youtube.com/watch?v=O8i7OKbWmRM
+- https://www.youtube.com/watch?v=Zbi_XUtb1Mk
 
 # Balance
 Some elements in an image create weight and need to be balanced by other elements. A way to find these points is to turn up the contrast and blur.
@@ -113,15 +119,12 @@ Elements that create weight:
 
 <details>
 <summary>Balanced</summary>
-
 <img src="https://i.imgur.com/kIpRJ56.png" width="800">
 <img src="https://i.imgur.com/17FiBPi.png" width="800">
-
 </details>
 
 <details>
 <summary>Unbalanced</summary>
-
 <img src="https://i.imgur.com/rE78cSp.png" width="800">
 <img src="https://i.imgur.com/VabRnAc.png" width="800">
 </details>
@@ -132,6 +135,7 @@ Used to get straight lines in renders and for panoramas. It can also be done in 
 Links:
 - https://www.youtube.com/watch?v=OeAXYgMwbyw
 - https://youtu.be/gvV5sINKnT8?t=102
+- https://www.youtube.com/watch?v=JuEkb6FNptE
 
 <details>
 <summary>Example</summary>
