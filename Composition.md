@@ -41,6 +41,8 @@ Rule of thirds is not just used to place important points, but also to determine
 <img src="https://i.imgur.com/qmofSZD.png" width="800">
 <img src="https://i.imgur.com/iYAG6Vl.jpg" width="800">
 <img src="https://i.imgur.com/51PSmWe.png" width="800">
+<img src="https://i.imgur.com/cJqxQov.png" width="800">
+
 </details>
 
 ### Pyramid
