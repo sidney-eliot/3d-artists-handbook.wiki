@@ -88,6 +88,9 @@ Found in the pose of the character. Or roads, rivers
 ## Other
 <details>
 <summary>Example</summary>
+
+<img src="https://i.imgur.com/hP2YsbN.png" width="800">
+<img src="https://i.imgur.com/FmB28Vb.png" width="800">
 <img src="https://i.imgur.com/UbH2d8e.png" width="800">
 <img src="https://i.imgur.com/chrQhpp.jpg" width="800">
 <img src="https://i.imgur.com/3QaTKJG.jpg" width="800">
