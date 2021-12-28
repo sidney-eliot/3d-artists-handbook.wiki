@@ -56,6 +56,7 @@ Good for characters.
 <summary>Example</summary>
 <img src="https://i.imgur.com/r9A1m46.png" width="800">
 <img src="https://i.imgur.com/24iSvf4.png" width="800">
+<img src="https://i.imgur.com/SdnzW5H.png" width="800">
 </details>
 
 ### Full Frame
@@ -80,6 +81,7 @@ Found in the pose of the character. Or roads, rivers
 <img src="https://i.imgur.com/3v0f7XT.jpg" width="800">
 <img src="https://i.imgur.com/chrQhpp.jpg" width="800">
 <img src="https://i.imgur.com/Dj5PXk2.png" width="800">
+<img src="https://i.imgur.com/8P490Ot.png" width="800">
 </details>
 
 ## Framing
@@ -99,9 +101,10 @@ Found in the pose of the character. Or roads, rivers
 
 <img src="https://i.imgur.com/hP2YsbN.png" width="800">
 <img src="https://i.imgur.com/UbH2d8e.png" width="800">
+<img src="https://i.imgur.com/Ubj5Hf2.png" width="800">
 
-<img src="https://i.imgur.com/SdnzW5H.png" width="800">
-<img src="https://i.imgur.com/8P490Ot.png" width="800">
+
+
 <img src="https://i.imgur.com/vFrHluc.png" width="800">
 <img src="https://i.imgur.com/Q2ALWdU.png" width="800">
 <img src="https://i.imgur.com/VWdLqxD.png" width="800">
