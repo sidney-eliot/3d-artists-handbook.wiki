@@ -4,7 +4,8 @@ Can be achieved through:
 
 - Colors/ Saturation/ Contrasts 
 - Placement
-- Energy Lines/ Guiding Lines 
+- Energy Lines
+- Guiding Lines 
 - Negative Space
 - Camera Focus
 - Motion
@@ -66,12 +67,18 @@ Good for characters.
 ## Negative Space
 Positive space is subject or point of interest and negative space is the surrounding area. More negative space gives image to space to breath and less negative space makes it more claustrophobic.
 
-## Energy Lines/ Guiding Lines 
+## Energy Lines
 Found in the pose of the character. Or roads, rivers 
 <details>
 <summary>Example</summary>
 <img src="https://i.imgur.com/fp8rsQ4.png" width="800">
+</details>
+
+## Guiding Lines 
+<details>
+<summary>Example</summary>
 <img src="https://i.imgur.com/Dj5PXk2.png" width="800">
+<img src="https://i.imgur.com/chrQhpp.jpg" width="800">
 </details>
 
 ## Framing
@@ -90,11 +97,7 @@ Found in the pose of the character. Or roads, rivers
 <summary>Example</summary>
 
 <img src="https://i.imgur.com/hP2YsbN.png" width="800">
-<img src="https://i.imgur.com/FmB28Vb.png" width="800">
 <img src="https://i.imgur.com/UbH2d8e.png" width="800">
-<img src="https://i.imgur.com/chrQhpp.jpg" width="800">
-<img src="https://i.imgur.com/3QaTKJG.jpg" width="800">
-<img src="https://i.imgur.com/0zzCoJO.jpg" width="800">
 <img src="https://i.imgur.com/3v0f7XT.jpg" width="800">
 <img src="https://i.imgur.com/SdnzW5H.png" width="800">
 <img src="https://i.imgur.com/8P490Ot.png" width="800">
