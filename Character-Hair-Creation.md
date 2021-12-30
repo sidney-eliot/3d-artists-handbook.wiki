@@ -1,7 +1,7 @@
 # Blender
 
 ## Stylized Hair
-1. To control the hair one can use bezier curves or path curves
+- To control the hair one can use bezier curves or path curves
 - Enable Curve Handles
 - Add Circle Curve rotate on x by 90° (When scaling apply scale, but do not apply rotation or location)
 - Under the curve geometry bevel profile set it to the circle curve object
