@@ -1,4 +1,18 @@
 # Blender
+
+## Stylized Hair
+1. To control the hair one can use bezier curves or path curves
+- Enable Curve Handles
+- Add Circle Curve rotate on x by 90° (When scaling apply scale, but do not apply rotation or location)
+- Under the curve geometry bevel profile set it to the circle curve object
+- To change the hair shape edit the circle curve in edit mode
+- Ctrl + T to change rotation, Alt + S to change scale, Alt + S + 0 for perfect tip
+- Lower Curve and circle curve resolution to around 3 and use sub d mod on the hair curve
+
+https://www.youtube.com/watch?v=tiuNm7ZD9qw&list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu
+
+## Hair Cards
+
 ## Particle System Hair
 (Default Hair Particle System)
 
@@ -14,21 +28,8 @@ Children:
 - Change Clump and roughness
 
 
-## Hair Cards
-
-## Stylized Hair
-1. To control the hair one can use bezier curves or path curves
-- Enable Curve Handles
-- Add Circle Curve rotate on x by 90° (When scaling apply scale, but do not apply rotation or location)
-- Under the curve geometry bevel profile set it to the circle curve object
-- To change the hair shape edit the circle curve in edit mode
-- Ctrl + T to change rotation, Alt + S to change scale, Alt + S + 0 for perfect tip
-- Lower Curve and circle curve resolution to around 3 and use sub d mod on the hair curve
-
-https://www.youtube.com/watch?v=tiuNm7ZD9qw&list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu
-
 ## Summary 
-Particle Hair is by far the most difficult and time consuming it also is unusable for games. However it is useful for making hair cards so it has it's purpose. Between The two other methods both are the same difficulty and it depends on what style one want's.
+Particle Hair is by far the most difficult and time consuming it also is unusable for games. However it is useful for making hair cards so it has it's purpose. Between the two other methods stylized is easier but the deciding factor should be what fits better to the style one goes for.
 
 
 # XGen
