@@ -7,8 +7,13 @@
 - Volume Scatter node
 - Render settings:
     - Volumetric Clamping (Bigger values dulls light source, increase light intensity to get same amount of light)
-    - Volumetric Samples (Makes fog look crisper)
+    - Volumetric Tile Size (Lower values increase quality)    
+    - Volumetric Samples (Reduces noise)
     - Volumetric Shadows (Adds realism to fog fall of)
+    - Soft Shadows
+    - Increase Cube Size
+    - Increase Cascade Size
+
 
 # God Ray
 
