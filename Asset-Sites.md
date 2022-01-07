@@ -16,6 +16,7 @@
 Links:
 - https://www.magic-mark.com/best-ressources-for-3d-artists-textures-hdris-and-objects/#hdris
 - https://steamcommunity.com/sharedfiles/filedetails/?id=1942326922
+- https://drive.google.com/drive/folders/1yTEJFnyai44Dq5qSSsyJOfn5k3OM-VQJ
 
 
 ### Porting Skyrim SE to Blender
