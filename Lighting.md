@@ -13,7 +13,7 @@
 # God Ray
 
 
-
+# Theory
 <details>
 <summary>Example</summary>
 <img src="https://i.imgur.com/3QaTKJG.jpg" width="800">
