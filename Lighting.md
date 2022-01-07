@@ -1,5 +1,5 @@
 # Volumetric Fog
-## Fog object
+## Fog
 - Plane is a good shape (only convex shapes work)
 - Noise into Principled Volume plugged into Emission Strength  with Density 0 or use Density input.
 
