@@ -1,4 +1,4 @@
-# Fog
+# Volumetric Fog
 ## Fog object
 - Plane is a good shape (only convex shapes work)
 - Noise into Principled Volume plugged into Emission Strength  with Density 0 or use Density input.
@@ -6,4 +6,8 @@
 ## Fog Light
 - Volume Scatter node
 - Render settings:
-    - Volumetric Clamping (Bigger values dulls light source)
+    - Volumetric Clamping (Bigger values dulls light source, increase light intensity to get same amount of light)
+    - Volumetric Samples (Makes fog look crisper)
+    - Volumetric Shadows (Adds realism to fog fall of)
+
+# God Ray
