@@ -1,3 +1,9 @@
+# Important things
+- Keep entire base mesh and use hide mod to remove parts
+- Have as much as logicly possible merged together 
+- Apply all mirrors before rigging
+
+
 # Workflow Summary
 - Sculpt body and head without any details as 2 separate Objects
 - Retopologize body and head as one piece
