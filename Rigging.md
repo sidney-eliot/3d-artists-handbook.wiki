@@ -22,7 +22,8 @@
 6. Select Character and everything else that should be influenced by the rig and select the rig last then Make Automatic Weights with Set Parent To Menu 
 
 6. Turn off IK stretch for arms legs and head
-7. Delete the entire WGTS_rig collection
+
+7. For cleanup disable the WGTS_rig collection and the metarig and put them in a collection as a backup.
 
 
 
