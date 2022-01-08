@@ -1,6 +1,21 @@
 # Humanoid
 
 ## With Rigify
+### Theory
+Object division:
+    - Body + Tongue + Eye Lashes + Eye Shade
+    - Jaw Top
+    - Jaw Bot
+    - Eye Left
+    - Eye Right
+    - Hair
+    - All Clothing (together or separate)
+
+Bone positions:
+- Eye Bone has to be exactly at center of eye
+- Jaw bone position is vital
+
+### Process
 1. Create Human Meta Rig in Add menu
 2. Set Viewport Visibility to In Front
 3. Align bones in edit mode and make sure x mirror is on
