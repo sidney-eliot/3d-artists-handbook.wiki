@@ -3,13 +3,13 @@
 ## With Rigify
 ### Theory
 Object division:
-    - Body + Tongue + Eye Lashes + Eye Shade
-    - Jaw Top
-    - Jaw Bot
-    - Eye Left
-    - Eye Right
-    - Hair
-    - All Clothing (together or separate)
+- Body + Face + Tongue + Eye Lashes + Eye Shade + Eye Moisture
+- Jaw Top
+- Jaw Bot
+- Eye Left
+- Eye Right
+- Hair
+- All Clothing (together or separate)
 
 Bone positions:
 - Eye Bone has to be exactly at center of eye
