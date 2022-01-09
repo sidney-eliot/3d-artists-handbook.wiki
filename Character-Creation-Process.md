@@ -2,6 +2,7 @@
 - Keep entire base mesh and use hide mod to remove parts
 - Have as much as logicly possible merged together 
 - Apply all mirrors before rigging
+- Have as little overlaying geo as possible
 
 
 # Workflow Summary
