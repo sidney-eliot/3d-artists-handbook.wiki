@@ -41,7 +41,7 @@ Asymetrical rig can have problems, however with rigifys upgraded rig this is not
 
 7. For cleanup disable the WGTS_rig collection and the metarig and put them in a collection as a backup.
 
-
+For Face parent lower teeth to teeth bone same with upper
 
 
 <details>
