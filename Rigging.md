@@ -1,6 +1,5 @@
-# Humanoid
+# Humanoid with Rigify
 
-## With Rigify
 ### Theory
 Object division:
 - Body + Face + Tongue + Eye Lashes + Eye Shade + Eye Moisture
@@ -14,6 +13,8 @@ Object division:
 Bone positions:
 - Eye Bone has to be exactly at center of eye
 - Jaw bone position is vital
+
+Asymetrical rig can have problems, however with rigifys upgraded rig this is not a problem anymore
 
 ### Process
 1. Create Human Meta Rig in Add menu
@@ -54,5 +55,3 @@ Bone positions:
 
 <img src="https://i.imgur.com/KpzVEZ9.png" >
 </details>
-
-## With Auto Rig Pro
