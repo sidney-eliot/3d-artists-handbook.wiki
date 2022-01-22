@@ -6,8 +6,8 @@
 ## Cushion
 https://youtu.be/HsBvq2j5zt8
 
+<details>
 <summary>Example</summary>
-
 ![1](https://i.imgur.com/OaNwL4M.png)
 </details>
 
