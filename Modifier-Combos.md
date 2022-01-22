@@ -1,4 +1,4 @@
-### Snap one object to another with clean surface transition
+## Snap one object to another with clean surface transition
 <details>
 <summary>Example</summary>
 
@@ -14,7 +14,7 @@
 
 
 
-### Bend object along other objects surface
+## Bend object along other objects surface
 <details>
 <summary>Example</summary>
 
@@ -32,7 +32,7 @@
 8. Turn on face snap. Snap With: Median, Align Rotation to Target. And place the grid on the target surface
 9. Add DataTransfer mod on Object. Source: Target Object, Vertex Group: vertex group from 3., Face Corner Data: Custom Normals
 
-### Recreate a sphere from a single vertex
+## Recreate a sphere from a single vertex
 
 How to do it with a vertex that is on the level of the origin and at one of the 90 degree angles:
 1. Add Screw mod. Angle: 180°, Axis: Depends
@@ -42,7 +42,7 @@ How to recreate a sphere with a random vertex from the sphere:
 
 To recreate a sphere you need the mods from above and the Axis, Axis Object mod settings must be correct, applying scale and rotation is also sometimes needed
 
-### Creases
+## Creases
 <details>
 <summary>Example</summary>
 
@@ -54,7 +54,7 @@ To recreate a sphere you need the mods from above and the Axis, Axis Object mod 
 3. Add Solidify mod
 4. Add Bevel mod
 
-### Interesting Skin Clothing Effect
+## Interesting Skin Clothing Effect
 <details>
 <summary>Example</summary>
 
@@ -66,7 +66,7 @@ To recreate a sphere you need the mods from above and the Axis, Axis Object mod 
 
 Other Mods that help get this effect: Sub D, Bevel, Shrink Wrap
 
-### Wireframe mod Example
+## Wireframe mod Example
 <details>
 <summary>Example</summary>
 
