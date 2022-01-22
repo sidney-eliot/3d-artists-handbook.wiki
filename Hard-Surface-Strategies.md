@@ -3,4 +3,10 @@
 - Poke Faces then Tris to Quads
 - Armored Vitaly Poke (best result)(Armored scripts addon)
 
-https://i.imgur.com/OaNwL4M.png
+## Cushion
+https://youtu.be/HsBvq2j5zt8
+
+<summary>Example</summary>
+
+![1](https://i.imgur.com/OaNwL4M.png)
+</details>
