@@ -35,7 +35,7 @@
 |Tab|Lock bool
 |X|Cycle through Boolean modes
 |W|Cycle through Wedges (Ctrl for perfect 90° wedge)
-|G/R/S|Transformation (Ctrl + R for 90° rotation)
+|G/R/S|Transformation (Ctrl + R for 90° rotation, X,Y,Z for axis lock)
 |B|Bevel
 |T|Solidify (Increase size,scale,depth)
 |V|Array (V again for circle array)
