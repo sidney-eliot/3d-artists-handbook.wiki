@@ -1,38 +1,3 @@
-# UV Pack Master
-### General
-- Enable Heuristic for better pack results
-- Click validate UVs to find UV errors
-
-### Stack same meshes
-- Align Similar
-- Lock Overlapping: Exact or Any Part
-- Pack
-
-### UV Unwrap onto any texture ratio/ size
-- Add Texture and UV unwrap object
-- Under Non-Square Packing enable use texture ratio and click adjust islands to texture
-- Pack
-
-### Add new islands to a UV already packed
-- Under Advanced options enable pack to others
-- Select the new UV island
-- Pack
-
-### Pack UVs across multiple UDIMs
-- Under Packing Box Set packing box to UDIM tile and use the arrows to navigate across tiles
-- Select the UVs you want to pack on a UDIM
-- Pack
-
-### Padding between UVs
-- Select UVs
-- Under Pixel Margin set Pixel Margin to 10 and Pixel padding to 1
-- Pack
-
-### Define rotation step per island
-- Under Rotation Step enable it
-- Show rotation to view, G is default and reset will put it back to g
-- Select island enter rotation step value and set rotation
-
 # BoxCutter
 ## Theory
 ## Hotkeys
@@ -53,55 +18,6 @@
 |D > Magnet, then hold Ctrl|Snap to dots (The button in D menu beside magnet gives you a snap grid)
 |G/ S/ R|Move/ Scale / Rotate
 
-
-# Grid Modeler
-## Theory
-## Hotkeys
-|Hotkey|Name               
-|:-:|:-:
-|H|Help
-|Ctrl + Scroll|Subdivide Grid
-|Alt + Scroll|Change Grid Size
-|Ctrl + Click|Fit Grid to a Edge
-|P|Rotate Grid at placed line (Ctrl+P Rotate grid at blue line or middle if there is no blue line)
-|A|Switch between relative mode and absolute mode
-|U|Disable Snapping
-|F1|Save Grid and Shapes
-|F2|Load grid and Shapes
-|G|Center Grid to Face Center
-|Arrow Key Up / Down|Move Grid
-|Y|Construction Line
-|Space|Stop drawing
-|---|---
-|W / Right Click|Switch between selection mode and normal mode
-|G/ R/ S|Move/ Rotate/ Scale( X or Y to scale on axis)
-|E|Edit Shape (Entf to dissolve, F to fill or delete, A to add)
-|D|Array (C for rotation)
-|B|Bevel
-|C|Custom Shape (Hold Shift + Scroll to change edge amount)
-|N|Flip Side ways
-|M|Flip Horizontally
-|I|Inset/ Outset
-|Alt + N/ M|Mirror every selected shape at blue +
-|Q / Enter|Boolean/Finish
-
-
-
-
-# Mesh Machine
-## Theory
-## Hotkeys
-|Hotkey|Name
-|:-:|:-:|
-|Y|Acces
-|Fuse|Add Bevel
-|Refuse|Modify Bevel
-|Unfuse|Remove Bevel (only removes all bevels til to the last bevel)
-|Unchamfer|Remove Bevel (only works on a single bevel)
-|Unbevel|
-|Unfck|
-|Flaten|Select 2 faces and flatten the second selected one or select 3 verts with verts between them to make everything be in a straight line
-|Change Width|Change Width
 
 # HardOps
 ## Theory
@@ -160,3 +76,86 @@
 |Alt + Click on EM Macro|Extrude along Normals
 |Shift + Click on EM Macro|Intrude the Face along the Edges (Ctrl to change size)
 
+
+# Mesh Machine
+## Theory
+## Hotkeys
+|Hotkey|Name
+|:-:|:-:|
+|Y|Acces
+|Fuse|Add Bevel
+|Refuse|Modify Bevel
+|Unfuse|Remove Bevel (only removes all bevels til to the last bevel)
+|Unchamfer|Remove Bevel (only works on a single bevel)
+|Unbevel|
+|Unfck|
+|Flaten|Select 2 faces and flatten the second selected one or select 3 verts with verts between them to make everything be in a straight line
+|Change Width|Change Width
+
+
+# Grid Modeler
+## Theory
+## Hotkeys
+|Hotkey|Name               
+|:-:|:-:
+|H|Help
+|Ctrl + Scroll|Subdivide Grid
+|Alt + Scroll|Change Grid Size
+|Ctrl + Click|Fit Grid to a Edge
+|P|Rotate Grid at placed line (Ctrl+P Rotate grid at blue line or middle if there is no blue line)
+|A|Switch between relative mode and absolute mode
+|U|Disable Snapping
+|F1|Save Grid and Shapes
+|F2|Load grid and Shapes
+|G|Center Grid to Face Center
+|Arrow Key Up / Down|Move Grid
+|Y|Construction Line
+|Space|Stop drawing
+|---|---
+|W / Right Click|Switch between selection mode and normal mode
+|G/ R/ S|Move/ Rotate/ Scale( X or Y to scale on axis)
+|E|Edit Shape (Entf to dissolve, F to fill or delete, A to add)
+|D|Array (C for rotation)
+|B|Bevel
+|C|Custom Shape (Hold Shift + Scroll to change edge amount)
+|N|Flip Side ways
+|M|Flip Horizontally
+|I|Inset/ Outset
+|Alt + N/ M|Mirror every selected shape at blue +
+|Q / Enter|Boolean/Finish
+
+
+# UV Pack Master
+### General
+- Enable Heuristic for better pack results
+- Click validate UVs to find UV errors
+
+### Stack same meshes
+- Align Similar
+- Lock Overlapping: Exact or Any Part
+- Pack
+
+### UV Unwrap onto any texture ratio/ size
+- Add Texture and UV unwrap object
+- Under Non-Square Packing enable use texture ratio and click adjust islands to texture
+- Pack
+
+### Add new islands to a UV already packed
+- Under Advanced options enable pack to others
+- Select the new UV island
+- Pack
+
+### Pack UVs across multiple UDIMs
+- Under Packing Box Set packing box to UDIM tile and use the arrows to navigate across tiles
+- Select the UVs you want to pack on a UDIM
+- Pack
+
+### Padding between UVs
+- Select UVs
+- Under Pixel Margin set Pixel Margin to 10 and Pixel padding to 1
+- Pack
+
+### Define rotation step per island
+- Under Rotation Step enable it
+- Show rotation to view, G is default and reset will put it back to g
+- Select island enter rotation step value and set rotation
