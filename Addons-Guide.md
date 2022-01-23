@@ -1,7 +1,4 @@
-# Addon guides
-
-## UV Pack Master
-
+# UV Pack Master
 ### General
 - Enable Heuristic for better pack results
 - Click validate UVs to find UV errors
@@ -36,11 +33,30 @@
 - Show rotation to view, G is default and reset will put it back to g
 - Select island enter rotation step value and set rotation
 
-## Boxcutter
+# BoxCutter
+## Theory
+## Hotkeys
+|Hotkey|Name
+|:-:|:-:|
+|Alt + W|Switch between box cutter and hard ops or normal
+|D|Boxcutter Pie Menu
+|N > Boxcutter|Stuff
+|When in select mode
+|Tab|More control
+|B/ Blue Dot|Bevel all edges (Scroll to adjust segment count)
+|X|Cycle through the modes
+|K|Knife
+|J|Join (Make a new form from the surface of another)
+|A|Make (Makes a new object)
+|T|Solidify (Increase size,scale,depth)
+|V|Array (Makes more of that cut, Scroll to make more, tap V again to make it go in a circle)
+|D > Magnet, then hold Ctrl|Snap to dots (The button in D menu beside magnet gives you a snap grid)
+|G/ S/ R|Move/ Scale / Rotate
 
 
-
-## Grid Modeler
+# Grid Modeler
+## Theory
+## Hotkeys
 |Hotkey|Name               
 |:-:|:-:
 |H|Help
@@ -70,26 +86,11 @@
 |Q / Enter|Boolean/Finish
 
 
-## Boxcutter
-|Hotkey|Name
-|:-:|:-:|
-|Alt + W|Switch between box cutter and hard ops or normal
-|D|Boxcutter Pie Menu
-|N > Boxcutter|Stuff
-|When in select mode
-|Tab|More control
-|B/ Blue Dot|Bevel all edges (Scroll to adjust segment count)
-|X|Cycle through the modes
-|K|Knife
-|J|Join (Make a new form from the surface of another)
-|A|Make (Makes a new object)
-|T|Solidify (Increase size,scale,depth)
-|V|Array (Makes more of that cut, Scroll to make more, tap V again to make it go in a circle)
-|D > Magnet, then hold Ctrl|Snap to dots (The button in D menu beside magnet gives you a snap grid)
-|G/ S/ R|Move/ Scale / Rotate
 
 
-## Mesh Machine
+# Mesh Machine
+## Theory
+## Hotkeys
 |Hotkey|Name
 |:-:|:-:|
 |Y|Acces
@@ -102,8 +103,12 @@
 |Flaten|Select 2 faces and flatten the second selected one or select 3 verts with verts between them to make everything be in a straight line
 |Change Width|Change Width
 
-## Hard Ops
-### General
+# HardOps
+## Theory
+### Workflow
+
+|Tab|Lock Shape
+## Hotkeys
 |Hotkey|Name
 |:-:|:-:|
 |Alt+X|Mirror
@@ -155,12 +160,3 @@
 |Alt + Click on EM Macro|Extrude along Normals
 |Shift + Click on EM Macro|Intrude the Face along the Edges (Ctrl to change size)
 
-### Workflow
-|Hotkey|Name
-|:-:|:-:
-|Tab|Lock Shape
-||
-||
-||
-||
-||
