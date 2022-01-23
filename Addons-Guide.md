@@ -5,6 +5,7 @@
 - Some bool modes are in x cycle the others are in D-Helper
 - Don't use magnet with Ngon but it's own built in angle lock (ctrl for magnet off)
 - While placing bevel one can access the D helper menu after locking the bevel
+- Bool snapping to object, view or origin can be adjusted in D-Helper
 
 ### Bool modes
 - Slice: Extract shape
