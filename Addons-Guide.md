@@ -25,6 +25,7 @@
 - Join: Add shape on object
 - Make: Add shape as new object
 - Knife: Directly cuts edges into mesh (Watch out when going over bool mods)
+- Extract: Select piece of geo for bool cut and then place the extracted shape
 
 ## Hotkeys
 |Hotkey|Name
