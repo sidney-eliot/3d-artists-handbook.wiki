@@ -11,9 +11,10 @@
 - Bool snapping to object, view or origin can be adjusted in D-Helper
 <details>
 <summary>Links</summary>
-https://boxcutter-manual.readthedocs.io/en/latest/
-https://boxcutter-manual.readthedocs.io/en/latest/hotkeys/
-https://youtu.be/qCABKvC_peE
+
+- [Boxcutter manual](https://boxcutter-manual.readthedocs.io/en/latest/)
+- [Boxcutter manual hotkeys](https://boxcutter-manual.readthedocs.io/en/latest/hotkeys/)
+- [Boxcutter all features showcase video](https://youtu.be/qCABKvC_peE)
 </details>
 
 
