@@ -56,6 +56,8 @@ knife project (shift on knife
 |Alt+X|Mirror
 |Alt + V|Viewport Menu
 |Ctrl + +|Hops Join
+|Clean Border|
+Edge manager under operations bevel manager
 |Shift + N|Recalculate Normals
 
 ### Q menu in Object Mode
