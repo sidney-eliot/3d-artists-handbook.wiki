@@ -3,7 +3,7 @@
 ## Hotkeys
 |Hotkey|Name
 |:-:|:-:|
-|Alt + W|Switch between box cutter and hard ops or normal
+|Alt + W|Switch between BoxCutter and HardOps
 |D|Boxcutter Pie Menu
 |N > Boxcutter|Stuff
 |When in select mode
