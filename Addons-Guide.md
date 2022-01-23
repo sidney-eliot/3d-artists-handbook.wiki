@@ -3,7 +3,7 @@
 - All options are under N>BoxCutter and the gear in the header
 - Turn off Sort modifiers to not bevel new bool cuts, this is mostly desired(this can also be achieved by keeping this on and correcting the sort order)
 - Some bool modes are in x cycle the others are in D-Helper
-- Magnet is great with Ngon
+- For snapping with ngons one can use angle lock which is a ngon magnet or the general magnet
 - While placing bevel one can access the D helper menu after locking the bevel
 
 ### Bool modes
