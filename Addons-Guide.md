@@ -4,6 +4,7 @@
 - Turn off Sort modifiers to not bevel new bool cuts, this is mostly desired(this can also be achieved by keeping this on and correcting the sort order)
 - Some bool modes are in x cycle the others are in D-Helper
 - Magnet is great with Ngon
+- While placing bevel one can access the D helper menu after locking the bevel
 
 ### Bool modes
 - Slice: Extract shape
@@ -21,7 +22,7 @@
 |D|Boxcutter Pie Menu
 |Tab|Lock bool
 |X|Cycle through Boolean modes
-|W|Cycle through Wedges
+|W|Cycle through Wedges (Ctrl for perfect 90° wedge)
 |G/R/S|Transformation (Ctrl + R for 90° rotation)
 |B|Bevel
 |T|Solidify (Increase size,scale,depth)
