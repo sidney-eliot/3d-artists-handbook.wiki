@@ -1,11 +1,13 @@
 # BoxCutter
 ## Theory
+- All options are under N>BoxCutter and the gear in the header
+- Turn off Sort modifiers to not bevel new bool cuts, this is mostly desired(this can also be achieved by keeping this on and correcting the sort order)
+
 ## Hotkeys
 |Hotkey|Name
 |:-:|:-:|
 |Alt + W|Switch between BoxCutter and HardOps
 |D|Boxcutter Pie Menu
-|N > Boxcutter|Stuff
 |When in select mode
 |Tab|More control
 |B/ Blue Dot|Bevel all edges (Scroll to adjust segment count)
