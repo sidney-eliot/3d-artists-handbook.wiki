@@ -45,7 +45,9 @@
 
 # HardOps
 ## Theory
-### Workflow
+things to cover 
+knife project (shift on knife
+
 
 |Tab|Lock Shape
 ## Hotkeys
