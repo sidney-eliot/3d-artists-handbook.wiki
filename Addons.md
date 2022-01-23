@@ -1,12 +1,7 @@
+# Addons
 ### Sculpting ADDONS
 - Sculpt/Paint wheel (Easy access to sculpting tools)
 - Retopo Flow (Retopolegy)
-
-### Asset, Material, HDRI ADDONS
-- Blenderkit (Material Library)
-- Kit Ops Pro (Hard Surface modeling)
-- EEVEE-Materials (Material Library)
-- Extra Image List(Bigger texture preview)
 
 ### Hardsurface modeling ADDONS
 - Hard Ops
@@ -29,6 +24,12 @@
 ### Animation ADDONS
 
 ### Texturing ADDONS
+
+### Asset, Material, HDRI ADDONS
+- Blenderkit (Material Library)
+- Kit Ops Pro (Hard Surface modeling)
+- EEVEE-Materials (Material Library)
+- Extra Image List(Bigger texture preview)
 
 ### Node ADDONS
 - Node Wrangler
@@ -88,38 +89,40 @@
 
 # Addon guides
 
-### UV Pack Master
+## UV Pack Master
 
-#### General
+### General
 - Enable Heuristic for better pack results
 - Click validate UVs to find UV errors
 
-#### Stack same meshes
+### Stack same meshes
 - Align Similar
 - Lock Overlapping: Exact or Any Part
 - Pack
 
-#### UV Unwrap onto any texture ratio/ size
+### UV Unwrap onto any texture ratio/ size
 - Add Texture and UV unwrap object
 - Under Non-Square Packing enable use texture ratio and click adjust islands to texture
 - Pack
 
-#### Add new islands to a UV already packed
+### Add new islands to a UV already packed
 - Under Advanced options enable pack to others
 - Select the new UV island
 - Pack
 
-#### Pack UVs across multiple UDIMs
+### Pack UVs across multiple UDIMs
 - Under Packing Box Set packing box to UDIM tile and use the arrows to navigate across tiles
 - Select the UVs you want to pack on a UDIM
 - Pack
 
-#### Padding between UVs
+### Padding between UVs
 - Select UVs
 - Under Pixel Margin set Pixel Margin to 10 and Pixel padding to 1
 - Pack
 
-#### Define rotation step per island
+### Define rotation step per island
 - Under Rotation Step enable it
 - Show rotation to view, G is default and reset will put it back to g
 - Select island enter rotation step value and set rotation
+
+## Boxcutter
