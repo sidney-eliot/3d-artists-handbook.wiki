@@ -100,6 +100,8 @@
 |Alt + Click on EM Macro|Extrude along Normals
 |Shift + Click on EM Macro|Intrude the Face along the Edges (Ctrl to change size)
 
+|Alt + V|
+Alt and shift click on mark
 
 # Mesh Machine
 ## Theory
