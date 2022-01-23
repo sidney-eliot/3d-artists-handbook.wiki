@@ -105,6 +105,7 @@ knife project (shift on knife
 |Alt + V|
 |Alt + M|
 hops helper
+Polygon debug
 Alt and shift click on mark
 
 # Mesh Machine
