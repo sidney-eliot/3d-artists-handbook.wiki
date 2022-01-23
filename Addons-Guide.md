@@ -12,7 +12,7 @@
 
 - [Boxcutter manual](https://boxcutter-manual.readthedocs.io/en/latest/)
 - [Boxcutter manual hotkeys](https://boxcutter-manual.readthedocs.io/en/latest/hotkeys/)
-- [Boxcutter all features showcase video](https://youtu.be/qCABKvC_peE)
+- [Boxcutter full feature showcase form version 7.19 (Jan 2022)](https://youtu.be/qCABKvC_peE)
 </details>
 
 
