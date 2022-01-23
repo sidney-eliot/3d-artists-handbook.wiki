@@ -31,6 +31,7 @@
 |Alt + W|Switch between BoxCutter and HardOps
 |W|Go back to normal blender
 |D|Boxcutter Pie Menu
+|Alt/Shift while pulling bool cut|
 |Tab|Lock bool
 |X|Cycle through Boolean modes
 |W|Cycle through Wedges (Ctrl for perfect 90° wedge)
