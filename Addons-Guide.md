@@ -1,4 +1,7 @@
 # BoxCutter
+Links:
+https://youtu.be/qCABKvC_peE
+
 ## Theory
 - All options are under N>BoxCutter and the gear in the header
 - Turn off Sort modifiers to not bevel new bool cuts, this is mostly desired(this can also be achieved by keeping this on and correcting the sort order)
