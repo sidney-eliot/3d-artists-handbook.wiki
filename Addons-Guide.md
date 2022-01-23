@@ -1,9 +1,5 @@
 # BoxCutter
 
-<details>
-<summary>Links</summary>
-https://youtu.be/qCABKvC_peE
-</details>
 
 
 ## Theory
@@ -13,6 +9,13 @@ https://youtu.be/qCABKvC_peE
 - Don't use magnet with Ngon but it's own built in angle lock (ctrl for magnet off)
 - While placing bevel one can access the D helper menu after locking the bevel
 - Bool snapping to object, view or origin can be adjusted in D-Helper
+<details>
+<summary>Links</summary>
+https://boxcutter-manual.readthedocs.io/en/latest/
+https://boxcutter-manual.readthedocs.io/en/latest/hotkeys/
+https://youtu.be/qCABKvC_peE
+</details>
+
 
 ### Bool modes
 - Slice: Extract shape
