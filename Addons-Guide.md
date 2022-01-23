@@ -2,27 +2,30 @@
 ## Theory
 - All options are under N>BoxCutter and the gear in the header
 - Turn off Sort modifiers to not bevel new bool cuts, this is mostly desired(this can also be achieved by keeping this on and correcting the sort order)
-- When in lock bool mode the blue dot can be used to adjust the bevel for all edges (scroll to adjust segment count)
+- Some bool modes are in x cycle the others are in D-Helper
+- Magnet is great with Ngon
+
+### Bool modes
+- Slice: Extract shape
+- Intersect: Only keep intersection area
+- Inset: Shell like effect
+- Join: Add shape on object
+- Make: Add shape as new object
+- Knife: Directly cuts edges into mesh(Watch out when going over bool mods)
 
 ## Hotkeys
-### General
 |Hotkey|Name
 |:-:|:-:|
 |Alt + W|Switch between BoxCutter and HardOps
 |W|Go back to normal blender
 |D|Boxcutter Pie Menu
-
-### Boolean mode
-|Hotkey|Name
-|:-:|:-:|
 |Tab|Lock bool
 |X|Cycle through Boolean modes
-|J|Extrude shape (Boolean mode not in x cycle)
-|A|Make (Makes a new object)
+|W|Cycle through Wedges
+|G/R/S|Transformation (Ctrl + R for 90° rotation)
+|B|Bevel
 |T|Solidify (Increase size,scale,depth)
-|V|Array (Makes more of that cut, Scroll to make more, tap V again to make it go in a circle)
-|D > Magnet, then hold Ctrl|Snap to dots (The button in D menu beside magnet gives you a snap grid)
-|G/ S/ R|Move/ Scale / Rotate
+|V|Array (V again for circle array)
 
 
 # HardOps
