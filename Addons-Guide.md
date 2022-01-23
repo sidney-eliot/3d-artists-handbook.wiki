@@ -103,6 +103,8 @@ knife project (shift on knife
 |Shift + Click on EM Macro|Intrude the Face along the Edges (Ctrl to change size)
 
 |Alt + V|
+|Alt + M|
+hops helper
 Alt and shift click on mark
 
 # Mesh Machine
