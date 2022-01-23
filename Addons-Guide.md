@@ -1,6 +1,10 @@
 # BoxCutter
-Links:
+
+<details>
+<summary>Links</summary>
 https://youtu.be/qCABKvC_peE
+</details>
+
 
 ## Theory
 - All options are under N>BoxCutter and the gear in the header
