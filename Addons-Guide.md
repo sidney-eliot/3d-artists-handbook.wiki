@@ -7,6 +7,8 @@
 - While placing bevel one can access the D helper menu after locking the bevel
 - Bool snapping to object, view or origin can be adjusted in D-Helper
 - Magnet is very important sometimes better without grid
+- When using lazorcut depth cap exact bool solver should be on
+
 <details>
 <summary>Links</summary>
 
