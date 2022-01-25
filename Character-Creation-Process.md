@@ -13,3 +13,10 @@
 - Bake a texture out of the multires and textures
 - Make cloths, hair, eyes, jaw
 - Rigging
+
+
+Links
+https://marmoset.co/posts/stylized-character-presentation-in-toolbag/
+https://marmoset.co/category/toolbag-tutorials/character/
+https://discover.therookies.co/2021/05/06/real-time-character-production-workflow-for-games/
+https://www.therookies.co/projects/26638
