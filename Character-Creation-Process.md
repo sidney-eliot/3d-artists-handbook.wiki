@@ -27,5 +27,6 @@ https://www.therookies.co/projects/24581
 https://www.therookies.co/projects/29502
 https://3dtotal.com/tutorials/t/3d-character-sculpting-a-guide#article-introduction
 https://marmoset.co/posts/level-up-your-character-presentation-with-animation-in-toolbag/
+https://80.lv/
 other
 https://www.therookies.co/projects/24395
