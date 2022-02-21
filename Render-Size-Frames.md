@@ -7,11 +7,14 @@
 |**7sec**|168f |210f |420f
 |**8sec**|192f |240f |480f
 
+Keyframe Interpolation Mode > Linear
+
+# Art station
 - 1920 x 1080
 - 2560 x 1440
 - 3840 x 2160
 - 7680 x 4320
 
-# Art station
+
 ## Triple
 - 5760 x 3240 (1920 x 1080 * 3)
