@@ -1,5 +1,6 @@
 ### 3d modeling/sculpting
 - Blender
+- Zbrush
 - Maya
 - 3ds max
 - Cinema 4d
