@@ -1,3 +1,4 @@
+# Info
 UV Unwrapping is best in blender, by far. When UV unwrapping always use UV checker maps to better see distortion. Make sure that every part of he model that shares the same atlas texture map has the same UV checker map size.
 
 # Placing seams
