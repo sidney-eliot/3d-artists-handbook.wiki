@@ -51,6 +51,7 @@
 
 ### video editing
 - Filmora
+- Davinchi resolve
 - Adobe Premier
 
 ### Game engine
