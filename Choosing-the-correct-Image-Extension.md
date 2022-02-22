@@ -14,7 +14,6 @@ TGA:
 - Straight Alpha
 - 16bit RGBA (acceptable quality) | 24bit RGB (no alpha) | 32bit RGBA (increased render time) 
 - Raw (no compression) | Lossless REL compression (works best on logos and cartoons)
-- Marmoset Toolbag only supports 8bit
 
 PNG: 
 - Small size
@@ -24,11 +23,11 @@ PNG:
 - RAW | Lossless compression | Lossy compression
 
 ### Software support
-Marmoset: TGA(8bit), PNG(8bit, 16bit), PSD (8bit, 16bit, 32bit)
-Blender: All
-Substance Painter:
-Zbrush:
-Unreal Engine:
+- _**Marmoset (Export):**_ TGA(8bit), PNG(8bit, 16bit), PSD (8bit, 16bit, 32bit)
+- _**Blender:**_ All
+- _**Substance Painter:**_
+- _**Zbrush:**_
+- _**Unreal Engine:**_
 
 # Factors 
 ### Bit Depth:
