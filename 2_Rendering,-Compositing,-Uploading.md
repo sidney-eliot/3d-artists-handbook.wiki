@@ -54,6 +54,10 @@ Split render into 3 separate images to see more detail without having to zoom, a
 - Start at frame 1 (???)
 
 # Compositing
+## Where  to composite
+- Photoshop
+- Clip Studio Paint
+- Blender
 
 # Final export
 - Make sure image is a JPG
