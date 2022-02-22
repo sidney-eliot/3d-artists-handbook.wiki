@@ -53,6 +53,29 @@ Split render into 3 separate images to see more detail without having to zoom, a
 - Keyframe Interpolation Mode > Linear
 - Start at frame 1 (???)
 
+## Emi...
+### Open exr + Open exr
+- Have transparent background on
+- In the compositor output 2 exrs, one with the image with back background and one with transparency
+- In PS open the color image with: Split alpha on
+- Delete the A layer
+- Then open the alpha image with: Split alpha off
+- Bring both together
+- Color on top
+- Color blend mode color doge (add)
+- bit mode 16
+
+investigate
+- converting to 16 bit destroys exr function like exposure, related to problem
+- why does 32bit exr look different(washed)
+- try to do it with multilayer
+-problem may be also related to using to much emis/bloom
+
+
+https://i.imgur.com/ru3WTmy.png
+
+
+
 # Compositing
 ## Where to composite
 - Photoshop
