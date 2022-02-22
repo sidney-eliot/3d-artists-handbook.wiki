@@ -54,10 +54,15 @@ Split render into 3 separate images to see more detail without having to zoom, a
 - Start at frame 1 (???)
 
 # Compositing
-## Where  to composite
+## Where to composite
 - Photoshop
 - Clip Studio Paint
 - Blender
+
+
+Photoshop is by far the best, however one needs the [EXR IO](https://www.exr-io.com/) pluggin when one want's to work with .exr images
+
+## Adjustment layers
 
 # Final export
 - Make sure image is a JPG
