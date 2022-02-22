@@ -4,29 +4,32 @@
 - Marmoset Toolbag
 - Fusion
 
-## Resolutions
-### Art Station Limitations
-### User
-
+## Limitations
 |-|Art Station User|Art Station Pro User|Sketchfab User|Youtube
-|:-:|:-:|:-:|:-:
-|Max size (mb)|10mb|||
-|Min res (px)|400x400|400x400||
-|Max res (px)|10000x10000|10000x10000||4000x4000
-|Max clip length (min)|1min|1min|-|
-|Max MarmosetViewer size (mb)|15|50||
-|Embeding YT link|yes|yes|no|
+|:-:|:-:|:-:|:-:|:-:
+|Max size (mb)|10mb|||-
+|Min res (px)|400x400|400x400||1x1
+|Max res (px)|10000x10000|10000x10000||4000x4000(?)
+|Max clip length (min)|1min|1min|-|-
+|Max MarmosetViewer size (mb)|15|50||-
+|Embeding YT link|yes|yes||-
 
-
-### Sketchfab Limitations
+## Resolutions
 ### Common Display types
-- 1920px by 1080px (Full HD)
-- 2560px by 1440px (QHD)
-- 3840px by 2160px (4k)
-- 7680px by 4320px (8k)
-- 15360px by 8640px (16k)
-### 
+- 1920px x 1080px (Full HD)
+- 2560px x 1440px (QHD)
+- 3840px x 2160px (4k)
+- 7680px x 4320px (8k)
+- 15360px x 8640px (16k)
 
+Try to not above 3840 × 2160 res for final art pieces, for showcases higher is fine.
+
+### Triple image
+Split render into 3 separate images to see more detail without having to zoom, and bypass file size/res limits.
+
+- 5760 x 3240 (1920 x 1080 * 3)
+- 7680 x 4320 (2560 x 1440 * 3)
+- 11520 x 6480 (3840 x 2160 * 3)
 
 ## Rendering in Blender
 ### Camera managing addon
@@ -52,21 +55,14 @@
 
 # Compositing
 
-
-# Other
-# General things to watch out for when uploading/ sharing art
-- Use Export instead of save as
-- Convert to sRGB do not Embed Color Profile
-- Only upload JPGs
+# Final export
+- Make sure image is a JPG
+- Make sure video is a 
 - Wipe metadata
-- Try to not above 3840 × 2160 res for final art pieces, for showcases higher is fine
-
-# Art Station limitations
-
+- Use export instead of save as
+- Export as sRGB not as Embeded Color Profile
 
 
-### Triple
-- 5760 x 3240 (1920 x 1080 * 3)
 
 # Example of great model showcases
 - https://www.artstation.com/artwork/31kvv
