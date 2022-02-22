@@ -70,6 +70,8 @@ investigate
 - why does 32bit exr look different(washed)
 - try to do it with multilayer
 - problem may be also related to using to much emis/bloom
+- this solution is a fake solution
+- works at lower bloom
 
 
 https://i.imgur.com/ru3WTmy.png
