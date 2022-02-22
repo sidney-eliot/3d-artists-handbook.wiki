@@ -32,13 +32,14 @@ known as: Normal
 contains: Vectors and Offsets
 controls: Controls the Normals X,Y & Z(vector) values per pixel 
 more info: Alters the shading and thus can fake detail
+color space: Linear, Non-color
 ```
 ### Bump Map
 ```
 known as: Height, Displacement, Bump
 contains: Black(0) to white(255) (gray scale)
 controls: High and low points of geometry(white high, black low)
-more info: Has 3 workflows. 1 Bump Normal, 2 Bump Sub D, 3 Bump displacement. 1 Best performance but flat, 2 worse performance alters geo, 3 alters geo looks best but terrible render times. Can be combined with normal map.
+more info: Has 3 workflows. 1 Bump Normal, 2 Bump Sub D, 3 Bump displacement. 1 Best performance but flat, 2 worse performance alters geo, 3 alters geo looks best but terrible render times. Can be combined with normal map. Only use when making displacement through mixing noise.
 https://youtu.be/_dU3DONwSzU
 ```
 ### Ambient Occlusion Map
@@ -48,8 +49,8 @@ contains:
 controls: Lighting info
 more info: Used in game engines, the AO map can be combined with he albedo map 
 ```
-### OTHER MAPS
-```
+## OTHER MAPS
+
 ### Diffuse Map
 ```
 known as: Diffuse, Diffuse Albedo
