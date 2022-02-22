@@ -1,6 +1,9 @@
-UV Unwrapping is best in blender, by far.
+UV Unwrapping is best in blender, by far. When UV unwrapping always use UV checker maps to better see distortion. Make sure that every part of he model that shares the same atlas texture map has the same UV checker map size.
 
-# UV Pack Master (uv unwrapping addon)
+# Placing seams
+
+# UV Unwrapping addon
+## UV Pack Master 
 ### General
 - Enable Heuristic for better pack results
 - Click validate UVs to find UV errors
@@ -35,4 +38,6 @@ UV Unwrapping is best in blender, by far.
 - Show rotation to view, G is default and reset will put it back to g
 - Select island enter rotation step value and set rotation
 
-# UV Squares
+## UV Squares
+Straightens out quad UV strips at the cost of small distortion.
+Allows one to fit UVs more tightly together and makes UV unwraps look better. It's often also needed for specific textures(patterns) that should appear correctly on the object.
