@@ -1,4 +1,4 @@
-Some essential key binds are remapped. The config file can be found under the code tab of this repo.
+Some essential key binds are remapped. The config file can be found under the code tab of this repo. The hotkeys for addons are in the addons guide page.
 
 ## Move
 |Hotkey|Name    
@@ -158,14 +158,6 @@ Ctrl + Tab
 uncategorized
 Shift + Tab = Magnet
 F1 = Open documentation
-
----
-# ADDON Hotkeys
-
-In addons guide section
-
-
-
 
 
 other
