@@ -18,6 +18,17 @@
 
 # God Ray
 
+<details>
+<summary>Blocky edges problem</summary>
+
+- Increase Cube Size (Shadows)
+- Increase Cascade Size (Shadows)
+- Increase Tile Size (Volumetrics)
+- Increase Samples (Volumetrics)
+- Increase Samples
+</details>
+
+
 
 # Theory
 <details>
