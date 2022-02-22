@@ -25,6 +25,10 @@ PNG:
 
 ## Software support
 Marmoset: TGA(8bit), PNG(8bit, 16bit), PSD (8bit, 16bit, 32bit)
+Blender: All
+Substance Painter:
+Zbrush:
+Unreal Engine:
 
 # Factors 
 ### Bit Depth:
