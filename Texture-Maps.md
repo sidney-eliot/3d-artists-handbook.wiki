@@ -4,7 +4,7 @@ These textures are for the PBR metallic workflow. This texture workflow has repl
 
 ### Base Color Map
 ```
-known as: Color, Base Color, Albedo, Diffuse , Metallic Albedo
+known as: Color, Base Color, Albedo, Diffuse
 contains: sRGB colors
 controls: All the base colors
 more info: Use multiply and hue/ Saturation value nodes
