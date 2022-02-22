@@ -8,13 +8,15 @@ known as: Color, Base Color, Albedo, Diffuse
 contains: sRGB colors
 controls: All the base colors
 more info: Use multiply and hue/ Saturation value nodes
+color space: sRGB
 ```
 ### Metallic Map
 ```
 known as: Metallic, Metalness, Metal
 contains: black(0) to white(255) (gray scale)
 controls: Reflectiveness
-more info: White is fully metallic and black is not metallic  
+more info: White is fully metallic and black is not metallic
+color space:
 ```
 ### Roughness Map
 ```
