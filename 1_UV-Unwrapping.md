@@ -1,4 +1,6 @@
-# UV Pack Master
+UV Unwrapping is best in blender, by far.
+
+# UV Pack Master (uv unwrapping addon)
 ### General
 - Enable Heuristic for better pack results
 - Click validate UVs to find UV errors
@@ -32,3 +34,5 @@
 - Under Rotation Step enable it
 - Show rotation to view, G is default and reset will put it back to g
 - Select island enter rotation step value and set rotation
+
+# UV Squares
