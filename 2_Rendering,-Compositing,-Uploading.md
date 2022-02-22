@@ -69,7 +69,7 @@ investigate
 - converting to 16 bit destroys exr function like exposure, related to problem
 - why does 32bit exr look different(washed)
 - try to do it with multilayer
--problem may be also related to using to much emis/bloom
+- problem may be also related to using to much emis/bloom
 
 
 https://i.imgur.com/ru3WTmy.png
