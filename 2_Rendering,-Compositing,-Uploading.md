@@ -8,25 +8,14 @@
 ### Art Station Limitations
 ### User
 
-|-|Art Station User |Art Station Pro User| Sketchfab User
+|-|Art Station User|Art Station Pro User|Sketchfab User
 |:-:|:-:|:-:|:-:
-|Max size (mb)|400x400|400x400|
-|Min res (px)|1000 by 1000|1000x1000|
+|Max size (mb)|10mb||
+|Min res (px)|400x400|400x400|
+|Max res (px)|10000 by 10000|10000x10000|
 |Max clip length (min)|1min|1min|-
 |Max MarmosetViewer size (mb)|15|50|
 
-- 10mb limit per file
-- Min: 400px by 400px
-- Max: 10000px by 10000px
-- 1 video max clip length
-- 15mb Marmoset viewer max size
-
-### Pro User
-- x limit per file
-- Min: 400px by 400px
-- Max: 10000px by 10000px
-- 1min max video clip length
-- 50mb Marmoset viewer max size
 
 ### Sketchfab Limitations
 ### Common Display types
