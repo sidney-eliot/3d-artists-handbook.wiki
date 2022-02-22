@@ -8,13 +8,14 @@
 ### Art Station Limitations
 ### User
 
-|-|Art Station User|Art Station Pro User|Sketchfab User
+|-|Art Station User|Art Station Pro User|Sketchfab User|Youtube
 |:-:|:-:|:-:|:-:
-|Max size (mb)|10mb||
-|Min res (px)|400x400|400x400|
-|Max res (px)|10000 by 10000|10000x10000|
-|Max clip length (min)|1min|1min|-
-|Max MarmosetViewer size (mb)|15|50|
+|Max size (mb)|10mb|||
+|Min res (px)|400x400|400x400||
+|Max res (px)|10000x10000|10000x10000||4000x4000
+|Max clip length (min)|1min|1min|-|
+|Max MarmosetViewer size (mb)|15|50||
+|Embeding YT link|yes|yes|no|
 
 
 ### Sketchfab Limitations
