@@ -53,7 +53,15 @@ https://blenderartists.org/t/render-button-camera-manager-for-blender-2-81-updat
 - Keyframe Interpolation Mode > Linear
 - Start at frame 1 (???)
 
-# Rendering Premultiplied Alpha as EXR
+### Rendering Alpha + Bloom as EXR
+
+This is a viable way but I don't use it anymore and use the one above instead. This way adds the bloom in blender instead doing it in the compositing software.
+
+<details>
+<summary>Bloom in Blender</summary>
+
+
+
 Take into consideration that working with EXR files especialy Multilayer EXR is very advanced (at the benefit of more artistic control) and should only be used if one is a bit more experienced.
 
 - Toggle background transparency under Render>Film>Transparent
@@ -73,8 +81,10 @@ Take into consideration that working with EXR files especialy Multilayer EXR is 
 
 Extra Info: 
 - Converting the image mode to 16bit will remove all exr features so while working it should stay at 32bit
-- This is the best solution I know of after looking everywhere but it isn't perfect and I hope I'll find a better way
 - I've noticed that bloom can be more dominant than it was in the render
+
+</details>
+
 
 
 # Compositing
