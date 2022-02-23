@@ -83,6 +83,11 @@ Extra Info:
 - Clip Studio Paint
 - Blender
 
+## Where to composite animations
+- DaVinci Resolve (The fastest)
+- Premiere
+- Fimora
+
 
 Photoshop is by far the best, however one needs the [EXR IO](https://www.exr-io.com/) pluggin when one want's to work with .exr images
 
