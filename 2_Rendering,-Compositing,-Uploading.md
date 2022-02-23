@@ -32,8 +32,8 @@ Split render into 3 separate images to see more detail without having to zoom, a
 - 11520 x 6480 (3840 x 2160 * 3)
 
 ## Rendering in Blender
-### Camera managing addon
-...
+### Camera manager addon
+https://blenderartists.org/t/render-button-camera-manager-for-blender-2-81-update-07-01-2020-v0-3-7/1159414
 
 ### Rendering all cameras with one click
 - Make camera active camera (Ctrl + 0)
