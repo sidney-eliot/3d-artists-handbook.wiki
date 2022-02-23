@@ -71,10 +71,8 @@ Bloom off (only turn it off  right before rendering)
 |Passes|Use|Explanation
 |:-:|:-:
 |Combined|yes|All render passes
-|Z|Can be used for atmospherics/ volumetrics
-|Mist|yes|For adding mist (mist pass depth has to be adjusted in world panel)
-
-mist set  to 0 and fartse point
+|Z|yes|Great for atmospherics/ volumetrics and object blending. Mist pass is the same as z pass just that the z pass is not configureable while the mist is. Mist pass depth adjustments in world panel, set start to 0m and depth to farthest point in scene
+|Mist|yes|" "
 |Normal|no|
 |Diffuse Light|
 |Transmittance|-|Only needed when using volumetrics
