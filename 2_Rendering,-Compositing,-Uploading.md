@@ -53,7 +53,36 @@ https://blenderartists.org/t/render-button-camera-manager-for-blender-2-81-updat
 - Keyframe Interpolation Mode > Linear
 - Start at frame 1 (???)
 
-### Rendering Alpha + Bloom as EXR
+### Eevee Render settings
+####
+Background Transparency on
+Bloom off (only turn it off  right before rendering)
+
+#### Color Management
+|Setting|Value
+|:-:|:-:
+|Display Device|SRGB
+|View Transform|Filmic (more realistic/ greater color range)
+|Exposure|0
+|Gamma|1
+|Sequencer|sRGB/Linear
+
+### Passes
+
+### x
+|Setting|Value
+|:-:|:-:
+|Output path|Keep empty
+|File Format|OpenEXR Multilayer
+|Color|RGBA
+|Color Depth|Float (Full)
+|Codec|PIZ/ZIP(lossless) or DWAA (lossy), DWAA is one of the smallest image formats and looks almost identical to the lossless exr codecs
+
+
+### Rendering (Bloom in compositing software)
+
+
+### Rendering (Bloom in blender)
 
 This is a viable way but I don't use it anymore and use the one above instead. This way adds the bloom in blender instead doing it in the compositing software.
 
