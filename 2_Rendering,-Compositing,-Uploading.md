@@ -104,11 +104,4 @@ Photoshop is by far the best, however one needs the [EXR IO](https://www.exr-io.
 
 # Example of great model showcases
 - https://www.artstation.com/artwork/31kvv
-
-
-
-<details>
-<summary>Example</summary>
-<img src="https://i.imgur.com/3QaTKJG.jpg" width="800">
-<img src="https://i.imgur.com/0zzCoJO.jpg" width="800">
-</details>
+- https://www.artstation.com/artwork/B1PLOz
