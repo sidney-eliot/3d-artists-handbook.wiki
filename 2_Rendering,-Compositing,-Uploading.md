@@ -72,7 +72,9 @@ Bloom off (only turn it off  right before rendering)
 |:-:|:-:
 |Combined|yes|All render passes
 |Z|Can be used for atmospherics/ volumetrics
-|Mist|yes|For adding mist
+|Mist|yes|For adding mist (mist pass depth has to be adjusted in world panel)
+
+mist set  to 0 and fartse point
 |Normal|no|
 |Diffuse Light|
 |Transmittance|-|Only needed when using volumetrics
