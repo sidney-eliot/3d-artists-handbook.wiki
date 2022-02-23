@@ -55,8 +55,8 @@ https://blenderartists.org/t/render-button-camera-manager-for-blender-2-81-updat
 
 ### Eevee Render settings
 ####
-Background Transparency on
-Bloom off (only turn it off  right before rendering)
+- Background Transparency on
+- Bloom off (only turn it off  right before rendering)
 
 #### Color Management
 |Setting|Value
