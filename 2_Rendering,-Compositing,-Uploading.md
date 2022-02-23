@@ -69,12 +69,13 @@ Bloom off (only turn it off  right before rendering)
 
 ### Passes
 |Passes|Use|Explanation
-|:-:|:-:
+|:-:|:-:|:-:
 |Combined|yes|All render passes
-|Z|yes|Great for atmospherics/ volumetrics and object blending. Mist pass is the same as z pass just that the z pass is not configureable while the mist is. Mist pass depth adjustments in world panel, set start to 0m and depth to farthest point in scene
+|Z/Depth|yes|Great for atmospherics/ volumetrics and object blending. Mist pass is the same as z/depth pass just that the z/depth pass is not configureable while the mist pass is. Mist pass depth adjustments in world panel, set start to 0m and depth to farthest point in scene. Also z/depth pass isn not anti aliased
 |Mist|yes|" "
 |Normal|no|
-|Diffuse Light|
+|Diffuse Light||
+Volume
 |Transmittance|-|Only needed when using volumetrics
 |Scatter|-|Only needed when using volumetrics
 |Emission|yes|Makes adding post bloom very easy and acurate
@@ -82,6 +83,7 @@ Bloom off (only turn it off  right before rendering)
 |Shadow|yes|
 |Ambient Occlusion|yes|Add depth to image
 |Bloom|no|Good for underwater scenes
+|Cryptomatte|no|
 
 ### Rendering output
 |Setting|Value
