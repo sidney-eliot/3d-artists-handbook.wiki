@@ -68,8 +68,22 @@ Bloom off (only turn it off  right before rendering)
 |Sequencer|sRGB/Linear
 
 ### Passes
+|Passes|Use|Explanation
+|:-:|:-:
+|Combined|yes|All render passes
+|Z|Can be used for atmospherics/ volumetrics
+|Mist|yes|For adding mist
+|Normal|no|
+|Diffuse Light|
+|Transmittance|-|Only needed when using volumetrics
+|Scatter|-|Only needed when using volumetrics
+|Emission|yes|Makes adding post bloom very easy and acurate
+|Environment|no|Very similar to alpha pass
+|Shadow|yes|
+|Ambient Occlusion|yes|Add depth to image
+|Bloom|no|Good for underwater scenes
 
-### x
+### Rendering output
 |Setting|Value
 |:-:|:-:
 |Output path|Keep empty
