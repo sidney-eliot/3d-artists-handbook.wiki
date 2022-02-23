@@ -74,13 +74,13 @@ Bloom off (only turn it off  right before rendering)
 |Z/Depth|yes|Great for atmospherics/ volumetrics and object blending. Mist pass is the same as z/depth pass just that the z/depth pass is not configureable while the mist pass is. Mist pass depth adjustments in world panel, set start to 0m and depth to farthest point in scene. Also z/depth pass isn not anti aliased
 |Mist|yes|" "
 |Normal|no|
-|Diffuse Light||
-Volume
+|Diffuse/Specular|yes/no|
+|Volume Light||
 |Transmittance|-|Only needed when using volumetrics
 |Scatter|-|Only needed when using volumetrics
 |Emission|yes|Makes adding post bloom very easy and acurate
 |Environment|no|Very similar to alpha pass
-|Shadow|yes|
+|Shadow|yes|Making shadows softer, essential when blending many renders
 |Ambient Occlusion|yes|Add depth to image
 |Bloom|no|Good for underwater scenes
 |Cryptomatte|no|
