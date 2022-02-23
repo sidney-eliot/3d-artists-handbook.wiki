@@ -53,29 +53,28 @@ Split render into 3 separate images to see more detail without having to zoom, a
 - Keyframe Interpolation Mode > Linear
 - Start at frame 1 (???)
 
-## Emi...
-### Open exr + Open exr
-- Have transparent background on
-- In the compositor output 2 exrs, one with the image with back background and one with transparency
-- In PS open the color image with: Split alpha on
+# Rendering Premultiplied Alpha as EXR
+Take into consideration that working with EXR files especialy Multilayer EXR is very advanced (at the benefit of more artistic control) and should only be used if one is a bit more experienced.
+
+- Toggle background transparency under Render>Film>Transparent
+- Set render output as Open EXR with RGBA, Float (full), PIZ/ZIP/DWAA
+- In the compositor output 2 exrs, one with the image with back background and one with transparency, like in this image (renders 2 exr files)
+<details>
+<summary>Node Setup</summary>
+<img src="https://i.imgur.com/ru3WTmy.png" width="800">
+</details>
+
+- Pull the color exr into PS with default [EXR IO](https://www.exr-io.com/) settings and split alpha on
 - Delete the A layer
-- Then open the alpha image with: Split alpha off
-- Bring both together
-- Color on top
-- Color blend mode color doge (add)
-- bit mode 16
+- Then Pull in the alpha exr into PS with default [EXR IO](https://www.exr-io.com/) settings and split alpha off
+- Now bring both together
+- The color exr has to have Linear Dodge(Add) blendeing mode and has to be above the alpha exr
+- Finaly Put a exposure adjustment layer at the top and make Gamma Correction 0.51, because this is a 32bit image photoshop will not be smart enough to make things look correctly so this layer allways has to be at the top
 
-investigate
-- converting to 16 bit destroys exr function like exposure, related to problem
-- why does 32bit exr look different(washed)
-- try to do it with multilayer
-- problem may be also related to using to much emis/bloom
-- this solution is a fake solution
-- works at lower bloom
-
-
-https://i.imgur.com/ru3WTmy.png
-
+Extra Info: 
+- Converting the image mode to 16bit will remove all exr features so while working it should stay at 32bit
+- This is the best solution I know of after looking everywhere but it isn't perfect and I hope I'll find a better way
+- I've noticed that bloom can be more dominant than it was in the render
 
 
 # Compositing
