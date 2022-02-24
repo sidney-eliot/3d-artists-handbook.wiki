@@ -53,6 +53,11 @@ https://blenderartists.org/t/render-button-camera-manager-for-blender-2-81-updat
 - Keyframe Interpolation Mode > Linear
 - Start at frame 1 (???)
 
+### Wireframe rendering
+Best with marmoset viewer.
+- mark edges as freestyle edges
+
+
 ### Eevee Render settings
 ####
 - Background Transparency on
