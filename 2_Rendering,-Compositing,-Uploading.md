@@ -30,6 +30,7 @@ Split render into 3 separate images to see more detail without having to zoom, a
 
 - 5760 x 3240 (1920 x 1080 * 3)
 - 7680 x 4320 (2560 x 1440 * 3)
+- 5400 X 9600 (1800 x 3200 *3)
 - 11520 x 6480 (3840 x 2160 * 3)
 
 ## Rendering in Blender
