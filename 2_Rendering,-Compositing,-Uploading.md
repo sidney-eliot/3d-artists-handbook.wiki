@@ -10,6 +10,7 @@
 |Max size (mb)|10mb|||-
 |Min res (px)|400x400|400x400||1x1
 |Max res (px)|10000x10000|10000x10000||4000x4000(?)
+|Max clip res (px)|2k|4k|-|-
 |Max clip length (min)|1min|1min|-|-
 |Max MarmosetViewer size (mb)|15|50||-
 |Embeding YT link|yes|yes||-
