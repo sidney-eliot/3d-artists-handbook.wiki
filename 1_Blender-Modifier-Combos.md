@@ -73,3 +73,9 @@ Other Mods that help get this effect: Sub D, Bevel, Shrink Wrap
 ![5](https://i.imgur.com/ogSh1PT.png)
 ![6](https://i.imgur.com/VgRW1mH.png)
 </details>
+
+## Shrinkwrap for clothing and retopology
+- SubD
+- Shrinkwrap
+- Mirror
+Use face snapping (closest)
