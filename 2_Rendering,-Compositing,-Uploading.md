@@ -3,6 +3,8 @@
 - Blender
 - Marmoset Toolbag
 - Fusion
+- Arnold
+- Nuke
 
 ## Limitations
 |-|Art Station User|Art Station Pro User|Sketchfab User|Youtube
