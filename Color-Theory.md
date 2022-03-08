@@ -1,6 +1,6 @@
 # Keywords
 ### Hue
-- All the Pure Colors: Primary Colors, Secondary Colors,... (12 in total)
+- All the Pure Colors: Primary Colors, Secondary Colors, ... (12 in total)
 - Changing the Tint, Shade or Tone of a color changes the Chroma/ Colorfulness while the Hue stays unchanged 
 
 ### Tint
@@ -21,10 +21,11 @@
 - Mixture of a color with GRAY
 - Or produced by both Tinting and Shading
 
-?? less brilliant
+?? less brilliant (chromatic intensity)
 
 chroma, or colorfulness, saturation, value
----
+
+### Chroma/ Chromatic
 
 ### Primary Color
 3 in total. Source of all colors. Red, Blue and Yellow.
