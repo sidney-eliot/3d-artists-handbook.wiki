@@ -76,3 +76,16 @@ Used for metals, mirrors and plastic
 ### Fresnel
 ### Subsurface Scattering
 - Used for skin, wacs, marble, milk
+
+# Materials
+### Glass
+<details>
+<summary>Glass</summary>
+
+### Glass (Eevee)
+- Render settings: Screen Space Reflection, Refraction and Half Res Trace
+- Material settings: Alpha Hashed for both modes, Screen Space Refraction, Refraction Depth and Backface Culling off.
+
+## Glass (Cycles)
+
+</details>
