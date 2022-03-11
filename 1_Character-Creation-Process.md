@@ -19,7 +19,7 @@
 Finish the model without caring about topology, however for modifiers to work well good topology still helps. While creating the model try keeping low/ non destructive versions of parts as a backup to safe time later on, but don't waste to much time with it. 
 
 ### Retopology
-Retopologize the entire model. Deciding what detail to banish into the baked normal map is very hard and will be revisited in the baking part. Make sure to follow naming conventions.
+Retopologize the entire model. Deciding what detail to banish into the baked normal map is very hard and will be revisited in the baking part. Make sure to follow naming conventions. Lets say we have a sword the high made of 2 parts and the low retopo made of 1 part
 
 
 Links
