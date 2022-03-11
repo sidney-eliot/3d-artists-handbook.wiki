@@ -1,6 +1,6 @@
 # Keywords
 ### Hue
-- All the Pure Colors: Primary Colors, Secondary Colors, ... (12 in total)
+- All the Pure Colors: Primary Colors, Secondary Colors, and all inbetween on the wheel(6 in total)
 - Changing the Tint, Shade or Tone of a color changes the Chroma/ Colorfulness while the Hue stays unchanged 
 
 ### Tint
@@ -19,13 +19,30 @@
 
 ### Tone
 - Mixture of a color with GRAY
-- Or produced by both Tinting and Shading
+- Or produced by both Tinting and Shading (because white + black is gray)
 
 ?? less brilliant (chromatic intensity)
 
 chroma, or colorfulness, saturation, value
 
-### Chroma/ Chromatic
+---
+
+### Luminance
+
+### Saturation
+Saturation is changed by tint, shade and tone. Saturation is the purity/ intensity/ brilliance of a color. The higher the saturation of a color, the more vivid/ intense it is. The lower a color’s saturation, the closer it is to pure gray on the grayscale. Also chroma
+
+### Value
+Lightness(Tint) or darkness(Shade) of a color.
+
+### HSV, HSL, RGB, CMY
+---
+
+### Brilliance/Brightness
+Brilliance judged relative to the maximum brightness possible, where as brightness is relative to the brightness of a similarly illuminated white object.
+
+### Chromatic/ Chroma
+A color where a hue predominates, blue, green, while white gray and black are achromatic because no hue predominates.
 
 ### Primary Color
 3 in total. Source of all colors. Red, Blue and Yellow.
