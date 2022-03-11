@@ -1,5 +1,8 @@
 # Principled nodes(Standalone)
 ### Principled BSDF
+<details>
+<summary>Expand</summary>
+
 This node is also know as a x and uses the metallic workflow. By combining other nodes this node can be almost totally recreated.
 - Base Color -> Color
 - Subsurface -> Subsurface scattering
@@ -20,6 +23,8 @@ This node is also know as a x and uses the metallic workflow. By combining other
 - Tangent -> Controls the tangent for the Anisotropic layer
 ![image](https://user-images.githubusercontent.com/85735034/127783221-c8f4deda-9cb5-4e93-86fd-b0e5f0d02ce1.png)
 
+</details>
+
 ### Principled Glossy
 Used for metals, mirrors and plastic
 
@@ -37,15 +42,6 @@ Used for metals, mirrors and plastic
 ### Principled Volume
 - Used for smoke
 
-# Other interesting nodes
-
-### Fresnel
-
-### Noise Maps
-### Texture Maps
-
-### Subsurface Scattering
-- Used for skin, wacs, marble, milk
 
 # Color Correction
 ### Bright/ Contrast
@@ -55,19 +51,28 @@ Used for metals, mirrors and plastic
 ### RGB Curves
 - Color rorrect R/G/B channels
 
-# Channel Converter
-
-### Clamp
-- Set minimum and maximum values
-- Used for when exaple the darks are to dark, one can clamp the lowest dark value
-
 ### Color Ramp
--
 
+# Channel Converter
 ### Seperate RGB/ Combine RGB
 - Allows one to remove a color channel or manipulate a single color channel
 
 ### Seperate HSV/ Combine HSV
 
+### Seperate XYZ/ Combine XYZ
+
+# Math
+### Clamp
+- Set minimum and maximum values
+- Used for when exaple the darks are to dark, one can clamp the lowest dark value
+
 ### Math
 - Used for conversion of values
+
+# Other interesting nodes
+
+### Noise Maps
+### Texture Maps
+### Fresnel
+### Subsurface Scattering
+- Used for skin, wacs, marble, milk
