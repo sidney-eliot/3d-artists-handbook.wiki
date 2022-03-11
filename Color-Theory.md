@@ -1,3 +1,5 @@
+# Incomplete
+
 # Keywords
 ### Hue
 - All the Pure Colors: Primary Colors, Secondary Colors, and all inbetween on the wheel(6 in total)
