@@ -1,7 +1,8 @@
-Welcome to my Blender wiki
+Hi, I'm Sidney/Epicrex a 3d artist.
 
-I'm Sidney/Epicrex a 3d artist.
+I started 3d 2020. This is my knowledge pool, however it might be helpful to you as well.
+This is probably best suited for intermediate and advanced 3d artists and also 2d artists.
 
-I started using blender sience 2020. This is my knowlege pool, however it might be helpful to you as well.
+My 3d workflow consists of following software: Blender, Zbrsuh, MarmosetToolbag, Substance Painter and Photoshop. So this guide will cover workflows is said software. However there is also software independent stuff here. 
 
 _Note that some things might be outdated, plain incorrect or just unfinished._
