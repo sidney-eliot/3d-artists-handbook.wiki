@@ -1,8 +1,8 @@
 # Important things
-- Keep entire base mesh and use hide mod to remove parts
-- Have as much as logicly possible merged together 
+- Keep entire base mesh and use hide modifier to remove parts
+- Have as much as logicly possible merged together, to make rigging easy
 - Apply all mirrors before rigging
-- Have as little overlaying geo as possible
+- Have as little overlaying geo as possible, to avoid rigging issues
 
 
 # Workflow Summary
@@ -13,6 +13,13 @@
 - Bake a texture out of the multires and textures
 - Make cloths, hair, eyes, jaw
 - Rigging
+
+# Workflow 2
+### Model Creation
+Finish the model without caring about topology, however for modifiers to work well good topology still helps. While creating the model try keeping low/ non destructive versions of parts as a backup to safe time later on, but don't waste to much time with it. 
+
+### Retopology
+Retopologize the entire model. Deciding what detail to banish into the baked normal map is very hard and will be revisited in the baking part. Make sure to follow naming conventions.
 
 
 Links
