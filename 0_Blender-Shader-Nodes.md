@@ -1,4 +1,4 @@
-# Standalone nodes
+# Principled nodes(Standalone)
 ### Principled BSDF
 This node is also know as a x and uses the metallic workflow. By combining other nodes this node can be almost totally recreated.
 - Base Color -> Color
@@ -25,8 +25,6 @@ Used for metals, mirrors and plastic
 
 ### Principled Diffuse
 
-
-
 ### Principled Hair BSDF
 - Allways use for hair
 
@@ -36,41 +34,28 @@ Used for metals, mirrors and plastic
 ### Principled Specular
 - Uses the old specular workflow
 
+### Principled Volume
+- Used for smoke
 
-
-# Other nodes
-### Mix Shader
-- Takes to shaders and decides which is used more or less
-- Works with black and white data for example Fresnel node
+# Other interesting nodes
 
 ### Fresnel
 
-### Principled Volume
-- Used for smoke
+### Noise Maps
+### Texture Maps
 
 ### Subsurface Scattering
 - Used for skin, wacs, marble, milk
 
-### Gradient Texture
-
-### Image Texture
-- Used to project a video or image to a surface
-
-### Noise Texture
-
+# Color Correction
 ### Bright/ Contrast
 
 ### Hue Saturation Value
 
-### Invert
-
 ### RGB Curves
 - Color rorrect R/G/B channels
 
-### Mapping
-- Change Location/Rotation/Scale of Texture on model
-
-## Converter Nodes
+# Channel Converter
 
 ### Clamp
 - Set minimum and maximum values
