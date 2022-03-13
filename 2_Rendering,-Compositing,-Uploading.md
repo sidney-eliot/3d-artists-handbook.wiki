@@ -18,12 +18,12 @@
 |Embeding YT link|yes|yes||-
 
 ## Resolutions
-### Common Display types
-- 1920px x 1080px (Full HD)
-- 2560px x 1440px (QHD)
-- 3840px x 2160px (4k)
-- 7680px x 4320px (8k)
-- 15360px x 8640px (16k)
+### Common Display types (16:9)
+- 1920 x 1080 (2k/Full HD)
+- 2560 x 1440 (QHD/WQHD)
+- 3840 x 2160 (4k/Ultra HD)
+- 7680 x 4320 (8k/Ultra HD)
+- 15360 x 8640 (16k)
 
 Try to not above 3840 × 2160 res for final art pieces, for showcases higher is fine.
 
