@@ -148,7 +148,7 @@ Elements that create weight:
 </details>
 
 # Left or right
-Going from the left to the right is
+Going from the left to the right is (or facing to the left)
 (Language reads from the left to the right, books begin at the left and end a t the right, evolution images, in platformers one starts on the left and ends on the right, on graphs time increases as one moves to the right)
 
 To the right: progression of time, time, progress, normality, to the action
