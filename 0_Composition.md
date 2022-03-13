@@ -147,6 +147,16 @@ Elements that create weight:
 <img src="https://i.imgur.com/VabRnAc.png" width="800">
 </details>
 
+# Left or right
+Going from the left to the right is
+(Language reads from the left to the right, books begin at the left and end a t the right, evolution images, in platformers one starts on the left and ends on the right, on graphs time increases as one moves to the right)
+
+To the right: progression of time, time, progress, normality, to the action
+To the left: Moving back in time, abnomality, regression, back to safety
+
+Left side of the screen good
+Right side of the screen bad
+
 # Tilt Shift Camera
 Used to get straight lines in renders and for panoramas. It can also be done in compositing but that's a worst case scenario. To do it the camera has to be at an 90° angle, then change the shift amount on the desired axis in the camera tab.
 
