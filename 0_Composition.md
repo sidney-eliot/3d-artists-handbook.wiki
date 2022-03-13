@@ -157,6 +157,9 @@ To the left: Moving back in time, abnomality, regression, back to safety
 Left side of the screen good
 Right side of the screen bad
 
+https://youtu.be/Ys8-a0yD-MM
+https://nofilmschool.com/2016/02/left-or-right-why-characters-lateral-movement-screen-matters-film
+
 # Tilt Shift Camera
 Used to get straight lines in renders and for panoramas. It can also be done in compositing but that's a worst case scenario. To do it the camera has to be at an 90° angle, then change the shift amount on the desired axis in the camera tab.
 
