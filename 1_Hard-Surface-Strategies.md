@@ -13,7 +13,7 @@
 
 https://youtu.be/HsBvq2j5zt8
 
-#ZBrush
+# ZBrush
 
 ## Bevel
 - Under Geometry > Dynamic Subdiv (Toggle with D untoggel with Shift + D)
