@@ -16,6 +16,6 @@ _Note that some things might be outdated, plain incorrect or just unfinished._
 - [3DArtistsHandbookHotkeyEdition](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki)
 
 ## Addons/Extensions/...
-- 
+- [3DArtistsHandbookAddonEdition](https://github.com/Epicrex/3DArtistsHandbookAddonEdition/wiki)
 
 ## Extra stuff
