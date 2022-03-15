@@ -15,6 +15,7 @@ _Note that some things might be outdated, plain incorrect or just unfinished._
 - [3DArtistsHandbookExtraEdition](https://github.com/Epicrex/3DArtistsHandbookExtraEdition/wiki)
 
 ## Anatomy
+- [AnatomyForArtists](https://github.com/Epicrex/AnatomyForArtists/wiki)
 
 ## Unreal Engine
 - [UnrealEngine](https://github.com/Epicrex/UnrealEngine/wiki)
