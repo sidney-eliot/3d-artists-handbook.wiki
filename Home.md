@@ -5,13 +5,6 @@ This is probably best suited for intermediate and advanced 3d artists and also 2
 
 _Note that some things might be outdated, plain incorrect or just unfinished._
 
-## Page structure
-0_... = Theory
-
-1_... = Process
-
-2_... = Post
-
 ## Hotkeys
 - [3DArtistsHandbookHotkeyEdition](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki)
 
