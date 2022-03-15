@@ -12,6 +12,5 @@ _Note that some things might be outdated, plain incorrect or just unfinished._
 
 2_... = Post
 
-## Hotkeys
-
-## Addons
+## x
+- [3DArtistsHandbookHotkeyEdition](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki)
