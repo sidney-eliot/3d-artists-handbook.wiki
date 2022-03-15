@@ -1,3 +1,5 @@
+If one plans on backing the textues, then one should not touch blender shader nodes. Beacuse except for if one want's to bake inside blender there is no way of exporting blender shader nodes to proper baking software.
+
 # Principled nodes(Standalone)
 ### Principled BSDF
 <details>
