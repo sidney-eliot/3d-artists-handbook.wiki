@@ -78,6 +78,7 @@ Not having Motion Blur on can lead to more eye strain, and can even give you mot
 
 ## Subsurface Scattering
 - Vital for fleshy characters
+- Also used for for wacs, marble, milk
 
 ## Volumetric effects: Volumetric Lighting/ Fog 
 - Volumetric Lighting or God Rays let's beams of light shining across the environment
