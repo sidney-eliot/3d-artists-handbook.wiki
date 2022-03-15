@@ -13,3 +13,5 @@ _Note that some things might be outdated, plain incorrect or just unfinished._
 2_... = Post
 
 ## Hotkeys
+
+## Addons
