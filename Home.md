@@ -14,3 +14,6 @@ _Note that some things might be outdated, plain incorrect or just unfinished._
 
 ## Hotkeys
 - [3DArtistsHandbookHotkeyEdition](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki)
+
+## Addons/Extensions/...
+- 
