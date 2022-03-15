@@ -74,8 +74,6 @@ Used for metals, mirrors and plastic
 ### Noise Maps
 ### Texture Maps
 ### Fresnel
-### Subsurface Scattering
-- Used for skin, wacs, marble, milk
 
 # Materials
 ### Glass
