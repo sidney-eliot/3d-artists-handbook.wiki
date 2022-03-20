@@ -1,5 +1,5 @@
 ## Hi
-I'm Sidney/Epicrex, I started 3d in 2020. This is my knowledge pool, however it might be helpful to you as well.
+I'm Sidney/Epicrex. This is my knowledge pool, however it might be helpful to you as well.
 
 This is probably best suited for intermediate and advanced 3d artists and also 2d artists. My 3d workflow mostly consists of following software: Blender, ZBrsuh, Marmoset Toolbag, Substance Painter and Photoshop. So this guide will cover workflows in said software. However allot is software independent stuff. 
 
