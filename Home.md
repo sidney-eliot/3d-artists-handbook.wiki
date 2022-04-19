@@ -8,6 +8,8 @@ _Note that some things might be outdated, plain incorrect or just unfinished._
 ## Main
 - Pages on the right ->
 
+  _(Or bottom on mobile)_
+
 ## Hotkeys
 - [3DArtistsHandbookHotkeyEdition](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki)
 
