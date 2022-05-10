@@ -9,7 +9,7 @@
 - [Topology](https://github.com/Epicrex/3DArtistsHandbook/wiki/Topology)
 - [Character Creation Process](https://github.com/Epicrex/3DArtistsHandbook/wiki/Character-Creation-Process)
 
-# Process
+## Process
 - [Hard Surface Strategies](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hard-Surface-Strategies)
 - [Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair)
 - [Skin](https://github.com/Epicrex/3DArtistsHandbook/wiki/Skin)
