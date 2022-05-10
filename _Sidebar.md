@@ -1,22 +1,34 @@
 **Theory**
-- [Tecnical Terms](https://github.com/Epicrex/3DArtistsHandbook/wiki/0.0_Tecnical-Terms_Theory)
-- [Composition](https://github.com/Epicrex/3DArtistsHandbook/wiki/0.1_Composition_Theory)
-- [Color](https://github.com/Epicrex/3DArtistsHandbook/wiki/0.2_Color_Theory)
-- [PBR](https://github.com/Epicrex/3DArtistsHandbook/wiki/0.3_PBR_Theory)
-- [Texture Maps](https://github.com/Epicrex/3DArtistsHandbook/wiki/0.4_Texture-Maps_Theory)
-- [Image Extension](https://github.com/Epicrex/3DArtistsHandbook/wiki/0.5_Image-Extension_Theory)
-- [Topology](https://github.com/Epicrex/3DArtistsHandbook/wiki/0.6_Topology_Theory)
-- [Character Creation Process](https://github.com/Epicrex/3DArtistsHandbook/wiki/0.9_Character-Creation-Process_Theory)
+- [Technical Terms](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms)
+- [Composition](https://github.com/Epicrex/3DArtistsHandbook/wiki/Composition)
+- [Color](https://github.com/Epicrex/3DArtistsHandbook/wiki/Color)
+- [PBR](https://github.com/Epicrex/3DArtistsHandbook/wiki/PBR)
+- [Texture Maps](https://github.com/Epicrex/3DArtistsHandbook/wiki/Texture-Maps)
+- [Image Extension](https://github.com/Epicrex/3DArtistsHandbook/wiki/Image-Extensions)
+- [Topology](https://github.com/Epicrex/3DArtistsHandbook/wiki/Topology)
+- [Character Creation Process](https://github.com/Epicrex/3DArtistsHandbook/wiki/Character-Creation-Process)
 
 **Process**
-- [Hard Surface Strategies](https://github.com/Epicrex/3DArtistsHandbook/wiki/1.0_Hard-Surface-Strategies_Process)
-- [Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/1.1_Hair_Process)
-- [Skin](https://github.com/Epicrex/3DArtistsHandbook/wiki/1.2_Skin_Process)
-- [Sculpting](https://github.com/Epicrex/3DArtistsHandbook/wiki/1.3_Sculpting_Process)
-- [Blender Modifier Combos](https://github.com/Epicrex/3DArtistsHandbook/wiki/1.9_Blender-Modifier-Combos_BLSpecific)
-- []()
-- []()
-- []()
-- []()
-- []()
+- [Hard Surface Strategies](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hard-Surface-Strategies)
+- [Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair)
+- [Skin](https://github.com/Epicrex/3DArtistsHandbook/wiki/Skin)
+- [Sculpting](https://github.com/Epicrex/3DArtistsHandbook/wiki/Sculpting)
+- [Blender Modifier Combos](https://github.com/Epicrex/3DArtistsHandbook/wiki/Blender-Modifier-Combos)
 
+**Texture**
+- [UV Unwrapping](https://github.com/Epicrex/3DArtistsHandbook/wiki/UV-Unwrapping)
+- [Texturing](https://github.com/Epicrex/3DArtistsHandbook/wiki/Texturing)
+- [Baking](https://github.com/Epicrex/3DArtistsHandbook/wiki/Baking)
+- [Blender Shader Nodes](https://github.com/Epicrex/3DArtistsHandbook/wiki/Blender-Shader-Nodes)
+
+**Presentation**
+- [Rigging](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rigging)
+- [Animating, Posing](https://github.com/Epicrex/3DArtistsHandbook/wiki/Animating,-Posing)
+- [Lighting](https://github.com/Epicrex/3DArtistsHandbook/wiki/Lighting)
+
+**Post**
+- [Rendering, Compositing, Uploading](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rendering,-Compositing,-Uploading)
+
+**Software Specific**
+- [Substance Painter](https://github.com/Epicrex/3DArtistsHandbook/wiki/Substance-Painter)
+- [Blender](https://github.com/Epicrex/3DArtistsHandbook/wiki/Blender)
