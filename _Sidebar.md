@@ -1,4 +1,4 @@
-# Theory
+## Theory
 - [Technical Terms](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms)
 - [Composition](https://github.com/Epicrex/3DArtistsHandbook/wiki/Composition)
 - [Optimization](https://github.com/Epicrex/3DArtistsHandbook/wiki/Optimization)
