@@ -118,6 +118,8 @@ https://marmoset.co/posts/toolbag-baking-tutorial/
 
 - No matter high extreme the detail, everything can be baked, the question is does it make sense. Baking is essential in the games industry.
 
+- Bad baked corners can be a result of to low res
+- Usage of SubD
 ---
 - also cover atlases
 
