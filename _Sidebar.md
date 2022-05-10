@@ -16,20 +16,20 @@
 - [Sculpting](https://github.com/Epicrex/3DArtistsHandbook/wiki/Sculpting)
 - [Blender Modifier Combos](https://github.com/Epicrex/3DArtistsHandbook/wiki/Blender-Modifier-Combos)
 
-# Texture
+## Texture
 - [UV Unwrapping](https://github.com/Epicrex/3DArtistsHandbook/wiki/UV-Unwrapping)
 - [Texturing](https://github.com/Epicrex/3DArtistsHandbook/wiki/Texturing)
 - [Baking](https://github.com/Epicrex/3DArtistsHandbook/wiki/Baking)
 - [Blender Shader Nodes](https://github.com/Epicrex/3DArtistsHandbook/wiki/Blender-Shader-Nodes)
 
-# Presentation
+## Presentation
 - [Rigging](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rigging)
 - [Animating, Posing](https://github.com/Epicrex/3DArtistsHandbook/wiki/Animating,-Posing)
 - [Lighting](https://github.com/Epicrex/3DArtistsHandbook/wiki/Lighting)
 
-# Post
+## Post
 - [Rendering, Compositing, Uploading](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rendering,-Compositing,-Uploading)
 
-# Software Specific
+## Software Specific
 - [Substance Painter](https://github.com/Epicrex/3DArtistsHandbook/wiki/Substance-Painter)
 - [Blender](https://github.com/Epicrex/3DArtistsHandbook/wiki/Blender)
