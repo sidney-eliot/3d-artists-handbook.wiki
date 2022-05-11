@@ -77,7 +77,7 @@ Good for characters.
 </details>
 
 ## Negative Space
-Positive space is subject or point of interest and negative space is the surrounding area. More negative space gives image to space to breath and less negative space makes it more claustrophobic.
+Positive space is subject or point of interest and negative space is the surrounding area. More negative space gives image space to breath and less negative space makes it more claustrophobic.
 
 ## Energy Lines
 Found in the pose of the character. Or roads, rivers 
