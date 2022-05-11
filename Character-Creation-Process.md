@@ -7,6 +7,7 @@
 - Make sure character is pointing to the front
 - Keep as many backups as possible of older versions of objects
 - Work on the right side  of the model and mirror to the left, this helps with blender addons, marmoset skew painting and more
+- Always make sure to remove shrinkwrap offset before applying the mod
 
 # Workflow 1
 - Sculpt body and head without any details as 2 separate Objects
