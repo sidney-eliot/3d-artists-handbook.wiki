@@ -6,7 +6,7 @@ This is probably best suited for intermediate and advanced 3d artists and also 2
 _Note that things/ entire pages are unfinished._
 
 ## Main
-- Pages on the right ->
+- Pages on the right --->
 
   _(Or bottom on mobile)_
 
