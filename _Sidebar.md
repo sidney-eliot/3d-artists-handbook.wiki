@@ -1,3 +1,5 @@
+### Home
+- [Home](https://github.com/Epicrex/3DArtistsHandbook/wiki)
 ### Theory
 - [Technical Terms](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms)
 - [Composition](https://github.com/Epicrex/3DArtistsHandbook/wiki/Composition)
