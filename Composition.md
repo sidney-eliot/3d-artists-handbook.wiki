@@ -161,7 +161,7 @@ https://youtu.be/Ys8-a0yD-MM
 https://nofilmschool.com/2016/02/left-or-right-why-characters-lateral-movement-screen-matters-film
 
 # Tilt Shift Camera
-Used to get straight lines in renders and for panoramas. It can also be done in compositing but that's a worst case scenario. To do it the camera has to be at an 90° angle, then change the shift amount on the desired axis in the camera tab.
+Used to get straight lines in renders and for panoramas. It can also be done in compositing but that's a worst case scenario. To do this the camera should optimally be at an 90° angle, then change the shift amount on the desired axis. In Blender this is in the camera tab.
 
 <details>
 <summary>Example</summary>
