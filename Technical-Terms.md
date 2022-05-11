@@ -1,6 +1,6 @@
 # Visual
 ## Ambient Occlusion
-Ambient Occlusion or AO is a shading and rendering technique used to calculate how exposed each point in a scene is to ambient lighting
+Ambient Occlusion or AO is a shading and rendering technique used to calculate how exposed each point in a scene is to ambient lighting.
 It shows subtle variations in lighting and helps your eyes detect surface details that would otherwise be washed out or unnoticeable. Softens the overall lighting in your scene if it's too bright.
 
 - Adds depth
@@ -62,21 +62,6 @@ Like bilinear and trilinear filtering, anisotropic filtering eliminates aliasing
 
 ## Screen Space Reflection
 A technique for reusing screen-space data to calculate reflections. Used for more subtle reflections like wet surfaces or puddles.
-
-## Transparent
-- With transparent objects almost all light passes directly through them. 
-- One can clearly see what's behind transparent objects
-```
-Air, water, clear glass, plastic wrap
-```
-
-## Translucent
-- Translucent objects allow some light to travel through them. 
-- Often one can't see what's behind translucent object but 
-```
-Frosted glass, sunglasses, notebook paper lampshade
-```
-## Transparency/Opacity/Alpha
 
 ## Bloom
 Bloom or light bloom/ glow is a rendering technique to reproduce artifacts of real-world cameras. It produces fringes or feathers of light extending from the borders of bright areas in an image, contributing to the illusion of an extremely bright light overwhelming the camera or eye capturing the scene.
@@ -172,6 +157,23 @@ No darkening, since all pixel values are added together.
 
 ### Multiply/ Modulate
 Multiplies the values of the Material against the pixels of the background.
+
+# Object properties
+## Transparent
+- With transparent objects almost all light passes directly through them. 
+- One can clearly see what's behind transparent objects
+```
+Air, water, clear glass, plastic wrap
+```
+
+## Translucent
+- Translucent objects allow some light to travel through them. 
+- Often one can't see what's behind translucent object but 
+```
+Frosted glass, sunglasses, notebook paper, lampshade
+```
+
+## Transparency/Opacity/Alpha
 
 # Topology
 
