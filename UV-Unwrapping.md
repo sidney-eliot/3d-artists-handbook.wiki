@@ -50,7 +50,7 @@ Best practice is to mix it up, object that connect at the middle and mirror form
 - Enable Heuristic for better pack results
 - Click validate UVs to find UV errors
 
-### Stack same meshes
+### Stack similar/same UV islands
 - Align Similar
 - Lock Overlapping: Exact or Any Part
 - Pack
