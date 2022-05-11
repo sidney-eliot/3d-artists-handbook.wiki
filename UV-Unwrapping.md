@@ -5,13 +5,15 @@ UV Unwrapping is best in blender, by far. When UV unwrapping always use UV check
 ## Placing seams
 
 #### Helpful stuff: 
-- Seams can be selected in select menu
-- Seams can be placed at edges that surpass an angle threshold
-- Smart UV unwrap can often do the job for hardsurface objects
+- Seams can be selected in select menu (Shift + G or Select > Select Similar > Seam)
+- Seams can be placed at edges that surpass an angle threshold (Select > Select Sharp Edges or Shift + G)
+- Smart UV unwrap can often do the job for hard surface objects
 - Live UV unwrap is quite helpful
+- Seams can be recreated on the model based on the UV Islands, helpful for when seams are lost or extracting smart UV unwrap seams (UV > Seams from Islands)
+- One can cycle through different UV unwraps for one model, helpful for getting the best UV unwrap (Object Data Properties > UV Maps)
 
 ## Paddings/ Margins
-Padding is important to avoid bleeding which is visible as seems on the model. Correct padding is also important for getting nice bevels when baking. Padding is between every UV island and margin between all islands and the texture borders. The amount of padding depends on the texture resolution. It also depends on how much downresing will happen. If the highest resolution is 4k and there is a low settings which downreses/mips the texture to let's say 256px, then more padding is needed. How the texture will be viewed is also important, if it's a roof tile on an atlased environment sheet, it's viewed at extremely acute angles and will be mipped/filtered to hell then more padding is generally good.
+Padding is important to avoid bleeding which is visible as seems on the model. Correct padding is also important for getting nice bevels when baking. Padding is between every UV island and margin between all islands and the texture borders. The amount of padding depends on the texture resolution. It also depends on how much downresing will happen. If the highest resolution is 4k and there is a low settings which downreses/mips the texture to let's say 256px, then more padding is needed. How the texture will be viewed is also important, if it's a roof tile on an atlas environment sheet, it's viewed at extremely acute angles and will be mipped/filtered to hell then more padding is generally good.
 
 Recommended paddings/ margins:
 (Padding is per island so a 2px padding is a 4px distance between 2 islands)
@@ -27,13 +29,13 @@ Baking software often adds a margins of it's own, when one lays out the UV's wit
 [Link](http://wiki.polycount.com/wiki/Edge_padding)
 
 ## Mirroring UV's
-Before UV unwrapping one has 2 choices, applying the mirror and UV unwrapping or UV unwrapping and applying the mirror on export. 
+Before UV unwrapping one has 2 choices, applying the mirror and UV unwrapping or UV unwrapping and applying the mirror at export. 
 
-Applying the mirror at export has the advantage that there is twice as much texture space because the UV of left and right is staked on top of each other, thus allowing to use smaller/ less textures or to just have a better resolution. However this has a huge issue, tat at the everything is mirrored from one side to the other. Which can be very visible at the center of the model.
+Applying the mirror at export has the advantage that there is twice as much texture space because the UV's from the left and right are staked on top of each other, thus allowing to use smaller/ less textures or to just have a better resolution. However this has it's issues, generated textures for example don't look natural because everything perfectly mirrors to the other side
 
-Applying the mirror before avoids this. Example: if one wants some words to be on the back of a jacket the UV's of left and right can not be stacked, so the mirror has to be applied before UV unwrapping.
+Applying the mirror before is often needed for specific designs and makes textures look more natural around the midline. For example if one wants some words to be on the back of a jacket the UV's of left and right can not be stacked, because both sides should have different text. So the mirror has to be applied before UV unwrapping.
 
-Best practice is to mix it up, object that connect at the middle and mirror form left to right should not have stacked UV's, however objects that are farther away from the middle can have stacked UV's.
+Best practice is to mix it up, object that connect at the middle and mirror form left to right should not have stacked UV's, however objects that are farther away from the middle can have stacked UV's. Another option is to split and object into two parts. And give the center a unique UV but stack the split object at the sides, this however comes with a hole another set of problems and should only be used if UV space optimization is key
 
 #### Helpful stuff: 
 - A good workflow is to apply mirrors for all objects and then to stack UV's with tools that search for same UV's and stack them
