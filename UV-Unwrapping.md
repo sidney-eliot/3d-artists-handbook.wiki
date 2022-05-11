@@ -36,8 +36,8 @@ Applying the mirror before avoids this. Example: if one wants some words to be o
 Best practice is to mix it up, object that connect at the middle and mirror form left to right should not have stacked UV's, however objects that are farther away from the middle can have stacked UV's.
 
 #### Helpful stuff: 
-- A good workflow is to apply mirrors for all objects and then to stack UV's with tools that searching for same UV's and stacking them
-- Don't place seams for both sides, place seams before mirroring or symmetrize topology(Hard ops Alt+ X)
+- A good workflow is to apply mirrors for all objects and then to stack UV's with tools that search for same UV's and stack them
+- Don't place seams for both sides. Either place them before mirroring or symmetrize topology so both sides have the same seam (Hard ops Alt+ X)
 
 [Link](https://www.youtube.com/watch?v=Rmv1Cxb3kb0)
 
