@@ -192,9 +192,9 @@ There are to types of poles N-Poles (3 edges) and E-Poles (5+ edges). More about
 A pole is a set of edges that merge into a single vertex. Avoiding poles with six or more edges on a curved surfaces is something that you should incorporate into your modeling workflow. It is best practice for you to avoid poles when modeling.
 
 ## Faces
-Triangle, Tris, Polygon: 3 vert face
-Quad: 4 vert face
-Ngon: 5+ vert face
+- Triangle, Tris, Polygon: 3 vert face
+- Quad: 4 vert face
+- Ngon: 5+ vert face
 
 ## 2 sided face
 Backface culling
