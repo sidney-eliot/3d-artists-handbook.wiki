@@ -1,14 +1,16 @@
 # Prep
 
 ## Normals
-Normals are very important and can dramatically alter the texture. Bad normals will result in a multitude of issues, some of the being grid patterns, black spots, bad angles of baked detail. Marmoset automatically creates skews by looking at the face normals of the low poly mesh and the cage normals. However one can also manually edit the skews with a paint mask. 
+Normals or shading is very important and can dramatically alter the bake. Bad normals will result in a multitude of issues, some of the being grid patterns, black spots, bad angles of baked detail. Marmoset automatically creates skews by looking at the face normals of the low poly mesh and the cage normals. However one can also manually edit the skews with a paint mask. 
 
-So there are three ways to manipulate normals. 
+How the shading was done on the high does not matter as long as the shading looks good. However for the low there are some important things to follow. This depends on if the model is hard surface or organic. If the model is hard surface then after UV unwrapping, select the seams and mark them as sharp edges this works for almost all seam however the will be some seams where one should remove the sharp edges again, on flat surfaces for example. Then turn on auto smooth and. Problems can often be fixed by setting smooth angle to 100°.
+
+So there are three ways to manipulate normals for the bake. 
 
 
 ### Export the model with good normals: 
 - Make sure normals are pointing in the correct direction by checking and flipping normals. (Display face orientation, normals menu Al + N)
-- In most cases shade smooth/ no shading is desired however manually manipulating the normals can give better results but is more advanced (one can display face normals)
+- In most cases shade smooth/ no shading is desired however manually manipulating the normals can give better results but is more advanced (one can display face normal directions)
 
 
 ### Cage:
