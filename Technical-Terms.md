@@ -113,7 +113,7 @@ Blurs out things that are farther away from the focus point that is parented to 
 </details>
 
 ## DLSS
-DLSS or Deep learning super sampling machine-learning and temporal image upscaling technology. Using deep learning to upscale lower-resolution images.
+DLSS or Deep learning super sampling. Is a image upscaling technology. Using deep learning to upscale lower-resolution images.
 Only for Nvidia graphics cards.
 
 ## Anti-Aliasing
