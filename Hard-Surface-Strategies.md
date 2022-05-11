@@ -28,3 +28,9 @@ https://youtu.be/HsBvq2j5zt8
 
 ![grafik](https://user-images.githubusercontent.com/85735034/166427410-f894450b-d03e-417c-83d7-02fe0820e583.png)
 </details>
+
+# All Software
+## Box Reset
+The "box trick" is a method for removing extra data from a model: unwanted transforms, corrupted internal data, etc.
+- Create a cube
+- Merge object with issues into cube and delete cube mesh
