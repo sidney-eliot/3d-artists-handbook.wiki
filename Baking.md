@@ -39,7 +39,7 @@ The cage helps for raycasting to know from where to cast the rays and when to ki
 
 
 ## Naming Conventions
-Not case sensitive. And needs to end with _low or can also be ..._low_... (Marmoset).
+Not case sensitive. And needs to end with ```..._low``` or can also be ```..._low_...``` (Marmoset).
 - bake_low
 - bake_high
 - bake_high_01
