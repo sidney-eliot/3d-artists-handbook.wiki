@@ -31,7 +31,7 @@ Skews can be toggled in the low menu and can be edited there as well. Editing th
 ## UV Unwrapping
 Only the low objects need to be UV unwrapped. 
 
-More in UV section
+More in [UV](https://github.com/Epicrex/3DArtistsHandbook/wiki/UV-Unwrapping) page
 
 
 ## Cage
