@@ -3,7 +3,7 @@
 ## Mesh
 
 - Try to strategically use subD modifiers, they will in many of the cases destroy the edges of the bake
-- Try keep the silhouette of the how and low as close as possible
+- Try keep the silhouette of the how and high mesh as close to each other as possible
 
 ## Normals
 Normals or shading is very important and can dramatically alter the bake. Bad normals will result in a multitude of issues, some of the being grid patterns, black spots, bad angles of baked detail. Marmoset automatically creates skews by looking at the face normals of the low poly mesh and the cage normals. However one can also manually edit the skews with a paint mask. 
