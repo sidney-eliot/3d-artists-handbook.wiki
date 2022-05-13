@@ -35,3 +35,10 @@
 ### Software Specific
 - [Substance Painter](https://github.com/Epicrex/3DArtistsHandbook/wiki/Substance-Painter)
 - [Blender](https://github.com/Epicrex/3DArtistsHandbook/wiki/Blender)
+
+### Other relevant wikis
+- [Hotkeys](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki)
+- [Addons](https://github.com/Epicrex/3DArtistsHandbookAddonEdition/wiki)
+- [Extras](https://github.com/Epicrex/3DArtistsHandbookExtraEdition/wiki)
+- [Anatomy](https://github.com/Epicrex/AnatomyForArtists/wiki)
+- [Unreal](https://github.com/Epicrex/UnrealEngine/wiki)
