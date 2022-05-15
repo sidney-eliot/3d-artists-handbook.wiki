@@ -127,6 +127,7 @@ https://marmoset.co/posts/toolbag-baking-tutorial/
 
 - Bad baked corners can be a result of to low res
 - Usage of SubD
+- use hidden meshes
 ---
 - also cover atlases
 
