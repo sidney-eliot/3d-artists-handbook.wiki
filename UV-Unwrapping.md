@@ -43,8 +43,9 @@ Best practice is to mix it up, object that connect at the middle and mirror form
 
 [Link](https://www.youtube.com/watch?v=Rmv1Cxb3kb0)
 
-## Baking specific
-- Only the low
+## Things to be aware of
+- Not having Scale at one for all object on the same UV map will result in size issues when unwrapping
+- For baking only low needs to be UV unwrapped
 
 # Tools
 ## UV Pack Master (Blender UV Unwrapping addon)
