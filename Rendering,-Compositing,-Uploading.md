@@ -150,7 +150,7 @@ Extra Info:
 ## Rendering in Marmoset
 ## Rendering with Marmoset Realtime Viewer
 - Add a camera, camera spawn location is viewport view
-- Adjust render settings. They are available in the camera tab, Lens and Post Effects but also in the render tab
+- Adjust render settings. They are available in the camera tab, Lens and Post Effects but also in export tab. Note that some settings won't carry over into the viewer file like chromatic aberration
 
 
 # Compositing
