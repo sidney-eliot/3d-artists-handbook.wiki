@@ -12,7 +12,7 @@
 |Nuke|
 |Maya|
 
-## Limitations
+## Upload Limitations
 |-|Art Station User|Art Station Pro User|Sketchfab User|Youtube
 |:-:|:-:|:-:|:-:|:-:
 |Max size (mb)|10mb|||-
