@@ -147,6 +147,10 @@ Extra Info:
 
 </details>
 
+## Rendering in Marmoset
+## Rendering with Marmoset Realtime Viewer
+- Add a camera, camera spawn location is viewport view
+- Adjust render settings. They are available in the camera tab, Lens and Post Effects but also in the render tab
 
 
 # Compositing
