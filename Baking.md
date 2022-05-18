@@ -2,7 +2,7 @@
 
 ## Mesh
 
-- Try to strategically use subD modifiers, they will in many of the cases destroy the edges of the bake
+- Try to strategically use subD modifiers, they will allot of the times be the cause for badly baked edges
 - Try keep the silhouette of the how and high mesh as close to each other as possible
 
 ## Normals
@@ -105,6 +105,7 @@ Use low settings for testing
 - When one wants to use 8bit one should turn Dither on which removes banding by adding noise. For 16 bit Dither should not be on and to get 32 bit one needs to use PSD as file extension
 - If marmoset is hard lagging it most likely is because quick bake is on
 - If the origin is not at the center of the object the skews will be way to long (only affects interface)
+- Marmoset bakes on the right side per default. So one either has to work on the right side (which is good habit) or have everything mirrored
 
 # Sort in
 In depth: [Choosing image page](Choosing-the-correct-image-format)
