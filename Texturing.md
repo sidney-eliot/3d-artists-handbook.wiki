@@ -1,9 +1,12 @@
-## Making Color ID mapping
+## Color ID mapping
 This is a convenience step which saves time in the long run.
+### Method 1
+Assign different materials to parts of the topology, color can be blank for all. Then import into baker/ texturing software, make sure to also export materials. For this method the Object ID map is the correct map in marmoset.
 
+### Method 2
 Select faces in edit mode, then switch to vertex paint mode and toggle mask selected faces. Then press Shift + K to fill with selected color. To keep colors consistent, add them to the vertex color palette.
 
-- https://www.youtube.com/watch?v=Ar4WuiA9PBo
+
 
 ## Naming
 Objects that should share the same texture map need to have the same name (So the number of different names will be the amount of texture maps). Adding no number is fine if there is only one low and high.
@@ -52,13 +55,12 @@ http://liu.diva-portal.org/smash/get/diva2:462098/FULLTEXT01.pdf
 
 ## Importing to Substance Painter
 Start by creating a new file.
-  - Document resolution defines the default texture resolution an can be changed at any time.
+  - Document resolution defines the default texture resolution an can be changed at any time
   - Normal map type mostly should be OpenGL but full list is [here](https://www.marcelvanduijn.com/tutorials/programs-normal-map-opengl-or-directx/). 
 
-      (**Both**: Blender, Substance, IClone | **OpenGL**: Maya, Marmoset, Unity, ZBrush | **DirectX**: Unreal
-  - If one used Marmoset to bake maps then they can be selected here
-  - If one uses UDIMs the setting must be toggled here.
-  - 
+      (**Support for Both**: Blender, Substance, IClone | **OpenGL**: Maya, Marmoset, Unity, ZBrush | **DirectX**: Unreal
+  - If the maps where baked in another software they can be selected here or added later
+  - If one uses UDIMs the setting must be toggled here
 
 ## Quick Bake maps
 After importing the model into substance the maps need to be baked so we work with them. Make sure before baking the mesh maps change the Color ID map to Vertex Colors or Material Color. Bake at the resolution the highest/ all other texture maps should be.
