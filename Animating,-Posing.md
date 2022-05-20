@@ -13,4 +13,3 @@ Quaternion (WXYZ): Fixes rotation problems but has the drawback that it can't ro
 
 Specific rotations can also be achieved with parenting the object to a empty and making both the parent and child rotate differently for both rotations to be mixed.
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/lBXFJA6UdaI/maxresdefault.jpg)](https://www.youtube.com/watch?v=lBXFJA6UdaI)
