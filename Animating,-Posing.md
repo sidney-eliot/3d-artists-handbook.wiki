@@ -1,6 +1,6 @@
 # Exporting animations
 ### Actions
-This refers to a timeline containing keyframes of an animation. All animations can be in one action or separated into single actions(run, idle, shoot,...), both are fine however separating every animation into a separate action can make things easier.
+This refers to a timeline containing keyframes of an animation. All animations can be in one action or separated into single actions(run, idle, shoot,...), both methods are fine however separating every animation into a separate actions can make things easier.
 
 
 # Sort in
