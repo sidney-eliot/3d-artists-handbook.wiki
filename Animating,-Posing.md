@@ -8,8 +8,7 @@ The only 2 file formats one can really use are .fbx and .abc(Alembic).
 ### Export options
 - Only selected
 - Forward/ Up: Depends on destination software
-![coordinate-comparison-chart-full](https://user-images.githubusercontent.com/85735034/169546373-f2a39d41-1338-4ce2-b06d-99b2ba395406.jpg | width=100))
-
+<img src="https://user-images.githubusercontent.com/85735034/169546373-f2a39d41-1338-4ce2-b06d-99b2ba395406.jpg" width="700">
 
 # Sort in
 
