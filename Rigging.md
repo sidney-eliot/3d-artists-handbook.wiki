@@ -26,16 +26,21 @@ Asymetrical rig can have problems, however with rigifys upgraded rig this is not
    - The origin should be at the world origin if possible
 5. With the rig selected in object mode, generate the rig (Object Data Properties > Rigify Buttons > Generate Rig). This button does following: Generate another rig called rig and a WGTS collection
     <details>
-    <summary>Possible Errors</summary>
-    Bone spine disjoint: <br/>
-    Some Bone heads and tail have to overlap, make them overlap by using Snap to Cursor <br/>
-    <br/>
-    ORG-nose not found: <br/>
-    Not all face bones where deleted <br/>
-    <br/>
-    Armature transforms incorrect: <br/>
-    Apply transforms before generating rig 
+    <summary>Possible Errors (when generating rig)</summary>
 
+    ```
+    Bone spine disjoint:
+    Some bone heads and tails have to overlap, so they where probably moved away from each other when aligning the rig. 
+    Make them overlap again by using Snap to Cursor
+    ```
+    ```
+    ORG-nose not found:
+    Not all face bones where deleted
+    ```
+    ```
+    Armature transforms incorrect:
+    Apply transforms before generating rig 
+    ```
     </details>
 6. Select Character and everything else that should be influenced by the rig and select the rig last then Make Automatic Weights with Set Parent To Menu 
 
