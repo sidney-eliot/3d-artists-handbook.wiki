@@ -51,6 +51,7 @@ Asymetrical rig can have problems, however with rigifys upgraded rig this is not
 
 ### Manually painting
 - Make sure to paint with the correct bones, disable all other bone layers
+- Be aware of following settings: Mirror X, Front Faces Only, Toggle Mesh Wireframe
 
 For Face, parent lower teeth to teeth bone same with upper
 
