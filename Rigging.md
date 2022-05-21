@@ -20,11 +20,11 @@ Asymetrical rig can have problems, however with rigifys upgraded rig this is not
 1. Create Human Meta Rig in Add menu
 2. Set bone **Viewport Visibility** to **In Front**, toggling bone **Names** can also help (enable text in overlay to see bone names)
 3. Align bones in edit mode and make sure x mirror is on
-3.1. If you don't want to rig the face delete all face bones including the face bone hiding in the head bone
-4. Then make sure the character mesh and the rig have following: 
+4. If you don't want to rig the face delete all face bones including the face bone hiding in the head bone
+5. Then make sure the character mesh and the rig have following: 
    - Scale applied and if possible all transform
    - The origin should be at the world origin if possible
-5. With the rig selected in object mode, generate the rig (Object Data Properties > Rigify Buttons > Generate Rig). This button does following: Generate another rig called rig and a WGTS collection
+6. With the rig selected in object mode, generate the rig (Object Data Properties > Rigify Buttons > Generate Rig). This button does following: Generate another rig called rig and a WGTS collection
     <details>
     <summary>Possible Errors (when generating rig)</summary>
 
@@ -42,11 +42,12 @@ Asymetrical rig can have problems, however with rigifys upgraded rig this is not
     Apply transforms before generating rig 
     ```
     </details>
-6.1 Select the character and everything else that should be influenced by the rig and select the rig last. Then parent everything to the rig with Ctrl + P > **With Automatic Weights**
+7. One can either generate the weight, do them by hand or use both methods
 
-6.2 Or one can manually parent object to the rig and weight paint them, which is often a must with some models
+    7.1. Select the character and everything else that should be influenced by the rig and select the rig last. Then parent everything to the rig with Ctrl + P > **With Automatic Weights**
 
-7. For cleanup disable the WGTS_rig collection and the metarig and put them in a collection as a backup.
+      7.2. Or one can manually parent object to the rig and weight paint them, which is often a must with some models
+8. For cleanup disable the WGTS_rig collection and the metarig and put them in a collection as a backup.
 
 For Face, parent lower teeth to teeth bone same with upper
 
