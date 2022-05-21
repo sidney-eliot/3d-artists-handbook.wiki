@@ -1,7 +1,7 @@
 ### Home
 - [Home](https://github.com/Epicrex/3DArtistsHandbook/wiki#main)
 ### Theory
-- [Technical Terms](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms)
+- [Glossary](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms)
 - [Composition](https://github.com/Epicrex/3DArtistsHandbook/wiki/Composition)
 - [Optimization](https://github.com/Epicrex/3DArtistsHandbook/wiki/Optimization)
 - [Color](https://github.com/Epicrex/3DArtistsHandbook/wiki/Color)
