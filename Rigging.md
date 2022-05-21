@@ -42,7 +42,7 @@ Asymetrical rig can have problems, however with rigifys upgraded rig this is not
     Apply transforms before generating rig 
     ```
     </details>
-7. One can either generate the weight, do them by hand or use both methods
+7. One can either generate the weights, do them by hand or use both methods
 
     7.1. Select the character and everything else that should be influenced by the rig and select the rig last. Then parent everything to the rig with Ctrl + P > **With Automatic Weights**
 
