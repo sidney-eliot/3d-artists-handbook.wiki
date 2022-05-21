@@ -1,5 +1,9 @@
 # Visual
-## Ambient Occlusion
+<details>
+<summary>Ambient Occlusion</summary>
+
+---
+
 Ambient Occlusion or AO is a shading and rendering technique used to calculate how exposed each point in a scene is to ambient lighting.
 It shows subtle variations in lighting and helps your eyes detect surface details that would otherwise be washed out or unnoticeable. Softens the overall lighting in your scene if it's too bright.
 
@@ -29,7 +33,14 @@ Ambient Occlusion
 ![Ambient Occlusion](https://i.imgur.com/z6Id944.png)
 </details>
 
-## Ray Tracing: Ray Traced Shadows/ Reflection/ Lighting
+---
+</details>
+
+<details>
+<summary>Ray Tracing: Ray Traced Shadows/ Reflection/ Lighting</summary>
+
+---
+
 Ray Tracing is a rendering method that simulates the physical behavior of light rays. It allows accurate rendering of things like shadows, reflections, highlights, and bounced light. However ray tracing doesn't make everything better and sometimes it's good to turn off ray traced shadows and light and only keep ray traced reflections on.
 
 - Only works on NVIDIA RTX and some GTX series cards with DirectX ray tracing support.
@@ -45,8 +56,16 @@ Ray Tracing is a rendering method that simulates the physical behavior of light 
 
 </details>
 
-## Anisotropic Filtering
-Anisotropic or AF is a method of enhancing the image quality of textures on surfaces that are at oblique viewing angles with respect to the camera
+---
+</details>
+
+<details>
+<summary>Anisotropic Filtering</summary>
+
+---
+
+Anisotropic or AF is a method of enhancing the image quality of textures on surfaces that are at oblique viewing 
+angles with respect to the camera
 Like bilinear and trilinear filtering, anisotropic filtering eliminates aliasing effects.
 <details>
 <summary>Example</summary>
@@ -54,39 +73,88 @@ Like bilinear and trilinear filtering, anisotropic filtering eliminates aliasing
 <img src="https://i.imgur.com/x1FPwwa.png">
 </details>
 
-## Screen Space Refraction
+---
+</details>
+
+<details>
+<summary>Screen Space Refraction</summary>
+
+---
+
 - Adds local reflections to the objects
 - Helps Glass, plastic, water, and other transparent/translucent materials.
 - Similar to screen space reflection. Screen Space Reflections and Ambient Occlusion are not compatible with Screen Space Refraction. And are disabled on surfaces that use it.
 
-
-## Screen Space Reflection
-A technique for reusing screen-space data to calculate reflections. Used for more subtle reflections like wet surfaces or puddles.
-
-## Bloom
-Bloom or light bloom/ glow is a rendering technique to reproduce artifacts of real-world cameras. It produces fringes or feathers of light extending from the borders of bright areas in an image, contributing to the illusion of an extremely bright light overwhelming the camera or eye capturing the scene.
-
-## Motion Blur
-Portrays the illusion of speed or movement blurring the objects. Tends to remove temporal aliasing effects. Is also used in static renders.
-Not having Motion Blur on can lead to more eye strain, and can even give you motion sickness. It can also  increase the visual quality.
-
-## Lens Flare
-<details>
-<summary>Example</summary>
-
-<img src="https://i.imgur.com/bRmiQYC.png" width="400">
+---
 
 </details>
 
-## Subsurface Scattering
+
+<details>
+<summary>Screen Space Reflection</summary>
+
+---
+
+A technique for reusing screen-space data to calculate reflections. Used for more subtle reflections like wet surfaces or puddles.
+
+---
+
+</details>
+
+<details>
+<summary>Bloom</summary>
+
+---
+
+Bloom or light bloom/ glow is a rendering technique to reproduce artifacts of real-world cameras. It produces fringes or feathers of light extending from the borders of bright areas in an image, contributing to the illusion of an extremely bright light overwhelming the camera or eye capturing the scene.
+
+---
+
+</details>
 
 
+<details>
+<summary>Motion Blur</summary>
+
+---
+
+Portrays the illusion of speed or movement blurring the objects. Tends to remove temporal aliasing effects. Is also used in static renders.
+Not having Motion Blur on can lead to more eye strain, and can even give you motion sickness. It can also  increase the visual quality.
+
+---
+
+</details>
+
+
+<details>
+<summary>Lens Flare</summary>
+
+---
+
+<img src="https://i.imgur.com/bRmiQYC.png" width="400">
+
+---
+
+</details>
+
+
+<details>
+<summary>Subsurface Scattering</summary>
+
+---
 Vital for
 ```
 Fleshy characters, wacs, marble, milk
 ```
+---
 
-## Volumetric effects: Volumetric Lighting/ Fog 
+</details>
+
+
+<details>
+<summary>Volumetric effects: Volumetric Lighting/ Fog </summary>
+
+---
 - Volumetric Lighting or God Rays let's beams of light shine across the environment
   <details>
   <summary>Example</summary>
@@ -101,7 +169,15 @@ Fog, clouds, dust, smoke or any airborne material capable of partial occlusion
 ```
 Has a great synergy with Volumetric Lighting
 
-## Chromatic Aberration
+---
+
+</details>
+
+<details>
+<summary>Chromatic Aberration</summary>
+
+---
+
 - When a lens fails to focus all the colors into a single point, causing an ever so slight color shift on the edges of some objects
 - A color fringing or distortion
 <details>
@@ -111,7 +187,15 @@ Has a great synergy with Volumetric Lighting
 
 </details>
 
-## Depth of Field
+---
+
+</details>
+
+<details>
+<summary>Depth of Field</summary>
+
+---
+
 Blurs out things that are farther away from the focus point that is parented to camera at a defined distance. 
 <details>
 <summary>Example</summary>
@@ -120,15 +204,43 @@ Blurs out things that are farther away from the focus point that is parented to 
 
 </details>
 
-## DLSS
+---
+
+</details>
+
+
+<details>
+<summary>DLSS</summary>
+
+--- 
+
 DLSS or Deep learning super sampling. Is a image upscaling technology. Using deep learning to upscale lower-resolution images.
 Only for Nvidia graphics cards.
 
-## Anti-Aliasing
+---
+
+</details>
+
+
+<details>
+<summary>Anti-Aliasing</summary>
+
+---
+
 Removes aliasing effect. Aliasing is the appearance of jagged edges in a rasterized image (image rendered using pixels). Samples the pixels around the edges and uses them to blend away the appearance of jagged edges.
 
-## Blending modes in 3D software
+---
+
+</details>
+
+
+<details>
+<summary>Blending modes in 3D software</summary>
+
+---
+
 Blend methods apply to every software(some have more and some less), every texture has to have a blend mode, the  most common one being Opaque. Blend Modes describe how the output of the current Material will blend over what is already being drawn in the background. Black = invisible/ not rendered and White = visible/ rendered.
+
 
 ### Opaque Blend
 Surface through which light neither passes nor penetrates. The previous color will be overwritten and alpha is ignored. 
@@ -166,7 +278,16 @@ No darkening, since all pixel values are added together.
 ### Multiply/ Modulate
 Multiplies the values of the Material against the pixels of the background.
 
-# Object properties
+---
+
+</details>
+
+
+<details>
+<summary>Object properties</summary>
+
+---
+
 ## Transparent
 - With transparent objects almost all light passes directly through them. 
 - One can clearly see what's behind transparent objects
@@ -183,48 +304,144 @@ Frosted glass, sunglasses, notebook paper, lampshade
 
 ## Transparency/Opacity/Alpha
 
+---
+
+</details>
+
 # Topology
 
-## Poles
+
+<details>
+<summary>Poles</summary>
+
+---
+
 There are to types of poles N-Poles (3 edges) and E-Poles (5+ edges). More about poles on the topology page
 
 
 A pole is a set of edges that merge into a single vertex. Avoiding poles with six or more edges on a curved surfaces is something that you should incorporate into your modeling workflow. It is best practice for you to avoid poles when modeling.
 
-## Faces
+---
+
+</details>
+
+
+<details>
+<summary>Faces</summary>
+
+---
+
 - Triangle, Tris, Polygon: 3 vert face
 - Quad: 4 vert face
 - Ngon: 5+ vert face
 
-## 2 sided face
-Backface culling
+---
 
-## Convex hull
-A mesh that wraps around another mesh in the most optimal way. Often used for collisions.
+</details>
 
-## Convex
 
-## Chamfer
-A type of bevel with only 2 edges mostly in 45° angle
+<details>
+<summary>Backface Culling</summary>
 
-## Level of detail(LOD)
 
-## Tessellation
-Also called triangulation. Is the process of the converting faces to random even polygons
+---
+
+---
+
+</details>
+
+
+<details>
+<summary>Convex/ Convex hull</summary>
+
+---
+
+Convex is .
+A convex hull is a mesh that wraps around another mesh in the most optimal way. Often used for collisions.
+
+---
+
+</details>
+
+
+<details>
+<summary>Chamfer</summary>
+
+---
+
+A corner with one edge is a hard edge, with 2 edges a chamfer and anything more than 2 is a bevel. Chamfers mostly have a 45° angle.
+
+---
+
+</details>
+
+
+<details>
+<summary>Level of detail(LOD)</summary>
+
+---
+
+---
+
+</details>
+
+
+<details>
+<summary>Tessellation</summary>
+
+---
+
+Also called triangulation. Is the process of the converting faces to random even triangles
+
+---
+
+</details>
+
 
 # Textures
 
-## Banding
+
+<details>
+<summary>Banding</summary>
+
+---
+
 Banding artifacts are caused by a lack of precision with 8-bit normal maps. There aren’t enough color values to accurately represent subtle differences between the high poly and low poly surfaces, which results in stair stepping artifacts.
 
-## Dithering
+---
+
+</details>
+
+
+<details>
+<summary>Dithering</summary>
+
+---
+
 Adds noise to combat banding. So Dithering is mostly only used with low bit images. Dithering can be done by adding a noise filter in Photoshop.
 
-## Tangent space
+---
+
+</details>
+
+
+<details>
+<summary>Tangent space</summary>
+
+---
+
 Normal maps can be tangent-space or object-space. World-space is basically the same as object-space, except it requires the model to remain in its original orientation, neither rotating nor deforming, so it's almost never used. Always use tangent space for the normal map, however object space normal maps can be useful as a utility mask for texturing. The object space normals maps are easily spotted, they look like orange normal maps
 
+---
 
-## Handedness (normal map)
+</details>
+
+
+<details>
+<summary>Handedness (normal map)</summary>
+
+---
+
 The normal map direction. To go from one to the other the green channel from the normal maps needs to be flipped.
 |Space|Handedness|Cords|Space|Software that uses
 |:-:|:-:|:-:|:-:|:-:
@@ -236,15 +453,40 @@ Handedness, or the orientation of the Y axis or green channel of the normal map 
 
 Various 3D applications and game engines use either right handedness (Y+) or left handedness (Y-). Right handedness is sometimes referred to as OpenGL or Maya style, while left handedness is referred to as DirectX or 3DS Max style. Similar to tangent space, it’s important to make sure that you’re using the same handedness when baking and when rendering your asset.
 
-## Mipmaps
+---
 
-## Tangent space
+</details>
+
+
+<details>
+<summary>Mipmaps</summary>
+
+---
+
+---
+
+</details>
+
+
+<details>
+<summary>Tangent space</summary>
+
+---
+
 https://marmoset.co/posts/toolbag-baking-tutorial/
 
+---
+
+</details>
+
 # Other
+
+<details>
+<summary>x</summary>
 
 ## Rigid body
 An object that is affected by forces gravity
 
 ## Floaters
 
+</details>
