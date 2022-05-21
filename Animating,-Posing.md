@@ -31,3 +31,7 @@ Quaternion (WXYZ): Fixes rotation problems but has the drawback that it can't ro
 
 Specific rotations can also be achieved with parenting the object to a empty and making both the parent and child rotate differently for both rotations to be mixed.
 
+
+# Sort in
+
+Turn off IK stretch for arms legs and head
