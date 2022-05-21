@@ -316,7 +316,7 @@ Frosted glass, sunglasses, notebook paper, lampshade
 
 ---
 
-There are to types of poles N-Poles (3 edges) and E-Poles (5+ edges). More about poles on the topology page
+There are two types of poles N-Poles (3 edges) and E-Poles (5+ edges). More about poles on the topology page
 
 
 A pole is a set of edges that merge into a single vertex. Avoiding poles with six or more edges on a curved surfaces is something that you should incorporate into your modeling workflow. It is best practice for you to avoid poles when modeling.
@@ -377,7 +377,7 @@ A corner with one edge is a hard edge, with 2 edges a chamfer and anything more 
 
 
 <details>
-<summary>Level of detail(LOD)</summary>
+<summary>LOD's (Level of detail)</summary>
 
 ---
 
@@ -474,6 +474,29 @@ Various 3D applications and game engines use either right handedness (Y+) or lef
 ---
 
 https://marmoset.co/posts/toolbag-baking-tutorial/
+
+---
+
+</details>
+
+# Animation
+
+
+<details>
+<summary>Apex/ Peak</summary>
+
+---
+
+---
+
+</details>
+
+<details>
+<summary>Bone Head/ Tail/ Body</summary>
+
+---
+
+
 
 ---
 
