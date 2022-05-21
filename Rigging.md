@@ -49,6 +49,9 @@ Asymetrical rig can have problems, however with rigifys upgraded rig this is not
       7.2. Or one can manually parent object to the rig and weight paint them, which is often a must with some models
 8. For cleanup disable the WGTS_rig collection and the metarig and put them in a collection as a backup.
 
+### Manually painting
+- Make sure to paint with the correct bones, disable all other bone layers
+
 For Face, parent lower teeth to teeth bone same with upper
 
 
