@@ -52,7 +52,7 @@ Asymetrical rig can have problems, however with rigifys upgraded rig this is not
 ### Manually painting
 - Make sure to paint with the correct bones, disable all other bone layers (layer 29)
 - Be aware of following settings: Mirror X, Front Faces Only, Toggle Mesh Wireframe
-- If some parts of the model aren't suing a mirror, the X mirror will often not work. One has to then after painting one side symmetrize the topology to the other side
+- If some parts of the model aren't using a mirror, the X mirror will sometimes not work. A fix is to make both sides the same
 
 For Face, parent lower teeth to teeth bone same with upper
 
