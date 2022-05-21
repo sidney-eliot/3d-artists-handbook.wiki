@@ -50,7 +50,7 @@ Asymetrical rig can have problems, however with rigifys upgraded rig this is not
 8. For cleanup disable the WGTS_rig collection and the metarig and put them in a collection as a backup.
 
 ### Manually painting
-- Make sure to paint with the correct bones, disable all other bone layers
+- Make sure to paint with the correct bones, disable all other bone layers (layer 29)
 - Be aware of following settings: Mirror X, Front Faces Only, Toggle Mesh Wireframe
 - If some parts of the model aren't suing a mirror, the X mirror will often not work. One has to then after painting one side symmetrize the topology to the other side
 
