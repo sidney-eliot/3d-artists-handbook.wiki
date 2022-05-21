@@ -42,7 +42,9 @@ Asymetrical rig can have problems, however with rigifys upgraded rig this is not
     Apply transforms before generating rig 
     ```
     </details>
-6. Select the character and everything else that should be influenced by the rig and select the rig last. Then parent everything to the rig with Ctrl + P > **With Automatic Weights**
+6.1 Select the character and everything else that should be influenced by the rig and select the rig last. Then parent everything to the rig with Ctrl + P > **With Automatic Weights**
+
+6.2 Or one can manually parent object to the rig and weight paint them, which is often a must with some models
 
 7. For cleanup disable the WGTS_rig collection and the metarig and put them in a collection as a backup.
 
