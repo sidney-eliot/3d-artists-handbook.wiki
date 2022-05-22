@@ -52,7 +52,7 @@ Gun_low_02
 # Color ID mapping
 This is a convenience step which saves time in the long run.
 ### Method 1
-Assign different materials to parts of the topology, color can be blank for all. Then import into baker/ texturing software, make sure to also export materials. For this method the Object ID map is the correct map in marmoset.
+Assign different materials to parts of the topology, color can be blank for all. Then import into baker/ texturing software, make sure to have export materials on. For this method the Object ID map needs to be baked (Marmoset)
 
 ### Method 2
 Select faces in edit mode, then switch to vertex paint mode and toggle mask selected faces. Then press Shift + K to fill with selected color. To keep colors consistent, add them to the vertex color palette.
