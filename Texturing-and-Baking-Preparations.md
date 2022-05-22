@@ -1,7 +1,7 @@
 ## Mesh
 
 - Try to strategically use subD modifiers, they will allot of the times be the cause for badly baked edges
-- Try keep the silhouette of the how and high mesh as close to each other as possible
+- Try keep the silhouette of the high and low mesh as close to each other as possible
 
 ## Normals
 Normals or shading is very important and can dramatically alter the bake. Bad normals will result in a multitude of issues, some of them being grid patterns, black spots, bad angles of baked detail. 
