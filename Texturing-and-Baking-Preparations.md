@@ -23,7 +23,7 @@ After UV unwrapping, select the seams and mark them as sharp edges. This works f
 #### Organic:
 
 
-## UV Unwrapping
+# UV Unwrapping
 Only the low objects need to be UV unwrapped. 
 
 More in [UV](https://github.com/Epicrex/3DArtistsHandbook/wiki/UV-Unwrapping) page
