@@ -88,6 +88,10 @@ When scaling make sure to always evenly scale along all axis
 - Show rotation to view, G is default and reset will put it back to g
 - Select island enter rotation step value and set rotation
 
+### Lock groups
+- This is great to keep duplicates stacked when packing
+- Watch out to not have things locked that shouldn't be, when problems occur look at the groups
+
 ## UV Squares (Blender UV Unwrapping addon)
 Straightens out quad UV strips at the cost of small distortion.
 Allows one to fit UVs more tightly together and makes UV unwraps look better. It's often also needed for specific textures(patterns) that should appear correctly on the object.
