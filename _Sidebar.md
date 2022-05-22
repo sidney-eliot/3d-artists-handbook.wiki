@@ -20,6 +20,7 @@
 
 ### Texture
 - [UV Unwrapping](https://github.com/Epicrex/3DArtistsHandbook/wiki/UV-Unwrapping)
+- [Texturing/ Baking Preperations](https://github.com/Epicrex/3DArtistsHandbook/wiki/Texturing--Baking-Preperations)
 - [Texturing](https://github.com/Epicrex/3DArtistsHandbook/wiki/Texturing)
 - [Baking](https://github.com/Epicrex/3DArtistsHandbook/wiki/Baking)
 - [Blender Shader Nodes](https://github.com/Epicrex/3DArtistsHandbook/wiki/Blender-Shader-Nodes)
