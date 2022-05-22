@@ -28,8 +28,8 @@ Gun_low_02
 
 |Features|FBX|OBJ|gITF|Alembic
 |:-:|:-:|:-:|:-:|:-:
-|Normals|yes|yes||
-|UVs|yes|yes|
+|Normals|yes|yes|yes|yes
+|UVs|yes|yes|yes|yes
 |Triangulate at export|yes|yes|
 |Size|#2||#1(Up to 5 times smaller
 |Export/
