@@ -1,4 +1,4 @@
-If one plans on backing the textues, then one should not touch blender shader nodes. Beacuse except for if one want's to bake inside blender there is no way of exporting blender shader nodes to proper baking software.
+If one plans on baking the textures in other software which one should, then STAY AWAY FROM BLENDER SHADER NODES. Because except for if one want's to bake inside blender there is no way of exporting blender shader nodes to proper baking software.
 
 # Principled nodes(Standalone)
 ### Principled BSDF
