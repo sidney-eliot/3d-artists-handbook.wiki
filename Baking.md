@@ -1,11 +1,7 @@
-# Prep
-
-
-
-# Marmoset specific
+# Marmoset baking
 [Official Marmoset baking guide](https://marmoset.co/posts/toolbag-baking-tutorial/)
-### Texture setup
-This is not needed for normal map baking
+## Texture setup
+This is not needed for most normal map baking workflows
 - Gloss is roughness inverted, so check invert beside gloss or switch gloss to roughness
 - 32bit .exr need linear color space
 
@@ -15,7 +11,7 @@ This is not needed for normal map baking
 - Ambient Occlusion
 - Curvature
 - Position
-- Material ID (optional)
+- Object ID (optional)
 - UV Island (optional)
 
 ### Other passes
