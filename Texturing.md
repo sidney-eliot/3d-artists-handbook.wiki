@@ -15,6 +15,3 @@ After importing the model into substance the maps need to be baked so we work wi
 ## Texturing
 
 ## Export textures
-
-## Marmoset
-Import low and high into marmoset and give the high all texture maps
