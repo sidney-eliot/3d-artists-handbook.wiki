@@ -10,8 +10,6 @@ Start by creating a new file.
   - If one uses UDIMs the setting must be toggled here
 
 ## Quick Bake maps
-After importing the model into substance the maps need to be baked so we work with them. Make sure before baking the mesh maps change the Color ID map to Vertex Colors or Material Color. Bake at the resolution the highest/ all other texture maps should be.
+After importing the model into substance the maps need to be baked so materials can use them. In the baking menu make sure to change the Color ID map to Vertex Colors or Material Color. Also disable all maps that have already been baked in marmoset.
 
 ## Texturing
-
-## Export textures
