@@ -1,5 +1,4 @@
 # Mesh
-
 - Try to strategically use subD modifiers, they will allot of the times be the cause for badly baked edges
 - Try keep the silhouette of the high and low mesh as close to each other as possible
 
@@ -35,26 +34,22 @@ The cage helps for raycasting to know from where to cast the rays and when to ki
 Sometimes however with more complex objects one has to import a custom made cage.
 
 
-## Naming Conventions
+# Naming Conventions
+The name indicates the low and high match however it does not indicate what is put on the same atlas, that depends on what was exported together in the same file. Numbers can be added to the high and low name to make them a baking match. Adding no number is fine if there is only one low/ high
+
+
 Not case sensitive. And needs to end with ```..._low``` or can also be ```..._low_...``` (Marmoset).
-- bake_low
-- bake_high
-- bake_high_01
-- bake_high_02
+1/01/001 all works as long as it is consistent.
+```
+Gun_high_01 
+Gun_high_02
+```
+```
+Gun_low_01
+Gun_low_02
+```
 
-
-## Export options
-
-
-## Extra
-- The high object needs a blank material, however bakers like marmoset will do this for you
-
-
-
-
-
-
-## Color ID mapping
+# Color ID mapping
 This is a convenience step which saves time in the long run.
 ### Method 1
 Assign different materials to parts of the topology, color can be blank for all. Then import into baker/ texturing software, make sure to also export materials. For this method the Object ID map is the correct map in marmoset.
@@ -63,25 +58,14 @@ Assign different materials to parts of the topology, color can be blank for all.
 Select faces in edit mode, then switch to vertex paint mode and toggle mask selected faces. Then press Shift + K to fill with selected color. To keep colors consistent, add them to the vertex color palette.
 
 
+# Extra
+- The high object needs a blank material, however bakers like marmoset will do this for you
 
-## Naming
-Objects that should share the same texture map need to have the same name (So the number of different names will be the amount of texture maps). Adding no number is fine if there is only one low and high.
+# Exporting
+- Export all high objects that should be on the same atlas do the same for low in separate files (```Gun_low.obj```  ```Gun_high.obj```)
+- Only the UVs, Normals and Vertex Colors/Material Color (for Color ID map) are needed
 
-```
-Gun_high_01 (1/01/001 all works as long as it is consistent)
-Gun_high_02
-```
-```
-Gun_low_01
-Gun_low_02
-```
-## Exporting
-- Export all high objects with the same name together and do the same for the low
-- The export format should be .obj or .fbx however only .fbx supports vertex colors
-- Only the UVs, Normals and Vertex Colors/Material Color (for Color ID) are needed
-- The export name is not important but should make sense, I suggest name_high
-### Export types
-
+### Export File Types
 |Features|FBX|OBJ|gITF|Alembic
 |:-:|:-:|:-:|:-:|:-:
 |Normals|yes|yes|yes|yes
@@ -90,7 +74,7 @@ Gun_low_02
 |Size|#2||#1(Up to 5 times smaller
 |Export time|
 |Import time|
-|Color|yes|yes|yes
+|Vertex Color|yes|yes|yes
 |Material(limited)|yes|yes|yes
 |Texture||||
 |||
@@ -106,5 +90,5 @@ Gun_low_02
 |Open to use|no|yes
 |Web browser compatibility|bad||very good
 
-https://arsenal.cgtrader.com/blog/guide-to-3d-file-formats
-http://liu.diva-portal.org/smash/get/diva2:462098/FULLTEXT01.pdf
+- https://arsenal.cgtrader.com/blog/guide-to-3d-file-formats
+- http://liu.diva-portal.org/smash/get/diva2:462098/FULLTEXT01.pdf
