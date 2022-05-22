@@ -50,7 +50,7 @@ Scaling UV's on separate meshes that go on the same texture map is fine, however
 - Not having object transform scale set to 1 for all object on the same UV map will result in size issues when unwrapping
 - For baking only low needs to be UV unwrapped
 
-# Tools
+# UV Unwrapping Tools
 ## UV Pack Master (Blender UV Unwrapping addon)
 ### General
 - Enable Heuristic for better pack results
