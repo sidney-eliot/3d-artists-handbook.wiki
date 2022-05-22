@@ -1,6 +1,5 @@
-
-
-## Importing to Substance Painter
+# Substance Painter
+## Importing
 Start by creating a new file.
   - Document resolution defines the default texture resolution an can be changed at any time
   - Normal map type mostly should be OpenGL but full list is [here](https://www.marcelvanduijn.com/tutorials/programs-normal-map-opengl-or-directx/). 
@@ -12,12 +11,8 @@ Start by creating a new file.
 ## Quick Bake maps
 After importing the model into substance the maps need to be baked so materials can use them. In the baking menu make sure to change the Color ID map to Vertex Colors or Material Color. Also disable all maps that have already been baked in marmoset.
 
-## Texturing
 
-
-
-
-# Masking
+## Masking
 
 ### Geometry masking
 - Click the square box beside a layer to enter geometry mask mode
