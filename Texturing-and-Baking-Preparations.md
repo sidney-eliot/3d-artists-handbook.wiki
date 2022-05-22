@@ -29,8 +29,8 @@ Only the low objects need to be UV unwrapped.
 More in [UV](https://github.com/Epicrex/3DArtistsHandbook/wiki/UV-Unwrapping) page
 
 
-## Cage
-The cage helps for raycasting to know from where to cast the rays and when to kill the ray. The cage should extend far enough to cover the highest points of the high poly mesh. The cage is almost always a bigger/ solidified version of the low and should never be done by hand if the baker doesn't generate a cage for you then that baker is not a good baker. Making cages is not hard but when working with many objects it's a complete waste of time. Marmoset and Substance generate cages, bakers like blender and maya currently do not.
+# Cage
+The cage helps for raycasting to know from where to cast the rays and when to kill the ray. The cage should extend far enough to cover the highest points of the high poly mesh. The cage is almost always a bigger/ solidified version of the low and should never be done by hand if the baker doesn't generate a cage for you then that baker is not a good baker. Making cages is not hard but when working with many objects it's a complete waste of time. Marmoset and Substance generate cages, bakers like blender and maya currently do not. Sometimes though with more complex objects one has to import a custom made cage.
 
 
 ## Naming Conventions
