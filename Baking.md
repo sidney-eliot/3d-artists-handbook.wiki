@@ -6,26 +6,23 @@
 - Try keep the silhouette of the how and high mesh as close to each other as possible
 
 ## Normals
-Normals or shading is very important and can dramatically alter the bake. Bad normals will result in a multitude of issues, some of them being grid patterns, black spots, bad angles of baked detail. Marmoset automatically creates skews by looking at the face normals of the low poly mesh and the cage normals. However one can also manually edit the skews with a paint mask. 
+Normals or shading is very important and can dramatically alter the bake. Bad normals will result in a multitude of issues, some of them being grid patterns, black spots, bad angles of baked detail. 
 
-How the shading was done on the high does not matter as long as the shading looks good. However for the low there are some important things to follow. This depends on if the model is hard surface or organic. If the model is hard surface then after UV unwrapping, select the seams and mark them as sharp edges this works for almost all seam however the will be some seams where one should remove the sharp edges again, on flat surfaces for example. Then turn on auto smooth and. Problems can often be fixed by setting smooth angle to 100°.
+### All things that will manipulate normals
+- Shading
+- Baking cage (fix by exporting a custom cage to the baker or modifying the cage in the baker)
+- Normal direction (fix by flipping normals Alt + N)
+- Skews (realtime editing of normals)
 
-So there are three ways to manipulate normals for the bake. 
+### -> Shading
 
+How the shading is done on the high does not matter as long as the shading looks good. In most cases shade smooth/ no shading is desired however manually manipulating the normals can give better results
 
-### Export the model with good normals: 
-- Make sure normals are pointing in the correct direction by checking and flipping normals. (Display face orientation, normals menu Al + N)
-- In most cases shade smooth/ no shading is desired however manually manipulating the normals can give better results but is more advanced (one can display face normal directions)
+#### Hardsurface:
 
+After UV unwrapping, select the seams and mark them as sharp edges. This works for almost all seams however there will be some seams where one should remove the sharp edges again, on flat surfaces for example. Then turn on auto smooth and. Problems can often be fixed by setting smooth angle to 100°.
 
-### Cage:
-Looks at the cage
-
-
-### Skews:
-Skews is a Marmoset only feature that allow for the normals to be edited realtime and immeditaly shows the rebaked result. This however does not replace the initial correction of normals.
-
-Skews can be toggled in the low menu and can be edited there as well. Editing the skew will make it red and make the normal point in a 90° angle form the face. The skew should (if at all) be painted at spots where screws, rivets and other detail is baked.
+#### Organic:
 
 
 ## UV Unwrapping
@@ -132,7 +129,11 @@ https://marmoset.co/posts/toolbag-baking-tutorial/
 ---
 - also cover atlases
 
+### Skews:
+Skews is a Marmoset only feature that allow for the normals to be edited realtime and immeditaly shows the rebaked result. This however does not replace the initial correction of normals.
 
+Skews can be toggled in the low menu and can be edited there as well. Editing the skew will make it red and make the normal point in a 90° angle form the face. The skew should (if at all) be painted at spots where screws, rivets and other detail is baked.
 
+Marmoset automatically creates skews by looking at the face normals of the low poly mesh and the cage normals. However one can also manually edit the skews with a paint mask. 
 
 https://marmoset.co/posts/toolbag-baking-tutorial/
