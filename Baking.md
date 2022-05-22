@@ -10,6 +10,7 @@ This is not needed for most normal map baking workflows
 - Normals
 - Ambient Occlusion
 - Curvature
+- Thickness
 - Position
 - Object ID (optional)
 - UV Island (optional)
