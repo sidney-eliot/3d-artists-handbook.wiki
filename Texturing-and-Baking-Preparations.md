@@ -78,12 +78,13 @@ Select faces in edit mode, then switch to vertex paint mode and toggle mask sele
 |Material(limited)|yes|yes|yes
 |Texture||||
 |||
+|Bones|yes|
 |Animation information|yes|no|yes|yes
 |Kinematics|
 |Keyframes|
 |Skinning|
 |||
-|Bones|yes|
+|NURBS|yes
 |Lighting|yes
 |Camera|yes|no|yes
 |Scene hierarchies|yes|no|yes
