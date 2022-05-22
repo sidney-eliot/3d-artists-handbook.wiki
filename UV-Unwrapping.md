@@ -47,7 +47,7 @@ Best practice is to mix it up, object that connect at the middle and mirror form
 Scaling UV's on separate meshes that go on the same texture map is fine, however scaling UV islands that touch each other on the same mesh will when texturing result in allot of issues with most of the procedural materials
 
 ## Things to be aware of
-- Not having Scale at one for all object on the same UV map will result in size issues when unwrapping
+- Not having Scale set to 1 for all object on the same UV map will result in size issues when unwrapping
 - For baking only low needs to be UV unwrapped
 
 # Tools
