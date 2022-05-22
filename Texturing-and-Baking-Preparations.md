@@ -32,13 +32,13 @@ Gun_low_02
 |UVs|yes|yes|yes|yes
 |Triangulate at export|yes|yes|
 |Size|#2||#1(Up to 5 times smaller
-|Export/
+|Export time|
 |Import time|
 |Color|yes|yes|yes
 |Material(limited)|yes|yes|yes
 |Texture||||
 |||
-|Animation information|yes|no|yes
+|Animation information|yes|no|yes|yes
 |Kinematics|
 |Keyframes|
 |Skinning|
