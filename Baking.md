@@ -40,6 +40,14 @@ Use low settings for testing
 - Soften:
 
 
+## Ambient occlusion
+Reasons why AO looks bad:
+- High poly not high enough
+- Not enough samples
+- Ignore groups off
+- Not enough AO rays
+- Not enough texture resolution
+
 ## Bake Groups
 
 
