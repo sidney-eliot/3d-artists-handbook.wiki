@@ -4,7 +4,6 @@
 - [Glossary](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms)
 - [Composition](https://github.com/Epicrex/3DArtistsHandbook/wiki/Composition)
 - [Optimization](https://github.com/Epicrex/3DArtistsHandbook/wiki/Optimization)
-- [Color](https://github.com/Epicrex/3DArtistsHandbook/wiki/Color)
 - [PBR](https://github.com/Epicrex/3DArtistsHandbook/wiki/PBR)
 - [Texture Maps](https://github.com/Epicrex/3DArtistsHandbook/wiki/Texture-Maps)
 - [Image Extension](https://github.com/Epicrex/3DArtistsHandbook/wiki/Image-Extensions)
