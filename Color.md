@@ -13,45 +13,51 @@ RGB stands for Red, Blue, Green. An example of a RGB value is: 16,139,216. Every
 ### Hex
 A hex color is is like RGB. The syntax is #RRGGBB, so green would be #00FF00. 00 means none of that channel and FF means 255 of that channel (0,1,...9,A,...F). It is also possible to store alpha in hex with following syntax #RRGGBBAA, so green with alpha would be #00FF0012. The A can only range from 0-100.
 
-The colors of images can be manipulated with following
+
+# Keywords
 |Keyword|What is it|What does it affect|Notes
-|:-:|:-:|:-:
-|Hue|Pure Colors(Primary Colors, Secondary Colors, ...). Ranges from 0° to 359° on the color wheel
+|:-:|:-:|:-:|:-:
 |Tint|Mixture of a color with WHITE|Lightens the color/ Increases the colors brightness|
 |Shade|Mixture of a color with BLACK|Darkens the color/ Decreases the colors brightness
 |Tone|Mixture of a color with GRAY|
+|-|-|-
+|Hue|Pure Colors(Primary Colors, Secondary Colors, ...). Ranges from 0° to 359° on the color wheel
+|Value|Tint(lightness) and Shade(darkness) of a color|
+|Chroma/ Chromatic Intensity|
 
+|Keyword|Explanation
+|:-:|:-:
+|Warm Colors|Energy, Joy, passion, enthusiasm,
+|Cold Colors|Calmness, peace, professional
+|-|-
+|Active Colors|
+|Passive Colors|
+|-|-
+|Additive Colors|
+|Subtractive Colors|
+|-|-
+|Dominant Color|
+|Recessive|Fades into the background
 
-#SORT IN
-### Hue
+# SORT IN
+#### Hue
 - Changing the Tint, Shade or Tone of a color changes the Chroma/ Colorfulness while the Hue stays unchanged
 
-### Tint
+#### Tint
 - Changing the tint also changes the Saturation
 
-### Shade
+#### Shade
 - Changes the Saturation
 
-### Tone
+#### Tone
 - Or produced by both Tinting and Shading (because white + black is gray)
 
-?? less brilliant (chromatic intensity)
 
-chroma, or colorfulness, saturation, value
-
----
-
-### Luminance
+#### terms to cover
+colorfulness, saturation, purity, intensity, luminance
 
 ### Saturation
 Saturation is changed by tint, shade and tone. Saturation is the purity/ intensity/ brilliance of a color. The higher the saturation of a color, the more vivid/ intense it is. The lower a color’s saturation, the closer it is to pure gray on the grayscale. Also chroma
-
-### Value
-Lightness(Tint) or darkness(Shade) of a color.
-
-
-
----
 
 ### Brilliance/Brightness
 Brilliance judged relative to the maximum brightness possible, where as brightness is relative to the brightness of a similarly illuminated white object.
@@ -72,24 +78,11 @@ Red + Yellow = Orange; Red + Blue = Violet/Purple; Blue + Yellow = Green.
 
 ---
 
-### Warm Colors
-Energy, Joy, passion, enthusiasm,
-### Cold Colors
-Calmness, peace, professional
+
 
 ---
 
-### Active Colors
-### Passive Colors
 
----
-
-### Additive Colors
-### Subtractive Colors
-
----
-
-### Dominant Color
 ### Balanced
 ### Unbalanced
 ### Monotony
@@ -140,3 +133,7 @@ COLOR|RGB|HEX
 |Yellow|255,255,0|#FFFF00
 |Cyan|0,255,255|#00FFFF
 |Magenta|255,0,255|#FF00FF
+
+
+# Links 
+- https://www.sensationalcolor.com/hue-value-chroma/
