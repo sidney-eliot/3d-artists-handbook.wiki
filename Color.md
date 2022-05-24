@@ -1,26 +1,38 @@
-# Incomplete
+# Color wheels
+There are three commonly used color wheels digital artists use: HSV, HSL and RGB. HEX is also one but mainly used for copying values.
 
-# Keywords
+## HSV
+HSV stands for Hue, Saturation, Value
+
+## HSL
+HSL stands for Hue, Saturation, Lightness
+
+## RGB
+RGB stands for Red, Blue, Green. An example of a RGB value is: 16,139,216. Every number group represents one color channel, 139 being the blue channel. Every color channel can range from 0-255. The amount of RGB colors are capped at 16777216.
+
+### Hex
+A hex color is is like RGB. The syntax is #RRGGBB, so green would be #00FF00. 00 means none of that channel and FF means 255 of that channel (0,1,...9,A,...F). It is also possible to store alpha in hex with following syntax #RRGGBBAA, so green with alpha would be #00FF0012. The A can only range from 0-100.
+
+The colors of images can be manipulated with following
+|Keyword|What is it|What does it affect|Notes
+|:-:|:-:|:-:
+|Hue|Pure Colors(Primary Colors, Secondary Colors, ...). Ranges from 0° to 359° on the color wheel
+|Tint|Mixture of a color with WHITE|Lightens the color/ Increases the colors brightness|
+|Shade|Mixture of a color with BLACK|Darkens the color/ Decreases the colors brightness
+|Tone|Mixture of a color with GRAY|
+
+
+#SORT IN
 ### Hue
-- All the Pure Colors: Primary Colors, Secondary Colors, and all in between on the wheel(6 in total)
-- Changing the Tint, Shade or Tone of a color changes the Chroma/ Colorfulness while the Hue stays unchanged 
+- Changing the Tint, Shade or Tone of a color changes the Chroma/ Colorfulness while the Hue stays unchanged
 
 ### Tint
-- Mixture of a color with WHITE.
-- Lightens the color
-- Increasing a colors brightness
-- Changes the Saturation
-- Opposite of shade
+- Changing the tint also changes the Saturation
 
 ### Shade
-- Mixture of a color with BLACK.
-- Darkens the color
-- Decreasing a colors brightness
 - Changes the Saturation
-- Opposite of tint
 
 ### Tone
-- Mixture of a color with GRAY
 - Or produced by both Tinting and Shading (because white + black is gray)
 
 ?? less brilliant (chromatic intensity)
@@ -37,17 +49,8 @@ Saturation is changed by tint, shade and tone. Saturation is the purity/ intensi
 ### Value
 Lightness(Tint) or darkness(Shade) of a color.
 
-### HSV
-Hue, Saturation, Value
 
-### HSL
-### RGB
-16,777,216 combos / 0-255 /Red Green Blue
 
-### CMY
-
-### Hex 
-0,1,...,A,...,F/ #RRGGBBAA
 ---
 
 ### Brilliance/Brightness
