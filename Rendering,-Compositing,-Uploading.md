@@ -178,11 +178,14 @@ Photoshop is by far the best, however one needs the [EXR IO](https://www.exr-io.
 
 # Example of great model showcases
 
-### Turn Table
+[Showcase playlist](https://www.youtube.com/playlist?list=PLveghVPT3X7bzbViFXOMNKP5IQqLDzr1f)
+
+### Turn Table Animation
 - https://www.artstation.com/artwork/zOoGNw
+
 ### Marmoset Viewer
 - https://www.artstation.com/artwork/31kvv
-### Showcase
+
+### Technical Showcase
 - https://www.artstation.com/artwork/B1PLOz
-### Full Animation Showcase
-- https://www.youtube.com/watch?v=47cHJqd1pVg
+
