@@ -136,4 +136,6 @@ COLOR|RGB|HEX
 
 
 # Links 
+- https://color.adobe.com/create/color-wheel
+- https://coolors.co/729ea1-b5bd89-dfbe99-ec9192-db5375
 - https://www.sensationalcolor.com/hue-value-chroma/
