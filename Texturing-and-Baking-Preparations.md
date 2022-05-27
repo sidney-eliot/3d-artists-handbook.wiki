@@ -50,7 +50,8 @@ Gun_low_02
 ```
 
 # Color ID mapping
-This is a convenience step which saves time in the long run.
+This is a convenience step which saves time in the long run. Make sure the color Id map only has flat colors, so no anti aliasing. If the baker doesn't support that, substance painter has a tolerance slider for the id map which is ok as a las resort.
+
 ### Method 1
 Assign different materials to parts of the topology, color can be blank for all. Then import into baker/ texturing software, make sure to have export materials on. For this method the Object ID map needs to be baked (Marmoset)
 
