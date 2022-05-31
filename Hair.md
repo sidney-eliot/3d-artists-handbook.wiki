@@ -1,6 +1,6 @@
 # HAIR CARDS
 ## About Hair Cards
-Hair card hair is a method where the hair is on the hair card also known as texture maps. There are then hair cards for different passes like albedo normal and so on. These textures are then added to planes per material and the planes are then subdivided.
+Hair cards, is a hair method where texture maps of hair strands are mapped to a flat hair mesh(including different passes like normals). These textures are then added to planes per material and the planes are then subdivided.
 
 Hair cards are great for games because of it's low topology count and working well with physics/ animation. Used for both super realistic and stylized hair.
 
