@@ -63,6 +63,7 @@ Good for characters.
 </details>
 
 ### Symetry
+Good to signal power, of a building for example.
 <details>
 <summary>Example</summary>
 <img src="https://i.imgur.com/r9A1m46.png" width="800">
