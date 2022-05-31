@@ -10,7 +10,7 @@ HSL stands for Hue, Saturation, Lightness
 ## RGB
 RGB stands for Red, Blue, Green. An example of a RGB value is: 16,139,216. Every number group represents one color channel, 139 being the blue channel. Every color channel can range from 0-255. The amount of RGB colors are capped at 16777216.
 
-### Hex
+## Hex
 A hex color is is like RGB. The syntax is #RRGGBB, so green would be #00FF00. 00 means none of that channel and FF means 255 of that channel (0,1,...9,A,...F). It is also possible to store alpha in hex with following syntax #RRGGBBAA, so green with alpha would be #00FF0012. The A can only range from 0-100.
 
 
@@ -27,7 +27,11 @@ A hex color is is like RGB. The syntax is #RRGGBB, so green would be #00FF00. 00
 
 |Keyword|Explanation
 |:-:|:-:
-|Warm Colors|Energy, Joy, passion, enthusiasm,
+|Primary Color|3 in total. Source of all colors (Red, Blue and Yellow)
+|Secondary Color|3 in total. Made of equal amount of 2 primary colors. Located between primary colors (Red + Yellow = Orange; Red + Blue = Violet/Purple; Blue + Yellow = Green)
+|Tertiary Color|Made by mixing a primary color with one secondary color
+|-|-
+|Warm Colors|Energy, Joy, passion, enthusiasm
 |Cold Colors|Calmness, peace, professional
 |-|-
 |Active Colors|
@@ -38,6 +42,31 @@ A hex color is is like RGB. The syntax is #RRGGBB, so green would be #00FF00. 00
 |-|-
 |Dominant Color|
 |Recessive|Fades into the background
+
+# Color Synergy
+Colors which, when combined or mixed, cancel each other out or boost a one of the colors.
+One of the things it is used for is to make things stand out.
+
+## Official Synergy Types
+A great place to create these synergies and understand how they work is [here](https://color.adobe.com/create/color-wheel).
+
+### Complementary
+- Dark Purple - Yellow, Lime Green - Light Purple
+### Split complementary colors
+
+### Analogous colors
+
+### Triadic colors
+
+### Tetradic or double complementary colors
+
+### Monotone chromatic
+- Uses a single hue and all it's tints, tones and shades
+- Risk of monotony
+
+### Monotone achromatic
+- Only neutral colors ranging from black to white
+- Is monotone
 
 # SORT IN
 #### Hue
@@ -65,16 +94,7 @@ Brilliance judged relative to the maximum brightness possible, where as brightne
 ### Chromatic/ Chroma
 A color where a hue predominates, blue, green, while white gray and black are achromatic because no hue predominates.
 
-### Primary Color
-3 in total. Source of all colors. Red, Blue and Yellow.
 
-### Secondary Color
-3 in total. Made of equal amount of 2 primary colors. Located between primary colors. 
-
-Red + Yellow = Orange; Red + Blue = Violet/Purple; Blue + Yellow = Green.
-
-### Tertiary Color
-? in total. Made by mixing a primary color with one secondary color.
 
 ---
 
@@ -92,32 +112,7 @@ Uses a single hue and all it's tints, tones and shades. Risk of monotony.
 Only neutral colors ranging from black to white. Is monotone.
 
 
-# Color Synergy
-Colors which, when combined or mixed, cancel each other out.
-Use to have things stand out.
 
-Complementary:  (Purple-Yellow).
-
-Split complementary colors:
-
-Analogous colors:
-
-Triadic colors:
-
-Tetradic or double complementary colors:
-
-Monotone chromatic: Uses a single hue and all it's tints, tones and shades.
-Risk of monotony.
-
-Monotone achromatic: Only neutral colors ranging from black to white. 
-Is monotone.
-
-### Complementary
-Example: Dark Purple - Yellow, Lime Green - Light Purple
-### Split complementary colors
-### Analogous colors
-### Triadic colors
-### Tetradic or double complementary colors
 
 
 ## Common color rgb/ hex codes
