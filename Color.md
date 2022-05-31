@@ -42,6 +42,9 @@ A hex color is is like RGB. The syntax is #RRGGBB, so green would be #00FF00. 00
 |-|-
 |Dominant Color|
 |Recessive|Fades into the background
+|Balanced|
+|Unbalanced|
+|Monotony|
 
 # Color Synergy
 Colors which, when combined or mixed, cancel each other out or boost a one of the colors.
@@ -68,7 +71,23 @@ A great place to create these synergies and understand how they work is [here](h
 - Only neutral colors ranging from black to white
 - Is monotone
 
+# Common Colors RGB/ HEX
+COLOR|RGB|HEX
+|:-:|:-:|:-:|
+|White|255,255,255|#FFFFFF   	
+|Black|0,0,0|#000000
+|50%/Neutral Gray|127.5,127.5,127.5|#7F7F7F
+|Red|255,0,0|#FF0000
+|Lime|0,255,0|#00FF00
+|Blue|0,0,255|#0000FF
+|Yellow|255,255,0|#FFFF00
+|Cyan|0,255,255|#00FFFF
+|Magenta|255,0,255|#FF00FF
+
+
+
 # SORT IN
+
 #### Hue
 - Changing the Tint, Shade or Tone of a color changes the Chroma/ Colorfulness while the Hue stays unchanged
 
@@ -95,39 +114,6 @@ Brilliance judged relative to the maximum brightness possible, where as brightne
 A color where a hue predominates, blue, green, while white gray and black are achromatic because no hue predominates.
 
 
-
----
-
-
-
----
-
-
-### Balanced
-### Unbalanced
-### Monotony
-### Monotone chromatic
-Uses a single hue and all it's tints, tones and shades. Risk of monotony.
-### Monotone achromatic
-Only neutral colors ranging from black to white. Is monotone.
-
-
-
-
-
-## Common color rgb/ hex codes
-
-COLOR|RGB|HEX
-|:-:|:-:|:-:|
-|White|255,255,255|#FFFFFF   	
-|Black|0,0,0|#000000
-|50%/Neutral Gray|127.5,127.5,127.5|#7F7F7F
-|Red|255,0,0|#FF0000
-|Lime|0,255,0|#00FF00
-|Blue|0,0,255|#0000FF
-|Yellow|255,255,0|#FFFF00
-|Cyan|0,255,255|#00FFFF
-|Magenta|255,0,255|#FF00FF
 
 
 # Links 
