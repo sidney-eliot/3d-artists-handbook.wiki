@@ -1,4 +1,4 @@
-# Focal Element/ Emphasis
+# Focal Elements/ Emphasis
 The order at which the eye looks at the different elements of the artwork.
 Can be achieved through:
 
