@@ -143,22 +143,23 @@ Not having Motion Blur on can lead to more eye strain, and can even give you mot
 
 ---
 
-Real objects can absorb or scatter or ??? light. To recreate this in 3D SSS maps are used.
+Real objects can either absorb, scatter or ??? light. To recreate this in 3D SSS and thickness maps are used. For the SSS maps there mostly is a `SSS Color Map` and sometimes a `SSS Control Map` and to help the SSS `Thickness Maps`  are also often used.
 
 
-(Transparency and Translucency)
 
-- When traveling in an inhomogeneous medium(air) or translucent material, light can be absorbed or scattered
+### Theory behind SSS (Transparency and Translucency)
+- When traveling in an inhomogeneous medium(air) or translucent materials, light can be absorbed or scattered
 - Absorption: `Light intensity decreases`, direction of the ray doesn’t change
-- Scattering: The ray direction changes randomly, doesn’t change its intensity 
-ear is thin -> low absorption = ear catches light
+- Scattering: The ray direction changes randomly and doesn’t change its intensity (ear is thin -> low absorption = ear catches light)
 - If there is no scattering and the absorption is low, rays can pass directly through
 - The further light travels in such a medium/material, the more it is absorbed and/or scattered. Therefore, object thickness plays a large role in how much the light is absorbed or scattered
-- A thickness map is used to define object thickness
 
 ### Examples
+Objects where SSS is vital
 ```
-Objects where SSS is vital: Fleshy characters, wacs, marble, milk
+Fleshy characters, wacs, marble, milk
+```
+```
 Objects that absorb light:
 
 Objects that scatter light: dirty water
