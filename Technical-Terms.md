@@ -243,13 +243,13 @@ Blurs out things that are farther away from the focus point that is parented to 
 
 
 <details>
-<summary>DLSS</summary>
+<summary>DLSS/ FSR</summary>
 
 --- 
 
-- DLSS stands for Deep learning super sampling
-- It is a image upscaling technology. Using deep learning to upscale lower-resolution images.
-- Only for Nvidia graphics cards.
+- DLSS stands for Deep learning super sampling (Nvidia GPUs)
+- FSR  stand for FidelityFX Super Resolution (AMD GPUs)
+- It is a image upscaling technology. Using deep learning to upscale lower-resolution images
 
 ---
 
