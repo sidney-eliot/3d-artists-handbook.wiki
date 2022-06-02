@@ -6,8 +6,12 @@ N-Poles(3 edges), E-Poles(5+ edges).
 - (E) When using triangles and n-gons (it is possible to integrate them without poles)
 - (N) At edges (a cube for example has 8 N-Poles)
 - (N) Allow for surfaces with greater than 90° angle to connect
+
+A good way to find poles is to use selection tools or to add a subD which will immediately show all poles as super dense topology areas
+
 ### Pole conclusion
-Poles can create shading issues when animating and and will result in problems when using subD modifiers. 3/5 edge poles should appear sparingly. 6 and more should ideally never appear except for on flat surfaces and only when there is no other way. To avoid poles one simply has to redo the topology at that spot. However often the pole is needed and can then be relocated.
+Poles can create shading issues when animating and and will result in problems when using subD modifiers. Poles also create uneven topology density when subdividing. 3/5 edge poles should appear sparingly. 6 and more should ideally never appear except for on flat surfaces and only when there is no other way. To avoid poles one simply has to redo the topology at that spot. However often the pole is needed and can then be relocated.
+
 ### Placing/ Relocating poles
 Good spots for poles are hidden areas, like under the armpit, between the legs and so on. Other criteria for good poles is how curved the surface is the less curved the better for a pole. It is also important to move poles away from heavy deformation areas. Instead of dealing with poles when they are a problem it is good to anticipate them and plan their locations. It's relatively easy to judge where poles happen by looking at where the mayor topology flows intersect each other. When poles do happen they can also be relocated:
 <details>
