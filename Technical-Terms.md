@@ -213,6 +213,8 @@ Has a great synergy with Volumetric Lighting
 
 - When a lens fails to focus all the colors into a single point, causing an ever so slight color shift on the edges of some objects
 - A color fringing or distortion
+- Basically the R, G and B channels are shifted to the left/ right. The shift amount and what channels are shifted can be tweaked
+
 <details>
 <summary>Example</summary>
 
@@ -229,7 +231,7 @@ Has a great synergy with Volumetric Lighting
 
 ---
 
-Blurs out things that are farther away from the focus point. The distance at which the effects starts and ends as well as the fall of can all be tweaked. Sometimes it is even possible to set multiple focal points.
+Blurs out things that are farther away from the focus point. The distance at which the effects starts and ends as well as the fall off can all be tweaked. Sometimes it is even possible to set multiple focal points.
 <details>
 <summary>Example</summary>
 
@@ -353,7 +355,7 @@ Frosted glass, sunglasses, notebook paper, lampshade
 There are two types of poles N-Poles (3 edges) and E-Poles (5+ edges). More about poles on the topology page
 
 
-A pole is a set of edges that merge into a single vertex. Avoiding poles with six or more edges on a curved surfaces is something that you should incorporate into your modeling workflow. It is best practice for you to avoid poles when modeling.
+A pole is a set of edges that merge into a single vertex. Avoiding poles with six or more edges on a curved surfaces is something that you should incorporate into ones modeling workflow. It is best practice to try to avoid poles when modeling.
 
 ---
 
