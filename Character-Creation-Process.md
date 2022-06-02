@@ -3,7 +3,7 @@
 - Have as much as logically possible merged together, to make rigging easy
 - Apply all mirrors before rigging
 - Have as little overlaying geo as possible, to avoid rigging issues
-- Make sure measurements are correct, around 1.7m for an average character (This will make shadows, physics,... more accurate. And many more benefits)
+- Make sure measurements are correct, around 1.7m for an average character (This will make shadows, physics,... more accurate. And has many other benefits)
 - Make sure character is pointing to the front
 - Keep as many backups as possible of older versions of objects
 - Work on the right side  of the model and mirror to the left, this helps with blender addons, marmoset skew painting and more
