@@ -3,11 +3,12 @@
 - Have as much as logically possible merged together, to make rigging easy
 - Apply all mirrors before rigging
 - Have as little overlaying geo as possible, to avoid rigging issues
-- Make sure measurements are correct, around 1.7m for an average character
+- Make sure measurements are correct, around 1.7m for an average character (This will make shadows, physics,... more accurate. And many more benefits)
 - Make sure character is pointing to the front
 - Keep as many backups as possible of older versions of objects
 - Work on the right side  of the model and mirror to the left, this helps with blender addons, marmoset skew painting and more
 - Always make sure to remove shrinkwrap offset before applying the mod
+- Use an empty called "WorldOrigin" as a world origin for all modifiers that need a central point like mirrors. This has many benefits, and will make things so much easier down the pipeline. One can think of it as the root bone for rigging(Make sure to hide and disable this empty so it is never touched)
 
 # Workflow 1
 - Sculpt body and head without any details as 2 separate Objects
