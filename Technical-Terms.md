@@ -538,6 +538,27 @@ https://marmoset.co/posts/toolbag-baking-tutorial/
 
 </details>
 
+# Baking
+
+<details>
+<summary>Floaters</summary>
+
+---
+
+---
+
+</details>
+
+<details>
+<summary>Skews</summary>
+
+---
+
+---
+
+</details>
+
+
 # Other
 
 <details>
@@ -545,7 +566,5 @@ https://marmoset.co/posts/toolbag-baking-tutorial/
 
 ## Rigid body
 An object that is affected by forces gravity
-
-## Floaters
 
 </details>
