@@ -1,18 +1,39 @@
-# Color wheels
-There are three commonly used color wheels digital artists use: HSV, HSL and RGB. HEX is also one but mainly used for copying values.
-
-## HSV
-HSV stands for Hue, Saturation, Value
-
-## HSL
-HSL stands for Hue, Saturation, Lightness
+# Color Models
+There are three commonly used color wheels digital artists use: HSV, HSL and RGB. 
 
 ## RGB
+### About
 RGB stands for Red, Blue, Green. An example of a RGB value is: 16,139,216. Every number group represents one color channel, 139 being the blue channel. Every color channel can range from 0-255. The amount of RGB colors are capped at 16777216.
+### When to use
+
+## HSV/ HSL
+### About
+HSV stands for Hue, Saturation, Value where as HSL stands for Hue, Saturation, Lightness. The difference being that a color with maximum tint(lightness) is white with HSL and the actual color in HSV.
+
+<details>
+<summary>HSL Example</summary>
+
+![grafik](https://user-images.githubusercontent.com/85735034/171587872-1303ec9c-d13c-4b58-bc60-63636201b32a.png)
+![grafik](https://user-images.githubusercontent.com/85735034/171587942-6a23ecb6-14f9-4224-b237-62d641c7f6c5.png)
+
+</details>
+
+<details>
+<summary>HSV Example</summary>
+
+![grafik](https://user-images.githubusercontent.com/85735034/171589042-74296bfd-d542-48d7-b699-348137825dd6.png)
+
+</details>
+
+### When to use
+For 2D art and hand painted textures this is most of the times the best choice, because of being able to easily select different tints/shades of a color.
+The choice between HSV vs HSL is a thing of preference. Though HSV is the more used one, because of it's balance between light and dark colors. 
 
 ## Hex
+### About
 A hex color is is like RGB. The syntax is #RRGGBB, so green would be #00FF00. 00 means none of that channel and FF means 255 of that channel (0,1,...9,A,...F). It is also possible to store alpha in hex with following syntax #RRGGBBAA, so green with alpha would be #00FF0012. The A can only range from 0-100.
-
+### When to use
+HEX is almost only used for copying a color per values from A to B
 
 # Keywords
 |Keyword|What is it|What does it affect|Notes
@@ -23,7 +44,7 @@ A hex color is is like RGB. The syntax is #RRGGBB, so green would be #00FF00. 00
 |-|-|-
 |Hue|Pure Colors(Primary Colors, Secondary Colors, ...). Ranges from 0° to 359° on the color wheel
 |Value|Tint(lightness) and Shade(darkness) of a color|
-|Chroma/ Chromatic Intensity|
+|Chroma/ Chromatic Intensity|A color where a hue predominates, blue, green, while white gray and black are achromatic because no hue predominates.
 
 |Keyword|Explanation
 |:-:|:-:
@@ -42,6 +63,7 @@ A hex color is is like RGB. The syntax is #RRGGBB, so green would be #00FF00. 00
 |-|-
 |Dominant Color|
 |Recessive|Fades into the background
+|-|-
 |Balanced|
 |Unbalanced|
 |Monotony|
@@ -109,9 +131,6 @@ Saturation is changed by tint, shade and tone. Saturation is the purity/ intensi
 
 ### Brilliance/Brightness
 Brilliance judged relative to the maximum brightness possible, where as brightness is relative to the brightness of a similarly illuminated white object.
-
-### Chromatic/ Chroma
-A color where a hue predominates, blue, green, while white gray and black are achromatic because no hue predominates.
 
 
 
