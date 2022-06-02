@@ -47,7 +47,7 @@ contains:
 controls: Lighting info
 more info: Used in game engines, the AO map can be combined with he albedo map 
 ```
-### Opacity
+### Opacity Map
 ```
 known as: Opacity, Alpha, Transparency
 controls: Alpha black is transparent and white is opaque or when
@@ -55,7 +55,7 @@ the texture has alpha then alpha is transparent and no alpha is opaque.
 more info:
 color space: Non-color
 ```
-### Emission
+### Emission Map
 ```
 known as: Emission, Emissive, Glow, Self-illumination
 controls:
@@ -63,7 +63,7 @@ more info:
 color space:
 ```
 
-### Subsurface Scattering
+### Subsurface Scattering Map
 ```
 known as: Subsurface Scattering, SSS, Blood map, Vein map
 contains:
@@ -71,7 +71,7 @@ controls:
 more info: Subsurface Scattering maps fake the behavior of light bounce inside of a semitranslucent surface, such as skin or wax. 
 color space:
 ```
-### Subdermal
+### Subdermal Map
 ```
 known as: Subdermal, Blood map, Vein map, Skin shaders
 contains:
