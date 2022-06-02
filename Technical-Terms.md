@@ -5,7 +5,7 @@
 ---
 
 Ambient Occlusion or AO is a shading and rendering technique used to calculate how exposed each point in a scene is to ambient lighting.
-It shows subtle variations in lighting and helps your eyes detect surface details that would otherwise be washed out or unnoticeable. Softens the overall lighting in your scene if it's too bright.
+It shows subtle variations in lighting and helps your eyes detect surface details that would otherwise be washed out or unnoticeable. Softens the overall lighting in your scene.
 
 - Adds depth
 - Alternative to ray tracing occlusion, however ray tracing occlusion is better
@@ -229,7 +229,7 @@ Has a great synergy with Volumetric Lighting
 
 ---
 
-Blurs out things that are farther away from the focus point that is parented to camera at a defined distance. 
+Blurs out things that are farther away from the focus point. The distance at which the effects starts and ends as well as the fall of can all be tweaked. Sometimes it is even possible to set multiple focal points.
 <details>
 <summary>Example</summary>
 
