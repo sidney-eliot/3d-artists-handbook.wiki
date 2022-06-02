@@ -1,10 +1,11 @@
 # Color Models
-There are three commonly used color wheels digital artists use: HSV, HSL and RGB. 
+There are three commonly used color models digital artists use: HSV, HSL and RGB. Note that all these color models are in the RGB color space.
 
 ## RGB
 ### About
 RGB stands for Red, Blue, Green. An example of a RGB value is: 16,139,216. Every number group represents one color channel, 139 being the blue channel. Every color channel can range from 0-255. The amount of RGB colors are capped at 16777216.
 ### When to use
+Use is for quick color picking, colors that won't be final. Using RGB color model should be avoided, because it is very hard to select harmonious colors
 
 ## HSV/ HSL
 ### About
@@ -18,16 +19,8 @@ HSV stands for Hue, Saturation, Value where as HSL stands for Hue, Saturation, L
 
 </details>
 
-<details>
-<summary>HSV Example</summary>
-
-![grafik](https://user-images.githubusercontent.com/85735034/171589042-74296bfd-d542-48d7-b699-348137825dd6.png)
-
-</details>
-
 ### When to use
-For 2D art and hand painted textures this is most of the times the best choice, because of being able to easily select different tints/shades of a color.
-The choice between HSV vs HSL is a thing of preference. Though HSV is the more used one, because of it's balance between light and dark colors. 
+For 2D art and hand painted textures this is pretty much always the best choice, because of being able to easily select different tints/shades of a color. But it is also good for any other color picking. The choice between HSV vs HSL is a thing of preference, though HSV is probably the more popular one.
 
 ## Hex
 ### About
@@ -42,7 +35,8 @@ HEX is almost only used for copying a color per values from A to B
 |Shade|Mixture of a color with BLACK|Darkens the color/ Decreases the colors brightness
 |Tone|Mixture of a color with GRAY|
 |-|-|-
-|Hue|Pure Colors(Primary Colors, Secondary Colors, ...). Ranges from 0° to 359° on the color wheel
+|Hue|Pure Colors(Primary Colors, Secondary Colors, ...). Ranges from 0° to 359° on the color wheel||Changing the Tint, Shade or Tone of a color does not change the hue
+|Saturation|
 |Value|Tint(lightness) and Shade(darkness) of a color|
 |Chroma/ Chromatic Intensity|A color where a hue predominates, blue, green, while white gray and black are achromatic because no hue predominates.
 
@@ -111,7 +105,7 @@ COLOR|RGB|HEX
 # SORT IN
 
 #### Hue
-- Changing the Tint, Shade or Tone of a color changes the Chroma/ Colorfulness while the Hue stays unchanged
+- Changing the Tint, Shade or Tone of a color changes the Chroma/ Colorfulness
 
 #### Tint
 - Changing the tint also changes the Saturation
