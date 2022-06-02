@@ -118,8 +118,11 @@ Bloom or light bloom/ glow is a rendering technique to reproduce artifacts of re
 
 ---
 
-Portrays the illusion of speed or movement blurring the objects. Tends to remove temporal aliasing effects. Is also used in static renders.
-Not having Motion Blur on can lead to more eye strain, and can even give you motion sickness. It can also  increase the visual quality.
+- Portrays the illusion of speed or movement blurring the objects
+- Tends to remove temporal aliasing effects
+- Used as a real time filter, for animation renders and even still renders
+- Not having Motion Blur on can lead to more eye strain, but can give you motion sickness
+- It can also increase the visual fidelity
 
 ---
 
