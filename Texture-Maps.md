@@ -63,16 +63,6 @@ more info:
 color space:
 ```
 
-# EXTRA MAPS
-### Mask
-```
-known as: Mask, Utility map
-contains: grayscale or only black and white (depending on the purpose)
-controls: It has no set purpose, can control anything
-more info: It can be used for many things like for example and alpha map 
-with only a black and white state that decides if something is rendered, or for tattoos/body paint.
-color space: Non-color
-```
 ### Subsurface Scattering
 ```
 known as: Subsurface Scattering, SSS, Blood map, Vein map
@@ -89,8 +79,22 @@ controls:
 more info: Subdermal maps are used in skin shaders, representing the layer underneath skin: fatty tissue, blood tone and blood vessels.
 color space:
 ```
+
+# UTILITY MAPS
+### Mask
+```
+known as: Mask, Control map, Utility map
+contains: grayscale or only black and white (depending on the purpose)
+controls: It has no set purpose, can control anything
+more info: It can be used for many things like for example and alpha map 
+with only a black and white state that decides if something is rendered, or for tattoos/body paint.
+color space: Non-color
+```
+### Color ID
+known as: Color ID, Object ID, Material ID, ID
 ### Curvature
 ### Thickness
+### Position
 # UNUSED MAPS
 
 ### Diffuse Map
