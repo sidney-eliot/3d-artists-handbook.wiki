@@ -139,14 +139,41 @@ Not having Motion Blur on can lead to more eye strain, and can even give you mot
 
 
 <details>
-<summary>Subsurface Scattering</summary>
+<summary>Sub Surface Scattering (SSS)</summary>
 
 ---
-Vital for
+
+Real objects can absorb or scatter or ??? light. To recreate this in 3D SSS maps are used.
+
+
+(Transparency and Translucency)
+
+- When traveling in an inhomogeneous medium(air) or translucent material, light can be absorbed or scattered
+- Absorption: `Light intensity decreases`, direction of the ray doesn’t change
+- Scattering: The ray direction changes randomly, doesn’t change its intensity 
+ear is thin -> low absorption = ear catches light
+- If there is no scattering and the absorption is low, rays can pass directly through
+- The further light travels in such a medium/material, the more it is absorbed and/or scattered. Therefore, object thickness plays a large role in how much the light is absorbed or scattered
+- A thickness map is used to define object thickness
+
+### Examples
 ```
-Fleshy characters, wacs, marble, milk
+Objects where SSS is vital: Fleshy characters, wacs, marble, milk
+Objects that absorb light:
+
+Objects that scatter light: dirty water
+
+Objects that don’t scatter + absorb: Clear Water
 ```
+
+<img src="https://i.imgur.com/teScq0C.png" height="250">
+
+
+
+
+
 ---
+
 
 </details>
 
