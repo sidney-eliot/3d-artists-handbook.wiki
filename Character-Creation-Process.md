@@ -11,7 +11,9 @@
 - Keep center of model always at center of world. In 3D modeling applications this is easy, but in software like Zbrush this is allot harder
 - Always make sure to remove shrinkwrap offset before applying the mod
 
-# Workflow 1
+
+# Sort In
+## Workflow 1
 - Sculpt body and head without any details as 2 separate Objects
 - Retopologize body and head as one piece
 - Use multires on base mesh and add details
@@ -20,7 +22,7 @@
 - Make cloths, hair, eyes, jaw
 - Rigging
 
-# Workflow 2
+## Workflow 2
 ### Model Creation
 Finish the model without caring about topology, however for modifiers to work well good topology still helps. While creating the model try keeping low/ non destructive versions of parts as a backup to safe time later on, but don't waste to much time with it. 
 
