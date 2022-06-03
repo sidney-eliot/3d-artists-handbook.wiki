@@ -3,7 +3,7 @@ I'm Sidney/Epicrex. This is my knowledge pool, however it might be helpful to yo
 
 This is probably best suited for intermediate and advanced 3d artists and also 2d artists. My 3d workflow mostly consists of following software: Blender, ZBrsuh, Marmoset Toolbag, Substance Painter and Photoshop. So this guide will cover workflows in said software. However allot is software independent stuff. 
 
-_Note that things/ entire pages are unfinished._
+_Note that things/ entire pages are unfinished. (The title "Sort In" denotes that those elements have not yet been integrated into the rest of the page)_
 
 ## Main
 - Pages on the right --->
