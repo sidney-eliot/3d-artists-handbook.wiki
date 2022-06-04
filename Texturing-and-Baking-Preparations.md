@@ -78,13 +78,15 @@ Select faces in edit mode, then switch to vertex paint mode and toggle mask sele
 |Vertex Color|yes|yes|yes
 |Material(limited)|yes|yes|yes
 |Texture||||
-|||
+|-|-|
+|Clean Up||Resets rotation, scale and position to 0,0,0. Deletes all vertex information and unused UVs, vertex groups|
+|-|-|
 |Bones|yes|
 |Animation information|yes|no|yes|yes
 |Kinematics|
 |Keyframes|
 |Skinning|
-|||
+|-|-|
 |NURBS|yes
 |Lighting|yes
 |Camera|yes|no|yes
