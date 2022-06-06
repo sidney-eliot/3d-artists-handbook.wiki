@@ -57,6 +57,14 @@ In Blender:
 ## Wireframe Rendering
 Best with marmoset viewer. Marmoset can also render wireframe as texture maps. Blender can also render wireframe by marking every edge as a freestyle edge and toggling that in the render settings.
 
+<details>
+<summary>Blender wireframe rendering</summary>
+- Mark all edges as freestyle edges
+- Toggle only edge mark
+- Decrease thickness
+
+</details>
+
 
 ## Rendering in Blender
 ### Camera Manager Addon
