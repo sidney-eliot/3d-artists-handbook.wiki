@@ -2,9 +2,7 @@
 ## Importing
 Start by creating a new file.
   - Document resolution defines the default texture resolution an can be changed at any time
-  - Normal map type mostly should be OpenGL but full list is [here](https://www.marcelvanduijn.com/tutorials/programs-normal-map-opengl-or-directx/). 
-
-      (**Support for Both**: Blender, Substance, IClone | **OpenGL**: Maya, Marmoset, Unity, ZBrush | **DirectX**: Unreal
+  - Normal map type mostly should be OpenGL but full list is 
   - If the maps where baked in another software they can be selected here or added later
   - If one uses UDIMs the setting must be toggled here
 
