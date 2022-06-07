@@ -478,39 +478,23 @@ Normal maps can be tangent-space or object-space. World-space is basically the s
 
 ---
 
-
-The normal map direction. To go from one to the other the green channel from the normal maps needs to be flipped.
+This has to do with object transforms and normal maps. Normal maps can either be Direct X or Open GL. To go from one to the other the green channel from the normal maps needs to be flipped. For objects it's as following:
 
 |Handedness|Cords|Software
 |:-:|:-:|:-:
-|Right Handed (Open GL)|Y-Up ()|Marmoset, Maya, Houdini, Modo, Substance Painter
-|Right Handed (Open GL)|Z-Up ()|3ds Max, Blender, CryENGINE
+|Right Handed (Open GL)|Y-Up|Marmoset, Maya, Houdini, Modo, Substance Painter
+|Right Handed (Open GL)|Z-Up|3ds Max, Blender, CryENGINE
 |-|-|-
-|Left Handed (Direct X)|Y-Up ()|Unity, ZBrush, Cinema 4D, Light Wave
-|Left Handed (Direct X)|Z-Up ()|Unreal
+|Left Handed (Direct X)|Y-Up|Unity, ZBrush, Cinema 4D, Light Wave
+|Left Handed (Direct X)|Z-Up|Unreal
 
-(X+ Y- Z+)
-(X+ Y- Z+)
-
-(**Support for Both**: Blender, Substance, IClone
+Software that supports both Left and Right handedness: Blender, Substance, IClone
 
 
-|X|Y|Z
-|:-:|:-:|:-:
-|Left/ Right|Up/ Down|Forward/ Back
-|Forward vector|Right vector| Up vector
-
-so...
-
-|X +|X -|Y +|Y -|Z +|Z -
-|:-:|:-:|:-:
-|X-Up|X-Down|Y-Up|Y-Down|Z-Up|Z-Down
-
-It's important to use the same assets and textures in the same space this can be done by switching channels at export.
-
-Various 3D applications and game engines use either right handedness (Y+) or left handedness (Y-).
+The X is in all software the Right vector (Left/Right). The Y and X can either be Forward vector (Forward/Back or Back/Forward) or the Up vector (Up/Down or Down/Up).
 
 
+It's important to use the same space for an assets and it's textures. When working with software that has different spaces this can be done by switching channels at export.
 ---
 
 </details>
