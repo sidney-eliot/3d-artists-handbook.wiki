@@ -478,11 +478,18 @@ Normal maps can be tangent-space or object-space. World-space is basically the s
 
 ---
 
+
+[here](https://www.marcelvanduijn.com/tutorials/programs-normal-map-opengl-or-directx/). 
+
+      (**Support for Both**: Blender, Substance, IClone | **OpenGL**: Maya, Marmoset, Unity, ZBrush | **DirectX**: Unreal
+
+
 The normal map direction. To go from one to the other the green channel from the normal maps needs to be flipped.
 |Space|Handedness|Cords|Space|Software that uses
 |:-:|:-:|:-:|:-:|:-:
 |Open GL|Right handedness|X+ Y+ Z+|Tangent-space|Blender, Toolbag, Maya, Unity
 |Direct X|Left handedness|X+ Y- Z+|Tangent-space|Unreal, 3ds Max, CryENGINE
+|Open GL/ Direct X|
 
 
 Handedness, or the orientation of the Y axis or green channel of the normal map can be problematic. When it comes to debugging normal map problems, handedness is perhaps the most common issue that artists face. Whether you’re having trouble getting your normal map to display correctly in Toolbag, or you’re seeing errors in your Toolbag baked normal map in your target renderer, verifying that your handedness is set correctly is a good place to start.
