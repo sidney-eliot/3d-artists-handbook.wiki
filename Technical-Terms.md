@@ -480,8 +480,9 @@ Normal maps can be tangent-space or object-space. World-space is basically the s
 
 
 The normal map direction. To go from one to the other the green channel from the normal maps needs to be flipped.
+
 |Handedness|Cords|Software
-|:-:|:-:|:-:|:-:|:-:
+|:-:|:-:|:-:
 |Right Handed (Open GL)|Y-Up ()|Marmoset, Maya, Houdini, Modo, Substance Painter
 |Right Handed (Open GL)|Z-Up ()|3ds Max, Blender, CryENGINE
 |-|-|-
@@ -493,7 +494,17 @@ The normal map direction. To go from one to the other the green channel from the
 
 (**Support for Both**: Blender, Substance, IClone
 
-X, Y, and Z represent left/right, up/down, and forward/back
+
+|X|Y|Z
+|:-:|:-:|:-:
+|Left/ Right|Up/ Down|Forward/ Back
+|Forward vector|Right vector| Up vector
+
+so...
+
+|X +|X -|Y +|Y -|Z +|Z -
+|:-:|:-:|:-:
+|X-Up|X-Down|Y-Up|Y-Down|Z-Up|Z-Down
 
 It's important to use the same assets and textures in the same space this can be done by switching channels at export.
 
