@@ -1,12 +1,12 @@
 ## ZRemeshing
 
 ## Reprojecting detail to ZRemesh
-- Apply subD levels to sub tool
-- ZRemesh model
-- Duplicate sub tool
-- Go to the original sub tool (the one with history) and go back before the ZRemesh
-- Hide all other objects except for these 2
-- Then select the ZRemeshed duplicate. Add 1 subD level and click ProjectAll. Repeat this step however often
+1. Apply subD levels to sub tool
+2. ZRemesh model
+3. Duplicate sub tool
+4. Go to the original sub tool (the one with history) and go back before the ZRemesh
+5. Hide all other objects except for these 2
+6. Then select the ZRemeshed duplicate. Add 1 subD level and click ProjectAll. Repeat this step however often
 
 # Sort In
 - try to never save the file but always save the tool
