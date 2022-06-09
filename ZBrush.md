@@ -8,6 +8,10 @@
 5. Hide all other objects except for these 2
 6. Then select the ZRemeshed duplicate. Add 1 subD level and click ProjectAll. Repeat this step however often
 
+## Recreate ZBrush subdivisions in Blender
+1. AddMultires modifier to low and and subdivision levels to it
+2. Add Shrinkwrap to low, select the high and apply it
+
 # Sort In
 - try to never save the file but always save the tool
 - configs vs ui
