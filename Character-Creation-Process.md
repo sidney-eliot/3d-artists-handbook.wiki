@@ -1,4 +1,5 @@
 # Important conventions to follow
+- Use A pose
 - Keep entire base mesh and use hide modifier to remove parts
 - Have as much as logically possible merged together, to make rigging easy
 - Apply all mirrors before rigging
@@ -7,7 +8,6 @@
 - Make sure character is pointing to the front
 - Keep as many backups as possible of older versions of objects
 - Work on the right side  of the model and mirror to the left, this helps with blender addons, marmoset skew painting and more
-- Use an empty called "WorldOrigin" as a world origin for all modifiers that need a central point like mirrors. This has many benefits, and will make things so much easier down the pipeline. One can think of it as the root bone for rigging(Make sure to hide and disable this empty so it is never touched)
 - Keep center of model always at center of world. In 3D modeling applications this is easy, but in software like Zbrush this is allot harder
 - Always make sure to remove shrinkwrap offset before applying the mod
 
@@ -43,6 +43,10 @@ Links
 - https://3dtotal.com/tutorials/t/3d-character-sculpting-a-guide#article-introduction
 - https://marmoset.co/posts/level-up-your-character-presentation-with-animation-in-toolbag/
 - https://80.lv/
+
+# Sort in
+
+- Use an empty called "WorldOrigin" as a world origin for all modifiers that need a central point like mirrors. This has many benefits, and will make things so much easier down the pipeline. One can think of it as the root bone for rigging(Make sure to hide and disable this empty so it is never touched)
 
 other
 - https://www.therookies.co/projects/24395
