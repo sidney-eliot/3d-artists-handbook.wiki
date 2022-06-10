@@ -9,6 +9,7 @@
 - Keep as many backups as possible of older versions of objects
 - Work on the right side  of the model and mirror to the left, this helps with blender addons, marmoset skew painting and more
 - Keep center of model always at center of world. In 3D modeling applications this is easy, but in software like Zbrush this is allot harder
+- Use an empty called "WorldOrigin" as a world origin for all modifiers that need a central point like mirrors. This has many benefits, things like allowing for the origin to be not at the center and for use of multi mirrors. One can think of it as the root bone for rigging(Make sure to hide and disable this empty so it is never touched)
 - Always make sure to remove shrinkwrap offset before applying the mod
 
 
@@ -46,7 +47,7 @@ Links
 
 # Sort in
 
-- Use an empty called "WorldOrigin" as a world origin for all modifiers that need a central point like mirrors. This has many benefits, and will make things so much easier down the pipeline. One can think of it as the root bone for rigging(Make sure to hide and disable this empty so it is never touched)
+
 
 other
 - https://www.therookies.co/projects/24395
