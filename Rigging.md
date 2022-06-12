@@ -76,4 +76,4 @@ It is also important to know that this script breaks the rig and makes it no lon
 - Select control rig
 - Go to action editor and unlink current action
 - Then in pose mode reset all transforms
-- Download the [uefy](http://www.rakiz.com/uefy/) python script. And open it in the scripting tab Enter the scripting
+- Download the [uefy lite version](https://www.rakiz.com/uefy-script-lite/) or [uefy pro version](http://www.rakiz.com/uefy/) python script. Open it in the scripting tab and click run
