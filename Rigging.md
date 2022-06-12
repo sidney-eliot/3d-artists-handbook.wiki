@@ -69,3 +69,11 @@ For Face, parent lower teeth to teeth bone same with upper
 
 <img src="https://i.imgur.com/KpzVEZ9.png" >
 </details>
+
+# Converting Rigify rig to Unreal engine ready rig
+This works on already rigged and animated characters (rigged with rigify).
+It is also important to know that this script breaks the rig and makes it no longer usable in blender, so one should create a backup of the blend file.
+- Select control rig
+- Go to action editor and unlink current action
+- Then in pose mode reset all transforms
+- Download the [uefy](http://www.rakiz.com/uefy/) python script. And open it in the scripting tab Enter the scripting
