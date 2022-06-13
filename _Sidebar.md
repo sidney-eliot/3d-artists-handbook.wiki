@@ -31,6 +31,7 @@
 
 ### Post
 - [Rendering, Compositing, Uploading](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rendering,-Compositing,-Uploading)
+- [Import Into Game Engine](https://github.com/Epicrex/3DArtistsHandbook/wiki/Import-Into-Game-Engine)
 
 ### Software Specific
 - [Substance Painter](https://github.com/Epicrex/3DArtistsHandbook/wiki/Substance-Painter)
