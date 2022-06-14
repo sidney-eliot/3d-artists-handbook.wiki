@@ -1,17 +1,19 @@
 # Overview
-Be warned this is quite difficult stuff. In depth videos here ...
 
-1. Convert rig
-2. Export/Import Character + Rig
-3. Export/Import Animations
-
-
-# Bring Rigged Character From Blender To Unreal
-## Route 1 or Route 2 ?
-Now it is important to decide if you want to go `route 1` or `route 2`. `Route 1` will make the model compatible with every unreal animation and is recommended. `Route 2` is for if you have an already rigged and animated character. Try to avoid `route 2` and first generate a unreal ready rig before weight painting and animating (In short: `Route 1` your animations and other animations, `route 2` only your animations).
 
 ## Install the uefy script
 Download the [uefy lite version](https://www.rakiz.com/uefy-script-lite/) or [uefy pro version](http://www.rakiz.com/uefy/) python script. For the `lite version`, open it in the scripting tab and click run. This will create a new panel called `Uefy Script Panel` located in the `Object Data Properties` tab. For the `pro version` simply install the addon (version 2.5 and up needed). It is important to know that the `light version` does not dynamically update, so if after running the script the control rig was renamed, the script has to be run again. The `lite version` is also missing some features.
+
+
+#
+
+
+
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+
+
 
 
 ## Route 1 Converting Rigify Rig to Unreal Engine Ready Rig
@@ -25,13 +27,7 @@ Download the [uefy lite version](https://www.rakiz.com/uefy-script-lite/) or [ue
 - Select mesh and shift click on rig and parent with `Armature Deform`
 - The character is now ready to animate. Weight paint corrections are also possible (deform bones for weight painting are on layer 24,25,26)
 
-## Route 2 Converting Rigify Rig to Unreal Engine Ready Rig
-- Set unit scale to 0.01
-- Select control rig
-- Go to action editor and unlink current action
-- Then in pose mode reset all transforms and go back to object mode
-- In the `Uefy Script Panel` located in the `Object Data Properties` tab, make sure `Character:` has the correct control rig selected (The control rig rigify generates is called rig per default)
-- ...
+
 
 ## Export/Import Character From Blender To Unreal
 1. Make sure rig is called "Armature"
@@ -62,3 +58,18 @@ It is also important to know that this script breaks the rig and makes it no lon
 ### Important notes
 - One Skeleton/ Rig can be used for many models
 
+
+
+
+## Other method for already rigged and animated models
+
+## Route 1 or Route 2 ?
+Now it is important to decide if you want to go `route 1` or `route 2`. `Route 1` will make the model compatible with every unreal animation and is recommended. `Route 2` is for if you have an already rigged and animated character. Try to avoid `route 2` and first generate a unreal ready rig before weight painting and animating (In short: `Route 1` your animations and other animations, `route 2` only your animations).
+
+## Route 2 Converting Rigify Rig to Unreal Engine Ready Rig
+- Set unit scale to 0.01
+- Select control rig
+- Go to action editor and unlink current action
+- Then in pose mode reset all transforms and go back to object mode
+- In the `Uefy Script Panel` located in the `Object Data Properties` tab, make sure `Character:` has the correct control rig selected (The control rig rigify generates is called rig per default)
+- ...
