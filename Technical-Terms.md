@@ -497,6 +497,7 @@ The X is in all software the Right vector (Left/Right). The Y and X can either b
 
 
 It's important to use the same space for an assets and it's textures. When working with software that has different spaces this can be done by switching channels at export.
+
 ---
 
 </details>
