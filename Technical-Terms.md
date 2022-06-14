@@ -479,15 +479,20 @@ Normal maps can be tangent-space or object-space. World-space is basically the s
 <summary>Handedness (normal map)</summary>
 
 ---
+Handedness has influence over: Object transforms, normal maps, rigs/animations,... . 
 
-This has to do with object transforms and normal maps. Normal maps can either be Direct X or Open GL. To go from one to the other the green channel from the normal maps needs to be flipped. For objects it's as following:
+### Normal maps
+Normal maps can either be Direct X or Open GL. To go from one to the other the green channel from the normal maps needs to be flipped.
+
+### Objects
+For objects it's as following:
 
 |Handedness|Cords|Software
 |:-:|:-:|:-:
-|Right Handed (Open GL)|Y-Up|Marmoset, Maya, Houdini, Modo, Substance Painter
-|Right Handed (Open GL)|Z-Up|3ds Max, Blender, CryENGINE
+|Right Handed (Open GL)|Y-Up|Marmoset, Substance Painter, Maya, Houdini, Modo
+|Right Handed (Open GL)|Z-Up|Blender, 3ds Max, CryENGINE
 |-|-|-
-|Left Handed (Direct X)|Y-Up|Unity, ZBrush, Cinema 4D, Light Wave
+|Left Handed (Direct X)|Y-Up|ZBrush, Unity, Cinema 4D, Light Wave
 |Left Handed (Direct X)|Z-Up|Unreal
 
 Software that supports both Left and Right handedness: Blender, Substance, IClone
