@@ -445,6 +445,7 @@ Also called triangulation. Is the process of the converting faces to random even
 Banding artifacts are caused by a lack of precision with 8-bit normal maps. There aren’t enough color values to accurately represent subtle differences between the high poly and low poly surfaces, which results in stair stepping artifacts.
 
 [In depth PDF about banding](https://loopit.dk/banding_in_games.pdf)
+
 ---
 
 </details>
