@@ -98,4 +98,4 @@ Select faces in edit mode, then switch to vertex paint mode and toggle mask sele
 - http://liu.diva-portal.org/smash/get/diva2:462098/FULLTEXT01.pdf
 
 # Sort in
-- A shading split always needs a UV split but a UV split doesn't always need a shading split
+- A smoothing/shading split always needs a UV split but a UV split doesn't always need a smoothing/shading split
