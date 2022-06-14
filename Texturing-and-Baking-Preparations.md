@@ -96,3 +96,6 @@ Select faces in edit mode, then switch to vertex paint mode and toggle mask sele
 
 - https://arsenal.cgtrader.com/blog/guide-to-3d-file-formats
 - http://liu.diva-portal.org/smash/get/diva2:462098/FULLTEXT01.pdf
+
+# Sort in
+- A shading split always needs a UV split but a UV split doesn't always need a shading split
