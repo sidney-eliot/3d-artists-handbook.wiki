@@ -5,6 +5,14 @@
 # Normals
 Normals or shading is very important and can dramatically alter the bake. Bad normals will result in a multitude of issues, some of them being grid patterns, black spots, bad angles of baked detail. 
 
+<details>
+<summary>Smoothing/shading Resources </summary>
+- https://www.youtube.com/watch?v=ciXTyOOnBZQ&feature=youtu.be
+
+- [Polycount thread](https://polycount.com/discussion/107196/making-sense-of-hard-edges-uvs-normal-maps-and-vertex-counts)
+
+</details>
+
 ### All things that will manipulate normals
 - Shading
 - Baking cage (fix by exporting a custom cage to the baker or modifying the cage in the baker)
