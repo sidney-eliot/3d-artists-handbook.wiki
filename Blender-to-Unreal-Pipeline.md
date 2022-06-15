@@ -26,30 +26,32 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
 
 # 5. Create Control Rig Blueprint 
 1. Inside the `Rigs` folder, create a new `Control Rig` (RMB>Animation>Control Rig)
-2. Rename the `Control Rig` to `CharacterName_ControlRig`
-3. Open `CharacterName_ControlRig`
+2. Rename the `Control Rig` BP to `CharacterName_ControlRig`
+3. Open the `Control Rig` BP
 4. Click `Import Hierarchy` and select the corresponding `Skeletal Mesh` that was just imported
-5. Compile, save and close `Control Rig` BP
+5. Compile, save and close the `Control Rig` BP
 
 # 6. Create Procedural Control Rig Blueprint
 1. Get the `Procedural Control Rig` BP called `CR_Mannequin_Procedural` from the Unreal Engine 5 third person starter project (All>Content>Characters>Mannequins>Rigs). And bring a copy of it back to your `Rigs` folder
-2. Rename it to `CharacterName_ControlRig_Procedural`
-3. Open `CharacterName_CR_Mannequin_Procedural`
+2. Rename the `Procedural Control Rig` BP to `CharacterName_ControlRig_Procedural`
+3. Open the `Procedural Control Rig` BP
 4. Under Preview Scene > Mesh select the corresponding `Skeletal Mesh` that was just imported
-5. Repeat following changes across all blocks of BP nodes as often as they occure
+5. Repeat following changes across all blocks of BP nodes as often as they occur
    - In all nodes called `To Swing & Twist` change the values to `X=0/Y=1/Z=0`
    - There will always be 2 nodes called `Interpolate` beside each other. Change the left ones value to `0.0` and the right ones value to `0.5`
+6. Save and close the `Procedural Control Rig` BP
 
 # 7. Create Post Process Animation Blueprint
 1. Inside the `Rigs` folder, create a new `Animation Blueprint` and select the corresponding `skeleton` that was just imported(RMB>Animation>Animation Blueprint)
 2. Rename the `Animation Blueprint` to `CharacterName_Post_Process_AnimBlueprint`
-3. Open `CharacterName_Post_Process_AnimBlueprint`
+3. Open the `Post Process Animation` BP
 4. Add following nodes:
    - Input Pose node
    - Control Rig node. In the Details panel of this node under Control Rig, select the corresponding `Procedural Control Rig` that was just created
-   - Then connect the nodes like so: Input Pose > Control Rig > Output Pose
+   - Then connect the nodes like so: Input Pose -> Control Rig -> Output Pose
+5. Compile, save and close the `Post Process Animation` BP
 
-
+# 8. Create Post Process Animation Blueprint
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
