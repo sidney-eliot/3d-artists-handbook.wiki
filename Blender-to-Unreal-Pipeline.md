@@ -43,7 +43,7 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
 
 # 7. Create Post Process Animation Blueprint
 1. Inside the `Rigs` folder, create a new `Animation Blueprint` and select the corresponding `skeleton` that was just imported(RMB>Animation>Animation Blueprint)
-2. Rename the `Animation Blueprint` to `CharacterName_Post_Process_AnimBlueprint`
+2. Rename the `Post Process Animation` BP to `CharacterName_Post_Process_AnimBlueprint`
 3. Open the `Post Process Animation` BP
 4. Add following nodes:
    - Input Pose node
@@ -51,7 +51,20 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
    - Then connect the nodes like so: Input Pose -> Control Rig -> Output Pose
 5. Compile, save and close the `Post Process Animation` BP
 
-# 8. Create Post Process Animation Blueprint
+# 8.
+1. Open `Skeletal Mesh`
+2. In Asset Details > Animation Rig, set `Default Animation Rig` to the corresponding `Control Rig` that was just created
+3. In Asset Details > Skeletal Mesh, set `Post Process Animation Blueprint` to the corresponding `Post Process Animation` that was just created
+4. Switch to `Skeleton Tree` tab
+5. Under cog wheel enable `Show Retargeting Options`
+6. Switch Translation Retargeting Mode of bones:
+   - Right click root and click `Recursively Set Translation Retargeting Skeleton`
+   - Set `root` bone back to `Animation` mode
+   - Set `pelvis` bone to `Animation Scaled` mode
+7. Switch to Skeleton mode (top right) and make sure the correct `Skeleton` is selected under Preview Scene > Mesh (If beside that there is an apply to asset button, click it)
+
+
+
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
