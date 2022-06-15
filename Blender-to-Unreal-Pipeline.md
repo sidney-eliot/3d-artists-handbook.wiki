@@ -11,6 +11,11 @@ Rigify addon is also needed.
 ## 2. fill in the blender part
 
 ## 3. Import into Unreal Engine
+- **Skeleton**: If this is the first character with this type of rig `don't select skeleton`. For every other character that has that same skeleton, `select that previously imported skeleton`. (If you bring in let's say a new race with 4 arms, then for the first character of that race, select no skeleton. After that select the previously imported 4 arm skeleton for every 4 arm character)
+- **Skeletal Mesh**: Only `false` when "Skeleton" has a skeleton selected, otherwise `true`
+- **Import Mesh**: `true`
+- **Import Animation**: `false`
+
 
 ## 4. Create Control Rig
 -step only needed once for every skeleton-
