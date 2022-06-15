@@ -21,7 +21,7 @@ Rigify addon is also needed.
 # 4. Quick Clean Up
 Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Materials` `Textures` 
 - Put the imported Skeletal Mesh, Physics Asset and Skeleton into the `Meshes` folder
-- Put the imported Materials into the `Materials` folder
+- Put the imported materials into the `Materials` folder
 - Pull in all textures from the file explorer to the `Textures` folder
 
 # 5. Create Control Rig Blueprint 
