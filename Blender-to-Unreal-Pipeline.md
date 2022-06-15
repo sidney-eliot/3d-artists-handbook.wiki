@@ -17,9 +17,25 @@ Rigify addon is also needed.
 - **Import Animation**: `false`
 
 
-## 4. Create Control Rig
--step only needed once for every skeleton-
 
+## 4. Quick Clean Up
+Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Materials` `Textures` 
+- Put the imported Skeletal Mesh, Physics Asset and Skeleton into the `Meshes` folder
+- Put the imported Materials into the `Materials` folder
+- Pull in all textures from the file explorer to the `Textures` folder
+
+## 5. Create a Control Rig Blueprint 
+-step only needed once for every skeleton-
+1. Inside the `Rigs` folder, create a new `Control Rig` (RMB>Animation>Control Rig)
+2. Rename the `Control Rig` to `CharacterName_ControlRig` 
+3. Open `Control Rig`
+4. Click `Import Hierarchy` and select the corresponding `Skeletal Mesh` that was just imported
+5. Compile, save and close `Control Rig` BP
+
+## 6. Create an Animation Blueprint
+-step only needed once for every skeleton-
+- Inside the `Rigs` folder, create a new `Animation Blueprint` and select the corresponding `skeleton` that was just imported(RMB>Animation>Animation Blueprint)
+- Rename the `Animation Blueprint` to `CharacterName_AnimationBlueprint` 
 
 
 ---------------------------------------------------------------------------------
