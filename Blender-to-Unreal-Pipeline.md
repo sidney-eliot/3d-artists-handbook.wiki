@@ -1,16 +1,16 @@
 # In Progress
 
-## Overview
+# Overview
 This pipeline will allow for any character that is rigged in a certain way to be seamlessly imported into unreal and use pre made unreal animations as well as ones own animations. What this pipeline also allows for is for creating character with more arms or maybe more neck bones and still use all the animations from the store as well as ones own animations made for character with a normal skeleton.
 
-## 1. Install the uefy addon/script
+# 1. Install uefy addon/script
 Download the free [uefy lite version](https://www.rakiz.com/uefy-script-lite/) python script or paid [uefy pro version](http://www.rakiz.com/uefy/) python addon. For the `pro version` simply install the addon (version 2.5 and up needed). This will create a new panel called `Uefy Script Panel` located in the `Object Data Properties` tab. For the `lite version`, open it in the scripting tab and click run. It will create the same panel but with less functionality. It is important to know that the `light version` does not dynamically update, so if after running the script the control rig was renamed, the script has to be run again.
 
 Rigify addon is also needed.
 
-## 2. fill in the blender part
+# 2. fill in the blender part
 
-## 3. Import into Unreal Engine
+# 3. Import into Unreal Engine
 - **Skeleton**: If this is the first character with this type of rig `don't select skeleton`. For every other character that has that same skeleton, `select that previously imported skeleton`. (If you bring in let's say a new race with 4 arms, then for the first character of that race, select no skeleton. After that select the previously imported 4 arm skeleton for every 4 arm character)
 - **Skeletal Mesh**: Only `false` when "Skeleton" has a skeleton selected, otherwise `true`
 - **Import Mesh**: `true`
@@ -18,21 +18,21 @@ Rigify addon is also needed.
 
 
 
-## 4. Quick Clean Up
+# 4. Quick Clean Up
 Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Materials` `Textures` 
 - Put the imported Skeletal Mesh, Physics Asset and Skeleton into the `Meshes` folder
 - Put the imported Materials into the `Materials` folder
 - Pull in all textures from the file explorer to the `Textures` folder
 
-## 5. Create a Control Rig Blueprint 
+# 5. Create Control Rig Blueprint 
 1. Inside the `Rigs` folder, create a new `Control Rig` (RMB>Animation>Control Rig)
 2. Rename the `Control Rig` to `CharacterName_ControlRig`
 3. Open `CharacterName_ControlRig`
 4. Click `Import Hierarchy` and select the corresponding `Skeletal Mesh` that was just imported
 5. Compile, save and close `Control Rig` BP
 
-## 6. Create a Procedural Control Rig Blueprint
-1. Get the `CR_Mannequin_Procedural` BP from the Unreal Engine 5 third person starter project (All>Content>Characters>Mannequins>Rigs). And bring a copy of it back to your `Rigs` folder
+# 6. Create Procedural Control Rig Blueprint
+1. Get the `Procedural Control Rig` BP called `CR_Mannequin_Procedural` from the Unreal Engine 5 third person starter project (All>Content>Characters>Mannequins>Rigs). And bring a copy of it back to your `Rigs` folder
 2. Rename it to `CharacterName_ControlRig_Procedural`
 3. Open `CharacterName_CR_Mannequin_Procedural`
 4. Under Preview Scene > Mesh select the corresponding `Skeletal Mesh` that was just imported
@@ -40,9 +40,15 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
    - In all nodes called `To Swing & Twist` change the values to `X=0/Y=1/Z=0`
    - There will always be 2 nodes called `Interpolate` beside each other. Change the left ones value to `0.0` and the right ones value to `0.5`
 
-## 7. Create an Animation Blueprint
-- Inside the `Rigs` folder, create a new `Animation Blueprint` and select the corresponding `skeleton` that was just imported(RMB>Animation>Animation Blueprint)
-- Rename the `Animation Blueprint` to `CharacterName_AnimationBlueprint` 
+# 7. Create Post Process Animation Blueprint
+1. Inside the `Rigs` folder, create a new `Animation Blueprint` and select the corresponding `skeleton` that was just imported(RMB>Animation>Animation Blueprint)
+2. Rename the `Animation Blueprint` to `CharacterName_Post_Process_AnimBlueprint`
+3. Open `CharacterName_Post_Process_AnimBlueprint`
+4. Add following nodes:
+   - Input Pose node
+   - Control Rig node. In the Details panel of this node under Control Rig, select the corresponding `Procedural Control Rig` that was just created
+   - Then connect the nodes like so: Input Pose > Control Rig > Output Pose
+
 
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
