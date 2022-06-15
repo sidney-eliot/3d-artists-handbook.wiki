@@ -33,7 +33,7 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
 
 # 6. Create Procedural Control Rig Blueprint
 1. Get the `Procedural Control Rig` BP called `CR_Mannequin_Procedural` from the Unreal Engine 5 third person starter project (All>Content>Characters>Mannequins>Rigs). And bring a copy of it back to your `Rigs` folder
-2. Rename the `Procedural Control Rig` BP to `CharacterName_ControlRig_Procedural`
+2. Rename the `Procedural Control Rig` BP to `CharacterName_Procedural_ControlRig`
 3. Open the `Procedural Control Rig` BP
 4. Under Preview Scene > Mesh select the corresponding `Skeletal Mesh` that was just imported
 5. Repeat following changes across all blocks of BP nodes as often as they occur
