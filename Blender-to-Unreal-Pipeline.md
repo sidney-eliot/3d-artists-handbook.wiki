@@ -25,18 +25,24 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
 - Pull in all textures from the file explorer to the `Textures` folder
 
 ## 5. Create a Control Rig Blueprint 
--step only needed once for every skeleton-
 1. Inside the `Rigs` folder, create a new `Control Rig` (RMB>Animation>Control Rig)
-2. Rename the `Control Rig` to `CharacterName_ControlRig` 
-3. Open `Control Rig`
+2. Rename the `Control Rig` to `CharacterName_ControlRig`
+3. Open `CharacterName_ControlRig`
 4. Click `Import Hierarchy` and select the corresponding `Skeletal Mesh` that was just imported
 5. Compile, save and close `Control Rig` BP
 
-## 6. Create an Animation Blueprint
--step only needed once for every skeleton-
+## 6. Create a Procedural Control Rig Blueprint
+1. Get the `CR_Mannequin_Procedural` BP from the Unreal Engine 5 third person starter project (All>Content>Characters>Mannequins>Rigs). And bring a copy of it back to your `Rigs` folder
+2. Rename it to `CharacterName_ControlRig_Procedural`
+3. Open `CharacterName_CR_Mannequin_Procedural`
+4. Under Preview Scene > Mesh select the corresponding `Skeletal Mesh` that was just imported
+5. Repeat following changes across all blocks of BP nodes as often as they occure
+   - In all nodes called `To Swing & Twist` change the values to `X=0/Y=1/Z=0`
+   - There will always be 2 nodes called `Interpolate` beside each other. Change the left ones value to `0.0` and the right ones value to `0.5`
+
+## 7. Create an Animation Blueprint
 - Inside the `Rigs` folder, create a new `Animation Blueprint` and select the corresponding `skeleton` that was just imported(RMB>Animation>Animation Blueprint)
 - Rename the `Animation Blueprint` to `CharacterName_AnimationBlueprint` 
-
 
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
