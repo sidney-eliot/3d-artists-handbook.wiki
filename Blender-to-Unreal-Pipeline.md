@@ -75,6 +75,13 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
 9. Select the `IK Retargeting` tab(left). This is where retargeting chains are displayed. To create retargeting chains select one or multiple bones in the bone Hierarchy tab on the left, right click them and click `New Retarget Chain from Selected Bones`.
 
 Chain all bones together that are surrounded by a red box
+
+<details>
+<summary>Nodes</summary>
+
+<img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/IkRigSettingsWithBlenderRolls_UnrealEngine5.png" width="600"/>
+
+</details>
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
