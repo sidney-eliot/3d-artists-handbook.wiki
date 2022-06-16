@@ -1,7 +1,7 @@
 # In Progress
 
 # Overview
-This pipeline will allow for any character that is rigged in a certain way to be seamlessly imported into unreal and use pre made unreal animations as well as ones own animations. What this pipeline also allows for is for creating character with more arms or maybe more neck bones and still use all the animations from the store as well as ones own animations made for character with a normal skeleton.
+This pipeline will allow for any character that is rigged in a certain way to be seamlessly imported into unreal and use pre made unreal animations as well as ones own animations. What this pipeline also allows for is for creating character with more arms or maybe more neck bones and still use all the animations from the store as well as ones own animations made for character with a normal skeleton. Through retargeting, any animations even with totally other skeletons can be retargeted to yours.
 
 # 1. Install uefy addon/script
 Download the free [uefy lite version](https://www.rakiz.com/uefy-script-lite/) python script or paid [uefy pro version](http://www.rakiz.com/uefy/) python addon. For the `pro version` simply install the addon (version 2.5 and up needed). This will create a new panel called `Uefy Script Panel` located in the `Object Data Properties` tab. For the `lite version`, open it in the scripting tab and click run. It will create the same panel but with less functionality. It is important to know that the `light version` does not dynamically update, so if after running the script the control rig was renamed, the script has to be run again.
