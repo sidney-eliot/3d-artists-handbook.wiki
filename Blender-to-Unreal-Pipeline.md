@@ -83,17 +83,20 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
 
 </details>
 
-10. Select `Full Body Ik Slover` again and right click the bones with green dots in the image above and click `Add Settings to Selected Bone`. After adding settings adjust the settings in the `Details` panel to what is seen in the image above
+10. Select `Full Body Ik Slover` again and right click the bones with green dots in the image above and click `Add Settings to Selected Bone`. After adding settings adjust the settings in the `Details` panel to what is seen in the image above. As seen in the picture the `hand_l_goal settings` have to also changed
 
 11. Lastly go to the `IK Retargeting` panel(right). And change following `IK Goals`:
-   - For the chain `upperarm_l` the IK Goal = `hand_l_Goal`
-   - For the chain `thigh_l` the IK Goal = `foot_l_Goal`
-   - Repeat for right side
+    - For the chain `upperarm_l` the IK Goal = `hand_l_Goal`
+    - For the chain `thigh_l` the IK Goal = `foot_l_Goal`
+    - Repeat for right side
 
 # 10. Create IK Rig for Animation Pack
 1. Somewhere inside the folder of the animation pack, create a new `IK Rig` and select the corresponding `skeletal Mesh` of that animation pack(RMB>Animation>IK Rig)
-2. Rename the `IK Rig` to `CharacterName_IKRig`
+2. Rename the `IK Rig` to `AnimationPackName_IKRig`
 3. Open the `IK Rig`
+4. Follow steps from section 9.. Apply some common logic when creating the bone chains, the order in which the bones is in will differ as well as the length of some of the chains.
+
+
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
