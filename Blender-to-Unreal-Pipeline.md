@@ -8,7 +8,7 @@ Download the free [uefy lite version](https://www.rakiz.com/uefy-script-lite/) p
 
 Rigify addon is also needed.
 
-# 2. fill in the blender part
+# 2. TODO fill in the blender part
 
 # 3. Import into Unreal Engine
 - **Skeleton**: If this is the first character with this type of rig `don't select skeleton`. For every other character that has that same skeleton, `select that previously imported skeleton`. (If you bring in let's say a new race with 4 arms, then for the first character of that race, select no skeleton. After that select the previously imported 4 arm skeleton for every 4 arm character)
@@ -114,14 +114,42 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
      
     If the source is the UE5 skeleton, everything will match up. Even though they have the same skeleton the animations will still need to be retargeted.
 
+7. If the rest pose of the source and target don't quite match up the animations won't perfectly transfer over. There are 3 ways of fixing it. The first way is to make sure that all the characters one makes have the same pose. This is quite unrealistic though. The second way is to have uefy at export from blender to match the pose. This has the disadvantage that the model is forcefully put in a slightly different rest pose which can mess with the model(especially around the crotch and armpit area). The third way is to temporarily give the model a different pose in the IK retargeter, this pose is only for the retargeting of animations, and the character will keeps it's original rest pose after animation export. This comes with the disadvantage of having to have all animations separate for every character with a different rest pose. All 3 ways have pros and cons. Just be aware that they don't have to perfectly line up, eyeballing it is fine.
+
+    - Way 2 (in blender) [here](https://youtu.be/SAEuZM5Hp0g?t=84)
+    - Way 3 (in unreal) [here](https://youtu.be/N7WdyAeeDrw?t=595)
+
+8. Finally when happy with the result export the animations. The Export button is at the top of the `Asset Browser` tab.
+
 # 12. Cleaning up animation
 If the animation looks kind of off, or you think something can be improved, then tweak values from all prier steps as well as maybe using different chains. If the source and target skeleton are very different, then allot of tweaking will have to be done until everything looks perfect.
+
+# WHAT'S NEXT?
+The next section will cover how to actually use your animation ready character, either for animations/ still renders or as a player controlled character in Unreal Engine 5
+
+# Links to definitely check out to understand how it works
+- [Unreal explaining skeletons/ animation theory 1](https://www.youtube.com/watch?v=FDbpHamn2eY)
+- [Unreal explaining skeletons/ animation theory 2](https://www.youtube.com/watch?v=JkcJ5bjGPsg)
+
+# Links to help when stuck
+- [Rakiz Farooq's Channel](https://www.youtube.com/c/RakizFarooq/featured)
+- [Blender to unreal video](https://www.youtube.com/watch?v=nY4Q8cYBLP8)
+- [Blender to unreal series(UE5)](https://www.youtube.com/watch?v=AhpOrqyGf0o)
+- [Blender to unreal series](https://www.youtube.com/watch?v=O-5MXyKyyhc)
+- [Unreal retargeting(UE5)](https://www.youtube.com/watch?v=_I1ldRuAr74&t)
+- [Blender to unreal series](https://www.youtube.com/watch?v=oZ14vidzSs4)
+- [Blender to unreal video](https://www.youtube.com/watch?v=SAEuZM5Hp0g)
+- [Unreal retargeting(UE5)](https://www.youtube.com/watch?v=N7WdyAeeDrw&t)
+- [Maya to unreal](https://www.youtube.com/watch?v=w3a1oHyxPl8)
+
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 
 
-
+# Sort in
 
 ## Route 1 Converting Rigify Rig to Unreal Engine Ready Rig
 - Go into unreal engine and export the `SKM_Quinn_Simple` or `SKM_Manny_Simple` Skeletal Mesh(RMB > Asset Actions > Export)
@@ -157,8 +185,6 @@ If the animation looks kind of off, or you think something can be improved, then
 
 - [Skelton System Explainded](https://www.youtube.com/watch?v=FDbpHamn2eY)
 - https://www.youtube.com/watch?v=nY4Q8cYBLP8
-
-# Sort In
 
 It is also important to know that this script breaks the rig and makes it no longer usable in blender, so one should create a backup of the blend file.
 
