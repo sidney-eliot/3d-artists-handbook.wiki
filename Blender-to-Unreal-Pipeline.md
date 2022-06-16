@@ -28,7 +28,7 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
 1. Inside the `Rigs` folder, create a new `Control Rig` (RMB>Animation>Control Rig)
 2. Rename the `Control Rig` BP to `CharacterName_ControlRig`
 3. Open the `Control Rig` BP
-4. Click `Import Hierarchy` and select the corresponding `Skeletal Mesh` that was just imported
+4. Click `Import Hierarchy` and select the corresponding `Skeletal Mesh` that was just imported (sometimes the skeletal mesh is not selectable, this makes little sense, nut re-importing can fix it)
 5. Compile, save and close the `Control Rig` BP
 
 # 6. Create Procedural Control Rig Blueprint
