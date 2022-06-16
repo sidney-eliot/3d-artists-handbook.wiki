@@ -51,7 +51,7 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
    - Then connect the nodes like so: Input Pose -> Control Rig -> Output Pose
 5. Compile, save and close the `Post Process Animation` BP
 
-# 8.
+# 8. Skeletal Mesh Settings
 1. Open `Skeletal Mesh`
 2. In Asset Details > Animation Rig, set `Default Animation Rig` to the corresponding `Control Rig` that was just created
 3. In Asset Details > Skeletal Mesh, set `Post Process Animation Blueprint` to the corresponding `Post Process Animation` that was just created
@@ -102,16 +102,20 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
 3. Open the `IK Retargeter`
 4. Set `Target IKRig Asset` to the `IK Rig` of you character/the character that should recieve the animations (Optionally one can also switch the skeletal mesh, to see the result on different meshes)
 5. In the `Asset Browser` tab you can see the result on animations
-6. If bone names don't match up between source and target skeleton, the will haver to be manually matched in the Chain `Mapping Tab`. If one of the skeleton has more bones. Some chain will have to be unassigned for everything to look correct. 
+6. If bone names don't match up between source and target skeleton, they will have to be manually matched in the `Chain Mapping` Tab. If one of the skeletons has more bones then some chain will have to be unassigned for everything to look correct. 
 
-    If the target is the UE4 skeleton, following `Target Chains` will have to be set to none:
-       -
-       -
-       -
-       -
-       -
-       -
+    If the source is the UE4 skeleton, following `Target Chains` will have to be set to none:
+
+    - All metacarpal bones (because the UE4 SK doesn't have them)
+    - `lowerarm_twist_02_l` (because the UE4 SK doesn't have them)
+    - `upperarm_twist_02_l` (because the UE4 SK doesn't have them)
+    - `lowerarm_twist_01_l` (because UE5 procedurally animates them)
+    - `upperarm_twist_01_l` (because UE5 procedurally animates them)
      
+    If the source is the UE5 skeleton, everything will match up. Even though they have the same skeleton the animations will still need to be retargeted.
+
+# 12. Cleaning up animation
+If the animation looks kind of off, or you think something can be improved, then tweak values from all prier steps as well as maybe using different chains. If the source and target skeleton are very different, then allot of tweaking will have to be done until everything looks perfect.
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
