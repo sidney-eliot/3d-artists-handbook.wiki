@@ -90,7 +90,7 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
    - For the chain `thigh_l` the IK Goal = `foot_l_Goal`
    - Repeat for right side
 
-# 10. Create IK Rig for Animation Rig
+# 10. Create IK Rig for Animation Pack
 1. Somewhere inside the folder of the animation pack, create a new `IK Rig` and select the corresponding `skeletal Mesh` of that animation pack(RMB>Animation>IK Rig)
 2. Rename the `IK Rig` to `CharacterName_IKRig`
 3. Open the `IK Rig`
