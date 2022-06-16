@@ -74,14 +74,26 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
 8. Rename the `ball_l_Goal` goal to `foot_l_Goal`. Repeat for right side bone
 9. Select the `IK Retargeting` tab(left). This is where retargeting chains are displayed. To create retargeting chains select one or multiple bones in the bone Hierarchy tab on the left, right click them and click `New Retarget Chain from Selected Bones`.
 
-Chain all bones together that are surrounded by a red box
+   Chain all bones together that are surrounded by a red box in this image:
 
 <details>
-<summary>Nodes</summary>
+<summary>Bone Hierarchy</summary>
 
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/IkRigSettingsWithBlenderRolls_UnrealEngine5.png" width="600"/>
 
 </details>
+
+10. Select `Full Body Ik Slover` again and right click the bones with green dots in the image above and click `Add Settings to Selected Bone`. After adding settings adjust the settings in the `Details` panel to what is seen in the image above
+
+11. Lastly go to the `IK Retargeting` panel(right). And change following `IK Goals`:
+   - For the chain `upperarm_l` the IK Goal = `hand_l_Goal`
+   - For the chain `thigh_l` the IK Goal = `foot_l_Goal`
+   - Repeat for right side
+
+# 10. Create IK Rig for Animation Rig
+1. Somewhere inside the folder of the animation pack, create a new `IK Rig` and select the corresponding `skeletal Mesh` of that animation pack(RMB>Animation>IK Rig)
+2. Rename the `IK Rig` to `CharacterName_IKRig`
+3. Open the `IK Rig`
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
