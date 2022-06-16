@@ -26,20 +26,20 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
 
 # 5. Create Control Rig Blueprint 
 1. Inside the `Rigs` folder, create a new `Control Rig` (RMB>Animation>Control Rig)
-2. Rename the `Control Rig` BP to `CharacterName_ControlRig`
-3. Open the `Control Rig` BP
+2. Rename the `Control Rig` to `CharacterName_ControlRig`
+3. Open the `Control Rig`
 4. Click `Import Hierarchy` and select the corresponding `Skeletal Mesh` that was just imported (sometimes the skeletal mesh is not selectable, this makes little sense, nut re-importing can fix it)
-5. Compile, save and close the `Control Rig` BP
+5. Compile, save and close the `Control Rig`
 
 # 6. Create Procedural Control Rig Blueprint
-1. Get the `Procedural Control Rig` BP called `CR_Mannequin_Procedural` from the Unreal Engine 5 third person starter project (All>Content>Characters>Mannequins>Rigs). And bring a copy of it back to your `Rigs` folder
-2. Rename the `Procedural Control Rig` BP to `CharacterName_Procedural_ControlRig`
-3. Open the `Procedural Control Rig` BP
+1. Get the `Procedural Control Rig` called `CR_Mannequin_Procedural` from the Unreal Engine 5 third person starter project (All>Content>Characters>Mannequins>Rigs). And bring a copy of it back to your `Rigs` folder
+2. Rename the `Procedural Control Rig` to `CharacterName_Procedural_ControlRig`
+3. Open the `Procedural Control Rig`
 4. Under Preview Scene > Mesh select the corresponding `Skeletal Mesh` that was just imported
 5. Repeat following changes across all blocks of BP nodes as often as they occur (Ctrl + F can help)
    - In all nodes called `To Swing & Twist` change the values to `X=0/Y=1/Z=0`
    - There will always be 2 nodes called `Interpolate` beside each other. Change the left ones value to `0.0` and the right ones value to `0.5`
-6. Save and close the `Procedural Control Rig` BP
+6. Save and close the `Procedural Control Rig`
 
 # 7. Create Post Process Animation Blueprint
 1. Inside the `Rigs` folder, create a new `Animation Blueprint` and select the corresponding `skeleton` that was just imported(RMB>Animation>Animation Blueprint)
@@ -63,8 +63,18 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
    - Set `pelvis` bone to `Animation Scaled` mode
 7. Switch to Skeleton mode (top right) and make sure the correct `Skeleton` is selected under Preview Scene > Mesh (If beside that there is an apply to asset button, click it)
 
+# 9. Create IK Rig
+1. Inside the `Rigs` folder, create a new `IK Rig` and select the corresponding `skeletal Mesh` that was just imported(RMB>Animation>IK Rig)
+2. Rename the `IK Rig` to `CharacterName_IKRig`
+3. Open the `IK Rig`
+4. Right click `pelvis` bone and click `Set Retarget Root`. 
+5. Then with `pelvis` bone selected click `Add New Solver` button and select the solver option `Full Body Ik`
+6. Select the `Full Body Ik` solver, then right click the `pelvis` bone and select `Set Root Bone on Selected Solver`
+7. Still with the `Full Body Ik` solver selected, right click `hand_l` bone and select `New IK Goal`. Do the same for the bone `ball_l`. Repeat for right side bones
+8. Rename the `ball_l_Goal` goal to `foot_l_Goal`. Repeat for right side bone
+9. Select the `IK Retargeting` tab(left). This is where retargeting chains are displayed. To create retargeting chains select one or multiple bones in the bone Hierarchy tab on the left, right click them and click `New Retarget Chain from Selected Bones`.
 
-
+Chain all bones together that are surrounded by a red box
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
