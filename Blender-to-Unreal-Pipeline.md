@@ -36,7 +36,7 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
 2. Rename the `Procedural Control Rig` BP to `CharacterName_Procedural_ControlRig`
 3. Open the `Procedural Control Rig` BP
 4. Under Preview Scene > Mesh select the corresponding `Skeletal Mesh` that was just imported
-5. Repeat following changes across all blocks of BP nodes as often as they occur
+5. Repeat following changes across all blocks of BP nodes as often as they occur (Ctrl + F can help)
    - In all nodes called `To Swing & Twist` change the values to `X=0/Y=1/Z=0`
    - There will always be 2 nodes called `Interpolate` beside each other. Change the left ones value to `0.0` and the right ones value to `0.5`
 6. Save and close the `Procedural Control Rig` BP
