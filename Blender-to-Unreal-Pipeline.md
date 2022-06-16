@@ -96,7 +96,22 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
 3. Open the `IK Rig`
 4. Follow steps from section 9.. Apply some common logic when creating the bone chains, the order in which the bones is in will differ as well as the length of some of the chains.
 
+# 11. Create IK Retargeter
+1. Inside the `Rigs` folder, create a new `IK Retargeter` (RMB>Animation>IK Retargeter)
+2. Rename the `IK Retargeter` to `AnimationPackName_To_CharacterName_IKRetargeter`
+3. Open the `IK Retargeter`
+4. Set `Target IKRig Asset` to the `IK Rig` of you character/the character that should recieve the animations (Optionally one can also switch the skeletal mesh, to see the result on different meshes)
+5. In the `Asset Browser` tab you can see the result on animations
+6. If bone names don't match up between source and target skeleton, the will haver to be manually matched in the Chain `Mapping Tab`. If one of the skeleton has more bones. Some chain will have to be unassigned for everything to look correct. 
 
+    If the target is the UE4 skeleton, following `Target Chains` will have to be set to none:
+       -
+       -
+       -
+       -
+       -
+       -
+     
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
