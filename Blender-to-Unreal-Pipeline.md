@@ -119,7 +119,7 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
     - Way 2 (in blender) [here](https://youtu.be/SAEuZM5Hp0g?t=84)
     - Way 3 (in unreal) [here](https://youtu.be/N7WdyAeeDrw?t=595)
 
-8. Finally when happy with the result export the animations. The Export button is at the top of the `Asset Browser` tab.
+8. Finally when happy with the result export the animations. The Export button is at the top of the `Asset Browser` tab, select all the animations you want to export and click the button
 
 # 12. Cleaning up animation
 If the animation looks kind of off, or you think something can be improved, then tweak values from all prier steps as well as maybe using different chains. If the source and target skeleton are very different, then allot of tweaking will have to be done until everything looks perfect.
