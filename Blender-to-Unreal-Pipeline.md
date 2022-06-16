@@ -43,7 +43,7 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
 
 # 7. Create Post Process Animation Blueprint
 1. Inside the `Rigs` folder, create a new `Animation Blueprint` and select the corresponding `skeleton` that was just imported(RMB>Animation>Animation Blueprint)
-2. Rename the `Post Process Animation` BP to `CharacterName_Post_Process_AnimBlueprint`
+2. Rename the `Post Process Animation` BP to `CharacterName_Post_Process_AnimBP`
 3. Open the `Post Process Animation` BP
 4. Add following nodes:
    - Input Pose node
