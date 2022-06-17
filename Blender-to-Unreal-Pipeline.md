@@ -130,6 +130,40 @@ Inside the `CharacterX` folder, create following folders: `Meshes` `Rigs` `Mater
 # 12. Cleaning up animation
 If the animation looks kind of off, or you think something can be improved, then tweak values from all prier steps as well as maybe using different chains. If the source and target skeleton are very different, then allot of tweaking will have to be done until everything looks perfect.
 
+# Extended Setup
+### High Heels
+<details>
+<summary>Open</summary>
+Resources:
+- https://www.youtube.com/watch?v=CzbzRevmOhc
+- https://forums.unrealengine.com/t/high-heels-and-flat-feet-help/147715
+- https://www.reddit.com/r/unrealengine/comments/m1qqk0/highheels_and_non_highheels_animations_help/
+- https://forum.reallusion.com/320306/Unreal-4-Retarget-CC-20-Highheel-Flatheel-Characters
+</details>
+
+### Hair Physics
+<details>
+<summary>Open</summary>
+Resources:
+https://www.youtube.com/watch?v=T5pCaj0trAQ
+</details>
+
+### Breast/But Jiggle
+<details>
+<summary>Open</summary>
+Jiggle physic can either by integrated into the animation, simulated or a combination of both. For physics to work the rig needs bones and weight painting for breasts/ but
+Resources:
+- https://www.youtube.com/watch?v=BFE5e-XUcwo
+- https://www.youtube.com/watch?v=8NB0Z79Gzk8
+- https://www.youtube.com/watch?v=kM4owhT2bR8
+</details>
+
+### Accessories/ Extra body parts (Necklaces, Wings, Tails,...)
+<details>
+<summary>Open</summary>
+</details>
+
+
 # WHAT'S NEXT?
 The next section will cover how to actually use your animation ready character, either for animations/ still renders or as a player controlled character in Unreal Engine 5
 
@@ -155,7 +189,7 @@ The next section will cover how to actually use your animation ready character, 
 ---------------------------------------------------------------------------------
 
 
-# Sort in
+# TODO Sort in
 
 ## Route 1 Converting Rigify Rig to Unreal Engine Ready Rig
 - Go into unreal engine and export the `SKM_Quinn_Simple` or `SKM_Manny_Simple` Skeletal Mesh(RMB > Asset Actions > Export)
