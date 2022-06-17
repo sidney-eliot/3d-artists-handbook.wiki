@@ -206,3 +206,8 @@ Now it is important to decide if you want to go `route 1` or `route 2`. `Route 1
 - Then in pose mode reset all transforms and go back to object mode
 - In the `Uefy Script Panel` located in the `Object Data Properties` tab, make sure `Character:` has the correct control rig selected (The control rig rigify generates is called rig per default)
 - ...
+
+
+
+## Things to cover
+- importing
