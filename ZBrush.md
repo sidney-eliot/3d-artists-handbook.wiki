@@ -1,6 +1,13 @@
-## ZRemeshing
+# Edge Control
 
-## Reprojecting detail to ZRemesh
+# Methods
+## Sepperating part into 2
+- Slice mesh
+- DynaMesh: Enable Groups, Blur = 0 
+- If results are not as desired first set Dyna to a high value and then go back down
+# ZRemeshing
+
+# Reprojecting detail to ZRemesh
 1. Apply subD levels to sub tool
 2. ZRemesh model
 3. Duplicate sub tool
@@ -8,7 +15,7 @@
 5. Hide all other objects except for these 2
 6. Then select the ZRemeshed duplicate. Add 1 subD level and click ProjectAll. Repeat this step however often
 
-## Recreate ZBrush subdivisions in Blender
+# Recreate ZBrush subdivisions in Blender
 1. AddMultires modifier to low and and subdivision levels to it
 2. Add Shrinkwrap to low, select the high and apply it
 
@@ -18,3 +25,11 @@
 - Zbrush only understands tris and quads
 - Press Tool>Deformation>Unify. This cannot be undone.
 Or press the S.Pivot button the right shelf. This will center the model’s rotation, symmetry, etc. based on the visible polygons. Press C.Pivot later to return to how the model was originally.
+
+- Stay on the Left side (right side from model view). Reasons: Mirror and weld
+
+## Line gizom
+- Click hold to stick to surface
+- Outer circles to position transform
+- Inner circles to modify object (shift works)
+- Ctrl + Click on white circle, makes view align to line
