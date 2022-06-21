@@ -1,10 +1,20 @@
 # Edge Control
+## Creasing for subDiv
+- ZModler or creasing menu
+
+# Adding thickness
+
 
 # Methods
 ## Sepperating part into 2
 - Slice mesh
 - DynaMesh: Enable Groups, Blur = 0 
 - If results are not as desired first set Dyna to a high value and then go back down
+## Repeat bool
+- Click sticky button above transpose
+- Ctrl + Drag out new bool
+- press 1
+
 # ZRemeshing
 
 # Clip vs Trim vs Knife vs Slice
