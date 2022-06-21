@@ -7,6 +7,27 @@
 - If results are not as desired first set Dyna to a high value and then go back down
 # ZRemeshing
 
+# Clip vs Trim vs Knife vs Slice
+### Conclusion
+Use `Knife` to remove parts of the mesh. If knife doesn't work use `trim`(Only do straight cuts with trim!(No Alt)). If you want to remove a part of the mesh but want to keep the topology use `clip`.
+
+Use `slice` to add in edge cuts.
+
+### Clip
+- Smashes the clipped side into the model
+- Keeps topology intact
+
+### Trim
+- Removes trimmed mesh and closes the hole with the close hole operation
+- Creates issues because the close holes operation algorithm is quite simple
+
+### Knife
+- Removes knifed mesh and closes holes with it's own algorithm
+- A better version of trim
+
+### Slice 
+- Creates a clean edge loop through the mesh (and creates a new poly group)
+
 # Reprojecting detail to ZRemesh
 1. Apply subD levels to sub tool
 2. ZRemesh model
