@@ -22,7 +22,6 @@
 - [Texturing/ Baking Preperations](https://github.com/Epicrex/3DArtistsHandbook/wiki/Texturing-and-Baking-Preparations)
 - [Texturing](https://github.com/Epicrex/3DArtistsHandbook/wiki/Texturing)
 - [Baking](https://github.com/Epicrex/3DArtistsHandbook/wiki/Baking)
-- [Blender Shader Nodes](https://github.com/Epicrex/3DArtistsHandbook/wiki/Blender-Shader-Nodes)
 
 ### Presentation
 - [Rigging](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rigging)
