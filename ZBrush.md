@@ -3,7 +3,7 @@
 - ZModler or creasing menu
 
 # Adding thickness
-
+- ZModler Qmesh/Extrude
 
 # Methods
 ## Sepperating part into 2
