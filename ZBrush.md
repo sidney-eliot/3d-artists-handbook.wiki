@@ -1,7 +1,10 @@
 # ZPR vs ZTL
 ZPR = Entire Project
 ZTL = Selected Tool
+<details>
+<summary>Comparison</summary>
 ![image](https://user-images.githubusercontent.com/85735034/175964546-ad25c0a2-0fda-4edd-bab5-97221b1d6733.png)
+</details>
 
 # Edge Control
 ## Creasing for subDiv
