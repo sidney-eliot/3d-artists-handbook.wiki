@@ -4,6 +4,7 @@
 - ZTL = Selected Tool
 <details>
 <summary>Strategy</summary>
+
 - Save as ZTL every once and a while during the day
 - At the end of the day save as ZPR and ZTL
 - If during the day ZBrush crashes use auto saves to get back undo history
