@@ -1,10 +1,40 @@
 # ZPR vs ZTL
+
 - ZPR = Entire Project
 - ZTL = Selected Tool
+
 <details>
 <summary>Comparison</summary>
 
-![image](https://user-images.githubusercontent.com/85735034/175964546-ad25c0a2-0fda-4edd-bab5-97221b1d6733.png)
+|Feature|ZPR|ZTL
+|:-:|:-:|:-:
+|Tools|All|Selected Only
+|File Size|Big|Light weight
+|Undo History|✓|
+|Project Settings|✓|
+|Non-Default Materials|✓|
+|Gird Image Reference|✓|
+|Keyframes|✓|
+|Poly Groups|✓|✓
+|Textures, Displacement and Normal Maps|✓|✓
+|Poly Paint|✓|✓
+|Creasing|✓|✓
+
+</details>
+
+
+<details>
+<summary>Location</summary>
+
+ZPR
+```
+File > Save As
+```
+
+ZTL
+```
+Tool > Save As
+```
 
 </details>
 
