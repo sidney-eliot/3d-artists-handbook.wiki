@@ -1,6 +1,6 @@
 # ZPR vs ZTL
-ZPR = Entire Project
-ZTL = Selected Tool
+- ZPR = Entire Project
+- ZTL = Selected Tool
 <details>
 <summary>Comparison</summary>
 
