@@ -20,8 +20,8 @@
 ### Texture
 - [UV Unwrapping](https://github.com/Epicrex/3DArtistsHandbook/wiki/UV-Unwrapping)
 - [Texturing/ Baking Preperations](https://github.com/Epicrex/3DArtistsHandbook/wiki/Texturing-and-Baking-Preparations)
-- [Texturing](https://github.com/Epicrex/3DArtistsHandbook/wiki/Texturing)
 - [Baking](https://github.com/Epicrex/3DArtistsHandbook/wiki/Baking)
+- [Texturing](https://github.com/Epicrex/3DArtistsHandbook/wiki/Texturing)
 
 ### Presentation
 - [Rigging](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rigging)
