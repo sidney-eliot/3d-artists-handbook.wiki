@@ -7,6 +7,7 @@ Normals or shading is very important and can dramatically alter the bake. Bad no
 
 <details>
 <summary>Smoothing/shading Resources </summary>
+
 - https://www.youtube.com/watch?v=ciXTyOOnBZQ&feature=youtu.be
 
 - [Polycount thread](https://polycount.com/discussion/107196/making-sense-of-hard-edges-uvs-normal-maps-and-vertex-counts)
