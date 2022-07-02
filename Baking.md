@@ -93,4 +93,7 @@ Skews can be toggled in the low menu and can be edited there as well. Editing th
 
 Marmoset automatically creates skews by looking at the face normals of the low poly mesh and the cage normals. However one can also manually edit the skews with a paint mask. 
 
+### Other
+- floaters create ao map height offset
+
 https://marmoset.co/posts/toolbag-baking-tutorial/
