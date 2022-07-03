@@ -96,5 +96,5 @@ Marmoset automatically creates skews by looking at the face normals of the low p
 ### Other
 - floaters create ao map height offset
 - when painting skews often white spots that don't need it need to be painted so ao looks correct
-
+- Make islands as big as possible this reduces space because every island needs its own padding. For very long pieces however it still makes sense to split it into smaller islands
 https://marmoset.co/posts/toolbag-baking-tutorial/
