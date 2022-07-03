@@ -108,3 +108,4 @@ Select faces in edit mode, then switch to vertex paint mode and toggle mask sele
 
 # Sort in
 - A smoothing/shading split always needs a UV split but a UV split doesn't always need a smoothing/shading split
+- If shading looks of on some pieces at the center mirror point, add a sharp edge at the center line
