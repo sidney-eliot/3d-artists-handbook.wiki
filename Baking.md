@@ -95,5 +95,6 @@ Marmoset automatically creates skews by looking at the face normals of the low p
 
 ### Other
 - floaters create ao map height offset
+- when painting skews often white spots that don't need it need to be painted so ao looks correct
 
 https://marmoset.co/posts/toolbag-baking-tutorial/
