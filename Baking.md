@@ -48,14 +48,11 @@ Reasons why AO looks bad:
 - Not enough AO rays
 - Not enough texture resolution
 
-## Bake Groups
-
-
 ## Things to be aware of
-- Sometimes when rebaking or auto importing the modified mesh the wrong normal map will be displayed. Re toggle preview and when that doesn't help delete the preview material
+- Sometimes when rebaking or auto importing the modified mesh, the wrong normal map will be displayed. Re-toggle the preview and when that doesn't help delete the preview material
 - Only use smoothed cage (default cage)
 - Use Mikk/ xNormal as the tangent space (default tangent space)
-- Triangulate the mesh, every software triangulates differently so Triangulating in the modeling software instead of auto triangulation in marmoset will avoid issues (If you are using Maya, you may want to lock the mesh normals first, as the mesh normals change upon triangulation). However this comes with the con of not being able to do nice wireframe showcase renders (Triangulate high).
+
 - When one wants to use 8bit one should turn Dither on which removes banding by adding noise. For 16 bit Dither should not be on and to get 32 bit one needs to use PSD as file extension
 - If marmoset is hard lagging it most likely is because quick bake is on
 - If the origin is not at the center of the object the skews will be way to long (only affects interface)
