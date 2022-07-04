@@ -121,3 +121,7 @@ Select faces in edit mode, then switch to vertex paint mode and toggle mask sele
 # Sort in
 - A smoothing/shading split always needs a UV split but a UV split doesn't always need a smoothing/shading split
 - If shading looks of on some pieces at the center mirror point, add a sharp edge at the center line
+- floaters create ao map height offset
+- when painting skews often white spots that don't need it need to be painted so ao looks correct
+- Make islands as big as possible this reduces space because every island needs its own padding. For very long pieces however it still makes sense to split it into smaller islands + less islands make the model look better because of less seams
+https://marmoset.co/posts/toolbag-baking-tutorial/
