@@ -74,6 +74,13 @@ Use low settings for test bakes
 </details>
 
 
+## Skews
+Skews is a Marmoset only feature that allows for the normals to be edited realtime and immeditaly shows the rebaked result. This however does not replace the initial correction of normals.
+
+Skews can be toggled in the low menu and can be edited there as well. Editing the skew will make it red and make the normal point in a 90° angle form the face. The skew should (if at all) be painted at spots where screws, rivets and other detail is baked.
+
+Marmoset automatically creates skews by looking at the face normals of the low poly mesh and the cage normals. However one can also manually edit the skews with a paint mask. 
+
 ## Things to be aware of in Marmoset
 - Sometimes when re-baking or auto importing the modified mesh, the wrong normal map will be displayed. Re-toggle the preview and when that doesn't help delete the preview material
 - Only use smoothed cage (default cage)
@@ -87,11 +94,3 @@ Use low settings for test bakes
 
 ## Links
 https://marmoset.co/posts/toolbag-baking-tutorial/
-
-
-## Skews
-Skews is a Marmoset only feature that allows for the normals to be edited realtime and immeditaly shows the rebaked result. This however does not replace the initial correction of normals.
-
-Skews can be toggled in the low menu and can be edited there as well. Editing the skew will make it red and make the normal point in a 90° angle form the face. The skew should (if at all) be painted at spots where screws, rivets and other detail is baked.
-
-Marmoset automatically creates skews by looking at the face normals of the low poly mesh and the cage normals. However one can also manually edit the skews with a paint mask. 
