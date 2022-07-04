@@ -6,7 +6,12 @@
 - Triangulate the high mesh and make sure the low has no N-gons. Every software triangulates differently so Triangulating in the modeling software instead of auto triangulation in marmoset will avoid issues (If you are using Maya, you may want to lock the mesh normals first, as the mesh normals change upon triangulation). However this comes with the con of not being able to nicely showcase the wireframe. So one should only Triangulate the high. When you notice quads on the low are triangulating badly manually triangulate those quads in the modeling software
 
 # Normals
-Normals or shading is very important and can dramatically alter the bake. Bad normals will result in a multitude of issues, some of them being grid patterns, black spots, bad angles of baked detail. 
+Normals or shading is very important and can dramatically alter the bake. Bad normals will result in a multitude of issues, some of them being grid patterns, black spots, bad angles of baked detail.
+
+The ultimate rule of thumb:
+```
+A smoothing/shading split always needs a UV split but a UV split doesn't always need a smoothing/shading split
+```
 
 <details>
 <summary>Smoothing/shading Resources </summary>
@@ -29,7 +34,7 @@ How the shading is done on the high does not matter as long as the shading looks
 
 #### Hardsurface:
 
-After UV unwrapping, select the seams and mark them as sharp edges. This works for almost all seams however there will be some seams where one should remove the sharp edges again, on flat surfaces for example. Then turn on auto smooth and. Problems can often be fixed by setting smooth angle to 100°.
+After UV unwrapping, select the seams and mark them as sharp edges. This works for almost all seams however there will be some seams where one should remove the sharp edges again, on flat surfaces for example. Then turn on auto smooth or use hard ops. Problems can often be fixed by setting smooth angle to 100°.
 
 #### Organic:
 
@@ -120,7 +125,7 @@ Select faces in edit mode, then switch to vertex paint mode and toggle mask sele
 - http://liu.diva-portal.org/smash/get/diva2:462098/FULLTEXT01.pdf
 
 # Sort in
-- A smoothing/shading split always needs a UV split but a UV split doesn't always need a smoothing/shading split
+
 - If shading looks of on some pieces at the center mirror point, add a sharp edge at the center line
 - floaters create ao map height offset
 - when painting skews often white spots that don't need it need to be painted so ao looks correct
