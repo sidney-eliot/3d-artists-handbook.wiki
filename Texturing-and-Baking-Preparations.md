@@ -76,13 +76,16 @@ Assign different materials to parts of the topology, color can be blank for all.
 ### Method 2 (Vertex Colors)
 Select faces in edit mode, then switch to vertex paint mode and toggle mask selected faces. Then press Shift + K to fill with selected color. To keep colors consistent, add them to the vertex color palette.
 
+# Materials
+- The high object needs a blank material, however bakers like marmoset will do this for you
+- Remove all materials from both low and high before export. Alternatively one can also delete them in the baker or disable material export
 
 # Extra
-- The high object needs a blank material, however bakers like marmoset will do this for you
+
 
 # Exporting
-- Export all high objects that should be on the same atlas do the same for low in separate files (```Gun_low.obj```  ```Gun_high.obj```)
-- Only the UVs, Normals and Vertex Colors/Material Color (for Color ID map) are needed
+- Export all high objects that should be on the same atlas do the same for the low in separate file (```Armor_low.obj```  ```Armor_high.obj```)
+- Only the Mesh, UVs, Normals are needed (And optionally:  Materials/ Vertex Colors on the low, for the Color ID map)
 
 ### Export File Types
 |Features|FBX|OBJ|gITF|Alembic
@@ -97,7 +100,7 @@ Select faces in edit mode, then switch to vertex paint mode and toggle mask sele
 |Material(limited)|yes|yes|yes
 |Texture||||
 |-|-|
-|Clean Up||Resets rotation, scale and position to 0,0,0. Deletes all vertex information and unused UVs, vertex groups|
+|Clean Up||Resets rotation, scale and position to 0,0,0. Deletes all vertex information, unused UVs and vertex groups|
 |-|-|
 |Bones|yes|
 |Animation information|yes|no|yes|yes
