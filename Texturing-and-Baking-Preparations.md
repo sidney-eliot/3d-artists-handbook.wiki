@@ -65,12 +65,14 @@ Gun_low_02
 ```
 
 # Color ID mapping
-This is a convenience step which saves time in the long run. Make sure the color Id map only has flat colors, so no anti aliasing. If the baker doesn't support that, substance painter has a tolerance slider for the id map which is ok as a las resort.
+This is a convenience step which makes masking easier and more precise. Though this step saves time, it sometimes doesn't because of having to fiddle with masking the colors, for more organic models hand panting masks often is faster an gives the same results. 
 
-### Method 1
+Make sure the color Id map only has flat colors, so no anti aliasing. If the baker doesn't support that, substance painter has a tolerance slider for the id map which is ok as a last resort. 
+
+### Method 1 (Materials)
 Assign different materials to parts of the topology, color can be blank for all. Then import into baker/ texturing software, make sure to have export materials on. For this method the Object ID map needs to be baked (Marmoset)
 
-### Method 2
+### Method 2 (Vertex Colors)
 Select faces in edit mode, then switch to vertex paint mode and toggle mask selected faces. Then press Shift + K to fill with selected color. To keep colors consistent, add them to the vertex color palette.
 
 
