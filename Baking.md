@@ -26,7 +26,7 @@ These passes are only needed if one wants to texture in marmoset or is working w
 
 
 ## Bake Settings
-Use low settings for testing
+Use low settings for test bakes
 - Turn on Multilayer PSD when using PSD's
 - Bit depth: 32
 - Samples:64
