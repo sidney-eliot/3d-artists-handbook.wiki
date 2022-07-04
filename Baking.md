@@ -90,7 +90,7 @@ https://marmoset.co/posts/toolbag-baking-tutorial/
 
 
 ## Skews
-Skews is a Marmoset only feature that allow for the normals to be edited realtime and immeditaly shows the rebaked result. This however does not replace the initial correction of normals.
+Skews is a Marmoset only feature that allows for the normals to be edited realtime and immeditaly shows the rebaked result. This however does not replace the initial correction of normals.
 
 Skews can be toggled in the low menu and can be edited there as well. Editing the skew will make it red and make the normal point in a 90° angle form the face. The skew should (if at all) be painted at spots where screws, rivets and other detail is baked.
 
