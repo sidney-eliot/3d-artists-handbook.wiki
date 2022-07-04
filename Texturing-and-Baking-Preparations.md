@@ -16,11 +16,11 @@ Normals or shading is very important and can dramatically alter the bake. Bad no
 
 ### All things that will manipulate normals
 - Shading
-- Baking cage (fix by exporting a custom cage to the baker or modifying the cage in the baker)
+- Baking cage
 - Normal direction (fix by flipping normals Alt + N)
 - Skews (realtime editing of normals)
 
-### -> Shading
+### -> SHADING
 
 How the shading is done on the high does not matter as long as the shading looks good. In most cases shade smooth/ no shading is desired however manually manipulating the normals can give better results
 
@@ -30,10 +30,13 @@ After UV unwrapping, select the seams and mark them as sharp edges. This works f
 
 #### Organic:
 
-### -> Cage
+### -> BAKING CAGE
 The cage helps for raycasting to know from where to cast the rays and when to kill the ray. The cage should extend far enough to cover the highest points of the high poly mesh. The cage is almost always a bigger/ solidified version of the low and should never be done by hand if the baker doesn't generate a cage for you then that baker is not a good baker. Making cages is not hard but when working with many objects it's a complete waste of time. Marmoset and Substance generate cages, bakers like blender and maya currently do not. 
 
-Sometimes however with more complex objects one has to import a custom made cage.
+Sometimes however with more complex objects the generated cage will not work, then one can either:
+- Hand paint the cage distance
+- Import a custom cage
+- Split the object into separate parts
 
 # UV Unwrapping
 Only the low objects need to be UV unwrapped. 
