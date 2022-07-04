@@ -82,7 +82,7 @@ Use low settings for test bakes
 - If marmoset is hard lagging it most likely is because quick bake is on
 - If the origin is not at the center of the object the skews will be way to long (only affects interface)
 - Marmoset bakes on the right side per default. So one either has to work on the right side (which is good habit) or have everything mirrored
-- Be aware of hidden meshes option. When toggled everything that is hidden will not be used for the bake
+- Be aware of hidden the meshes option. When toggled everything that is hidden will not be used for the bake
 
 
 ## Links
