@@ -64,7 +64,7 @@ Gun_low_01
 Gun_low_02
 ```
 
-# Color ID mapping
+# Color ID Mapping
 This is a convenience step which makes masking easier and more precise. Though this step saves time, it sometimes doesn't because of having to fiddle with masking the colors, for more organic models hand panting masks often is faster an gives the same results. 
 
 Make sure the color Id map only has flat colors, so no anti aliasing. If the baker doesn't support that, substance painter has a tolerance slider for the id map which is ok as a last resort. 
