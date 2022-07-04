@@ -1,12 +1,21 @@
-# Marmoset baking
-[Official Marmoset baking guide](https://marmoset.co/posts/toolbag-baking-tutorial/)
-## Texture setup
-This is not needed for most normal map baking workflows
-- Gloss is roughness inverted, so check invert beside gloss or switch gloss to roughness
-- 32bit .exr need linear color space
+# GENERAL
+## Why my Ambient Occlusion looks bad?
+- High poly mesh not high enough
+- Not enough samples
+- Play with ignore groups (located under every high object)
+- Not enough AO rays
+- Not enough texture resolution
 
-## Bake passes
-### Baking passes
+## Why my Normal map looks bad?
+- Bad baked corners can be a result of not enough texture resolution
+- Usage of SubD
+
+
+## What Passes to use?
+<details>
+<summary>Bake Passes</summary>
+
+### General Passes
 - Normals
 - Ambient Occlusion
 - Curvature
@@ -15,7 +24,7 @@ This is not needed for most normal map baking workflows
 - Object ID (optional)
 - UV Island (optional)
 
-### Other passes
+### Other Passes
 These passes are only needed if one wants to texture in marmoset or is working with a textured high that should be baked down to a low
 - Albedo
 - Albedo(Metal), metalness is wrong
@@ -24,8 +33,31 @@ These passes are only needed if one wants to texture in marmoset or is working w
 - Alpha Mask
 - Wireframe
 
+</details>
 
-## Bake Settings
+## A great way to bake normals for every situation
+
+Use 32bit Open EXR if the software doesn't support that use PSD or 32 bit PNG make sure the image is made of floats and not bytes in blender this is visible behind the channels. Also always go for 32 bit even if you don't want the final normal map to be 32 bit.
+
+If 32 bit channels is the desired depth than you are done if not open it in PS or CSP and change mode from 32bits to desired bit depth make sure to switch the method to Exposure and Gamma. This downresing will result in terrible dithering, which can be easily be removed. PS: Use the color bucket with the color R:128 G:128 B:255, a tolerance of 10, Anti-alias off and contiguous off. Then color fill the flat space which is blue.
+
+# MARMOSET SPECIFIC
+[Official Marmoset baking guide](https://marmoset.co/posts/toolbag-baking-tutorial/)
+
+## Texture Map Setup
+<details>
+<summary>Texture Map Setup</summary>
+
+This is not needed for most normal map baking workflows
+- Gloss is roughness inverted, so check invert beside gloss or switch gloss to roughness
+- 32bit .exr need linear color space
+
+</details>
+
+## What Settings to use?
+<details>
+<summary>Bake Settings</summary>
+
 Use low settings for test bakes
 - Turn on Multilayer PSD when using PSD's
 - Bit depth: 32
@@ -39,56 +71,27 @@ Use low settings for test bakes
 - Padding Size:
 - Soften:
 
+</details>
 
-## Ambient occlusion
-Reasons why AO looks bad:
-- High poly not high enough
-- Not enough samples
-- Ignore groups off
-- Not enough AO rays
-- Not enough texture resolution
 
-## Things to be aware of
-- Sometimes when rebaking or auto importing the modified mesh, the wrong normal map will be displayed. Re-toggle the preview and when that doesn't help delete the preview material
+## Things to be aware of in Marmoset
+- Sometimes when re-baking or auto importing the modified mesh, the wrong normal map will be displayed. Re-toggle the preview and when that doesn't help delete the preview material
 - Only use smoothed cage (default cage)
 - Use Mikk/ xNormal as the tangent space (default tangent space)
-
 - When one wants to use 8bit one should turn Dither on which removes banding by adding noise. For 16 bit Dither should not be on and to get 32 bit one needs to use PSD as file extension
 - If marmoset is hard lagging it most likely is because quick bake is on
 - If the origin is not at the center of the object the skews will be way to long (only affects interface)
 - Marmoset bakes on the right side per default. So one either has to work on the right side (which is good habit) or have everything mirrored
-
-# Sort in
-In depth: [Choosing image page](Choosing-the-correct-image-format)
-
-Best way to bake normals for every situation
-
-Use 32bit Open EXR if the software doesn't support that use PSD or 32 bit PNG make sure the image is made of floats and not bytes in blender this is visible behind the channels. Also always go for 32 bit even if you don't want the final normal map to be 32 bit.
-
-If 32 bit channels is the desired depth than you are done if not open it in PS or CSP and change mode from 32bits to desired bit depth make sure to switch the method to Exposure and Gamma. This downresing will result in terrible dithering, which can be easily be removed. PS: Use the color bucket with the color R:128 G:128 B:255, a tolerance of 10, Anti-alias off and contiguous off. Then color fill the flat space which is blue.
+- Be aware of hidden meshes option. When toggled everything that is hidden will not be used for the bake
 
 
 ## Links
 https://marmoset.co/posts/toolbag-baking-tutorial/
 
-## Sort this in
 
-- Now for the most important thing make sure the normal map is set to Non-Color. It will look terrible at the edges if this is forgotten.
-
-- No matter high extreme the detail, everything can be baked, the question is does it make sense. Baking is essential in the games industry.
-
-- Bad baked corners can be a result of to low res
-- Usage of SubD
-- use hidden meshes
----
-- also cover atlases
-
-### Skews:
+## Skews
 Skews is a Marmoset only feature that allow for the normals to be edited realtime and immeditaly shows the rebaked result. This however does not replace the initial correction of normals.
 
 Skews can be toggled in the low menu and can be edited there as well. Editing the skew will make it red and make the normal point in a 90° angle form the face. The skew should (if at all) be painted at spots where screws, rivets and other detail is baked.
 
 Marmoset automatically creates skews by looking at the face normals of the low poly mesh and the cage normals. However one can also manually edit the skews with a paint mask. 
-
-### Other
-
