@@ -56,12 +56,12 @@ The name indicates the low and high match however it does not indicate what is p
 Not case sensitive. And needs to end with ```..._low``` or can also be ```..._low_...``` (Marmoset).
 1/01/001 all works as long as it is consistent.
 ```
-Armor_high_01 
-Armor_high_02
+Armor_high_001 
+Armor_high_002
 ```
 ```
-Armor_low_01
-Armor_low_02 (mostly the low will only have one piece)
+Armor_low_001
+Armor_low_002 (mostly the low will only have one piece)
 ```
 
 # Color ID Mapping
