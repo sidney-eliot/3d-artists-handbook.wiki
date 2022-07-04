@@ -50,11 +50,12 @@ More in [UV](https://github.com/Epicrex/3DArtistsHandbook/wiki/UV-Unwrapping) pa
 
 
 # Naming Conventions
-The name indicates the low and high match however it does not indicate what is put on the same atlas, that depends on what was exported together in the same file. Numbers can be added to the high and low name to make them a baking match. Adding no number is fine if there is only one low/ high
+The name indicates the low and high match however it does not indicate what is put on the same atlas, that depends on what was exported together in the same file. Numbers can be added to match more highs with a low. Use batch renamer to rename objects.
+- Needs to end with ```..._low``` or can also be ```..._low_...``` (Marmoset)
+- Not case sensitive
+- 1/01/001 all works as long as it is consistent
+- Adding no number is fine if there is only one low/ high
 
-
-Not case sensitive. And needs to end with ```..._low``` or can also be ```..._low_...``` (Marmoset).
-1/01/001 all works as long as it is consistent.
 ```
 Armor_high_001 
 Armor_high_002
