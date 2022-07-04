@@ -26,9 +26,9 @@
 
 ### Other Passes
 These passes are only needed if one wants to texture in marmoset or is working with a textured high that should be baked down to a low
-- Albedo
-- Albedo(Metal), metalness is wrong
-- Roughness or Gloss?
+- Color (called "Albedo" in Marmoset)
+- Metallic (called "Albedo(Metal)" in Marmoset)
+- Roughness (Use "Roughness" or "Gloss" depending on where you plugged the texture into)
 - Bloom
 - Alpha Mask
 - Wireframe
