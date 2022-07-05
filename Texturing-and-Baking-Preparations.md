@@ -5,6 +5,10 @@
 - Delete all polys that aren't seen, sometimes this means adding in a bit of extra cuts to remove more faces. `some extra cuts < more texture space`
 - Triangulate the high mesh and make sure the low has no N-gons. Every software triangulates differently so Triangulating in the modeling software instead of auto triangulation in marmoset will avoid issues (If you are using Maya, you may want to lock the mesh normals first, as the mesh normals change upon triangulation). However this comes with the con of not being able to nicely showcase the wireframe. So one should only Triangulate the high. When you notice quads on the low are triangulating badly manually triangulate those quads in the modeling software
 
+### Floaters
+- Floaters create AO map height offset (makes AO map look bad around floater)
+- Make sure floater has the exact angle of the the face below
+
 # Normals
 Normals or shading is very important and can dramatically alter the bake. Bad normals will result in a multitude of issues, some of them being grid patterns, black spots, bad angles of baked detail.
 
@@ -123,7 +127,6 @@ Select faces in edit mode, then switch to vertex paint mode and toggle mask sele
 # Sort in
 
 - If shading looks of on some pieces at the center mirror point, add a sharp edge at the center line
-- floaters create ao map height offset
+
 - when painting skews often white spots that don't need it need to be painted so ao looks correct
-- Make islands as big as possible this reduces space because every island needs its own padding. For very long pieces however it still makes sense to split it into smaller islands + less islands make the model look better because of less seams
 https://marmoset.co/posts/toolbag-baking-tutorial/
