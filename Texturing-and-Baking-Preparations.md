@@ -1,3 +1,15 @@
+# Great Resources
+
+Great polycount pages:
+   - [Understanding averaged normals and ray projection](https://polycount.com/discussion/81154/understanding-averaged-normals-and-ray-projection-who-put-waviness-in-my-normal-map)
+   - [Making sense of hard edges, uvs, normal maps](https://polycount.com/discussion/107196/youre-making-me-hard-making-sense-of-hard-edges-uvs-normal-maps-and-vertex-counts/p1)
+   - [Bit Depths, Banding and Normal Maps](https://polycount.com/discussion/148303/of-bit-depths-banding-and-normal-maps/p1)
+   - [Making sense of skewed normal map details](https://polycount.com/discussion/147227/skew-you-buddy-making-sense-of-skewed-normal-map-details/p1)
+
+Other great pages:
+   - [Marmoset Official Baking Page](https://marmoset.co/posts/toolbag-baking-tutorial/)
+   - [A Practical Guide On Normal Mapping for Games](https://docs.google.com/document/d/0B02lElvs8BcvYllmQWpXUGxod3M/edit?resourcekey=0-qyVFd0vGiqJl56hPbOnRWw)
+
 # Mesh
 - Try to keep the silhouette of the high and low mesh as close to each other as possible
 - Try to strategically use subD modifiers, they will allot of the times be the cause for badly baked edges. For pieces that don't play a big role in the silhouette subD is fine
@@ -52,7 +64,7 @@ Sometimes however with more complex objects the generated cage will not work, th
 
 # UV Unwrapping
 
-More in [UV](https://github.com/Epicrex/3DArtistsHandbook/wiki/UV-Unwrapping) page
+More in the [UV](https://github.com/Epicrex/3DArtistsHandbook/wiki/UV-Unwrapping) page
 
 
 # Naming Conventions
