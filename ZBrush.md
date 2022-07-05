@@ -4,11 +4,13 @@
 - The optimal size of the entire model is 2 units cubed (XYZ size), this is important for brushes and DynaMesh to work correctly. So no matter what one makes it should be at that unit size
 - The units can be seen either in the Size tab (Tool>Geometry>Size) or my using the legacy transform tool
 - The unify button will try to set the objects units as close as possible to 2 cubed
-
+- Export scale/ offsets is individual for every object
 - 2 units with export scale at 0 or 1 will import into blender as 2m
 - 2 units with export scale at 3 will import into blender as 6m
-
-The unify button will actually try to set the object as close as possible to 2 cubed (XYZ). 
+- Y Offset of 1 will place the characters feet perfectly on the world origin and -1 will make the head be under the world origin (this is not influenced by the export scale or object unit amount)
+- The unify button will try to set the object as close to 2 units cubed(XYZ) as possible
+- Let's say we import an object into ZBrush that is 1.8m high. ZBrush will make it's units as close to 2 as possible so one can nicely work with it, the important thing however is that it will change the export scale for that object to for this example 0.8
+- Origin does not matter when exporting to ZBrush, the relation from the volume of the object to the world origin is what matters
 
 # Workflow between ZBrush and Blender
 
