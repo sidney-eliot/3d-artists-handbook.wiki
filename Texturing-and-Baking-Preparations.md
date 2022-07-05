@@ -47,12 +47,8 @@ Sometimes however with more complex objects the generated cage will not work, th
 - Split the object into separate parts
 
 # UV Unwrapping
-Only the low objects need to be UV unwrapped. 
 
 More in [UV](https://github.com/Epicrex/3DArtistsHandbook/wiki/UV-Unwrapping) page
-
-
-
 
 
 # Naming Conventions
