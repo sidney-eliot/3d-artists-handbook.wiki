@@ -33,4 +33,4 @@ _Note that things/ entire pages are unfinished. (The title "Sort In" denotes tha
 - [Anatomy](https://github.com/Epicrex/AnatomyForArtists/wiki)
 - [Photoshop Hotkeys](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/Photoshop-Hotkeys)
 - [Clip Studio Paint Hotkeys](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/Clip-Studio-Paint-Hotekys)
-- [Courses](https://github.com/Epicrex/3DArtistsHandbookExtraEdition/wiki/Art-Courses)
+- [Art Courses](https://github.com/Epicrex/3DArtistsHandbookExtraEdition/wiki/Art-Courses)
