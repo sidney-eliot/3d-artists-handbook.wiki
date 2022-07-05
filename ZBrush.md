@@ -12,6 +12,9 @@
 - Let's say we import an object into ZBrush that is 1.8m high. ZBrush will make it's units as close to 2 as possible so one can nicely work with it, the important thing however is that it will change the export scale for that object to for this example 0.8
 - Origin does not matter when exporting to ZBrush, the relation from the volume of the object to the world origin is what matters
 
+- importing obj's will merge all objects into one subtool, fbx imports every object as a separate subtool
+- importing/ exporting as fbx has allot more settings than obj
+
 # Workflow between ZBrush and Blender
 
 ## Via Manual Export/ Import
