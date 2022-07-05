@@ -31,3 +31,4 @@ _Note that things/ entire pages are unfinished. (The title "Sort In" denotes tha
 - [Composition](https://github.com/Epicrex/3DArtistsHandbook/wiki/Composition)
 - [Color](https://github.com/Epicrex/3DArtistsHandbook/wiki/Color)
 - [Anatomy](https://github.com/Epicrex/AnatomyForArtists/wiki)
+- [Photoshop Hotkeys](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/Photoshop-Hotkeys)
