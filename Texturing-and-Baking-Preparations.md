@@ -1,5 +1,5 @@
 # Mesh
-- Try keep the silhouette of the high and low mesh as close to each other as possible
+- Try to keep the silhouette of the high and low mesh as close to each other as possible
 - Try to strategically use subD modifiers, they will allot of the times be the cause for badly baked edges. For pieces that don't play a big role in the silhouette subD is fine
 - When possible try to have as many mesh pieces that aren't connected as the high, connected as the low. This will reduce poly count, increase texture space and make weight painting/ animating so much easier
 - Delete all polys that aren't seen, sometimes this means adding in a bit of extra cuts to remove more faces. `some extra cuts < more texture space`
