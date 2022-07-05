@@ -559,7 +559,7 @@ https://marmoset.co/posts/toolbag-baking-tutorial/
 
 ---
 
-Floaters are lose detail pieces that float above the surface of a mesh and are baked down into the normal map. This creates the illusion that they are connected with the mesh the hover above. A bool cut floater for example can save allot of time because one does not actuly have to do a bool cut and can quickly duplicate the piece along the mesh surface without having to integrate it into the topology.
+Floaters are lose detail pieces that float above the surface of a mesh and are baked down into the normal map. This creates the illusion that they are connected with the mesh the hover above. A bool cut floater for example can save allot of time because one does not actually have to do a bool cut and can quickly duplicate the piece along the mesh surface without having to integrate it into the topology.
 
 ---
 
