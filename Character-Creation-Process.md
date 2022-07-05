@@ -12,6 +12,11 @@
 - Use an empty called "WorldOrigin" as a world origin for all modifiers that need a central point like mirrors. This has many benefits, things like allowing for the origin to be not at the center and for use of multi mirrors. One can think of it as the root bone for rigging(Make sure to hide and disable this empty so it is never touched)
 - Always make sure to remove shrinkwrap offset before applying the mod
 
+# Question to ask when doing a model for others
+- What texture res
+- Polycount budget
+- Map types
+- Texture dimensions, mostly 1x1 but sometimes games use different ratios
 
 # Sort In
 ## Workflow 1
