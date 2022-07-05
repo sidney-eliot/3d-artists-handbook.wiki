@@ -1,3 +1,21 @@
+# About Zbrush
+## Size/ Units
+- ZBrush doesn't work with real units, but a generic unit called units
+- The optimal size of the entire model is 2 units cubed (XYZ size), this is important for brushes and DynaMesh to work correctly. So no matter what one makes it should be at that unit size
+- The units can be seen either in the Size tab (Tool>Geometry>Size) or my using the legacy transform tool
+- The unify button will try to set the objects units as close as possible to 2 cubed
+
+- 2 units with export scale at 0 or 1 will import into blender as 2m
+- 2 units with export scale at 3 will import into blender as 6m
+
+The unify button will actually try to set the object as close as possible to 2 cubed (XYZ). 
+
+# Workflow between ZBrush and Blender
+
+## Via Manual Export/ Import
+
+## Via GoB/ GoZ
+
 # Saving/ Backups/ ZPR vs ZTL
 
 - ZPR = Entire Project
