@@ -28,3 +28,4 @@ _Note that things/ entire pages are unfinished. (The title "Sort In" denotes tha
 - [UnrealEngine](https://github.com/Epicrex/UnrealEngine/wiki)
 
 ## All relevant stuff from this handbook for 2D artists
+- [Composition](https://github.com/Epicrex/3DArtistsHandbook/wiki/Composition)
