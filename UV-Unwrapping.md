@@ -1,16 +1,18 @@
 # General
 ## Info
-UV Unwrapping is best in blender, by far. When UV unwrapping always use UV checker maps to better see distortion. Make sure that every part of he model that shares the same atlas texture map has the same UV checker map size.
+UV Unwrapping is best in blender, by far. When UV unwrapping it is good practice to use UV checker maps to better see distortion. Make sure that every part of the model that shares the same atlas texture map has the same UV checker map size.
 
 ## Placing seams
-
-#### Helpful stuff: 
+### Helpful stuff: 
 - Seams can be selected in select menu (Shift + G or Select > Select Similar > Seam)
 - Seams can be placed at edges that surpass an angle threshold (Select > Select Sharp Edges or Shift + G)
 - Smart UV unwrap can often do the job for hard surface objects
 - Live UV unwrap is quite helpful
 - Seams can be recreated on the model based on the UV Islands, helpful for when seams are lost or extracting smart UV unwrap seams (UV > Seams from Islands)
 - One can cycle through different UV unwraps for one model, helpful for getting the best UV unwrap (Object Data Properties > UV Maps)
+
+### Rules
+- Make islands as big as possible this reduces space because every island needs its own padding. For very long islands however, it still makes sense to split them into smaller islands. Another pro of bigger islands is that there are less islands so less seams.
 
 ## Paddings/ Margins
 Padding is important to avoid bleeding which is visible as seems on the model. Correct padding is also important for getting nice bevels when baking. Padding is between every UV island and margin between all islands and the texture borders. The amount of padding depends on the texture resolution. It also depends on how much downresing will happen. If the highest resolution is 4k and there is a low settings which downreses/mips the texture to let's say 256px, then more padding is needed. How the texture will be viewed is also important, if it's a roof tile on an atlas environment sheet, it's viewed at extremely acute angles and will be mipped/filtered to hell then more padding is generally good.
