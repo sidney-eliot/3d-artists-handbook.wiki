@@ -1,3 +1,4 @@
+Make sure to have rad [Baking prep page](https://github.com/Epicrex/3DArtistsHandbook/wiki/Texturing-and-Baking-Preparations) before baking for the best result.
 # GENERAL
 ## Why my Ambient Occlusion looks bad?
 - High poly mesh not high enough
