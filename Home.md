@@ -26,3 +26,5 @@ _Note that things/ entire pages are unfinished. (The title "Sort In" denotes tha
 
 ## Unreal Engine
 - [UnrealEngine](https://github.com/Epicrex/UnrealEngine/wiki)
+
+## All relevant stuff for 2D artists
