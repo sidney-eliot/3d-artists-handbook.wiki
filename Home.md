@@ -1,7 +1,7 @@
 ## Hi
 I'm Sidney/Epicrex. This is my knowledge pool, however it might be helpful to you as well.
 
-This is probably best suited for intermediate and advanced 3d artists and also 2d artists. My 3d workflow mostly consists of following software: Blender, ZBrsuh, Marmoset Toolbag, Substance Painter and Photoshop. So this guide will cover workflows in said software. However allot is software independent stuff.
+This is probably best suited for intermediate and advanced 3d artists as well as the "Theory" section/ [Anatomy Sub Wiki](https://github.com/Epicrex/AnatomyForArtists/wiki) also being  great for 2d artists. My 3d workflow mostly consists of following software: Blender, ZBrsuh, Marmoset Toolbag, Substance Painter and Photoshop. So this handbook will cover workflows in said software. However allot is software independent stuff.
 
 If you don't understand a term look in the [Glossary](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms).
 
