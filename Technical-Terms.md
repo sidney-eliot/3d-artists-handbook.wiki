@@ -452,6 +452,16 @@ Banding artifacts are caused by a lack of precision with 8-bit normal maps. Ther
 
 
 <details>
+<summary>Atlas/ Trim Sheet</summary>
+
+---
+
+---
+
+</details>
+
+
+<details>
 <summary>Dithering</summary>
 
 ---
