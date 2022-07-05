@@ -29,4 +29,5 @@ _Note that things/ entire pages are unfinished. (The title "Sort In" denotes tha
 
 ## All relevant stuff from this handbook for 2D artists
 - [Composition](https://github.com/Epicrex/3DArtistsHandbook/wiki/Composition)
+- [Color](https://github.com/Epicrex/3DArtistsHandbook/wiki/Color)
 - [Anatomy](https://github.com/Epicrex/AnatomyForArtists/wiki)
