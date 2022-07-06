@@ -1,5 +1,9 @@
 # The theory of physically-based rendering and shading
 
+## Links
+- [Adobe PBR Guide Part1](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1)
+- [Adobe PBR Guide Part2](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-2)
+
 ## Light Ray
 - In air light rays travel as straight lines
 
@@ -55,7 +59,3 @@ Objects with high scattering and high absorption:
 Objects with high scattering and low absorption: Smoke, milk, skin, jade, marble, fog
 ```
 <img src="https://i.imgur.com/zJ8fMq4.png" height="400">
-
-## Links
-- [Adobe PBR Guide Part1](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1)
-- [Adobe PBR Guide Part2](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-2)
