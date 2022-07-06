@@ -1,3 +1,9 @@
+# Hair/ Fur
+- [Hair Cards](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/_edit#hair-cards)
+- [Curve Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/_edit#stylized-hair-curves-arrays)
+- [Sculpted Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/_edit#sculpted-hair)
+- [Particle System Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/_edit#particle-sytem-hair)
+
 # HAIR CARDS
 ## About Hair Cards
 Hair cards, is a hair method where texture maps of hair strands are mapped to a flat hair mesh(including different passes like normals). These textures are then added to planes per material and the planes are then subdivided.
