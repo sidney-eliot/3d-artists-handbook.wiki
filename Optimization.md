@@ -1,4 +1,4 @@
-# COMPLETELY UNFINISHED
+# ⚠COMPLETELY UNFINISHED⚠
 # Poligons
 
 
@@ -10,7 +10,7 @@
 
 # Examples
 
-# ⚠ Sort in
+# Sort in
 ### Overwatch
 - Highest LOD 30k plus 15k for weapon
 - 4 LODs so: LOD 0 = 45k, LOD 1 = 22k, LOD 2 = 11k, LOD 3 = 5.5k
