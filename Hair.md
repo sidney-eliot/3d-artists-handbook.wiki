@@ -156,9 +156,9 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 ## How to use
 # PARTICLE SYTEM HAIR
 ## About Particle Hair
-Particle Hair is by far the most difficult, time consuming and frustrating as well as being unusable for games. However it is useful for making hair cards so it has it's purpose.
+Particle Hair can be very time consuming and frustrating, as well as being that good for games. However it is useful for making hair cards.
 
-Following software support particle hair: Blender, Marmoset Toolbag (XGen), Maya(XGen)
+Following software support particle hair: Blender, Marmoset Toolbag (XGen), Maya(XGen), Unreal Engine
 
 ## Particle hair in blender
 - Add part of head to vertex group
