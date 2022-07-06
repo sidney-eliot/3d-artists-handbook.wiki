@@ -7,6 +7,7 @@
 - [Artistic Side of Character Design](https://github.com/Epicrex/3DArtistsHandbook/wiki/Artistic-Side-of-Character-Design)
 - [Topology](https://github.com/Epicrex/3DArtistsHandbook/wiki/Topology)
 - [Optimization](https://github.com/Epicrex/3DArtistsHandbook/wiki/Optimization)
+- [Color](https://github.com/Epicrex/3DArtistsHandbook/wiki/Color)
 - [Texture Maps](https://github.com/Epicrex/3DArtistsHandbook/wiki/Texture-Maps)
 - [PBR](https://github.com/Epicrex/3DArtistsHandbook/wiki/PBR)
 - [Image Extension](https://github.com/Epicrex/3DArtistsHandbook/wiki/Image-Extensions)
