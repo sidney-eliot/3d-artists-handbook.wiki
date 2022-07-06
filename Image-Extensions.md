@@ -23,7 +23,6 @@ PNG:
 - RAW | Lossless compression | Lossy compression
 
 TIFF:
-- d
 - Straight Alpha, Premultiplied Alpha
 
 ### Software support
