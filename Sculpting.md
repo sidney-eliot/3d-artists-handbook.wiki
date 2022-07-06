@@ -1,14 +1,9 @@
 # ZBrush Hardsurface Sculpting
 
-## Bevel
-- Under Geometry > Dynamic Subdiv (Toggle with D untoggel with Shift + D)
+
 ## Useful stuff
 - Split unmasked points (Subtool>Split)
-- 1 Repeat last action
-- Ctrl Move to duplicate object
-- F + F frame select
 - To turn off pen pressure pref>tablet
-
 - stroke>lazy steps (smoother strokes 0.1 and lower is best, on ealos needs to decrease the intensity)
 
 general brushes
