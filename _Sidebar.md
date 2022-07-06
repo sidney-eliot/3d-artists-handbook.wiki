@@ -9,7 +9,7 @@
 - [Image Extension](https://github.com/Epicrex/3DArtistsHandbook/wiki/Image-Extensions)
 - [Topology](https://github.com/Epicrex/3DArtistsHandbook/wiki/Topology)
 - [Technical Side of Character-Design](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Side-of-Character-Design)
-- [Artistic Side of Character-Design](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Side-of-Character-Design)
+- [Artistic Side of Character-Design](https://github.com/Epicrex/3DArtistsHandbook/wiki/Artistic-Side-of-Character-Design)
 
 ### Process
 - [Hard Surface Strategies](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hard-Surface-Strategies)
