@@ -12,9 +12,6 @@
 
 
 
-
-
-
 # Pitfalls to watch out for
 - Always make sure to remove shrinkwrap offset before applying the modifier
 - Always apply transforms when it makes sense (For example it is good practice apply scale before beveling if possible)
@@ -31,22 +28,18 @@
 
 
 
-## Ultimate Workflow for everything
+# Rundown of the optimal Workflow
+Depending on if the model is hardsurface or organic the workflow will look a bit different. However it is totally possible to do everything with the organic workflow. The organic workflow is mainly in ZBrush or if you don't have ZBrush, then blenders sculptor.
+
+1. In ZBrush finish the high model
+2. Retopologize the high model in Blender, deciding what detail to keep and what detail to banish into the baked normal map
+3. Bake the high to the low to get maps like normal, ao, curvature, ...
+4. Texture the model
+
+If a piece is more hardsurface, and you decide to not use ZBrush, but your modeling software, then make sure not to care about topology when modeling. Only make sure the high with all it's bevels and SubD looks good. Is is however a good idea to work as non destructively as possible(and when going destructive to keep backups of the the non destructive pieces). Because then for the retopology the high pieces can be salvaged to save allot of time.
 
 
-### Model Creation
-Finish the model without caring about topology, however for modifiers to work well good topology still helps. While creating the model try keeping low/ non destructive versions of parts as a backup to safe time later on, but don't waste to much time with it. 
 
-### Retopology
-Retopologize the entire model. Deciding what detail to banish into the baked normal map is very hard and will be revisited in the baking part. Make sure to follow naming conventions. Lets say we have a sword the high made of 2 parts and the low retopo made of 1 part
-
-- Sculpt body and head without any details as 2 separate Objects
-- Retopologize body and head as one piece
-- Use multires on base mesh and add details
-- Bake add skin texture paint and other things that are on the bare body
-- Bake a texture out of the multires and textures
-- Make cloths, hair, eyes, jaw
-- Rigging
 
 
 
@@ -78,3 +71,14 @@ other
 
 - Have as much as logically possible merged together, to make rigging easy
 - Have as little overlaying geo as possible, to avoid rigging issues
+
+
+---
+
+- Sculpt body and head without any details as 2 separate Objects
+- Retopologize body and head as one piece
+- Use multires on base mesh and add details
+- Bake add skin texture paint and other things that are on the bare body
+- Bake a texture out of the multires and textures
+- Make cloths, hair, eyes, jaw
+- Rigging
