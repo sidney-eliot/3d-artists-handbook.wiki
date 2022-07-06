@@ -27,7 +27,7 @@ _Note that things/ entire pages are unfinished. (The title "Sort In" denotes tha
 ## Unreal Engine
 - [UnrealEngine](https://github.com/Epicrex/UnrealEngine/wiki)
 
-## All relevant stuff from this handbook for 2D artists
+## All relevant stuff from this handbook for 2D Artists
 - [Composition](https://github.com/Epicrex/3DArtistsHandbook/wiki/Composition)
 - [Color](https://github.com/Epicrex/3DArtistsHandbook/wiki/Color)
 - [Anatomy](https://github.com/Epicrex/AnatomyForArtists/wiki)
