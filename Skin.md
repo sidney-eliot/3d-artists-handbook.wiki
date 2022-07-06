@@ -2,14 +2,14 @@
 https://flippednormals.com/downloads/texture-stylized-skin-material/
 https://texturing.xyz/
 
-# Human
-## Sculpted Skin
+# Sculpted Skin
 
-## Zbrush Skin
 
-## Substance Painter Skin
+# Texturing Skin
 
-## Blender Shader Node Skin
+# High Res Skin Projecting
+
+# Blender Shader Node Skin
 - Set Principled BSDF Sub Surface Scatter mode to Random Walk
 - For Eevee turn on Subsurface refraction in the material settings
 
@@ -47,6 +47,3 @@ https://texturing.xyz/
 
     <img src="https://i.imgur.com/G23Q9AQ.png">
     </details>
-
-# Creature
-
