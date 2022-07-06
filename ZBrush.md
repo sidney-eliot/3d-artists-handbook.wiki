@@ -94,7 +94,8 @@ Tool > Save As
 - Scribe Chisel
 
 
-
+### Great Brush packs
+- https://www.artstation.com/marketplace/p/80bz/megapack-550-blender-brushes-stylized-edition-4k-alphas-included
 
 # Workflows
 ## Edge Control
