@@ -1,3 +1,5 @@
+# COMPLETELY UNFINISHED
+
 # The power of simplicity
 
 - Character Readability
