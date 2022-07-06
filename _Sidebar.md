@@ -3,13 +3,15 @@
 ### Theory
 - [Glossary](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms)
 - [Composition](https://github.com/Epicrex/3DArtistsHandbook/wiki/Composition)
-- [Optimization](https://github.com/Epicrex/3DArtistsHandbook/wiki/Optimization)
-- [PBR](https://github.com/Epicrex/3DArtistsHandbook/wiki/PBR)
-- [Texture Maps](https://github.com/Epicrex/3DArtistsHandbook/wiki/Texture-Maps)
-- [Image Extension](https://github.com/Epicrex/3DArtistsHandbook/wiki/Image-Extensions)
-- [Topology](https://github.com/Epicrex/3DArtistsHandbook/wiki/Topology)
 - [Technical Side of Character Design](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Side-of-Character-Design)
 - [Artistic Side of Character Design](https://github.com/Epicrex/3DArtistsHandbook/wiki/Artistic-Side-of-Character-Design)
+- [Topology](https://github.com/Epicrex/3DArtistsHandbook/wiki/Topology)
+- [Optimization](https://github.com/Epicrex/3DArtistsHandbook/wiki/Optimization)
+- [Texture Maps](https://github.com/Epicrex/3DArtistsHandbook/wiki/Texture-Maps)
+- [PBR](https://github.com/Epicrex/3DArtistsHandbook/wiki/PBR)
+- [Image Extension](https://github.com/Epicrex/3DArtistsHandbook/wiki/Image-Extensions)
+
+
 
 ### Process
 - [Hard Surface Strategies](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hard-Surface-Strategies)
