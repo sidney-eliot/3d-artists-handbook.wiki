@@ -166,7 +166,7 @@ Click the gizmo button to get the legacy transpose tool
 - press 1
 
 
-# Sort In
+# ⚠ Sort In
 - configs vs ui
 - Press Tool>Deformation>Unify. This cannot be undone.
 Or press the S.Pivot button the right shelf. This will center the model’s rotation, symmetry, etc. based on the visible polygons. Press C.Pivot later to return to how the model was originally.
