@@ -1,8 +1,8 @@
 # All Methods
-- [Hair Cards](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/_edit#hair-cards)
-- [Curve Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/_edit#stylized-hair-curves-arrays)
-- [Sculpted Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/_edit#sculpted-hair)
-- [Particle System Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/_edit#particle-sytem-hair)
+- [Hair Cards](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/#hair-cards)
+- [Curve Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/#stylized-hair-curves-arrays)
+- [Sculpted Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/#sculpted-hair)
+- [Particle System Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/#particle-sytem-hair)
 
 # HAIR CARDS
 ## About Hair Cards
