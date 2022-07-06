@@ -16,19 +16,19 @@ It shows subtle variations in lighting and helps your eyes detect surface detail
 
 <img src="https://i.imgur.com/tdmMtT4.png" width="800">
 
-No Ambient Occlusion
+Ambient Occlusion OFF
 
 ![No Ambient Occlusion](https://i.imgur.com/WkqM2Li.png)
 
-Ambient Occlusion
+Ambient Occlusion ON
 
 ![Ambient Occlusion](https://i.imgur.com/MkwP0Vn.png)
 
-No Ambient Occlusion
+Ambient Occlusion OFF
 
 ![No Ambient Occlusionon](https://i.imgur.com/vdGTOET.png)
 
-Ambient Occlusion
+Ambient Occlusion ON
 
 ![Ambient Occlusion](https://i.imgur.com/z6Id944.png)
 </details>
