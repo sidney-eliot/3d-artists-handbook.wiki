@@ -37,6 +37,7 @@ Chose a clay like matcap that makes it easy to see things like crevises in the m
 - Scrape>Tool Settings>Falloff>Constant
 
 # Some great addons for sculpting
-- Sculpt/Paint wheel (Easy access to sculpting tools)
-- Sculpt Layers (Import ZBrush subD levels)
 - Brush Manager
+- Sculpt Layers (Import ZBrush subD levels)
+- Sculpt/Paint wheel (Easy access to sculpting tools)
+
