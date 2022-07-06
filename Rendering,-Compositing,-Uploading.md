@@ -1,3 +1,9 @@
+# Sections
+- [Rendering](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rendering%2C-Compositing%2C-Uploading/_edit#rendering)
+- [Copositing](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rendering%2C-Compositing%2C-Uploading/_edit#compositing)
+- [Export/ Upload](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rendering%2C-Compositing%2C-Uploading/_edit#final-export)
+-[]()
+
 # Rendering
 ## Where to render
 |Renderer|Rendering|Real-Time Rendering|Showcase|Notes
@@ -33,6 +39,8 @@
 Try to not go above 3840 × 2160 res for final art pieces, for showcases higher is fine.
 
 ### Triple image
+This is a workaround for getting better res if you just want bigger images look [here](https://magazine.artstation.com/2017/01/maximizing-images-artstation/).
+
 Split render into 3 separate images to see more detail without having to zoom, and bypass file size/res limits.
 
 - 5760 x 3240 (1920 x 1080 * 3)
