@@ -47,7 +47,7 @@ If a piece is more hardsurface, and you decide to not use ZBrush, but your model
 # Resources
 
 
-# Sort In
+# ⚠ Sort In
 
 
 Links
