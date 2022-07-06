@@ -15,6 +15,7 @@
 
 
 ### Process
+- [ZBrush](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush)
 - [Hard Surface Strategies](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hard-Surface-Strategies)
 - [Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair)
 - [Skin](https://github.com/Epicrex/3DArtistsHandbook/wiki/Skin)
@@ -37,7 +38,6 @@
 - [Blender to Unreal Pipeline](https://github.com/Epicrex/3DArtistsHandbook/wiki/Blender-to-Unreal-Pipeline)
 
 ### Software Specific
-- [ZBrush](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush)
 - [Substance Painter](https://github.com/Epicrex/3DArtistsHandbook/wiki/Substance-Painter)
 - [Blender](https://github.com/Epicrex/3DArtistsHandbook/wiki/Blender)
 
