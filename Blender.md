@@ -5,6 +5,15 @@
 - Disable objects from viewport (display symbol)
 - Don't overdue it with subD levels and rather increase render subD levels
 
+# Clean up interface
+- Window>Toggle Windowed Fullscreen
+- Ctrl + Space
+- N
+- T
+- Viewport Gizmos>Navigate
+- Viewport Overlays > Text Info
+- Right click on header to disable parts at the top
+
 # Blender Texture Map Node Setup
 Mostly you will want flat materials (textures that don't manipulate the mesh), however sometimes one wants the textures to manipulate the mesh. The following 3 textures node setups are in blender.
 
