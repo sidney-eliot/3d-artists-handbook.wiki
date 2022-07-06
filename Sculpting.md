@@ -10,10 +10,9 @@ Blender to ZBrush equivalent
 |Dyntopo|Sculptris Pro
 
 # Blender sculpting workflow
-- Try to stay away from Dyntopo, it develops bad habits
-
 Do the blockout with remesher, then either hand retopo, use a clean remesh addon or skip it for now. Then to add detail use the multires modifier
 
+- Try to stay away from Dyntopo, it develops bad habits
 
 # Settings
 ## Focal Length
