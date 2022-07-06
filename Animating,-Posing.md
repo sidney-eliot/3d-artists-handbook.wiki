@@ -21,7 +21,7 @@ The only 2 file formats one can really use are .fbx and .abc(Alembic).
 - All Actions: Disable if all animations are in one action. Enable if every animation has a separate action
 - Simplify: Set to 0.10. Makes exporting take a bit longer but avoid issues especially in the face area
 
-# Sort in
+# ⚠ Sort in
 
 ### Rotation modes
 XYZ Euler: The first axis has the highest priority and the last the lowest priority.
@@ -32,6 +32,6 @@ Quaternion (WXYZ): Fixes rotation problems but has the drawback that it can't ro
 Specific rotations can also be achieved with parenting the object to a empty and making both the parent and child rotate differently for both rotations to be mixed.
 
 
-# Sort in
+## other
 
 Turn off IK stretch for arms legs and head
