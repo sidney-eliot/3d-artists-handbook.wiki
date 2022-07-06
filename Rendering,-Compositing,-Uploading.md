@@ -2,7 +2,7 @@
 - [Rendering](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rendering%2C-Compositing%2C-Uploading/_edit#rendering)
 - [Copositing](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rendering%2C-Compositing%2C-Uploading/_edit#compositing)
 - [Export/ Upload](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rendering%2C-Compositing%2C-Uploading/_edit#final-export)
--[]()
+- [Great Showcase Examples](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rendering,-Compositing,-Uploading#example-of-great-model-showcases)
 
 # Rendering
 ## Where to render
