@@ -8,7 +8,7 @@ If you don't understand a term give the [Glossary](https://github.com/Epicrex/3D
 _Note that things/ entire pages are unfinished. (The title "Sort In" denotes that those elements have not yet been integrated into the rest of the page)_
 
 ## Main
-- Pages on the right --->
+- Pages on the right 🡒
 
   _(Or bottom on mobile)_
 
