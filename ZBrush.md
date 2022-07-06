@@ -74,12 +74,36 @@ Tool > Save As
 
 </details>
 
+# Brushes
+### Main Brushes
+- Clay Buildup
+- Standard 
+- Dam Standard
+
+### Surface smothening
+- Smooth
+- Trim Dynamic
+- Hpolish (same as flatten but respects hard edges, alt for different behaviour)
+- Flatten 
+- Planar
+
+### Special Brushes
+- Bevel Arc
+- Bevel Flat
+- Pinch
+- Scribe Chisel
+
+
+
+
 # Workflows
 ## Edge Control
 There are x ways of creasing in ZBrush. By adding a crease, adding an edge loop and, adding a bevel
 ### Creasing
 - ZModler or creasing menu
 ### Bevel
+- Bevel menu
+- Bevel Brushes
 
 
 ## Adding thickness
@@ -145,4 +169,5 @@ Click the gizmo button to get the legacy transpose tool
 - configs vs ui
 - Press Tool>Deformation>Unify. This cannot be undone.
 Or press the S.Pivot button the right shelf. This will center the model’s rotation, symmetry, etc. based on the visible polygons. Press C.Pivot later to return to how the model was originally.
+
 
