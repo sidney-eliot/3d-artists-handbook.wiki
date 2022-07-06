@@ -59,6 +59,7 @@ Premultiplied alpha/ Associated alpha/ Matted alpha:
 
 ## Comparison
 Take this image with a grain of salt
+
 <img src="https://i.imgur.com/9KgTJ1c.png">
 
 
