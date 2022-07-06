@@ -38,7 +38,6 @@
 - [Blender to Unreal Pipeline](https://github.com/Epicrex/3DArtistsHandbook/wiki/Blender-to-Unreal-Pipeline)
 
 ### Software Specific
-- [Substance Painter](https://github.com/Epicrex/3DArtistsHandbook/wiki/Substance-Painter)
 - [Blender](https://github.com/Epicrex/3DArtistsHandbook/wiki/Blender)
 
 ### Other relevant wikis
