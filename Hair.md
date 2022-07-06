@@ -1,4 +1,4 @@
-# Hair/ Fur
+# All Methods
 - [Hair Cards](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/_edit#hair-cards)
 - [Curve Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/_edit#stylized-hair-curves-arrays)
 - [Sculpted Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/_edit#sculpted-hair)
