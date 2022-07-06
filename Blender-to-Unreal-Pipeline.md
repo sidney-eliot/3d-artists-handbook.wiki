@@ -182,14 +182,8 @@ The next section will cover how to actually use your animation ready character, 
 - [Unreal retargeting(UE5)](https://www.youtube.com/watch?v=N7WdyAeeDrw&t)
 - [Maya to unreal](https://www.youtube.com/watch?v=w3a1oHyxPl8)
 
----------------------------------------------------------------------------------
----------------------------------------------------------------------------------
----------------------------------------------------------------------------------
----------------------------------------------------------------------------------
----------------------------------------------------------------------------------
 
-
-# TODO Sort in
+# ⚠ Sort in ⚠
 
 ## Route 1 Converting Rigify Rig to Unreal Engine Ready Rig
 - Go into unreal engine and export the `SKM_Quinn_Simple` or `SKM_Manny_Simple` Skeletal Mesh(RMB > Asset Actions > Export)
