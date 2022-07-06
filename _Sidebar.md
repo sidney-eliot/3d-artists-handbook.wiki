@@ -18,7 +18,7 @@
 - [Hard Surface Strategies](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hard-Surface-Strategies)
 - [Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair)
 - [Skin](https://github.com/Epicrex/3DArtistsHandbook/wiki/Skin)
-- [Sculpting](https://github.com/Epicrex/3DArtistsHandbook/wiki/Sculpting)
+- [Blender Sculpting](https://github.com/Epicrex/3DArtistsHandbook/wiki/Sculpting)
 - [Blender Modifier Combos](https://github.com/Epicrex/3DArtistsHandbook/wiki/Blender-Modifier-Combos)
 
 ### Texture
