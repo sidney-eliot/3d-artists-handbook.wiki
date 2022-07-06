@@ -10,6 +10,10 @@ Vastly depends on hair style, can range from 1k tris to 10k tris. And in horizon
 ### Industry Examples
 
 ## Creating Hair Cards
+
+<details>
+<summary>Creating Hair Cards</summary>
+
 ### Different Ways To Make Hair
 There are a couple of ways of getting hair cards. The easiest is to look for pre made ones. Another good way is to use software like [Hair strand Designer](https://www.artstation.com/marketplace/p/j7PY/hair-strand-designer-v1-67-5-full-perpetual-license-free-demo-and-sample-set). Software like this creates all different maps for you. The last and most time costly way is to use particle systems to create hair and then to render some of the maps and use PS or other software to generate the others.
 
@@ -101,10 +105,13 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 - [Creating maps Substance Painter](https://youtu.be/6xBMcnx2Kkk?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=120)
 - [Full Process](https://www.youtube.com/watch?v=u6IP74f8pBo&list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&index=32)
 
-
-
+</details>
 
 ## Placing Hair Cards
+
+<details>
+<summary>Placing Hair Cards</summary>
+
 <details>
 <summary>Texture map setup in Blender</summary>
 
@@ -135,12 +142,15 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 - Keep a UV window open and try to make all faces in UV space have equal sizes
 - Try to have hair cards not clip through each other
 
-
+</details>
 
 
 # STYLIZED HAIR (Curves/ Arrays)
 ## About
 ## How to use
+<details>
+<summary>How to use</summary>
+
 - To control the hair one can use bezier curves or path curves
 - Enable Curve Handles
 - Add Circle Curve rotate on x by 90° (When scaling apply scale, but do not apply rotation or location)
@@ -150,9 +160,10 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 - Lower Curve and circle curve resolution to around 3 and use sub d mod on the hair curve
 - Make sure to use resolution increase instead of subD on Bevel Profile object for hair curve
 
+</details>
 
-# STYLIZED HAIR (Sculpted)
-## About
+# SCULPTED HAIR
+## About sculpted hair
 ## How to use
 # PARTICLE SYTEM HAIR
 ## About Particle Hair
@@ -161,6 +172,10 @@ Particle Hair can be very time consuming and frustrating, as well as being that 
 Following software support particle hair: Blender, Marmoset Toolbag (XGen), Maya(XGen), Unreal Engine
 
 ## Particle hair in blender
+
+<details>
+<summary>Particle hair in blender</summary>
+
 - Add part of head to vertex group
 - Subdivide particle close to scalp with root select and +
 - Change Number, Length and Segments
@@ -171,6 +186,8 @@ Following software support particle hair: Blender, Marmoset Toolbag (XGen), Maya
 
 Children:
 - Change Clump and roughness
+
+</details>
 
 # Links
 <details>
