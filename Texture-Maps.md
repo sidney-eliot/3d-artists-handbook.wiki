@@ -17,7 +17,7 @@ color space: sRGB
 ```
 ### Metallic Map
 ```
-known as: Metallic, Metalness, Metal
+known as: Metallic, Metalness, Metal, Albedo(Metal)
 contains: Gray scale
 controls: Reflectiveness
 more info: White is fully metallic and black is not metallic
