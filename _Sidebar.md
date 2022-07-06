@@ -8,7 +8,8 @@
 - [Texture Maps](https://github.com/Epicrex/3DArtistsHandbook/wiki/Texture-Maps)
 - [Image Extension](https://github.com/Epicrex/3DArtistsHandbook/wiki/Image-Extensions)
 - [Topology](https://github.com/Epicrex/3DArtistsHandbook/wiki/Topology)
-- [Character Creation Process](https://github.com/Epicrex/3DArtistsHandbook/wiki/Character-Creation-Process)
+- [Technical Side of Character-Design](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Side-of-Character-Design)
+- [Artistic Side of Character-Design](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Side-of-Character-Design)
 
 ### Process
 - [Hard Surface Strategies](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hard-Surface-Strategies)
