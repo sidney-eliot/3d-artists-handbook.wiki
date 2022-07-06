@@ -1,6 +1,8 @@
+# COMPLETELY UNFINISHED
+
 # Resources
-https://flippednormals.com/downloads/texture-stylized-skin-material/
-https://texturing.xyz/
+- https://flippednormals.com/downloads/texture-stylized-skin-material/
+- https://texturing.xyz/
 
 # Sculpted Skin
 
