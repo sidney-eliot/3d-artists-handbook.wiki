@@ -1,6 +1,9 @@
 # About Zbrush
-## Size/ Units
+## General things to be aware of 
+- Stay on the Left side (right side from the characters perspective). Reason: Mirror and weld
+- It is impossible to have n-gons in ZBrush. ZBrush only works with tris and quads, so when exporting to ZBrush make sure the model has no n-gons (ZBrush can also fix mesh at import).
 
+## Units/ Size
 ZBrush works with a generic/their own unit system which is called units. It is important that the entire model is always around the size of 2 units cubed (XYZ size). This is important for tools brushes and DynaMesh to work properly. So no matter what one sculpts, it should always be around that unit size. To get the desired size for exporting instead of changing the unit size, one should change the export scale. (The unify button will try to set the objects units as close as possible to 2 units cubed(XYZ)).
 
 ### How to find out units?
@@ -19,25 +22,12 @@ Let's say we import an object into ZBrush that is 1.8m high. ZBrush will make it
 If the model starts in ZBrush then the export scale needs to be at that that multiplier that the model size is correct. For example if a character has a size of 2 units in ZBrush and we want the character as 1.7m in blender, then because the unit to meter conversion is 1 to 1 we need to set the export scale from 1 to 0.85. To get the value one can either change the value and check with the transform tool or use 1.7 / 2 = 0.85. (At export ZBrush then does: 2 * 0.85 = 1.7)
 
 ## Exporting/ Importing
-FBX vs OBJ for ZBrush
-||FBX|OBJ
-|:-:|:-:|:-:
-|||
-|||
-|||
-|||
-- Origin does not matter when exporting to ZBrush, the relation from the volume of the object to the world origin is what matters
+Obj has no options at export, FBX however can chose to export polygroups, only selected and more. Also, importing OBJ's will merge all objects into one subTool, fbx imports every object as a separate subTool.
 
-- importing obj's will merge all objects into one subtool, fbx imports every object as a separate subtool
-- importing/ exporting as fbx has allot more settings than obj
+- Origin does not matter when exporting to ZBrush, the relation from the object volume to the world origin is what matters
+- GoB/ GoZ has many issues, one of them being using obj, so the polygroups are lost. Use manual export/ import methods.
 
-# Workflow between ZBrush and Blender
-
-## Via Manual Export/ Import
-
-## Via GoB/ GoZ
-
-# Saving/ Backups/ ZPR vs ZTL
+## Saving/ Backups/ ZPR vs ZTL
 
 - ZPR = Entire Project
 - ZTL = Selected Tool
@@ -84,14 +74,62 @@ Tool > Save As
 
 </details>
 
-# Edge Control
-## Creasing for subDiv
+# Workflows
+## Edge Control
+There are x ways of creasing in ZBrush. Adding a crease, adding an edge loop and
+### Creasing
 - ZModler or creasing menu
 
-# Adding thickness
-- ZModler Qmesh/Extrude
 
-# Methods
+## Adding thickness
+There are x ways of adding thickness in ZBrush. Per ZModler Qmesh/ Extrude, one can extract a plating with, one can draw plating with, or one can use **ThickSkin** and a big Brush size.
+
+
+## ZRemeshing
+
+
+## Clip vs Trim vs Knife vs Slice
+### Conclusion
+Use `Knife` to remove parts of the mesh. If knife doesn't work use `trim`(Only do straight cuts with trim!(No Alt)). If you want to remove a part of the mesh but want to keep the topology intact use `clip`.
+
+Use `slice` to add in edge cuts.
+### Clip
+- Smashes the clipped side into the model
+- Keeps topology intact
+### Trim
+- Removes trimmed mesh and closes the hole with the close hole operation
+- Creates issues because the close holes operation algorithm is quite simple
+### Knife
+- Removes knifed mesh and closes holes with it's own algorithm
+- A better version of trim
+### Slice 
+- Creates a clean edge loop through the mesh (and creates a new poly group)
+
+
+## Reprojecting detail to ZRemesh
+1. Apply subD levels to sub tool
+2. ZRemesh model
+3. Duplicate sub tool
+4. Go to the original sub tool (the one with history) and go back before the ZRemesh
+5. Hide all other objects except for these 2
+6. Then select the ZRemeshed duplicate. Add 1 subD level and click ProjectAll. Repeat this step however often
+
+
+## Recreate ZBrush subdivisions in Blender
+Or use addon
+1. AddMultires modifier to low and and subdivision levels to it
+2. Add Shrinkwrap to low, select the high and apply it
+
+
+## Legacy Transpose Tool (Old/Advanced Gizmo)
+Click the gizmo button to get the legacy transpose tool
+- Click hold to stick to surface
+- Outer circles to position transpose
+- Inner circles to modify object (shift works)
+- Ctrl + Click on white circle, makes view align to line
+
+
+# Extra Little Workflows
 ## Sepperating part into 2
 - Slice mesh
 - DynaMesh: Enable Groups, Blur = 0 
@@ -101,52 +139,9 @@ Tool > Save As
 - Ctrl + Drag out new bool
 - press 1
 
-# ZRemeshing
-
-# Clip vs Trim vs Knife vs Slice
-### Conclusion
-Use `Knife` to remove parts of the mesh. If knife doesn't work use `trim`(Only do straight cuts with trim!(No Alt)). If you want to remove a part of the mesh but want to keep the topology use `clip`.
-
-Use `slice` to add in edge cuts.
-
-### Clip
-- Smashes the clipped side into the model
-- Keeps topology intact
-
-### Trim
-- Removes trimmed mesh and closes the hole with the close hole operation
-- Creates issues because the close holes operation algorithm is quite simple
-
-### Knife
-- Removes knifed mesh and closes holes with it's own algorithm
-- A better version of trim
-
-### Slice 
-- Creates a clean edge loop through the mesh (and creates a new poly group)
-
-# Reprojecting detail to ZRemesh
-1. Apply subD levels to sub tool
-2. ZRemesh model
-3. Duplicate sub tool
-4. Go to the original sub tool (the one with history) and go back before the ZRemesh
-5. Hide all other objects except for these 2
-6. Then select the ZRemeshed duplicate. Add 1 subD level and click ProjectAll. Repeat this step however often
-
-# Recreate ZBrush subdivisions in Blender
-1. AddMultires modifier to low and and subdivision levels to it
-2. Add Shrinkwrap to low, select the high and apply it
 
 # Sort In
-- try to never save the file but always save the tool
 - configs vs ui
-- Zbrush only understands tris and quads
 - Press Tool>Deformation>Unify. This cannot be undone.
 Or press the S.Pivot button the right shelf. This will center the model’s rotation, symmetry, etc. based on the visible polygons. Press C.Pivot later to return to how the model was originally.
 
-- Stay on the Left side (right side from model view). Reasons: Mirror and weld
-
-## Line gizom
-- Click hold to stick to surface
-- Outer circles to position transform
-- Inner circles to modify object (shift works)
-- Ctrl + Click on white circle, makes view align to line
