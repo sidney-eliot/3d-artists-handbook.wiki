@@ -58,7 +58,7 @@ Premultiplied alpha/ Associated alpha/ Matted alpha:
 - Suitable for VFX/Compositing
 
 ## Comparison
-take this image with a grain of salt
+Take this image with a grain of salt
 <img src="https://i.imgur.com/9KgTJ1c.png">
 
 
