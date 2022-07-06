@@ -76,9 +76,10 @@ Tool > Save As
 
 # Workflows
 ## Edge Control
-There are x ways of creasing in ZBrush. Adding a crease, adding an edge loop and
+There are x ways of creasing in ZBrush. By adding a crease, adding an edge loop and, adding a bevel
 ### Creasing
 - ZModler or creasing menu
+### Bevel
 
 
 ## Adding thickness
