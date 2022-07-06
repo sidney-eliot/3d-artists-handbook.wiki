@@ -2,7 +2,11 @@
 I'm Sidney/Epicrex, a Character Artist and this knowledge pool is for me, you and everyone else.
 <details>
 <summary>More about this handbook</summary>
+~
+
 I am a self tough artist, I know just how hard it is, having to piece together all the snippets one gets from all kind of sources, so I made this handbook to cover the entire workflow. But not just that, also things like composition, character design theory, anatomy and more. Now I'm not saying that this is the be end all but it definitely can be your main support line that you compliment with a bit of your own research.
+
+~
 </details>
 
 This is probably best suited for intermediate and advanced 3d artists. If you are a 2D artist look [here](https://github.com/Epicrex/3DArtistsHandbook/wiki#all-relevant-stuff-from-this-handbook-for-2d-artists). My 3d workflow mostly consists of following software: Blender, ZBrsuh, Marmoset Toolbag, Substance Painter and Photoshop. So this handbook will cover workflows in said software. However allot is software independent stuff.
