@@ -1,3 +1,8 @@
+[**Topology Terms**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms#topology)
+
+# Topology Methods
+These methods are great for the low object but one should be careful of using them for the high because subD often doesn't play well with topology that isn't nicely quaded with 4 edge poles. And anyway this is to reduce topology count and that doesn't really matter for the high.
+
 # Poles
 ### What are poles
 N-Poles(3 edges), E-Poles(5+ edges).
@@ -7,7 +12,7 @@ N-Poles(3 edges), E-Poles(5+ edges).
 - (N) At edges (a cube for example has 8 N-Poles)
 - (N) Allow for surfaces with greater than 90° angle to connect
 
-A good way to find poles is to use selection tools or to add a subD which will immediately show all poles as super dense topology areas
+A good way to find poles is to use selection tools or to add a subD which will immediately reveal all poles as super dense topology areas
 
 ### Pole conclusion
 Poles can create shading issues when animating and and will result in problems when using subD modifiers. Poles also create uneven topology density when subdividing. 3/5 edge poles should appear sparingly. 6 and more should ideally never appear except for on flat surfaces and only when there is no other way. To avoid poles one simply has to redo the topology at that spot. However often the pole is needed and can then be relocated.
