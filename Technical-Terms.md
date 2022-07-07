@@ -355,7 +355,7 @@ Frosted glass, sunglasses, notebook paper, lampshade
 There are two types of poles N-Poles (3 edges) and E-Poles (5+ edges). More about poles on the topology page
 
 
-A pole is a set of edges that merge into a single vertex. Avoiding poles with six or more edges on a curved surfaces is something that you should incorporate into ones modeling workflow. It is best practice to try to avoid poles when modeling.
+A pole is a set of edges that merge into a single vertex. Avoiding poles with six or more edges on a curved surfaces is something that you should incorporate into your modeling workflow. It is best practice to try to avoid poles when modeling.
 
 ---
 
