@@ -29,8 +29,6 @@ Obj has no options at export, FBX however can chose to export polygroups, only s
 
 ## Saving/ Backups/ ZPR vs ZTL
 
-- ZPR = Entire Project
-- ZTL = Selected Tool
 <details>
 <summary>Strategy</summary>
 
@@ -41,6 +39,9 @@ Obj has no options at export, FBX however can chose to export polygroups, only s
 
 <details>
 <summary>Comparison</summary>
+
+- ZPR = Entire Project
+- ZTL = Selected Tool
 
 |Feature|ZPR|ZTL
 |:-:|:-:|:-:
