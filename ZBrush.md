@@ -20,6 +20,7 @@ When floor is not dynamic use the macro 'Set To Ground' to set subtool on ground
 
 
 ### Export Scale/ Offset
+(x 100 in blender ???)
 A multiplier for the export scale and a distance offset
 - Export scale of 0 is a unset value and acts the same as export scale of 1
 - Export scale/ offsets is individual for every subTool
