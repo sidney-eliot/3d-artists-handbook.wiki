@@ -9,6 +9,16 @@ ZBrush works with a generic/their own unit system which is called units. It is i
 ### How to find out units?
 To find out the unit size of the model one can either look in the Size tab (Tool>Geometry>Size) or use the legacy transform tool. Note that changing the export scale will affect the units displayed with the legacy transform tool. So to see the actual ZBrush units look in the size tab and to see at what size it exports as use the legacy transform tool.
 
+### World center
+ZBrush has a world center and a floor center. The world center is at XYZ cords 0 0 0 and can not move. The floor center however repositions itself to always be under the lowest subtool of the tool and can thus only ever move on the Y axis
+
+- Mirror will always look at the world origin
+
+To disable the dynamic floor and make the floor always be at world center, set the floor elevation from -1 to 0 (Draw>Elv)(1 will make floor dynamically snap above highest point of all subtools).
+
+When floor is not dynamic use the macro 'Set To Ground' to set subtool on ground with. Because ZBrush currently however has no good way of placing the entire tool on the ground, one should use dynamic floor and be aware that Y mirror will not work correctly.
+
+
 ### Export Scale/ Offset
 A multiplier for the export scale and a distance offset
 - Export scale of 0 is a unset value and acts the same as export scale of 1
