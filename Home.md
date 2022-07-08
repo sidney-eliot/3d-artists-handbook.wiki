@@ -39,8 +39,8 @@ _Note that things/ entire pages are unfinished. (The title "Sort In" denotes tha
 
 ## All relevant things from this handbook for 2D Artists
 - [Composition](https://github.com/Epicrex/3DArtistsHandbook/wiki/Composition)
-- [Color](https://github.com/Epicrex/3DArtistsHandbook/wiki/Color)
 - [Anatomy](https://github.com/Epicrex/AnatomyForArtists/wiki)
+- [Color](https://github.com/Epicrex/3DArtistsHandbook/wiki/Color)
 - [Artistic Side of Character Design](https://github.com/Epicrex/3DArtistsHandbook/wiki/Artistic-Side-of-Character-Design)
 - [Photoshop Hotkeys](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/Photoshop-Hotkeys)
 - [Clip Studio Paint Hotkeys](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/Clip-Studio-Paint-Hotekys)
