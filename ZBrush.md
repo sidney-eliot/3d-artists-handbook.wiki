@@ -1,4 +1,4 @@
-# About Zbrush
+# ABOUT ZBRUSH
 ## General things to be aware of 
 - Stay on the Left side (right side from the characters perspective). Reason: Mirror and weld
 - It is impossible to have n-gons in ZBrush. ZBrush only works with tris and quads, so when exporting to ZBrush make sure the model has no n-gons (ZBrush can also fix mesh at import).
@@ -74,7 +74,7 @@ Tool > Save As
 
 </details>
 
-# Brushes
+# BRUSHES
 ### Main Brushes
 - Clay Buildup
 - Standard 
@@ -97,7 +97,7 @@ Tool > Save As
 ### Great Brush packs
 - https://www.artstation.com/marketplace/p/80bz/megapack-550-blender-brushes-stylized-edition-4k-alphas-included
 
-# Workflows
+# WORKFLOWS
 ## Edge Control
 There are x ways of creasing in ZBrush. By adding a crease, adding an edge loop and, adding a bevel
 ### Creasing
@@ -155,7 +155,7 @@ Click the gizmo button to get the legacy transpose tool
 - Ctrl + Click on white circle, makes view align to line
 
 
-# Extra Little Workflows
+# EXTRA LITTLE WORKFLOWS
 ## Sepperating part into 2
 - Slice mesh
 - DynaMesh: Enable Groups, Blur = 0 
