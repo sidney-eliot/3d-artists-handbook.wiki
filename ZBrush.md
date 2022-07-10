@@ -50,7 +50,8 @@ GOB uses the ZBrush export scale
 
            Example: 2 units in ZBrush need a Scale Factor of 1.175 to be 1.7m in blender
 
-     -  Choose the correct import things, for Polygroups only use `Polygroups to Face Map`  
+     -  Choose the correct import things, for Polygroups only use `Polygroups to Face Map`
+     - Disable merge vericies and delete non manifold faces
 
 3. Send model to blender
 
