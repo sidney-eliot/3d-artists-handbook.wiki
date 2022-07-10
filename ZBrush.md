@@ -84,7 +84,7 @@ GOB uses the ZBrush export scale
 |Textures, Displacement and Normal Maps|✓|✓
 |Poly Paint|✓|✓
 |Creasing|✓|✓
-|Export Scale/Offset|✓|✓
+|Export Scale/Offset values|✓|✓
 </details>
 
 
