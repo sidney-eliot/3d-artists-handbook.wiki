@@ -156,6 +156,7 @@ Use `slice` to add in edge cuts.
 ### Knife
 - Removes knifed mesh and closes holes with it's own algorithm
 - A better version of trim
+- (Knife currently is not stable so always quick save before using it)
 ### Slice 
 - Creates a clean edge loop through the mesh (and creates a new poly group)
 
