@@ -47,16 +47,19 @@ The reason why GoZ/GoB is so good is because it allows for the seamless use of a
 
 - Subtool history will be lost when re-importing a object into ZBrush
 - If you rename a object sent from ZBrush to Blender, and send it back to ZBrush it will not overwrite the subtool but create a new one, which can sometimes be desired
+- Currently GoB does not use offset
+- Origin does not matter when exporting to ZBrush, the relation from the object volume to the world origin is what matters
+- To get the desired size for exporting instead of changing the unit size, you should change the GoB addon export scale
 
+0. Set up the GoB addon settings.
 
-1. Step one is setting up the scale between ZBrush and Blender. One can either use the methods mentoined above to change the ZBrush export scale or change the scale multiplier in the GOB addon. We will leave the ZBrush scale at 1, all offsets at 0 and use the GOB addon scale multiplier. Now to find out the correct scale multiplier value we need to do following calculation or eyeball it: `ZBrush tool units/ desired size in meters = scale muliplier`. For this example we will use `3.7 / 1.7 = `
+1. Step one is setting up the scale between ZBrush and Blender. One can either use the methods mentoined above to change the ZBrush export scale or change the scale multiplier in the GOB addon by changing the `Scale` to Manual. We will leave the ZBrush scale at 1, all offsets at 0 and use the GOB addon scale multiplier. Now to find out the correct scale multiplier value we need to do following calculation or eyeball it: `ZBrush tool units/ desired size in meters = scale muliplier`. For this example we will use `3.7 / 1.7 = `
 
 2. Step two is deciding what to send to Blender. By choosing one of the GoZ buttons. GOZ will export selected subTool, to send all subTools use ??? and to only send visible subTools click ???.
 
 3. In blender toggle import mode with the GoB import button(top right). With import mode active Blender will listen to ZBrush's GoZ exports
 
-4. When done with the changes in Blender, make sure the mesh is clean and click the GoB export button(top right). If you don't rename the object in Blender it will replace the subTool with the newly imported one, if you rename it ZBrush will import it as a new subTool. Note that the history of
-
+4. When done with the changes in Blender, make sure the mesh is clean. Then select one or multiple objects and click the GoB export button(top right). If you don't rename the object in Blender it will replace the subTool with the newly imported one, if you rename it ZBrush will import it as a new subTool. Note that the history of will be lost.
 
 
 # Sort In
@@ -64,33 +67,7 @@ The reason why GoZ/GoB is so good is because it allows for the seamless use of a
 ## Exporting/ Importing
 Obj has less options at export, FBX however can chose to export polygroups, only selected and more. Also, importing OBJ's will merge all objects into one subTool, fbx imports every object as a separate subTool.
 
-- Origin does not matter when exporting to ZBrush, the relation from the object volume to the world origin is what matters
-
-### GOB/GOZ
-GOB uses the ZBrush export scale
-1. Starting point in ZBrush: 
-     - Entire tool around 2 units cubed
-     - Export scale at 1 and offset at 0 (currently GOB does not use offset)
-
-2. Starting point in Blender (GoB addon settings):
-     - Change `Scale` to Manual and the `Scale Factor` to the number that makes the model be the correct size
-
-           Example: 2 units in ZBrush need a Scale Factor of 1.175 to be 1.7m in blender
-
-     -  Choose the correct import things, for Polygroups only use `Polygroups to Face Map`
-     - Disable merge vericies and delete non manifold faces
-
-3. Send model to blender
-
-
-
-
-## 
-To get the desired size for exporting instead of changing the unit size, you should change the export scale.
-
-
-
-
+## Other
 Let's say we import an object into ZBrush that is 1.8m high. ZBrush will make it's units as close to 2 as possible so one can nicely work with it, the important thing however is that it will change the export scale for that object to for this example 0.8. It will also properly adjust the offset values.
 
 If the model starts in ZBrush then the export scale needs to be at that that multiplier that the model size is correct. For example if a character has a size of 2 units in ZBrush and we want the character as 1.7m in blender, then because the unit to meter conversion is 1 to 1 we need to set the export scale from 1 to 0.85. To get the value one can either change the value and check with the transform tool or use 1.7 / 2 = 0.85. (At export ZBrush then does: 2 * 0.85 = 1.7)
