@@ -15,7 +15,7 @@
 
 
 ### Process
-- [**ZBrush Workflows**](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
+- [**Blender <-> ZBrush Workflow**](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
 - [**ZBrush**](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush)
 - [**Hard Surface Strategies**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hard-Surface-Strategies)
 - [**Hair**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair)
