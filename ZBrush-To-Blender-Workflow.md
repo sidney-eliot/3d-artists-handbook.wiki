@@ -5,7 +5,7 @@
 
 ## Units/ Size
 ### About Units
-ZBrush works with a generic/their own unit system which is called units. It is important that the entire model is always around the size of 2 units cubed (XYZ size). Don't be to specific about this however 5 units is still fine. Staying close to this size helps tools, brushes and DynaMesh to work properly.
+ZBrush works with a generic/their own unit system which is called units. It is important that the entire model is always around the size of `2 units cubed` (XYZ size). Don't be to specific about this however 5 units is still fine. Staying close to this size helps tools, brushes and DynaMesh to work properly.
 
 ### Viewing Units/Size
 There are 2 ways of viewing the units of subTools. Either in the Size tab (Tool>Geometry>Size), or by using the legacy transpose tool. The legacy transpose tool will show a different units value than the size tab because it calculates `Units Size * Export Scale` instead of `Units Size`. Use booth depending on what value you want
@@ -26,7 +26,7 @@ Most of these methods will also work for correcting the location. Another great 
 ### Primary and Secondary center points
 ZBrush has a primary center point and a secondary center point. The primary center point is the world center, and is locked to the x-0 y-0 z-0 point. The secondary center point is the floor, it has the x and z axis locked to 0, but the y(up) axis can freely move.
 
-The floor dynamically reposition to always be below to the lowest point of the lowest subTool when floor elv is set to -1(Draw>Elv). When Floor elv is set to 0 then the floor has all axis locked at 0 0 0 and stops dynamically adjusting making the floor always be at the world center. Dynamic floor is great for quickly doing changes like extending the leg size. Because ZBrush currently has no good way of quickly placing the entire tool on the static floor at world center, one should use dynamic floor
+The floor dynamically reposition to always be below to the lowest point of the lowest subTool when floor elv is set to `-1`(Draw>Elv). When Floor elv is set to `0` then the floor has all axis locked at 0 0 0 and stops dynamically adjusting making the floor always be at the world center. Dynamic floor is great for quickly doing changes like extending the leg size. Because ZBrush currently has no good way of quickly placing the entire tool on the floor at world center, one should use dynamic floor
 
 ### What's the difference between the two
 - Mirror actions will always look at the world center
@@ -38,8 +38,8 @@ A multiplier for the export scale and a distance offset
 - Export scale/ offsets is individual for every tool
 - A subTool of `2 units` with a `export scale of 0/1` will import into blender as `2m` ???
 - A subTool of `2 units` with a `export scale of 3` will import into blender as `6m` ???
-- Y `Offset of 1` will place the characters feet perfectly on the world origin and -1 will make the head be under the world origin (this is not influenced by the export scale or object unit amount)
-- Always make sure X and Z offset is 0
+- Y `Offset of 1` will place the characters feet perfectly on the world origin in Blender and `-1` will make the head be under the world origin (this is not influenced by the export scale or subTool units amount)
+- Always make sure X and Z offset is `0`
 
 # An example of a great workflow
 The reason why GoZ/GoB is so good is because it allows for the seamless use of all of blenders modeling and sculpting tools as well as all of ZBrushes modeling and sculpting tools.
