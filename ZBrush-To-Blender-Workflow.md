@@ -1,24 +1,17 @@
-ABOUT ZBRUSH
-========================
+# ABOUT ZBRUSH
+## General things to be aware of
 
-General things to be aware of
-------------------------
+- It is impossible to have Ngons in ZBrush. ZBrush only works with tris and quads (ZBrush can convert Ngons at import)
+- It is good to stay on the left side (right side from the characters perspective). Reason: Mirror and Weld
 
-* It is impossible to have Ngons in ZBrush. ZBrush only works with tris and quads (ZBrush can convert Ngons at import)
-* It is good to stay on the left side (right side from the characters perspective). Reason: Mirror and Weld
-
-Units/ Size
-------------------------
-About Units
-^^^^^^^^^^^^^^^^^^^^^^^^
+## Units/ Size
+### About Units
 ZBrush works with a generic/their own unit system which is called units. It is important that the entire model is always around the size of 2 units cubed (XYZ size). Don't be to specific about this however 5 units is still fine. Staying close to this size helps tools, brushes and DynaMesh to work properly.
 
-Viewing Units/Size
-^^^^^^^^^^^^^^^^^^^^^^^^
+### Viewing Units/Size
 There are 2 ways of viewing the units of subTools. Either in the Size tab (Tool>Geometry>Size), or by using the legacy transpose tool. The legacy transpose tool will show a different units value than the size tab because it calculates `Units Size * Export Scale` instead of `Units Size`. Use booth depending on what value you want
 
-Changing Units/Size
-^^^^^^^^^^^^^^^^^^^^^^^^
+### Changing Units/Size
 Units can be changed through a multitude of ways:
 
 - The Gizmo Tool has the ability to scale one or every subtool at once, combinding that with changing the location from which the scale is performed makes it a good option. More about Gizmo/ Transpose Toll `here`
@@ -30,21 +23,17 @@ Units can be changed through a multitude of ways:
 Most of these methods will also work for correcting the location. Another great tool for correcting location is the 'Set To Ground' macro this however only works for one subTool.
 
 
-World Center
-------------------------
-Primary and Secondary center points
-^^^^^^^^^^^^^^^^^^^^^^^^
+## World Center
+### Primary and Secondary center points
 ZBrush has a primary center point and a secondary center point. The primary center point is the world center, and is locked to the x-0 y-0 z-0 point. The secondary center point is the floor, it has the x and z axis locked to 0, but the y(up) axis can freely move.
 
 The floor dynamically repositions to always be below to the lowest point of the lowest subTool when floor elv is set to -1(Draw>Elv). When Floor elv is set to 0 then the floor has all axis locked at 0 0 0 and stops dynamically adjusting making the floor always be at the world center. Dynamic floor is great for quickly doing changes like extending the leg size. Because ZBrush currently has no good way of quickly placing the entire tool on the static floor at world center, one should use dynamic floor
 
-What's the difference between the two
-^^^^^^^^^^^^^^^^^^^^^^^^
+### What's the difference between the two
 - Mirror actions will always look at the world center
 
 
-Export Scale/ Offset
-------------------------
+## Export Scale/ Offset
 A multiplier for the export scale and a distance offset
 - Export scale of 0 is a unset value and acts the same as export scale of 1
 - Export scale/ offsets is individual for every tool
@@ -53,25 +42,21 @@ A multiplier for the export scale and a distance offset
 - Y `Offset of 1` will place the characters feet perfectly on the world origin and -1 will make the head be under the world origin (this is not influenced by the export scale or object unit amount)
 - Always make sure X and Z offset is 0
 
-An example of a great workflow
-========================
+# An example of a great workflow
 The reason why GOZ/GOB is so good is because it allows for the seamless use of all of blenders modeling and sculpting tools as well as all of ZBrushes modeling and sculpting tools.
 
 
 1. Step one is setting up the scale between ZBrush and Blender
 
 
-Sort In
-========================
+# Sort In
 
-Exporting/ Importing
-------------------------
+## Exporting/ Importing
 Obj has less options at export, FBX however can chose to export polygroups, only selected and more. Also, importing OBJ's will merge all objects into one subTool, fbx imports every object as a separate subTool.
 
 - Origin does not matter when exporting to ZBrush, the relation from the object volume to the world origin is what matters
 
-GOB/GOZ
-^^^^^^^^^^^^^^^^^^^^^^^^
+### GOB/GOZ
 GOB uses the ZBrush export scale
 1. Starting point in ZBrush: 
      - Entire tool around 2 units cubed
