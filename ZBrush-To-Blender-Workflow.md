@@ -43,10 +43,20 @@ A multiplier for the export scale and a distance offset
 - Always make sure X and Z offset is 0
 
 # An example of a great workflow
-The reason why GOZ/GOB is so good is because it allows for the seamless use of all of blenders modeling and sculpting tools as well as all of ZBrushes modeling and sculpting tools.
+The reason why GoZ/GoB is so good is because it allows for the seamless use of all of blenders modeling and sculpting tools as well as all of ZBrushes modeling and sculpting tools.
+
+- Subtool history will be lost when re-importing a object into ZBrush
+- If you rename a object sent from ZBrush to Blender, and send it back to ZBrush it will not overwrite the subtool but create a new one, which can sometimes be desired
 
 
-1. Step one is setting up the scale between ZBrush and Blender
+1. Step one is setting up the scale between ZBrush and Blender. One can either use the methods mentoined above to change the ZBrush export scale or change the scale multiplier in the GOB addon. We will leave the ZBrush scale at 1, all offsets at 0 and use the GOB addon scale multiplier. Now to find out the correct scale multiplier value we need to do following calculation or eyeball it: `ZBrush tool units/ desired size in meters = scale muliplier`. For this example we will use `3.7 / 1.7 = `
+
+2. Step two is deciding what to send to Blender. By choosing one of the GoZ buttons. GOZ will export selected subTool, to send all subTools use ??? and to only send visible subTools click ???.
+
+3. In blender toggle import mode with the GoB import button(top right). With import mode active Blender will listen to ZBrush's GoZ exports
+
+4. When done with the changes in Blender, make sure the mesh is clean and click the GoB export button(top right). If you don't rename the object in Blender it will replace the subTool with the newly imported one, if you rename it ZBrush will import it as a new subTool. Note that the history of
+
 
 
 # Sort In
