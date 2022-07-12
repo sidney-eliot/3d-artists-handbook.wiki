@@ -38,12 +38,12 @@ ZBrush has a primary center point and a secondary center point. The primary cent
 
 The floor dynamically repositions to always be below to the lowest point of the lowest subTool when floor elv is set to -1(Draw>Elv). When Floor elv is set to 0 then the floor has all axis locked at 0 0 0 and stops dynamically adjusting making the floor always be at the world center. Dynamic floor is great for quickly doing changes like extending the leg size. Because ZBrush currently has no good way of quickly placing the entire tool on the static floor at world center, one should use dynamic floor
 
-### What's the difference between the two
+What's the difference between the two
 ^^^^^^^^^^^^^^^^^^^^^^^^
 - Mirror actions will always look at the world center
 
 
-## Export Scale/ Offset
+Export Scale/ Offset
 ------------------------
 A multiplier for the export scale and a distance offset
 - Export scale of 0 is a unset value and acts the same as export scale of 1
