@@ -19,7 +19,7 @@ Units can be changed through a multitude of ways:
 
 - Probably the best way is to use the Scale slider in the x tab (???) which will scale the selected subTool. To nicely scale down all other subTools use the x button in the same tab
 
-Most of these methods will also work for correcting the location. Another great tool for correcting location is the 'Set To Ground' macro this however only works for one subTool.
+Most of these methods will also work for correcting the location. Another great tool for correcting location is the `Set To Ground` macro this however only works for one subTool.
 
 
 ## World Center
