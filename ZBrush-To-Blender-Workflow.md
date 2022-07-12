@@ -1,22 +1,38 @@
 # ABOUT ZBRUSH
-## General things to be aware of 
-- Stay on the Left side (right side from the characters perspective). Reason: Mirror and weld
-- It is impossible to have n-gons in ZBrush. ZBrush only works with tris and quads, so when exporting to ZBrush make sure the model has no n-gons (ZBrush can also fix mesh at import).
+## General things to be aware of
+- It is impossible to have Ngons in ZBrush. ZBrush only works with tris and quads (ZBrush can convert Ngons at import)
+- It is good to stay on the left side (right side from the characters perspective). Reason: Mirror and Weld
 
 ## Units/ Size
-ZBrush works with a generic/their own unit system which is called units. It is important that the entire model is always around the size of 2 units cubed (XYZ size). This is important for tools brushes and DynaMesh to work properly. So no matter what one sculpts, it should always be around that unit size. To get the desired size for exporting instead of changing the unit size, one should change the export scale. (The unify button will try to set the objects units as close as possible to 2 units cubed(XYZ)).
+### About Units
+ZBrush works with a generic/their own unit system which is called units. It is important that the entire model is always around the size of 2 units cubed (XYZ size). Don't be to specific about this however 5 units is still fine. Staying close to this size helps tools, brushes and DynaMesh to work properly.
 
-### How to find out units?
-To find out the unit size of the model one can either look in the Size tab (Tool>Geometry>Size) or use the legacy transform tool. Note that changing the export scale will affect the units displayed with the legacy transform tool. So to see the actual ZBrush units look in the size tab and to see at what size it exports as use the legacy transform tool.
+### Viewing Units/Size
+There are 2 ways of viewing the units of subTools. Either in the Size tab (Tool>Geometry>Size), or by using the legacy transpose tool. The legacy transpose tool will show a different units value than the size tab because it calculates `Units Size * Export Scale` instead of `Units Size`. Use booth depending on what value you want
 
-### World center
-ZBrush has a world center and a floor center. The world center is at XYZ cords 0 0 0 and can not move. The floor center however repositions itself to always be under the lowest subtool of the tool and can thus only ever move on the Y axis
+### Changing Units/Size
+Units can be changed through a multitude of ways:
 
-- Mirror will always look at the world origin
+- The Gizmo Tool has the ability to scale one or every subtool at once, combinding that with changing the location from which the scale is performed makes it a good option. More about Gizmo/ Transpose Toll `here`
 
-To disable the dynamic floor and make the floor always be at world center, set the floor elevation from -1 to 0 (Draw>Elv)(1 will make floor dynamically snap above highest point of all subtools).
+- The unify button (???Tool>Geometry>Unify) will set the selected subTool's units as close as possible to 2 units cubed, as well as resetting the location. It is possible to repeat this action to all other subtool with the repeat to X button (???), this will however often result in not desired results
 
-When floor is not dynamic use the macro 'Set To Ground' to set subtool on ground with. Because ZBrush currently however has no good way of placing the entire tool on the ground, one should use dynamic floor and be aware that Y mirror will not work correctly.
+- Probably the best way is to use the Scale slider in the x tab (???) which will scale the selected subTool. To nicely scale down all other subTools use the x button in the same tab
+
+Most of these methods will also work for correcting the location. Another great tool for correcting location is the 'Set To Ground' macro this however only works for one subTool
+
+
+## World center
+### Primary and Secondary center points
+ZBrush has a primary center point and a secondary center point. The primary center point is the world center, and is locked to the x-0 y-0 z-0 point. The secondary center point is the floor, it has the x and z axis locked to 0, but the y(up) axis can freely move.
+
+The floor dynamically repositions to always be below to the lowest point of the lowest subTool when floor elv is set to -1(Draw>Elv). When Floor elv is set to 0 then the floor has all axis locked at 0 0 0 and stops dynamically adjusting making the floor always be at the world center. Dynamic floor is great for quickly doing changes like extending the leg size. Because ZBrush currently has no good way of quicly placing the entire tool on the ground, one should use dynamic floor
+
+### What's the difference between the two
+- Mirror actions will always look at the world center
+
+
+
 
 
 ### Export Scale/ Offset
@@ -54,3 +70,11 @@ GOB uses the ZBrush export scale
      - Disable merge vericies and delete non manifold faces
 
 3. Send model to blender
+
+
+
+
+## 
+To get the desired size for exporting instead of changing the unit size, you should change the export scale.
+
+
