@@ -11,7 +11,7 @@ Hair cards, is a hair method where texture maps of hair strands are mapped to a 
 Hair cards are great for games because of it's low topology count and working well with physics/ animation. Used for both super realistic and stylized hair.
 
 ### Poly Count
-Vastly depends on hair style, can range from 1k tris to 10k tris. And in horizon alloys hair has 100k tris.
+Vastly depends on hair style, can range from 1k tris to 10k tris. Alloys hair from horizon has 100k tris.
 
 ### Industry Examples
 
