@@ -31,10 +31,12 @@
 # Rundown of the optimal Workflow
 Depending on if the model is hardsurface or organic the workflow will look a bit different. However it is totally possible to do everything with the organic workflow. The organic workflow is mainly in ZBrush or if you don't have ZBrush, then blenders sculptor.
 
-1. In ZBrush finish the high model
+1. Use a combination of ZBrush and your favourite modeling application to finish the high model
 2. Retopologize the high model in Blender, deciding what detail to keep and what detail to banish into the baked normal map
 3. Bake the high to the low to get maps like normal, ao, curvature, ...
 4. Texture the model
+5. Optionally weight paint, rig and animate it
+6. Render or/ and bring into game engine
 
 If a piece is more hardsurface, and you decide to not use ZBrush, but your modeling software, then make sure not to care about topology when modeling. Only make sure the high with all it's bevels and SubD looks good. Is is however a good idea to work as non destructively as possible(and when going destructive to keep backups of the the non destructive pieces). Because then for the retopology the high pieces can be salvaged to save allot of time.
 
