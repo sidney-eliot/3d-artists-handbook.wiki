@@ -1,4 +1,12 @@
 # ABOUT ZBRUSH
+## Importing Brushes
+
+Brushes that load in at startup, only put brushes in here you use allot
+.\Zbrush\ZStartup\BrushPresets
+
+Brushes that are in the brush lightbox tab
+.\Zbrush\ZBrushes
+
 ## General things to be aware of
 - The workflow between ZBrush and Blender is [here](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
 - It is good to stay on the left side (right side from the characters perspective). Reason: Mirror and Weld
