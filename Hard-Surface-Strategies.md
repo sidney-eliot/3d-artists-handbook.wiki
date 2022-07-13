@@ -177,3 +177,45 @@ Used for fishnet stockings, fences and nets.
 Rotation Reset Trick or "box trick" is a method for removing extra data from a model: unwanted transforms, corrupted internal data, etc.
 1. Create a cube
 2. Merge object with issues into cube and delete cube mesh
+
+
+# Bend Object Along The Surface Of Another
+<details>
+<summary>Example</summary>
+
+![2](https://i.imgur.com/xAZci9M.png)
+</details>
+
+🟠 >
+
+1. Make sure the origin is at the point where the object should connect with the target object
+2. Extrude outwards at the connection point. And add a 4 segment bevel at the lowest corner
+3. Make a vertex group and assign every edge loop a different weight. Starting a the most outer loop with a weight of 1. Second most outer a weight of 
+0.8 and so on. After assigning weight 0.2 stop.
+4. Set cursor to object origin. Add a grid, and turn on wireframe for that object. Then press F9 and adjust the grid topo density. The more curve the target has the more dense the gird has to be.
+5. Add a surface deform mod to the object. Target: Grid, Click Bind.
+6. Apply scale and rotation for grid, object and parent object to grid
+7. Add Shrinkwrap mod to gird. Snap Mode: Outside surface, Target: Target Object 
+8. Turn on face snap. Snap With: Median, Align Rotation to Target. And place the grid on the target surface
+9. Add DataTransfer mod on Object. Source: Target Object, Vertex Group: vertex group from 3., Face Corner Data: Custom Normals
+
+⚪ > 
+
+## Create Clean Surface Transition Between 2 Objects
+<details>
+<summary>Example</summary>
+
+![1](https://i.imgur.com/U6qiK9u.png)
+</details>
+
+🟠 >
+
+1. Make sure the origin is at the point where the object should connect with the target object
+2. Extrude outwards at the connection point. And add a 4 segment bevel at the lowest corner
+3. Make a vertex group and assign every edge loop a different weight. Starting a the most outer loop with a weight of 1. Second most outer a weight of 0.8 and so on. After assigning weight 0.2 stop.
+4. Add Shrinkwrap mod. Snap mode: Outside surface, Target: Target Object, Vertex Group: vertex group from 4.
+5. Turn on face snap. Snap With: Median, Align Rotation to Target. And place object on the target surface
+6. Add DataTransfer mod. Source: Target Object, Vertex Group: vertex group from 4., Face Corner Data: Custom Normals
+
+
+⚪ > 
