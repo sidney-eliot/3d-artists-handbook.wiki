@@ -3,9 +3,118 @@ Here I will cover all possible ways to achieve a specific task, there is no reas
 
 I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush action. (Who knows maybe I'll also add Maya into here at some point)
 
+# Adding Basic Shapes
+
+
+# Transformations (Move/Scale/Rotate)
+|Software|Method|Notes
+|:-:|:-:|:-:
+|🟠|Use G/S/R|The fastest
+|⚪|Gizmo
+|⚪|Legacy Transpose Tool|Old/Advanced Gizmo
+
+### Legacy Transpose Tool
+Click the gizmo button to get the legacy transpose tool 
+- Click hold to stick to surface
+- Outer circles to position transpose
+- Inner circles to modify object (shift works)
+- Ctrl + Click on white circle, makes view align to line
+
+# Deformations
+|Software|Method|Notes
+|:-:|:-:|:-:
+|🟠|Bend Modifier|
+|⚪|
+
+# Remeshing
+|Software|Method|Notes
+|:-:|:-:|:-:
+|⚪|ZRemeshing|The best remesher
+|⚪|DynaMesh|Great for early stages of sculpting
+|🟠|Remesh|A very rough remesher
+|🟠|Decimate Modifier|Reduces mesh density without losing mesh shape
+|🟠|Retopology by hand|Best in Blender
+
+# Cutting
+
+# Edge Control
+Edge control can be achieved through adding crease, edge loops or bevels.
+
+### Beveling
+|Software|Method|Notes
+|:-:|:-:|:-:
+|🟠|Bevel Modifier/ Ctrl+B|Best control of bevel shape and location
+|⚪|Bevel Menu|
+|⚪|ZModler Edge Bevel|
+|⚪|Bevel/Chamfer Brush|Great for quick bevels on models with bad topology
+|⚪|Other hard Brushes like H-Polish|Great for organic bevels
+
+### Creasing
+Creases can transfer between ZBrush and Blender. Note that creases in Blender can go from 0% to 100% but ZBrush can only have or not have a crease.
+
+|Software|Method|Notes
+|:-:|:-:|:-:
+|⚪|ZModler Edge Crease|
+|⚪|Crease by Polygroups/???|
+|⚪🟠|Simple Polyloop/ Chamfer|
+|🟠|Selection Tools + Crease|Quite good in blender because it has the best edge selection tools
+
+
+## Adding thickness
+
+|Software|Method|Notes
+|:-:|:-:|:-:
+|⚪|ZModler Edge Crease|
+|⚪|Crease by Polygroups/???|
+
+
 # Sort In
 
 # Things from ZBrush
+
+## Adding thickness
+There are x ways of adding thickness in ZBrush. Per ZModler Qmesh/ Extrude, one can extract a plating with, one can draw plating with, or one can use **ThickSkin** and a big Brush size.
+
+
+## ZRemeshing
+
+
+## Clip vs Trim vs Knife vs Slice
+### Conclusion
+Use `Knife` to remove parts of the mesh. If knife doesn't work use `trim`(Only do straight cuts with trim!(No Alt)). If you want to remove a part of the mesh but want to keep the topology intact use `clip`.
+
+Use `slice` to add in edge cuts.
+### Clip
+- Smashes the clipped side into the model
+- Keeps topology intact
+### Trim
+- Removes trimmed mesh and closes the hole with the close hole operation
+- Creates issues because the close holes operation algorithm is quite simple
+### Knife
+- Removes knifed mesh and closes holes with it's own algorithm
+- A better version of trim
+- (Knife currently is not stable so always quick save before using it)
+### Slice 
+- Creates a clean edge loop through the mesh (and creates a new poly group)
+
+
+## Reprojecting detail to ZRemesh
+1. Apply subD levels to sub tool
+2. ZRemesh model
+3. Duplicate sub tool
+4. Go to the original sub tool (the one with history) and go back before the ZRemesh
+5. Hide all other objects except for these 2
+6. Then select the ZRemeshed duplicate. Add 1 subD level and click ProjectAll. Repeat this step however often
+
+
+## Recreate ZBrush subdivisions in Blender
+Or use addon
+1. AddMultires modifier to low and and subdivision levels to it
+2. Add Shrinkwrap to low, select the high and apply it
+
+
+
+
 
 # Things from blender
 ## Square grid to Diamond grid (quad based)
