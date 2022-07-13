@@ -94,6 +94,7 @@ Creases can transfer between ZBrush and Blender. Note that creases in Blender ca
 |:-:|:-:|:-:
 |⚪🟠|Blender Extrude or ZModler QMesh/ Extrude|
 |🟠|Scale Along Normals(Alt+ S)|
+|⚪🟠|Mask + Gizmo
 |⚪|Thick Skin|Caps the distance a mesh can go out or in, use this with other tools
 |⚪|Extract a Plating
 |⚪|Draw Plating
