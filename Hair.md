@@ -1,8 +1,8 @@
 # All Methods
-- [Hair Cards](HAIR-CARDS)
-- [Curve Hair](STYLIZED-HAIR-(Curves/-Arrays))
-- [Sculpted Hair](SCULPTED-HAIR)
-- [Particle System Hair](PARTICLE-SYSTEM-HAIR)
+- [Hair Cards](#HAIR-CARDS)
+- [Curve Hair](#STYLIZED-HAIR-(Curves/-Arrays))
+- [Sculpted Hair](#SCULPTED-HAIR)
+- [Particle System Hair](#PARTICLE-SYSTEM-HAIR)
 
 # HAIR CARDS
 ## About Hair Cards
