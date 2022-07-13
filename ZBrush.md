@@ -1,4 +1,4 @@
-
+# About ZBrush
 ## General things to be aware of
 - It is good to stay on the left side (right side from the characters perspective). Reason: Mirror and Weld
 
