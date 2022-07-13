@@ -1,4 +1,4 @@
-# Humanoid with Rigify
+# Rigging Humanoid with Blender's Rigify
 
 ## Theory
 Object division:
