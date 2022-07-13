@@ -1,11 +1,20 @@
+# Adding Basic Shapes
+
+- [Adding Basic Shapes](#AddingBasicShapes)
+- [Transformations](#Transformations)
+- [](#)
+
 # Intro
 Here I will cover all possible ways to achieve a specific task, there is no reason in sticking only in Blender or ZBrush, thanks to GOB/ GOZ one can send selected parts of the model between the both with one click. 
 
 I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush action. (Who knows maybe I'll also add Maya into here at some point)
 
+# ------ BASIC ACTIONS ------
+
+<a name="AddingBasicShapes"/>
 # Adding Basic Shapes
 
-
+<a name="Transformations"/>
 # Transformations (Move/Scale/Rotate)
 |Software|Method|Notes
 |:-:|:-:|:-:
@@ -23,8 +32,9 @@ Click the gizmo button to get the legacy transpose tool
 # Deformations
 |Software|Method|Notes
 |:-:|:-:|:-:
+|⚪|Legacy Transpose Tool Cog Wheel|Amazing suite of deformations
 |🟠|Bend Modifier|
-|⚪|
+
 
 # Remeshing
 |Software|Method|Notes
@@ -36,6 +46,25 @@ Click the gizmo button to get the legacy transpose tool
 |🟠|Retopology by hand|Best in Blender
 
 # Cutting
+|Software|Method|Notes
+|:-:|:-:|:-:
+|⚪|Clip/Trim/Knife/Slice|Use `Knife` to remove parts of the mesh. If knife doesn't work use `trim`(Only do straight cuts with trim!(No Alt)). If you want to remove a part of the mesh but want to keep the topology intact use `clip`. Use `slice` to add in edge cuts.
+|🟠||
+
+### Clip
+- Smashes the clipped side into the model
+- Keeps topology intact
+### Trim
+- Removes trimmed mesh and closes the hole with the close hole operation
+- Creates issues because the close holes operation algorithm is quite simple
+### Knife
+- Removes knifed mesh and closes holes with it's own algorithm
+- A better version of trim
+- (Knife currently is not stable so always quick save before using it)
+### Slice 
+- Creates a clean edge loop through the mesh (and creates a new poly group)
+
+
 
 # Edge Control
 Edge control can be achieved through adding crease, edge loops or bevels.
@@ -60,45 +89,17 @@ Creases can transfer between ZBrush and Blender. Note that creases in Blender ca
 |🟠|Selection Tools + Crease|Quite good in blender because it has the best edge selection tools
 
 
-## Adding thickness
-
+# Thickness
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪|ZModler Edge Crease|
-|⚪|Crease by Polygroups/???|
+|⚪🟠|Blender Extrude or ZModler QMesh/ Extrude|
+|🟠|Scale Along Normals(Alt+ S)|
+|⚪|Thick Skin|Caps the distance a mesh can go out or in, use this with other tools
+|⚪|Extract a Plating
+|⚪|Draw Plating
 
-
-# Sort In
-
-# Things from ZBrush
-
-## Adding thickness
-There are x ways of adding thickness in ZBrush. Per ZModler Qmesh/ Extrude, one can extract a plating with, one can draw plating with, or one can use **ThickSkin** and a big Brush size.
-
-
-## ZRemeshing
-
-
-## Clip vs Trim vs Knife vs Slice
-### Conclusion
-Use `Knife` to remove parts of the mesh. If knife doesn't work use `trim`(Only do straight cuts with trim!(No Alt)). If you want to remove a part of the mesh but want to keep the topology intact use `clip`.
-
-Use `slice` to add in edge cuts.
-### Clip
-- Smashes the clipped side into the model
-- Keeps topology intact
-### Trim
-- Removes trimmed mesh and closes the hole with the close hole operation
-- Creates issues because the close holes operation algorithm is quite simple
-### Knife
-- Removes knifed mesh and closes holes with it's own algorithm
-- A better version of trim
-- (Knife currently is not stable so always quick save before using it)
-### Slice 
-- Creates a clean edge loop through the mesh (and creates a new poly group)
-
-
-## Reprojecting detail to ZRemesh
+# Reprojecting Detail (from high to low)
+⚪ >
 1. Apply subD levels to sub tool
 2. ZRemesh model
 3. Duplicate sub tool
@@ -107,21 +108,45 @@ Use `slice` to add in edge cuts.
 6. Then select the ZRemeshed duplicate. Add 1 subD level and click ProjectAll. Repeat this step however often
 
 
-## Recreate ZBrush subdivisions in Blender
-Or use addon
+🟠 >
+
+
+# Recreate Subdivisions Levels
+⚪ >
+
+🟠 >
+
+**Recreate ZBrushes subdivisions in Blender**
+
 1. AddMultires modifier to low and and subdivision levels to it
 2. Add Shrinkwrap to low, select the high and apply it
 
+Or use addon
 
 
+# ------ SPECIFIC ACTIONS ------
 
+# Diamond Grid
+Used for fishnet stockings, fences and nets.
 
-# Things from blender
-## Square grid to Diamond grid (quad based)
-Used for fishnet stockings, fences and nets
+🟠 >
+
+**Square grid to Diamond grid (quad based)**
 - Un-Subdivide and Iterations to 1
 - Poke Faces then Tris to Quads
 - Armored Vitaly Poke (best result)(Armored scripts addon)
+
+
+⚪ > 
+
+
+
+
+
+
+# Sort In
+
+# Things from blender
 
 ## Cushion
 <details>
