@@ -1,5 +1,6 @@
 # ABOUT ZBRUSH
 ## General things to be aware of
+- The workflow between ZBrush and Blender is [here](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
 - It is good to stay on the left side (right side from the characters perspective). Reason: Mirror and Weld
 
 ## Saving/ Backups/ ZPR vs ZTL
