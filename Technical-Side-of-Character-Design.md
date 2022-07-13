@@ -17,7 +17,7 @@
 - Always apply transforms when it makes sense (For example it is good practice apply scale before beveling if possible)
 - Apply all mirrors before rigging
 
-# Question to ask when doing a model for others
+# Questions to ask when doing a model for others
 - What texture res
 - Polycount budget
 - Map types
