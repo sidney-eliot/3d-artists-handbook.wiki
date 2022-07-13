@@ -52,63 +52,7 @@ Tool > Save As
 </details>
 
 
-# WORKFLOWS
-## Edge Control
-There are x ways of creasing in ZBrush. By adding a crease, adding an edge loop and, adding a bevel
-### Creasing
-- ZModler or creasing menu
-### Bevel
-- Bevel menu
-- Bevel Brushes
 
-
-## Adding thickness
-There are x ways of adding thickness in ZBrush. Per ZModler Qmesh/ Extrude, one can extract a plating with, one can draw plating with, or one can use **ThickSkin** and a big Brush size.
-
-
-## ZRemeshing
-
-
-## Clip vs Trim vs Knife vs Slice
-### Conclusion
-Use `Knife` to remove parts of the mesh. If knife doesn't work use `trim`(Only do straight cuts with trim!(No Alt)). If you want to remove a part of the mesh but want to keep the topology intact use `clip`.
-
-Use `slice` to add in edge cuts.
-### Clip
-- Smashes the clipped side into the model
-- Keeps topology intact
-### Trim
-- Removes trimmed mesh and closes the hole with the close hole operation
-- Creates issues because the close holes operation algorithm is quite simple
-### Knife
-- Removes knifed mesh and closes holes with it's own algorithm
-- A better version of trim
-- (Knife currently is not stable so always quick save before using it)
-### Slice 
-- Creates a clean edge loop through the mesh (and creates a new poly group)
-
-
-## Reprojecting detail to ZRemesh
-1. Apply subD levels to sub tool
-2. ZRemesh model
-3. Duplicate sub tool
-4. Go to the original sub tool (the one with history) and go back before the ZRemesh
-5. Hide all other objects except for these 2
-6. Then select the ZRemeshed duplicate. Add 1 subD level and click ProjectAll. Repeat this step however often
-
-
-## Recreate ZBrush subdivisions in Blender
-Or use addon
-1. AddMultires modifier to low and and subdivision levels to it
-2. Add Shrinkwrap to low, select the high and apply it
-
-
-## Legacy Transpose Tool (Old/Advanced Gizmo)
-Click the gizmo button to get the legacy transpose tool
-- Click hold to stick to surface
-- Outer circles to position transpose
-- Inner circles to modify object (shift works)
-- Ctrl + Click on white circle, makes view align to line
 
 
 # EXTRA LITTLE WORKFLOWS
