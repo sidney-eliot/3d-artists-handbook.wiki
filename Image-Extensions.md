@@ -1,6 +1,6 @@
 # Best formats
 
-Open EXR:
+**Open EXR:**
 - HDR and linear
 - Small size
 - Fast render time
@@ -9,20 +9,20 @@ Open EXR:
 - 16bit (acceptable quality) | 32bit (increased render time) 
 - PIZ lossless compression (bigger but better quality) | DWAA lossy compression (smaller but worse quality)
 
-TGA: 
+**TGA:**
 - Small size
 - Straight Alpha
 - 16bit RGBA (acceptable quality) | 24bit RGB (no alpha) | 32bit RGBA (increased render time) 
 - Raw (no compression) | Lossless REL compression (works best on logos and cartoons)
 
-PNG: 
+**PNG:**
 - Small size
 - Extremely slow render time
 - Straight Alpha
 - 16bit RGBA | 24bit RGB (no alpha) | 32bit RGBA
 - RAW | Lossless compression | Lossy compression
 
-TIFF:
+**TIFF:**
 - Straight Alpha, Premultiplied Alpha
 
 ### Software support
@@ -33,7 +33,7 @@ TIFF:
 - _**Unreal Engine:**_
 
 # Factors 
-## Bit Depth:
+## Bit Depth
 Determines how much information the image can actually hold, which directly influences the dynamic range your image can have. Naturally if you render the frames you don't want to discard a majority of the information, therefore a higher bit depth is desirable. Higher bit depths come with increased render time and bigger file size. Often one can tell if there is an alpha channel by looking at the bit depth (8bit RGBA|16bit RGBA|24bit RGB|32bit RGBA). For example a 32bit depth images mostly consist of 8bit Red channel, 8bit Green channel, 8bit Blue channel and 8bit Alpha channel.
 
 Try to go for 32bit even if you want the final result to be a lower bit depth, correctly converting to lower bit depth is described above. Weather the texture is only for one object or a texture atlas, should not influence which bit depth to choose. Also note that the bit depth gets exponentially bigger.
@@ -46,14 +46,14 @@ Maximum amount of unique values per channel:
 
 So 16bit is 250 times bigger than 8bit and 32bit is 15 million times bigger than 16bit. Although this doesn't mean that they are by this much bigger file size wise.
 
-## Compression/ Encoding:
+## Compression/ Encoding
 Compression can be lossless or lossy. Lossless allows to reconstruct the original values as is. Lossy compression leverages that the human perception doesn't notice slight quality degradation. It can therefore reach higher compression ratios. Lossless vs lossy does not influence the save speed but compression speeds up save time. 
 
-## Alpha (Occlusion/ Transparency/ Opacity:
+## Alpha (Occlusion/ Transparency/ Opacity
 Straight alpha/ Unassociated alpha/ Un-matted alpha):
 - Can't model pixels that are simultaneously emissive and semi-transparent
 
-Premultiplied alpha/ Associated alpha/ Matted alpha:
+Premultiplied alpha/ Associated alpha/ Matted alpha
 - Can store pixels that are simultaneously emissive and semi-transparent
 - Suitable for VFX/Compositing
 
