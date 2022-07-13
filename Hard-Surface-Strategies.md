@@ -139,7 +139,7 @@ Used for fishnet stockings, fences and nets.
 
 ⚪ > 
 
-## Cushion
+# Cushion
 
 🟠 > 
 
@@ -149,18 +149,12 @@ Used for fishnet stockings, fences and nets.
 ![1](https://i.imgur.com/OaNwL4M.png)
 </details>
 
-[Armored Colony Approach to it](https://youtu.be/HsBvq2j5zt8(
+[Armored Colony Approach to it](https://youtu.be/HsBvq2j5zt8)
 
 
+# Bevel Transitions
+🟠 > 
 
-
-
-# Sort In
-
-# Things from blender
-
-
-## Bevel transitions
 <details>
 <summary>Example</summary>
 
@@ -168,15 +162,17 @@ Used for fishnet stockings, fences and nets.
 ![grafik](https://user-images.githubusercontent.com/85735034/166426001-ab74c073-a8f2-4773-b9fa-607250fc8e2e.png)
 </details>
 
-## Connecting circle with square or low detail circle
+# Connecting circle with square or low detail circle
+🟠 > 
 <details>
 <summary>Example</summary>
 
 ![grafik](https://user-images.githubusercontent.com/85735034/166427410-f894450b-d03e-417c-83d7-02fe0820e583.png)
 </details>
 
-# All Software
-## Box Reset
-The "box trick" is a method for removing extra data from a model: unwanted transforms, corrupted internal data, etc.
-- Create a cube
-- Merge object with issues into cube and delete cube mesh
+# Rotation Reset Trick
+🟠 >
+
+Rotation Reset Trick or "box trick" is a method for removing extra data from a model: unwanted transforms, corrupted internal data, etc.
+1. Create a cube
+2. Merge object with issues into cube and delete cube mesh
