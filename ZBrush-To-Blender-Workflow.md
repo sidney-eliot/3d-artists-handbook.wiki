@@ -41,7 +41,12 @@ A multiplier for the export scale and a distance offset
 - Y `Offset of 1` will place the characters feet perfectly on the world origin in Blender and `-1` will make the head be under the world origin (this is not influenced by the export scale or subTool units amount)
 - Always make sure X and Z offset is `0`
 
-# An example of a great workflow
+## Manual Exporting/ Importing
+ZBrush works best with FBX. Obj has less options at export, FBX however can chose to export polygroups, only selected subTools and more. Also, importing OBJ's will merge all objects into one subTool, FBX imports every object as a separate subTool.
+
+Let's say manually import an object into ZBrush that is 1.8m high. ZBrush will make it's units as close to 2 as possible so one can nicely work with it, the important thing however is that it will change the export scale for that object to for this example 0.8. It will also properly adjust the offset values.
+
+# GOB, An Example Of A Great Workflow
 The reason why GoZ/GoB is so good is because it allows for the seamless use of all of blenders modeling and sculpting tools as well as all of ZBrushes modeling and sculpting tools.
 
 - Subtool history will be lost when re-importing a object into ZBrush
@@ -59,12 +64,3 @@ The reason why GoZ/GoB is so good is because it allows for the seamless use of a
 3. In blender toggle import mode with the GoB import button(top right). With import mode active Blender will listen to ZBrush's GoZ exports
 
 4. When done with the changes in Blender, make sure the mesh is clean. Then select one or multiple objects and click the GoB export button(top right). If you don't rename the object in Blender it will replace the subTool with the newly imported one, if you rename it ZBrush will import it as a new subTool. Note that the history of will be lost.
-
-
-# Sort In
-
-## Exporting/ Importing
-Obj has less options at export, FBX however can chose to export polygroups, only selected and more. Also, importing OBJ's will merge all objects into one subTool, fbx imports every object as a separate subTool.
-
-## Other
-Let's say we import an object into ZBrush that is 1.8m high. ZBrush will make it's units as close to 2 as possible so one can nicely work with it, the important thing however is that it will change the export scale for that object to for this example 0.8. It will also properly adjust the offset values.
