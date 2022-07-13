@@ -201,7 +201,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 
 ⚪ > 
 
-## Create Clean Surface Transition Between 2 Objects
+## Clean Surface Transition Between 2 Objects
 <details>
 <summary>Example</summary>
 
