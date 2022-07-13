@@ -1,6 +1,4 @@
-# Adding Basic Shapes
-
-- [Adding Basic Shapes](#AddingBasicShapes)
+- [Adding Basic Shapes](#Adding-Basic-Shapes)
 - [Transformations](#Transformations)
 - [](#)
 
@@ -11,11 +9,7 @@ I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush
 
 # ------ BASIC ACTIONS ------
 
-<a name="AddingBasicShapes"/>
-
 # Adding Basic Shapes
-
-<a name="Transformations"/>
 
 # Transformations (Move/Scale/Rotate)
 |Software|Method|Notes
