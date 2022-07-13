@@ -50,28 +50,6 @@ Tool > Save As
 
 </details>
 
-# BRUSHES
-### Main Brushes
-- Clay Buildup
-- Standard 
-- Dam Standard
-
-### Surface smothening
-- Smooth
-- Trim Dynamic
-- Hpolish (same as flatten but respects hard edges, alt for different behaviour)
-- Flatten 
-- Planar
-
-### Special Brushes
-- Bevel Arc
-- Bevel Flat
-- Pinch
-- Scribe Chisel
-
-
-### Great Brush packs
-- https://www.artstation.com/marketplace/p/80bz/megapack-550-blender-brushes-stylized-edition-4k-alphas-included
 
 # WORKFLOWS
 ## Edge Control
@@ -141,6 +119,29 @@ Click the gizmo button to get the legacy transpose tool
 - Click sticky button above transpose
 - Ctrl + Drag out new bool
 - press 1
+
+# BRUSHES
+### Main Brushes
+- Clay Buildup
+- Standard 
+- Dam Standard
+
+### Surface smothening
+- Smooth
+- Trim Dynamic
+- Hpolish (same as flatten but respects hard edges, alt for different behaviour)
+- Flatten 
+- Planar
+
+### Special Brushes
+- Bevel Arc
+- Bevel Flat
+- Pinch
+- Scribe Chisel
+
+
+### Great Brush packs
+- https://www.artstation.com/marketplace/p/80bz/megapack-550-blender-brushes-stylized-edition-4k-alphas-included
 
 
 # ⚠ Sort In
