@@ -1,4 +1,5 @@
-# ⚠UNFINISHED⚠
+# ⚠COMPLETELY UNFINISHED⚠
+
 # Volumetric Fog
 ## Fog Object
 - Plane is a good shape (only convex shapes work)
