@@ -1,6 +1,6 @@
 # Blender
 ## Square grid to Diamond grid (quad based)
-Used for fishnet stockings, fences
+Used for fishnet stockings, fences and nets
 - Un-Subdivide and Iterations to 1
 - Poke Faces then Tris to Quads
 - Armored Vitaly Poke (best result)(Armored scripts addon)
