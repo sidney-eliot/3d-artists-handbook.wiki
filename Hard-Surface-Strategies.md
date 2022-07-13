@@ -139,9 +139,7 @@ Used for fishnet stockings, fences and nets.
 
 ⚪ > 
 
-# Cushion
-
-🟠 > 
+# Cushion Polster
 
 <details>
 <summary>Example</summary>
@@ -149,7 +147,10 @@ Used for fishnet stockings, fences and nets.
 ![1](https://i.imgur.com/OaNwL4M.png)
 </details>
 
-[Armored Colony's Approach to it](https://youtu.be/HsBvq2j5zt8)
+🟠 > 
+
+- [Armored Colony's Approach to it](https://youtu.be/HsBvq2j5zt8)
+- Or use Cloth Pro addon
 
 
 # Bevel Transitions
