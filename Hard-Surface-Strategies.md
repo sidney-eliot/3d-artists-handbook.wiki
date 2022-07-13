@@ -139,6 +139,17 @@ Used for fishnet stockings, fences and nets.
 
 ⚪ > 
 
+## Cushion
+
+🟠 > 
+
+<details>
+<summary>Example</summary>
+
+![1](https://i.imgur.com/OaNwL4M.png)
+</details>
+
+[Armored Colony Approach to it](https://youtu.be/HsBvq2j5zt8(
 
 
 
@@ -148,14 +159,6 @@ Used for fishnet stockings, fences and nets.
 
 # Things from blender
 
-## Cushion
-<details>
-<summary>Example</summary>
-
-![1](https://i.imgur.com/OaNwL4M.png)
-</details>
-
-https://youtu.be/HsBvq2j5zt8
 
 ## Bevel transitions
 <details>
