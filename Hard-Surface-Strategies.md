@@ -5,14 +5,14 @@ I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush
 
 # Table Of Content
 - [Adding Basic Shapes](#Adding-Basic-Shapes)
-- [Transformations](#Transformations-(Move/Scale/Rotate))
+- [Transformations](#Transformations)
 
 
 # ------ BASIC ACTIONS ------
 
 # Adding Basic Shapes
 
-# Transformations (Move/Scale/Rotate)
+# Transformations
 |Software|Method|Notes
 |:-:|:-:|:-:
 |🟠|Use G/S/R|The fastest
