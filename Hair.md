@@ -1,8 +1,8 @@
 # All Methods
-- [Hair Cards](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/#hair-cards)
-- [Curve Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/#stylized-hair-curves-arrays)
-- [Sculpted Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/#sculpted-hair)
-- [Particle System Hair](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair/#particle-sytem-hair)
+- [Hair Cards](HAIR-CARDS)
+- [Curve Hair](STYLIZED-HAIR-(Curves/-Arrays))
+- [Sculpted Hair](SCULPTED-HAIR)
+- [Particle System Hair](PARTICLE-SYSTEM-HAIR)
 
 # HAIR CARDS
 ## About Hair Cards
@@ -171,7 +171,8 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 # SCULPTED HAIR
 ## About sculpted hair
 ## How to use
-# PARTICLE SYTEM HAIR
+
+# PARTICLE SYSTEM HAIR
 ## About Particle Hair
 Particle Hair can be very time consuming and frustrating to make, as well as no being the best option for games. However it is useful for making hair cards. Particle hair is great if the hair will be involved in allot of physics actions like wind blowing around the hair.
 
