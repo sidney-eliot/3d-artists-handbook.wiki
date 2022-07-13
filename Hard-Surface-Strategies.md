@@ -4,8 +4,11 @@ Here I will cover all possible ways to achieve a specific task, there is no reas
 I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush action. (Who knows maybe I'll also add Maya into here at some point)
 
 # Table Of Content
+### Basic Actions
 - [Adding Basic Shapes](#Adding-Basic-Shapes)
 - [Transformations](#Transformations)
+
+### Specific Actions
 
 
 # ------ BASIC ACTIONS ------
