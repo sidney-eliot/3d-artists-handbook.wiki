@@ -22,6 +22,9 @@ _Note that things/ entire pages are unfinished. (The title "Sort In" denotes tha
 
   _(Or bottom on mobile)_
 
+## Anatomy
+- [AnatomyForArtists](https://github.com/Epicrex/AnatomyForArtists/wiki)
+
 ## Hotkeys
 - [3DArtistsHandbookHotkeyEdition](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki)
 
@@ -30,9 +33,6 @@ _Note that things/ entire pages are unfinished. (The title "Sort In" denotes tha
 
 ## Extra stuff
 - [3DArtistsHandbookExtraEdition](https://github.com/Epicrex/3DArtistsHandbookExtraEdition/wiki)
-
-## Anatomy
-- [AnatomyForArtists](https://github.com/Epicrex/AnatomyForArtists/wiki)
 
 ## Unreal Engine
 - [UnrealEngine](https://github.com/Epicrex/UnrealEngine/wiki)
