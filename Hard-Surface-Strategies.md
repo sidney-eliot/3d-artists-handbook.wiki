@@ -4,6 +4,10 @@ Here I will cover all possible ways to achieve a specific task, there is no reas
 I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush action. (Who knows maybe I'll also add Maya into here at some point)
 
 # Sort In
+
+# Things from ZBrush
+
+# Things from blender
 ## Square grid to Diamond grid (quad based)
 Used for fishnet stockings, fences and nets
 - Un-Subdivide and Iterations to 1
