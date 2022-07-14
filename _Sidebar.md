@@ -1,9 +1,9 @@
 ### Home
 - [**Home**](https://github.com/Epicrex/3DArtistsHandbook/wiki#main)
 ### Theory
-- [**Glossary**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms)
-- [**Composition**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Composition)
-- [**Technical Side of Character Design**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Side-of-Character-Design)
+- [**Glossary**](Technical-Terms)
+- [**Composition**](Composition)
+- [**Technical Side of Character Design**](Technical-Side-of-Character-Design)
 - [**Artistic Side of Character Design**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Artistic-Side-of-Character-Design)
 - [**Topology**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Topology)
 - [**Optimization**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Optimization)
