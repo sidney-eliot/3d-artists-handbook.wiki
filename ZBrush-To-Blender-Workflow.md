@@ -15,33 +15,41 @@ There are 2 ways of viewing the units of subTools. Either in the Size tab (Tool>
 ### Changing Units/Size
 Units can be changed through a multitude of ways:
 
-- The Gizmo Tool has the ability to scale one or every subtool at once, combining that with changing the location from which the scale is performed makes it a good option. More about Gizmo/ Transpose Toll `here`
+- The Gizmo Tool has the ability to scale one or every subtool at once, combining that with changing the location from which the scale is performed makes it a good option
 
-- The unify button (???Tool>Geometry>Unify) will set the selected subTool's units as close as possible to 2 units cubed, as well as resetting the location. It is possible to repeat this action to all other subTool with the repeat to X button (???), this will however often result in not desired results
+- The `Unify` button (Tool>Deformation) will set the selected subTool's units as close as possible to 2 units cubed, as well as resetting the location. It is possible to repeat this action to all other subTool with the `Repeat To Other` button (Tool>Deformation), this will however often result in not desired results
 
-- Probably the best way is to use the Scale slider in the x tab (???) which will scale the selected subTool. To nicely scale down all other subTools use the x button in the same tab
+- Probably the best way is to use the `Size` slider (Tool>Deformation) which will scale the selected subTool. To nicely scale down all other subTools use the `Repeat To Other` button (Tool>Deformation)
 
-Most of these methods will also work for correcting the location. Another great tool for correcting location is the `Set To Ground` macro this however only works for one subTool.
+Most of these methods will also work for correcting the location. Another great tool for correcting location is the `Set To Ground` in the `Macro` tab. It only works for one subTool however.
 
 
 ## World Center
 ### Primary and Secondary center points
-ZBrush has a primary center point and a secondary center point. The primary center point is the world center, and is locked to the x-0 y-0 z-0 point. The secondary center point is the floor, it has the x and z axis locked to 0, but the y(up) axis can freely move.
+ZBrush has a primary center point and a secondary center point. The primary center point is the World Center, and is locked to the x-0 y-0 z-0 point. The secondary center point is the floor, it has the x and z axis locked to 0, but the y(up) axis can freely move.
 
-The floor dynamically reposition to always be below to the lowest point of the lowest subTool when floor elv is set to `-1`(Draw>Elv). When Floor elv is set to `0` then the floor has all axis locked at 0 0 0 and stops dynamically adjusting making the floor always be at the world center. Dynamic floor is great for quickly doing changes like extending the leg size. Because ZBrush currently has no good way of quickly placing the entire tool on the floor at world center, one should use dynamic floor
+The floor dynamically reposition to always be below to the lowest point of the lowest subTool when floor `elv` is set to `-1`(Draw>Elv). When Floor `elv` is set to `0`, then the floor has all axis locked to 0 0 0 and stops dynamically adjusting, making the floor always be at the World Center. Dynamic floor is great for quickly doing changes like extending the leg size. Because ZBrush currently has no good way of quickly placing the entire tool on the floor at World Center, one should use dynamic floor.
 
 ### What's the difference between the two
-- Mirror actions will always look at the world center
+- Mirror actions will always look at the World Center
+- Floor reflects user actions, World Center is static
 
 
 ## Export Scale/ Offset
-A multiplier for the export scale and a distance offset
+Export Scale is a multiplier for the scale the model exports as. Distance offset does the same just for location. Both are located at Tool>Export.
 - Export scale of 0 is a unset value and acts the same as export scale of 1
 - Export scale/ offsets is individual for every tool
 - A subTool of `2 units` with a `export scale of 0/1` will import into blender as `2m` ???
 - A subTool of `2 units` with a `export scale of 3` will import into blender as `6m` ???
 - Y `Offset of 1` will place the characters feet perfectly on the world origin in Blender and `-1` will make the head be under the world origin (this is not influenced by the export scale or subTool units amount)
 - Always make sure X and Z offset is `0`
+
+Videos covering this:
+
+- [Short Video](https://www.youtube.com/watch?v=4D6vkeCy6rg)
+- [Short Video](https://www.youtube.com/watch?v=n2xPrwI9o1U)
+- [Long Video that goes into more detail](https://www.youtube.com/watch?v=EXjfH_X2hkM) (50min)
+
 
 ## Manual Exporting/ Importing
 ZBrush works best with FBX. Obj has less options at export, FBX however can chose to export polygroups, only selected subTools and more. Also, importing OBJ's will merge all objects into one subTool, FBX imports every object as a separate subTool.
