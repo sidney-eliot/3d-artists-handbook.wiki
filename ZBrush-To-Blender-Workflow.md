@@ -1,8 +1,8 @@
 - [Units and Size](#Units-and-Size)
 - [World Center](#World-Center)
 - [Export Scale and Offset](#Export-Scale-and-Offset)
-- [Manual Exporting and Importing](##Manual-Exporting-and-Importing)
-- [GOB, An Example Of A Great Workflow](#GOB,-An-Example-Of-A-Great-Workflow)
+- [Manual Exporting and Importing](#Manual-Exporting-and-Importing)
+- [GOB, An Example Of A Great Workflow](##GOB,-An-Example-Of-A-Great-Workflow)
 
 # ABOUT ZBRUSH
 First it is important to understand some things about ZBrush
