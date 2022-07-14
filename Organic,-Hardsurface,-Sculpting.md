@@ -208,7 +208,7 @@ Used for fishnet stockings, fences and nets.
 
 ⚪ > 
 
-# Cushion Polster
+# Cushion
 
 <details>
 <summary>Example</summary>
