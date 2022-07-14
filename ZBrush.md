@@ -1,3 +1,12 @@
+# Configure UI
+1. Enable `Configure UI` and do changes
+2. Then store the UI for yourself somewhere
+3. Finally click `Store Config` so Zbrush starts with that UI
+4. There are situations where ZBrush does not start with your UI, in that case click `Load UI`
+
+The process is the same for Hotkeys and Color Themes.
+
+
 # General Things To Be Aware Of
 - The workflow between ZBrush and Blender is [here](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
 - It is good to stay on the left side of the model(right side from the characters perspective). Reason: Mirror and Weld
@@ -109,8 +118,6 @@ Auto saves are saved at
 
 
 # ⚠ Sort In
-- configs vs ui
-- Press Tool>Deformation>Unify. This cannot be undone.
-Or press the S.Pivot button the right shelf. This will center the model’s rotation, symmetry, etc. based on the visible polygons. Press C.Pivot later to return to how the model was originally.
+
 
 
