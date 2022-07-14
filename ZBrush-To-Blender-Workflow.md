@@ -64,9 +64,9 @@ Videos covering this:
 
 
 ## Manual Exporting and Importing
-ZBrush works best with FBX. Obj has less options at export, FBX however can chose to export polygroups, only selected subTools and more. Also, importing OBJ's will merge all objects into one subTool, FBX imports every object as a separate subTool.
+ZBrush works best with FBX. OBJ/ Extended OBJ can't export things like polygroups. Also, importing OBJ's will merge all objects into one subTool, FBX imports every object as a separate subTool.
 
-Let's say manually import an object into ZBrush that is 1.8m high. ZBrush will make it's units as close to 2 as possible so one can nicely work with it, the important thing however is that it will change the export scale for that object to for this example 0.8. It will also properly adjust the offset values.
+Let's say manually we import an object into ZBrush that is 1.8m high. ZBrush will make it's units as close to 2 as possible so one can nicely work with it, the important thing however is that it will change the export scale for that object to for this example 0.8. It will also properly adjust the offset values. This is done so when exported back to the original application the model came from, the scale and location stays preserved.
 
 # GOB, An Example Of A Great Workflow
 The reason why GoZ/[GoB](https://github.com/JoseConseco/GoB/releases) is so good is because it allows for the seamless use of all of blenders modeling and sculpting tools as well as all of ZBrushes modeling and sculpting tools.
