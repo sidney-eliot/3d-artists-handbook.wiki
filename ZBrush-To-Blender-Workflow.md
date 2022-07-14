@@ -49,11 +49,16 @@ Let's say manually import an object into ZBrush that is 1.8m high. ZBrush will m
 # GOB, An Example Of A Great Workflow
 The reason why GoZ/GoB is so good is because it allows for the seamless use of all of blenders modeling and sculpting tools as well as all of ZBrushes modeling and sculpting tools.
 
+### Things To Be Aware Of
 - Subtool history will be lost when re-importing a object into ZBrush
 - If you rename a object sent from ZBrush to Blender, and send it back to ZBrush it will not overwrite the subtool but create a new one, which can sometimes be desired
 - Currently GoB does not use offset
 - Origin does not matter when exporting to ZBrush, the relation from the object volume to the world origin is what matters
 - To get the desired size for exporting instead of changing the unit size, you should change the GoB addon export scale
+
+
+
+### The Workflow
 
 0. Set up the GoB addon settings.
 
