@@ -17,10 +17,10 @@
 ### Process
 - [**Organic, Hardsurface, Sculpting**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Organic,-Hardsurface,-Sculpting)
 - [**Blender <-> ZBrush Workflow**](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
+- [**Blender Sculpting**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Sculpting)
 - [**Hair**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair)
 - [**Skin**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Skin)
-- [**Blender Sculpting**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Sculpting)
-- [**Blender Modifier Combos**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Blender-Modifier-Combos)
+
 
 ### Texture
 - [**UV Unwrapping**](https://github.com/Epicrex/3DArtistsHandbook/wiki/UV-Unwrapping)
