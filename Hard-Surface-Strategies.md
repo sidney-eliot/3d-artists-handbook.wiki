@@ -259,3 +259,15 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 5. Turn on face snap. Snap With: Median, Align Rotation to Target. And place object on the target surface
 6. Add DataTransfer mod. Source: Target Object, Vertex Group: vertex group from 4., Face Corner Data: Custom Normals
 
+# Wireframe
+<details>
+<summary>Example</summary>
+
+![5](https://i.imgur.com/ogSh1PT.png)
+![6](https://i.imgur.com/VgRW1mH.png)
+</details>
+|Software|Method|Notes
+|:-:|:-:|:-:
+|🟠|Wireframe Modifier
+|⚪|
+
