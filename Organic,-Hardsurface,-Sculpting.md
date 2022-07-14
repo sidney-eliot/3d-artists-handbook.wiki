@@ -6,7 +6,7 @@ I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush
 What isn't covered here, is basic polygon modeling, watch videos for that.
 
 
-The workflow between ZBrush and Blender is [here]()
+The workflow between ZBrush and Blender is [here](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
 
 ZBrush and Blender Hotkeys are [here](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki)
 
