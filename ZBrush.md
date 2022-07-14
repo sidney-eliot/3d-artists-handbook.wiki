@@ -78,14 +78,3 @@ Auto saves are saved at
 ???
 ```
 </details>
-
-
-
-
-
-# ZBrush Tricks
-## Repeat Boolean
-- Click sticky button above transpose
-- Ctrl + Drag out new bool
-- press 1
-
