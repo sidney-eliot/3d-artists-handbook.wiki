@@ -1,8 +1,14 @@
+# Table of Content
+
+- [GOB, An Example Of A Great Workflow](#gob-an-example-of-a-great-workflow)
+
+--
+- [General Things To Be Aware Of](#general-things-to-be-aware-of)
 - [Units and Size](#Units-and-Size)
 - [World Center](#World-Center)
 - [Export Scale and Offset](#Export-Scale-and-Offset)
 - [Manual Exporting and Importing](#Manual-Exporting-and-Importing)
-- [GOB, An Example Of A Great Workflow](#gob-an-example-of-a-great-workflow)
+
 
 # ABOUT ZBRUSH
 First it is important to understand some things about ZBrush
