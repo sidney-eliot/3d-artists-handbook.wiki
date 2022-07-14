@@ -12,8 +12,8 @@ What isn't covered here, is basic polygon modeling, watch videos for that.
 - [Deformations](#Deformations)
 - [Remeshing](#Remeshing)
 - [Mirroring](#Mirroring)
-- [Cutting](#Cutting)
 - [Duplicate or Repeat](#Duplicate-or-Repeat)
+- [Cutting](#Cutting)
 - [Edge Control](#Edge-Control)
 - [Thickness](#Thickness)
 - [Reprojection Detail](#Reprojection-Detail)
@@ -88,6 +88,16 @@ Click the gizmo button (???) to get the legacy transpose tool
 
 **Tip:** To circumvent the issue of not being able to set ones own mirror axis in ZBrush, use S.Pivot/C.Pivot
 
+
+# Duplicate or Repeat
+|Software|Method|Notes
+|:-:|:-:|:-:
+|⚪|Repeat Last Brush Stroke| Works for insert brushes as well: Click sticky button above transpose gizmo, then drag out new boolean(Ctrl + Drag) and press 1
+|⚪🟠|Duplicate|ZBrush: Move object with transpose gizmo + Alt. Blender: Shift + D
+|🟠|Live Duplicate|Alt + D
+|⚪🟠|Arrays
+
+
 # Cutting
 |Software|Method|Notes
 |:-:|:-:|:-:
@@ -115,19 +125,6 @@ Click the gizmo button (???) to get the legacy transpose tool
 - (Knife currently is not stable so always quick save before using it)
 ### Slice 
 - Creates a clean edge loop through the mesh (and creates a new poly group)
-
-
-# Duplicate or Repeat
-|Software|Method|Notes
-|:-:|:-:|:-:
-|⚪|Repeat Last Brush Stroke| Works for insert brushes as well: Click sticky button above transpose gizmo, then drag out new boolean(Ctrl + Drag) and press 1
-|⚪🟠|Duplicate|ZBrush: Move object with transpose gizmo + Alt. Blender: Shift + D
-|🟠|Live Duplicate|Alt + D
-|⚪🟠|Arrays
-|⚪🟠|Mirrors
-
-
-
 
 # Edge Control
 Edge control can be achieved through adding crease, edge loops or bevels.
