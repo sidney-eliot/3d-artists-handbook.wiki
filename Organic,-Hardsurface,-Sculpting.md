@@ -3,6 +3,8 @@ Here I will cover all possible ways to achieve general and specific tasks. There
 
 I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush action. (Who knows maybe I'll also add Maya into here at some point).
 
+What isn't covered here is basic polygon modeling, watch videos for that.
+
 # Table Of Content
 ### Hardsurface/Organic
 #### Basic Actions
