@@ -1,4 +1,4 @@
-# Configure UI
+# Configuring UI
 1. Enable `Configure UI` and do changes
 2. Then store the UI for yourself somewhere
 3. Finally click `Store Config` so Zbrush starts with that UI
@@ -83,12 +83,8 @@ Auto saves are saved at
 
 
 
-# EXTRA LITTLE WORKFLOWS
-## Sepperating part into 2
-- Slice mesh
-- DynaMesh: Enable Groups, Blur = 0 
-- If results are not as desired first set Dyna to a high value and then go back down
-## Repeat bool
+# ZBrush Tricks
+## Repeat Boolean
 - Click sticky button above transpose
 - Ctrl + Drag out new bool
 - press 1
@@ -114,10 +110,5 @@ Auto saves are saved at
 
 
 ### Great Brush packs
+Search for Brushes/ Insert Brushes on Artstation and Gumroad
 - https://www.artstation.com/marketplace/p/80bz/megapack-550-blender-brushes-stylized-edition-4k-alphas-included
-
-
-# ⚠ Sort In
-
-
-
