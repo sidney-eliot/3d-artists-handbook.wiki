@@ -3,7 +3,7 @@ Here I will cover all possible ways to achieve general and specific tasks. There
 
 I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush action. (Who knows maybe I'll also add Maya into here at some point).
 
-What isn't covered here is basic polygon modeling, watch videos for that.
+What isn't covered here, is basic polygon modeling, watch videos for that.
 
 # Table Of Content
 ### Basic Actions
@@ -13,6 +13,7 @@ What isn't covered here is basic polygon modeling, watch videos for that.
 - [Remeshing](#Remeshing)
 - [Mirroring](#Mirroring)
 - [Cutting](#Cutting)
+- [Duplicate or Repeat](#Duplicate-or-Repeat)
 - [Edge Control](#Edge-Control)
 - [Thickness](#Thickness)
 - [Reprojection Detail](#Reprojection-Detail)
@@ -116,7 +117,7 @@ Click the gizmo button (???) to get the legacy transpose tool
 - Creates a clean edge loop through the mesh (and creates a new poly group)
 
 
-# Repeat or Duplicate
+# Duplicate or Repeat
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪|Repeat Last Brush Stroke| Works for insert brushes as well: Click sticky button above transpose gizmo, then drag out new boolean(Ctrl + Drag) and press 1
