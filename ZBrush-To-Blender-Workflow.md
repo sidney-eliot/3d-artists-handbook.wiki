@@ -1,4 +1,6 @@
 # ABOUT ZBRUSH
+First it is important to understand some things about ZBrush
+
 ## General things to be aware of
 
 - It is impossible to have Ngons in ZBrush. ZBrush only works with tris and quads (ZBrush can convert Ngons at import)
