@@ -34,13 +34,6 @@ To recreate a sphere you need the mods from above and the Axis, Axis Object mod 
 
 Other Mods that help get this effect: Sub D, Bevel, Shrink Wrap
 
-## Wireframe mod Example
-<details>
-<summary>Example</summary>
-
-![5](https://i.imgur.com/ogSh1PT.png)
-![6](https://i.imgur.com/VgRW1mH.png)
-</details>
 
 ## Shrinkwrap for clothing and retopology
 - SubD
