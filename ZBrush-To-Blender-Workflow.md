@@ -62,9 +62,9 @@ The reason why GoZ/[GoB](https://github.com/JoseConseco/GoB/releases) is so good
 
 0. Set up the GoB addon settings to fit your needs
 
-1. Step one is setting up the scale between ZBrush and Blender. One can either use the methods mentioned above to change the ZBrush export scale or change the scale multiplier in the GOB addon by changing the `Scale` to Manual. We will leave the ZBrush scale at 1, all offsets at 0 and use the GOB addon scale multiplier. Now to find out the correct scale multiplier value we need to do following calculation or eyeball it: `Desired size in meters / ZBrush tool units = Scale Multiplier`. For this example we will use `1.7 / 2 = 0.85`.
+1. Set up the scale between ZBrush and Blender. One can either use the methods mentioned above to change the ZBrush export scale or change the scale multiplier in the GOB addon by changing the `Scale` to Manual. We will leave the ZBrush scale at 1, all offsets at 0 and use the GOB addon scale multiplier. Now to find out the correct scale multiplier value we need to do following calculation or eyeball it: `Desired size in meters / ZBrush tool units = Scale Multiplier`. For this example we will use `1.7 / 2 = 0.85`.
 
-2. Step two is deciding what to send to Blender. By choosing one of the GoZ buttons. GOZ will export selected subTool, to send all subTools use ??? and to only send visible subTools click ???.
+2. Decide what to send to Blender. By choosing one of the GoZ buttons. GOZ will export selected subTool, to send all subTools use ??? and to only send visible subTools click ???.
 
 3. In blender toggle import mode with the GoB import button(top right). With import mode active Blender will listen to ZBrush's GoZ exports
 
