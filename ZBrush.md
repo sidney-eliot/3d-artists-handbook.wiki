@@ -12,10 +12,6 @@ Brushes that are in the lightbox brush tab
 ```
 .\Zbrush\ZBrushes
 ```
-Auto saves are saved at
-```
-???
-```
 # Importing Alphas
 
 
@@ -68,7 +64,10 @@ You can also increase the AutoSave Time
 ```
 Preference > ???
 ```
-
+Auto saves are saved at
+```
+???
+```
 </details>
 
 
