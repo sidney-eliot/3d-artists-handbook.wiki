@@ -22,6 +22,18 @@ What isn't covered here is basic polygon modeling, watch videos for that.
 
 
 #### Specific Actions
+- [Diamond Grid](#Diamond-Grid)
+- [Cushion](#Cushion)
+- [Bevel Transitions](#Bevel-Transitions)
+- [Connecting circle with square or low detail circle](#Connecting-circle-with-square-or-low-detail-circle)
+- [Rotation Reset Trick](#Rotation-Reset-Trick)
+- [Bend Object Along The Surface Of Another](#Bend-Object-Along-The-Surface-Of-Another)
+- [Clean Surface Transition Between 2 Objects](#Clean-Surface-Transition-Between-2-Objects)
+- [Wireframe](#Wireframe)
+- [Clothing, Amror or Retopology](#Clothing,-Amror-or-Retopology)
+- [Interesting Skin Clothing Effect](#Interesting-Skin-Clothing-Effect)
+
+
 ### Sculpting
 - [Brushes](#Brushes)
 - [Videos](#Videos)
