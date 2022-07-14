@@ -5,6 +5,9 @@ I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush
 
 What isn't covered here, is basic polygon modeling, watch videos for that.
 
+# The workflow between ZBrush and Blender is [here]()
+# ZBrush and Blender Hotkeys are [here]()
+
 # Table Of Content
 ### Basic Actions
 - [Adding Basic Shapes](#Adding-Basic-Shapes)
@@ -92,7 +95,7 @@ Click the gizmo button (???) to get the legacy transpose tool
 # Duplicate or Repeat
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪|Repeat Last Brush Stroke| Works for insert brushes as well: Click sticky button above transpose gizmo, then drag out new boolean(Ctrl + Drag) and press 1
+|⚪|Repeat Last Brush Stroke|1 key. Works for insert brushes as well: Click sticky button above transpose gizmo, then drag out new boolean(Ctrl + Drag) and press 1
 |⚪🟠|Duplicate|ZBrush: Move object with transpose gizmo + Alt. Blender: Shift + D
 |🟠|Live Duplicate|Alt + D
 |⚪🟠|Arrays
