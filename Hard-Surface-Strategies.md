@@ -1,12 +1,11 @@
 # Intro
-Here I will cover all possible ways to achieve a specific task, there is no reason to only stick to Blender or ZBrush, thanks to GOB/ GOZ one can send selected parts of the model between them both with one click. 
+Here I will cover all possible ways to achieve general and specific tasks. There is no reason to only stick to Blender or ZBrush, thanks to GoB/ GoZ one can send selected parts of the model between them both with one click. Other software to consider using would be Fusion 360 and Maya.
 
 I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush action. (Who knows maybe I'll also add Maya into here at some point).
 
-Also, I will not cover organic sculpting because that is something one has to learn by doing and watching videos of others doing it.
-
 # Table Of Content
-### Basic Actions
+### Hardsurface/Organic
+#### Basic Actions
 - [Adding Basic Shapes](#Adding-Basic-Shapes)
 - [Transformations](#Transformations)
 - [Deformations](#Deformations)
@@ -20,12 +19,17 @@ Also, I will not cover organic sculpting because that is something one has to le
 - [Fusing Meshes](#Fusing-Meshes)
 
 
-### Specific Actions
+#### Specific Actions
+### Sculpting
 
 
 # ------ BASIC ACTIONS ------
 
 # Adding Basic Shapes
+|Software|Method|Notes
+|:-:|:-:|:-:
+|⚪|Insert Brushes
+|⚪🟠|Add Basic Shape|Append shape or Ctrl + A
 
 # Transformations
 |Software|Method|Notes
@@ -251,6 +255,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 </details>
 
 🟠 >
+
 **Shrink wrap + Vertex groups**
 1. Make sure the origin is at the point where the object should connect with the target object
 2. Extrude outwards at the connection point. And add a 4 segment bevel at the lowest corner
@@ -260,14 +265,20 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 6. Add DataTransfer mod. Source: Target Object, Vertex Group: vertex group from 4., Face Corner Data: Custom Normals
 
 # Wireframe
+
 <details>
 <summary>Example</summary>
 
 ![5](https://i.imgur.com/ogSh1PT.png)
 ![6](https://i.imgur.com/VgRW1mH.png)
 </details>
+
 |Software|Method|Notes
 |:-:|:-:|:-:
 |🟠|Wireframe Modifier
 |⚪|
+
+# ------ SCULPTING------
+
+I will not cover organic sculpting because that is something one has to learn by doing and watching videos of others doing it. But here are some resources:
 
