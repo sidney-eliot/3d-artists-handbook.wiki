@@ -16,7 +16,7 @@
 
 ### Process
 - [**Blender <-> ZBrush Workflow**](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
-- [**Hard Surface Strategies**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hard-Surface-Strategies)
+- [**Organic, Hardsurface, Sculpting**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Organic,-Hardsurface,-Sculpting)
 - [**Hair**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair)
 - [**Skin**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Skin)
 - [**Blender Sculpting**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Sculpting)
