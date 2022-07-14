@@ -16,7 +16,6 @@
 
 ### Process
 - [**Blender <-> ZBrush Workflow**](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
-- [**ZBrush**](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush)
 - [**Hard Surface Strategies**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hard-Surface-Strategies)
 - [**Hair**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair)
 - [**Skin**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Skin)
@@ -38,7 +37,8 @@
 - [**Rendering, Compositing, Uploading**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rendering,-Compositing,-Uploading)
 - [**Blender to Unreal Pipeline**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Blender-to-Unreal-Pipeline)
 
-### Software Specific
+### Software Specific Knowledge
+- [**ZBrush**](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush)
 - [**Blender**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Blender)
 
 ### Other relevant wikis
