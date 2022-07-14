@@ -15,7 +15,7 @@
 
 
 ### Process
-- [**Organic, Hardsurface, Sculpting**](Organic,-Hardsurface,-Sculpting)
+- [**Organic, Hardsurface, Sculpting**](Organic-Hardsurface-Sculpting)
 - [**Blender <--> ZBrush Workflow**](ZBrush-To-Blender-Workflow)
 - [**Blender Sculpting**](Sculpting)
 - [**Hair**](Hair)
@@ -34,7 +34,7 @@
 - [**Lighting**](Lighting)
 
 ### Post
-- [**Rendering, Compositing, Uploading**](Rendering,-Compositing,-Uploading)
+- [**Rendering, Compositing, Uploading**](Rendering-Compositing-Uploading)
 - [**Blender to Unreal Pipeline**](Blender-to-Unreal-Pipeline)
 
 ### Software Specific Knowledge
