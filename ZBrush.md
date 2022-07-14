@@ -1,28 +1,33 @@
-# ABOUT ZBRUSH
-## Importing Brushes
-
-Brushes that load in at startup, only put brushes in here you use allot
-.\Zbrush\ZStartup\BrushPresets
-
-Brushes that are in the brush lightbox tab
-.\Zbrush\ZBrushes
-
-## General things to be aware of
+# General Things To Be Aware Of
 - The workflow between ZBrush and Blender is [here](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
-- It is good to stay on the left side (right side from the characters perspective). Reason: Mirror and Weld
+- It is good to stay on the left side of the model(right side from the characters perspective). Reason: Mirror and Weld
 
-## Saving/ Backups/ ZPR vs ZTL
+# Importing Brushes
+
+Brushes that load at startup. Only put brushes in here you use allot.
+```
+.\Zbrush\ZStartup\BrushPresets
+```
+Brushes that are in the lightbox brush tab
+```
+.\Zbrush\ZBrushes
+```
+
+# Importing Alphas
+
+
+# Saving/ Backups/ ZPR vs ZTL
 
 <details>
 <summary>Strategy</summary>
 
-- Save as ZTL every once and a while during the day as well as clicking the QuickSave button
+- Save as ZTL every once and a while during the day as well as clicking the QuickSave button before doing risky actions
 - At the end of the day save as ZPR and ZTL
 - If during the day ZBrush crashes use auto saves to get back undo history
 </details>
 
 <details>
-<summary>Comparison</summary>
+<summary>ZPR vs ZTL</summary>
 
 - ZPR = Entire Project
 - ZTL = Selected Tool
@@ -47,14 +52,18 @@ Brushes that are in the brush lightbox tab
 <details>
 <summary>Location</summary>
 
-ZPR
+Svae ZPR
 ```
 File > Save As
 ```
 
-ZTL
+Save ZTL
 ```
 Tool > Save As
+```
+You can also increase the AutoSave Time
+```
+Preference > ???
 ```
 
 </details>
