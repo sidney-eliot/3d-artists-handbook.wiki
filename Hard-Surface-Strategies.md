@@ -73,6 +73,7 @@ Click the gizmo button (???) to get the legacy transpose tool
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪|Clip/Trim/Knife/Slice|Use `Knife` to remove parts of the mesh. If knife doesn't work use `trim`(Only do straight cuts with trim!(No Alt)). If you want to remove a part of the mesh but want to keep the topology intact use `clip`. Use `slice` to add in edge cuts.
+|⚪|Cuttings With DynaMesh + Polygroups|Slice mesh to get 2 polygroups, then DynaMesh with Enable Groups, Blur = 0 . If results are not as desired first set DynaMesh to a high value and then go back down
 |🟠|Box/Lasso Trim, Line Project|The trim tools are like ZBrushes knife but crease Ngons and the Line Project works like ZBrushes clip
 
 ### Clip (Blender Line Project)
