@@ -23,7 +23,7 @@ I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush
 |⚪|Legacy Transpose Tool|Old/Advanced Gizmo
 
 ### Legacy Transpose Tool
-Click the gizmo button to get the legacy transpose tool 
+Click the gizmo button (???) to get the legacy transpose tool 
 - Click hold to stick to surface
 - Outer circles to position transpose
 - Inner circles to modify object (shift works)
@@ -202,7 +202,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 
 ⚪ > 
 
-## Clean Surface Transition Between 2 Objects
+# Clean Surface Transition Between 2 Objects
 <details>
 <summary>Example</summary>
 
