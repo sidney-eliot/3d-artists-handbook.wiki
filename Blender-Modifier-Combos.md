@@ -10,17 +10,7 @@ How to recreate a sphere with a random vertex from the sphere:
 
 To recreate a sphere you need the mods from above and the Axis, Axis Object mod settings must be correct, applying scale and rotation is also sometimes needed
 
-## Creases
-<details>
-<summary>Example</summary>
 
-![3](https://i.imgur.com/qNrzuLN.png)
-</details>
-
-1. Mark desired edge sharp
-2. Add Edge Split mod
-3. Add Solidify mod
-4. Add Bevel mod
 
 ## Interesting Skin Clothing Effect
 <details>
