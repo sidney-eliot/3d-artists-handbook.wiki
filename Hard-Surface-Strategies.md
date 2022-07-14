@@ -9,6 +9,7 @@ I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush
 - [Transformations](#Transformations)
 - [Deformations](#Deformations)
 - [Remeshing](#Remeshing)
+- [Mirroring](#Mirroring)
 - [Cutting](#Cutting)
 - [Edge Control](#Edge-Control)
 - [Thickness](#Thickness)
@@ -58,6 +59,15 @@ Click the gizmo button (???) to get the legacy transpose tool
 |🟠|Decimate Modifier|Reduces mesh density without losing mesh shape
 |🟠|Retopology by hand|Best in Blender
 |🟠|Quad Remesher Addon|An addon by the maker of ZRemesh
+
+# Mirroring
+|Software|Method|Notes
+|:-:|:-:|:-:
+|🟠|Mirror Modifier|Allows for mirroring of mirrors and other complex mirror operations. Can also use empty's as mirror point
+|⚪|Mirror|Flips the subTool from one side to the other, depending on the selected mirror axis. Uses the world center as mirror point
+|⚪|Mirror and Weld|Perfectly mirrors the subtool from the +X to -X axis along the world center. Welding together both half's 
+
+**Tip:** To circumvent the issue of not being able to set ones own mirror axis in ZBrush, use S.Pivot/C.Pivot
 
 # Cutting
 |Software|Method|Notes
