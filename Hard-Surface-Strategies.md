@@ -8,13 +8,13 @@ I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush
 - [Adding Basic Shapes](#Adding-Basic-Shapes)
 - [Transformations](#Transformations)
 - [Deformations](#Deformations)
-- [Remeshing](#[Remeshing)
+- [Remeshing](#Remeshing)
 - [Cutting](#Cutting)
 - [Edge Control](#Edge-Control)
 - [Thickness](#Thickness)
 - [Reprojection Detail](#Reprojection-Detail)
-- [Recreating Subdivision Levels](Recreating-Subdivision-Levels)
-- [Fusing Meshes](Fusing-Meshes)
+- [Recreating Subdivision Levels](#Recreating-Subdivision-Levels)
+- [Fusing Meshes](#Fusing-Meshes)
 
 
 ### Specific Actions
