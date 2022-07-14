@@ -289,6 +289,29 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 |🟠|Wireframe Modifier
 |⚪|
 
+
+# Clothing, Amror or Retopology
+
+|Software|Method|Notes
+|:-:|:-:|:-:
+|🟠|Shrinkwrap + SubD|Use Shrinkwrap and SubD with others mods like bevel and face snapping (set to closest). Be aware that results can be better when doing subD (1 level), shrinkwrap and then subD (many levels) again
+
+
+# Interesting Skin Clothing Effect
+
+<details>
+<summary>Example</summary>
+
+![4](https://i.imgur.com/BjdIjU3.png)
+</details>
+
+|Software|Method|Notes
+|:-:|:-:|:-:
+|🟠|Edge Split At Perfect Angle|Edge Split mod set to specific angle amount. Other mods to use with this: Solidify, Sub D, Bevel, Shrink Wrap
+
+
+
+
 # ------ SCULPTING ------
 
 I will not cover organic sculpting because that is something one has to learn by doing and watching videos of others doing it. But here are some resources:
