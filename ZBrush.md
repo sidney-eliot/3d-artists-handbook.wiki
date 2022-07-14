@@ -12,7 +12,10 @@ Brushes that are in the lightbox brush tab
 ```
 .\Zbrush\ZBrushes
 ```
-
+Auto saves are saved at
+```
+???
+```
 # Importing Alphas
 
 
