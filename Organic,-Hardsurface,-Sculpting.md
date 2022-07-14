@@ -5,8 +5,10 @@ I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush
 
 What isn't covered here, is basic polygon modeling, watch videos for that.
 
-# The workflow between ZBrush and Blender is [here]()
-# ZBrush and Blender Hotkeys are [here]()
+
+The workflow between ZBrush and Blender is [here]()
+
+ZBrush and Blender Hotkeys are [here]()
 
 # Table Of Content
 ### Basic Actions
