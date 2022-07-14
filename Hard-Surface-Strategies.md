@@ -18,8 +18,8 @@ I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush
 # Transformations
 |Software|Method|Notes
 |:-:|:-:|:-:
-|🟠|Use G/S/R|The fastest
-|⚪|Gizmo
+|🟠|G/S/R|The fastest
+|⚪|Gizmo Tool
 |⚪|Legacy Transpose Tool|Old/Advanced Gizmo
 
 ### Legacy Transpose Tool
