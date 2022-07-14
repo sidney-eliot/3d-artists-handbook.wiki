@@ -16,7 +16,7 @@
 
 ### Process
 - [**Organic, Hardsurface, Sculpting**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Organic,-Hardsurface,-Sculpting)
-- [**Blender to ZBrush Workflow**](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
+- [**Blender <---> ZBrush Workflow**](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
 - [**Blender Sculpting**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Sculpting)
 - [**Hair**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Hair)
 - [**Skin**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Skin)
