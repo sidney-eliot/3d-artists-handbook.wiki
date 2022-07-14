@@ -116,6 +116,17 @@ Click the gizmo button (???) to get the legacy transpose tool
 - Creates a clean edge loop through the mesh (and creates a new poly group)
 
 
+# Repeat or Duplicate
+|Software|Method|Notes
+|:-:|:-:|:-:
+|⚪|Repeat Last Brush Stroke| Works for insert brushes as well: Click sticky button above transpose gizmo, then drag out new boolean(Ctrl + Drag) and press 1
+|⚪🟠|Duplicate|ZBrush: Move object with transpose gizmo + Alt. Blender: Shift + D
+|🟠|Live Duplicate|Alt + D
+|⚪🟠|Arrays
+|⚪🟠|Mirrors
+
+
+
 
 # Edge Control
 Edge control can be achieved through adding crease, edge loops or bevels.
