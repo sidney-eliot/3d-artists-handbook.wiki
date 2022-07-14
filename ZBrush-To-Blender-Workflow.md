@@ -48,11 +48,11 @@ The floor dynamically reposition to always be below to the lowest point of the l
 
 
 ## Export Scale and Offset
-Export Scale is a multiplier for the scale the model exports as. Distance offset does the same just for location. Both are located at Tool>Export.
+Export Scale is a multiplier for the scale the model exports as. Distance offset does the same just for location. Both are located at Tool>Export. If it exports into Blender as
 - Export scale of 0 is a unset value and acts the same as export scale of 1
-- Export scale/ offsets is individual for every tool
-- A subTool of `2 units` with a `export scale of 0/1` will import into blender as `2m` ???
-- A subTool of `2 units` with a `export scale of 3` will import into blender as `6m` ???
+- Export scales/ offsets are individual for every tool
+- A subTool of `2 units` with a `export scale of 0/1` will import into blender as `2m`
+- A subTool of `2 units` with a `export scale of 3` will import into blender as `6m`
 - Y `Offset of 1` will place the characters feet perfectly on the world origin in Blender and `-1` will make the head be under the world origin (this is not influenced by the export scale or subTool units amount)
 - Always make sure X and Z offset is `0`
 
