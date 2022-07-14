@@ -6,8 +6,7 @@ I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush
 What isn't covered here is basic polygon modeling, watch videos for that.
 
 # Table Of Content
-### Hardsurface/Organic
-#### Basic Actions
+### Basic Actions
 - [Adding Basic Shapes](#Adding-Basic-Shapes)
 - [Transformations](#Transformations)
 - [Deformations](#Deformations)
@@ -20,8 +19,7 @@ What isn't covered here is basic polygon modeling, watch videos for that.
 - [Recreating Subdivision Levels](#Recreating-Subdivision-Levels)
 - [Fusing Meshes](#Fusing-Meshes)
 
-
-#### Specific Actions
+### Specific Actions
 - [Diamond Grid](#Diamond-Grid)
 - [Cushion](#Cushion)
 - [Bevel Transitions](#Bevel-Transitions)
@@ -32,7 +30,6 @@ What isn't covered here is basic polygon modeling, watch videos for that.
 - [Wireframe](#Wireframe)
 - [Clothing, Amror or Retopology](#Clothing,-Amror-or-Retopology)
 - [Interesting Skin Clothing Effect](#Interesting-Skin-Clothing-Effect)
-
 
 ### Sculpting
 - [Brushes](#Brushes)
