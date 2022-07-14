@@ -38,7 +38,7 @@ Most of these methods will also work for correcting the location. Another great 
 
 ## World Center
 ### Primary and Secondary center points
-ZBrush has a primary center point and a secondary center point. The primary center point is the World Center, and is locked to the x-0 y-0 z-0 point. The secondary center point is the floor, it has the x and z axis locked to 0, but the y(up) axis can freely move.
+ZBrush has a primary center point and a secondary center point. The primary center point is the World Center, and is locked to the X-0 Y-0 Z-0 point. The secondary center point is the floor, it has the X and Z axis locked to 0, but the Y(up) axis can freely move.
 
 The floor dynamically reposition to always be below to the lowest point of the lowest subTool when floor `elv` is set to `-1`(Draw>Elv). When Floor `elv` is set to `0`, then the floor has all axis locked to 0 0 0 and stops dynamically adjusting, making the floor always be at the World Center. Dynamic floor is great for quickly doing changes like extending the leg size. Because ZBrush currently has no good way of quickly placing the entire tool on the floor at World Center, one should use dynamic floor.
 
