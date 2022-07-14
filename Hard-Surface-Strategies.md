@@ -1,7 +1,9 @@
 # Intro
 Here I will cover all possible ways to achieve a specific task, there is no reason to only stick to Blender or ZBrush, thanks to GOB/ GOZ one can send selected parts of the model between them both with one click. 
 
-I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush action. (Who knows maybe I'll also add Maya into here at some point)
+I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush action. (Who knows maybe I'll also add Maya into here at some point).
+
+Also, I will not cover organic sculpting because that is something one has to learn by doing and watching videos of others doing it.
 
 # Table Of Content
 ### Basic Actions
