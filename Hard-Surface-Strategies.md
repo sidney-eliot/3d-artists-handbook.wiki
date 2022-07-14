@@ -30,6 +30,10 @@ I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush
 |🟠|G/S/R|The fastest
 |⚪|Gizmo Tool
 |⚪|Legacy Transpose Tool|Old/Advanced Gizmo
+|⚪|Macros: Like Place on Floor|
+|⚪|Unify|Resets location and sets scale as close as possible to 2 units qubed
+|⚪|S.Pivot/ C.Pivot|Use `S.Pivot` button to reset the model’s rotation, symmetry, etc. based on the visible polygons. Press `C.Pivot` to return to how the model was originally. Great for doing Symmetry actions on subtools aren't at the center.
+
 
 ### Legacy Transpose Tool
 Click the gizmo button (???) to get the legacy transpose tool 
