@@ -9,10 +9,11 @@ Blender to ZBrush equivalent
 |ZRemesher|Blender doesn't have this without addons
 |Dyntopo|Sculptris Pro
 
-# Blender sculpting workflow
+# Blender Sculpting Workflow
 Do the blockout with remesher, then either hand retopo, use a clean remesh addon or skip it for now. Then to add detail use the multires modifier
-
 - Try to stay away from Dyntopo, it develops bad habits
+
+More in other sections about workflow, it doesn't differ that much to that of ZBrush.
 
 # Settings
 ## Focal Length
@@ -20,12 +21,13 @@ Do the blockout with remesher, then either hand retopo, use a clean remesh addon
 
 A focal length of 35 or 50 is normal, something like 80 or 100 could however be better if you want to be able to see more detail. 
 ```
-Smaller focal length makes you see more of the model but less detail and higher focal length makes you see less of the model but more detail
+Smaller focal length makes you see more of the model but less detail and 
+higher focal length makes you see less of the model but more detail
 ```
 ZBrush has a focal length of 50.
 
 ## Mat Cap
-Chose a clay like matcap that makes it easy to see things like crevises in the model
+Chose a clay like matcap that makes it easy to see things like crevices in the model
 
 
 ## Other Settings
@@ -40,7 +42,7 @@ Chose a clay like matcap that makes it easy to see things like crevises in the m
 - Unified Strength>Off
 - Scrape>Tool Settings>Falloff>Constant
 
-# Some great addons for sculpting
+# Some Great Addons for Sculpting
 - Brush Manager
 - Sculpt Layers (Import ZBrush subD levels)
 - Sculpt/Paint wheel (Easy access to sculpting tools)
