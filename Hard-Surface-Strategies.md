@@ -39,25 +39,26 @@ Click the gizmo button (???) to get the legacy transpose tool
 # Remeshing
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪|ZRemeshing|The best remesher
-|⚪|DynaMesh|Great for early stages of sculpting
-|🟠|Remesh|A very rough remesher
+|⚪|ZRemeshing|The best auto retopology tool
+|⚪🟠|DynaMesh/ Remesh|Great for early stages of sculpting. Blenders Remesh takes very long and yields not the best of results
+|⚪🟠|Sculptris Pro/ Dyntopo| Not ever needed, never use as beginner because it develops bad habits
 |🟠|Decimate Modifier|Reduces mesh density without losing mesh shape
 |🟠|Retopology by hand|Best in Blender
+|🟠|Quad Remesher Addon|An addon by the maker of ZRemesh
 
 # Cutting
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪|Clip/Trim/Knife/Slice|Use `Knife` to remove parts of the mesh. If knife doesn't work use `trim`(Only do straight cuts with trim!(No Alt)). If you want to remove a part of the mesh but want to keep the topology intact use `clip`. Use `slice` to add in edge cuts.
-|🟠||
+|🟠|Box/Lasso Trim, Line Project|The trim tools are like ZBrushes knife but crease Ngons and the Line Project works like ZBrushes clip
 
-### Clip
+### Clip (Blender Line Project)
 - Smashes the clipped side into the model
 - Keeps topology intact
 ### Trim
 - Removes trimmed mesh and closes the hole with the close hole operation
 - Creates issues because the close holes operation algorithm is quite simple
-### Knife
+### Knife (Blender Trim)
 - Removes knifed mesh and closes holes with it's own algorithm
 - A better version of trim
 - (Knife currently is not stable so always quick save before using it)
@@ -123,6 +124,18 @@ Creases can transfer between ZBrush and Blender. Note that creases in Blender ca
 2. Add Shrinkwrap to low, select the high and apply it
 
 Or use addon
+
+# Fuse Meshes
+|Software|Method|Notes
+|:-:|:-:|:-:
+|⚪|Fusion|Only works with 2 meshes at once
+|⚪🟠|DynaMesh/Remesh|DynaMesh/Remesh will fuse meshes when they are close enough
+
+### ⚪ Fusion
+0. Turn off DynaMesh
+1. Place mesh with insert brush for example, have back faces facing target mesh
+2. Create a polygroup around area where fusion should happen
+3. Clear mask, then clear mask again for fusion
 
 
 # ------ SPECIFIC ACTIONS ------
@@ -210,7 +223,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 </details>
 
 🟠 >
-
+**Shrink wrap + Vertex groups**
 1. Make sure the origin is at the point where the object should connect with the target object
 2. Extrude outwards at the connection point. And add a 4 segment bevel at the lowest corner
 3. Make a vertex group and assign every edge loop a different weight. Starting a the most outer loop with a weight of 1. Second most outer a weight of 0.8 and so on. After assigning weight 0.2 stop.
@@ -218,5 +231,3 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 5. Turn on face snap. Snap With: Median, Align Rotation to Target. And place object on the target surface
 6. Add DataTransfer mod. Source: Target Object, Vertex Group: vertex group from 4., Face Corner Data: Custom Normals
 
-
-⚪ > 
