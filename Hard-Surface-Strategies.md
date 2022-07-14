@@ -7,6 +7,15 @@ I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush
 ### Basic Actions
 - [Adding Basic Shapes](#Adding-Basic-Shapes)
 - [Transformations](#Transformations)
+- [Deformations](#Deformations)
+- [Remeshing](#[Remeshing)
+- [Cutting](#Cutting)
+- [Edge Control](#Edge-Control)
+- [Thickness](#Thickness)
+- [Reprojection Detail](#Reprojection-Detail)
+- [Recreating Subdivision Levels](Recreating-Subdivision-Levels)
+- [Fusing Meshes](Fusing-Meshes)
+
 
 ### Specific Actions
 
@@ -100,7 +109,9 @@ Creases can transfer between ZBrush and Blender. Note that creases in Blender ca
 |⚪|Extract a Plating
 |⚪|Draw Plating
 
-# Reprojecting Detail (from high to low)
+# Reprojection Detail 
+From high to low
+
 ⚪ >
 1. Apply subD levels to sub tool
 2. ZRemesh model
@@ -113,7 +124,7 @@ Creases can transfer between ZBrush and Blender. Note that creases in Blender ca
 🟠 >
 
 
-# Recreate Subdivisions Levels
+# Recreating Subdivision Levels
 ⚪ >
 
 🟠 >
@@ -125,7 +136,7 @@ Creases can transfer between ZBrush and Blender. Note that creases in Blender ca
 
 Or use addon
 
-# Fuse Meshes
+# Fusing Meshes
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪|Fusion|Only works with 2 meshes at once
