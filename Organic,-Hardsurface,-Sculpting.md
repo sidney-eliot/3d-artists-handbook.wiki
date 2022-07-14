@@ -43,7 +43,7 @@ What isn't covered here is basic polygon modeling, watch videos for that.
 # Adding Basic Shapes
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪|Insert Brushes
+|⚪|Insert Brushes|Quick, directly into subTool, works great with mesh fusion and snaps to mesh
 |⚪🟠|Add Basic Shape|Append shape or Ctrl + A
 
 # Transformations
@@ -183,7 +183,7 @@ Or use addon
 # Fusing Meshes
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪|Fusion|Only works with 2 meshes at once
+|⚪|Mesh Fusion|Only works with 2 meshes at once
 |⚪🟠|DynaMesh/Remesh|DynaMesh/Remesh will fuse meshes when they are close enough
 
 ### ⚪ Fusion
