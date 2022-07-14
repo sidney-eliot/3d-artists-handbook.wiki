@@ -47,14 +47,14 @@ ZBrush works best with FBX. Obj has less options at export, FBX however can chos
 Let's say manually import an object into ZBrush that is 1.8m high. ZBrush will make it's units as close to 2 as possible so one can nicely work with it, the important thing however is that it will change the export scale for that object to for this example 0.8. It will also properly adjust the offset values.
 
 # GOB, An Example Of A Great Workflow
-The reason why GoZ/GoB is so good is because it allows for the seamless use of all of blenders modeling and sculpting tools as well as all of ZBrushes modeling and sculpting tools.
+The reason why GoZ/[GoB](https://github.com/JoseConseco/GoB/releases) is so good is because it allows for the seamless use of all of blenders modeling and sculpting tools as well as all of ZBrushes modeling and sculpting tools.
 
 ### Things To Be Aware Of
-- Subtool history will be lost when re-importing a object into ZBrush
-- If you rename a object sent from ZBrush to Blender, and send it back to ZBrush it will not overwrite the subtool but create a new one, which can sometimes be desired
-- Currently GoB does not use offset
-- Origin does not matter when exporting to ZBrush, the relation from the object volume to the world origin is what matters
-- To get the desired size for exporting instead of changing the unit size, you should change the GoB addon export scale
+- Subtool history will be lost when re-importing an object into ZBrush
+- If you rename an object sent from ZBrush to Blender, and send it back to ZBrush it will not overwrite the subtool but create a new one. This can sometimes be desired
+- Currently (as of version 3.5.85) GoB does not use ZBrush's export offset
+- Origin does not matter when exporting to ZBrush. The relation from the object volume to the world origin is what matters
+- To get the desired size for exporting instead of changing the unit size, you should change the GoB addon export scale inside of Blender
 
 
 
