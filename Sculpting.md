@@ -16,8 +16,12 @@ Do the blockout with remesher, then either hand retopo, use a clean remesh addon
 
 # Settings
 ## Focal Length
-Located under N>View>Focal Length. A focal length of 35 or 50 is normal however something like 80 or 100 is better if you want to be able to see more detail. Smaller numbers make you see more of the model with less detail and higher values make you see less of the model but more detail.
+(N>View>Focal Length) 
 
+A focal length of 35 or 50 is normal, something like 80 or 100 could however be better if you want to be able to see more detail. 
+```
+Smaller focal length makes you see more of the model but less detail and higher focal length makes you see less of the model but more detail
+```
 ZBrush has a focal length of 50.
 
 ## Mat Cap
