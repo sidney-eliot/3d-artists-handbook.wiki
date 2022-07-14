@@ -1,7 +1,8 @@
-- [Units/ Size](Units/-Size)
-- []()
-- []()
-- []()
+- [Units and Size](#Units-and-Size)
+- [World Center](#World-Center)
+- [Export Scale and Offset](#Export-Scale-and-Offset)
+- [Manual Exporting and Importing](#Manual-Exporting-and-Importing)
+- [# GOB, An Example Of A Great Workflow](#GOB,-An Example-Of-A-Great-Workflow)
 
 # ABOUT ZBRUSH
 First it is important to understand some things about ZBrush
@@ -10,7 +11,7 @@ First it is important to understand some things about ZBrush
 
 - It is impossible to have Ngons in ZBrush. ZBrush only works with tris and quads (ZBrush can convert Ngons at import)
 
-## Units/ Size
+## Units and Size
 ### About Units
 ZBrush works with a generic/their own unit system which is called units. It is important that the entire model is always around the size of `2 units cubed` (XYZ size). Don't be to specific about this however 5 units is still fine. Staying close to this size helps tools, brushes and DynaMesh to work properly.
 
@@ -40,7 +41,7 @@ The floor dynamically reposition to always be below to the lowest point of the l
 - Floor reflects user actions, World Center is static
 
 
-## Export Scale/ Offset
+## Export Scale and Offset
 Export Scale is a multiplier for the scale the model exports as. Distance offset does the same just for location. Both are located at Tool>Export.
 - Export scale of 0 is a unset value and acts the same as export scale of 1
 - Export scale/ offsets is individual for every tool
@@ -56,7 +57,7 @@ Videos covering this:
 - [Long Video that goes into more detail](https://www.youtube.com/watch?v=EXjfH_X2hkM) (50min)
 
 
-## Manual Exporting/ Importing
+## Manual Exporting and Importing
 ZBrush works best with FBX. Obj has less options at export, FBX however can chose to export polygroups, only selected subTools and more. Also, importing OBJ's will merge all objects into one subTool, FBX imports every object as a separate subTool.
 
 Let's say manually import an object into ZBrush that is 1.8m high. ZBrush will make it's units as close to 2 as possible so one can nicely work with it, the important thing however is that it will change the export scale for that object to for this example 0.8. It will also properly adjust the offset values.
