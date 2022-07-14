@@ -21,7 +21,8 @@ I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush
 
 #### Specific Actions
 ### Sculpting
-
+- [Brushes](#Brushes)
+- [Videos](#Videos)
 
 # ------ BASIC ACTIONS ------
 
@@ -278,7 +279,33 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 |🟠|Wireframe Modifier
 |⚪|
 
-# ------ SCULPTING------
+# ------ SCULPTING ------
 
 I will not cover organic sculpting because that is something one has to learn by doing and watching videos of others doing it. But here are some resources:
 
+
+
+## BRUSHES
+### Main Brushes
+- Clay Buildup
+- Standard 
+- Dam Standard
+
+### Surface Smoothing
+- Smooth
+- Trim Dynamic
+- Hpolish (same as flatten but respects hard edges, alt for different behaviour)
+- Flatten 
+- Planar
+
+### Special Brushes
+- Bevel Arc
+- Bevel Flat
+- Pinch
+- Scribe Chisel
+
+### Great Brush packs
+Search for Brushes/ Insert Brushes on Artstation and Gumroad
+- https://www.artstation.com/marketplace/p/80bz/megapack-550-blender-brushes-stylized-edition-4k-alphas-included
+
+## Videos
