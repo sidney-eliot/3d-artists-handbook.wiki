@@ -1,6 +1,6 @@
 # Table of Content
 
-- [GOB, An Example Of A Great Workflow](#gob-an-example-of-a-great-workflow)
+- [GoB, An Example Of A Great Workflow](#gob-an-example-of-a-great-workflow)
 
 --
 - [General Things To Be Aware Of](#general-things-to-be-aware-of)
@@ -68,7 +68,7 @@ ZBrush works best with FBX. OBJ/ Extended OBJ can't export things like polygroup
 
 Let's say manually we import an object into ZBrush that is 1.8m high. ZBrush will make it's units as close to 2 as possible so one can nicely work with it, the important thing however is that it will change the export scale for that object to for this example 0.8. It will also properly adjust the offset values. This is done so when exported back to the original application the model came from, the scale and location stays preserved.
 
-# GOB, An Example Of A Great Workflow
+# GoB, An Example Of A Great Workflow
 The reason why GoZ/[GoB](https://github.com/JoseConseco/GoB/releases) is so good is because it allows for the seamless use of all of blenders modeling and sculpting tools as well as all of ZBrush's modeling and sculpting tools.
 
 ### Things To Be Aware Of
@@ -84,7 +84,7 @@ The reason why GoZ/[GoB](https://github.com/JoseConseco/GoB/releases) is so good
 
 0. Set up the GoB addon settings to fit your needs
 
-1. Set up the scale between ZBrush and Blender. One can either use the methods mentioned above to change the ZBrush export scale or change the scale multiplier in the GOB addon by changing the `Scale` to Manual. We will leave the ZBrush scale at 1, all offsets at 0 and use the GOB addon scale multiplier. Now to find out the correct scale multiplier value we need to do following calculation or eyeball it: `Desired size in meters / ZBrush Tool units = Scale Multiplier`. For this example we will use `1.7 / 2 = 0.85`.
+1. Set up the scale between ZBrush and Blender. One can either use the methods mentioned above to change the ZBrush export scale or change the scale multiplier in the GoB addon by changing the `Scale` to Manual. We will leave the ZBrush scale at 1, all offsets at 0 and use the GOB addon scale multiplier. Now to find out the correct scale multiplier value we need to do following calculation or eyeball it: `Desired size in meters / ZBrush Tool units = Scale Multiplier`. For this example we will use `1.7 / 2 = 0.85`.
 
 2. Decide what to send to Blender. By choosing one of the GoZ buttons. `GOZ` will export selected SubTool, to send all SubTools use `All` and to only send visible SubTools click `Visible`(all buttons in the Tools tab).
 
