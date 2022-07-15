@@ -61,7 +61,7 @@ ZBrush and Blender Hotkeys are [here](https://github.com/Epicrex/3DArtistsHandbo
 
 
 ### Transpose Line
-Click the gizmo button (Transform>Gizmo Button) to switch to the transpose line 
+Click the gizmo button (Transform > Gizmo Button) to switch to the transpose line 
 - Click hold to stick to surface
 - Outer circles to position transpose
 - Inner circles to modify object (shift works)
@@ -70,18 +70,18 @@ Click the gizmo button (Transform>Gizmo Button) to switch to the transpose line
 # Deformations
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪|Legacy Transpose Tool Cog Wheel|Amazing suite of deformations
-|🟠|Bend Modifier|
+|⚪|Transpose Gizmo Cog Wheel|Amazing suite of deformations/transformations
+|🟠|Bend/ other Deform Modifiers|
 
 
 # Remeshing
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪|ZRemeshing|The best auto retopology tool
+|⚪|ZRemesher|The best auto retopology tool
 |⚪🟠|DynaMesh/ Remesh|Great for early stages of sculpting. Blenders Remesh takes very long and yields not the best of results
 |⚪🟠|Sculptris Pro/ Dyntopo| Not ever needed, never use as beginner because it develops bad habits
 |🟠|Decimate Modifier|Reduces mesh density without losing mesh shape
-|🟠|Retopology by hand|Best in Blender
+|🟠⚪|Retopology by hand|Very good in blender, but also quite good in ZBrush with the retopology Brush. There is also a great software dedicated to retopology by hand called [Topo Gun](http://www.topogun.com/)
 |🟠|Quad Remesher Addon|An addon by the maker of ZRemesh
 
 # Mirroring
@@ -89,7 +89,7 @@ Click the gizmo button (Transform>Gizmo Button) to switch to the transpose line
 |:-:|:-:|:-:
 |🟠|Mirror Modifier|Allows for mirroring of mirrors and other complex mirror operations. Can also use empty's as mirror point
 |⚪|Mirror|Flips the SubTool from one side to the other, depending on the selected mirror axis. Uses the world center as mirror point
-|⚪|Mirror and Weld|Perfectly mirrors the SubTool from the +X to -X axis along the world center. Welding together both half's 
+|⚪|Mirror And Weld|Perfectly mirrors the SubTool from the +X to -X axis along the world center. Welding together both half's 
 
 **Tip:** To circumvent the issue of not being able to set ones own mirror axis in ZBrush, use S.Pivot/C.Pivot
 
@@ -98,7 +98,7 @@ Click the gizmo button (Transform>Gizmo Button) to switch to the transpose line
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪|Repeat Last Brush Stroke|1 key. Works for insert brushes as well: Click sticky button above transpose gizmo, then drag out new boolean(Ctrl + Drag) and press 1
-|⚪🟠|Duplicate|ZBrush: Move object with transpose gizmo + Alt. Blender: Shift + D
+|⚪🟠|Duplicate|ZBrush: Move object with Transpose Gizmo + Alt. Blender: Shift + D
 |🟠|Live Duplicate|Alt + D
 |⚪🟠|Arrays
 
@@ -139,16 +139,16 @@ Edge control can be achieved through adding crease, edge loops or bevels.
 |:-:|:-:|:-:
 |🟠|Bevel Modifier/ Ctrl+B|Best control of bevel shape and location
 |⚪|Bevel Menu|
-|⚪|ZModler Edge Bevel|
+|⚪|ZModeler Edge Bevel|
 |⚪|Bevel/Chamfer Brush|Great for quick bevels on models with bad topology
-|⚪|Other hard Brushes like H-Polish|Great for organic bevels
+|⚪|Other hard Brushes like hPolish|Great for organic bevels
 
 ### Creasing
 Creases can transfer between ZBrush and Blender. Note that creases in Blender can go from 0% to 100% but ZBrush can only have or not have a crease.
 
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪|ZModler Edge Crease|
+|⚪|ZModeler Edge Crease|
 |⚪|Crease by Polygroups/???|
 |⚪🟠|Simple Polyloop/ Chamfer|
 |🟠|Selection Tools + Crease|Quite good in Blender because it has the best edge selection tools
@@ -157,12 +157,25 @@ Creases can transfer between ZBrush and Blender. Note that creases in Blender ca
 # Thickness
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪🟠|Blender Extrude or ZModler QMesh/ Extrude|
-|🟠|Scale Along Normals(Alt+ S)|
-|⚪🟠|Mask + Gizmo
+|⚪🟠|Extrude|ZBrush: ZModeler QMesh/ Extrude. Blender: Extrude or extrude menu for more options (Alt + E)
+|⚪🟠|Push Along Surface Normals or Shrink/Flatten|Blender:(Alt+ S) Enabling `Offset Even` in the pop up window can often yield better results. ZBrush: While using QMesh or Extrude hold Shift
+|⚪🟠|Mask + Transpose/ Move
 |⚪|Thick Skin|Caps the distance a mesh can go out or in, use this with other tools
-|⚪|Extract a Plating
-|⚪|Draw Plating
+|⚪|Extract|(Tool > SubTool > Extract)
+|⚪|Mesh Project|A mask brush
+|⚪|Topology Brush
+
+### Mesh Project
+|Hotkey|Name
+|:-:|:-:
+|Ctrl|Add new plating
+|Ctrl + Alt|Remove parts of last plating (don't move camera)
+|Ctrl + Shift|Add plating to last plating (don't move camera, only click shift when done with shape)
+|Ctrl + Alt (Bool On)|Cut plating into mesh (as new tool)
+|Ctrl + Shift (Bool On)|Add new plating(As new tool, after making a new plating tool, use only ctrl(with bool still on) to add platings while being able to move camerae. Then when done ZRemesh to merge all plating of sub tool)
+
+(Mesh ballon works the same)
+
 
 # Reprojection Detail 
 From high to low
@@ -350,11 +363,13 @@ I will not cover organic sculpting because that is something one has to learn by
 ### Surface Smoothing
 - Smooth
 - Trim Dynamic
-- Hpolish (same as flatten but respects hard edges, alt for different behaviour)
+- hPolish (same as flatten but respects hard edges, alt for different behaviour)
 - Flatten 
 - Planar
 
 ### Special Brushes
+- Inflate
+- Layer
 - Bevel Arc
 - Bevel Flat
 - Pinch
