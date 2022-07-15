@@ -384,6 +384,12 @@ I will not cover organic sculpting because that is something one has to learn by
 
 ### Great Brush packs
 Search for Brushes/ Insert Brushes on Artstation and Gumroad
-- https://www.artstation.com/marketplace/p/80bz/megapack-550-blender-brushes-stylized-edition-4k-alphas-included
+
+- [Orb Brush Pack (free)](https://orb.gumroad.com/l/nOkHw)
+- [Flipped Normals Skin Kit (paid)](https://flippednormals.com/downloads/flippednormals-skin-kit/)
+- [550 Blender Brushes Stylized Edition (paid)](https://www.artstation.com/marketplace/p/80bz/megapack-550-blender-brushes-stylized-edition-4k-alphas-included)
+- [Igor Golovkov (paid + free)](https://www.artstation.com/astiil/store)
+- [Flipped Normal Shop Sin Brushes (free + paid)](https://flippednormals.com/downloads/tag/skin/)
+
 
 ## Videos
