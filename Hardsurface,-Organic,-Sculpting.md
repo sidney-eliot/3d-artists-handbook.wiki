@@ -134,16 +134,21 @@ Click the gizmo button (Transform > Gizmo Button) to switch to the transpose lin
 # Edge Control
 Edge control can be achieved through adding crease, edge loops or bevels.
 
-### Beveling
+## Beveling
 |Software|Method|Notes
 |:-:|:-:|:-:
 |🟠|Bevel Modifier/ Ctrl+B|Best control of bevel shape and location
-|⚪|Bevel Menu|
-|⚪|ZModeler Edge Bevel|
+|⚪|Bevel Menu|(Geometry > Crease)(Geometry > Dynamic Subdiv)
+|⚪|Bevel Pro|(ZPlugin > BevelPro) [Full tutorial on Bevel Pro](https://www.youtube.com/watch?v=6uvPmEqD4nY)
+|⚪|ZModeler Edge Bevel|Use `Insert` with `Interactive Elevation` to give bevel an arc
 |⚪|Bevel/Chamfer Brush|Great for quick bevels on models with bad topology
 |⚪|Other hard Brushes like hPolish|Great for organic bevels
 
-### Creasing
+### Bevel Pro
+- Prep: `Fix Mesh`, `Weld Points`
+- Prep: `Polish By Polygroups/ Features` when using DynaMeshed mesh
+
+## Creasing
 Creases can transfer between ZBrush and Blender. Note that creases in Blender can go from 0% to 100% but ZBrush can only have or not have a crease.
 
 |Software|Method|Notes
