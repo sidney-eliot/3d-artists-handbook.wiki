@@ -26,7 +26,7 @@ Good spots for poles are hidden areas, like under the armpit, between the legs a
 ![grafik](https://user-images.githubusercontent.com/85735034/166419783-4ef97324-2714-49db-a648-86bf5fc413cc.png)
 </details>
 
-# Unfinished, Sort in
+#  ⚠ Unfinished, Sort in
 - Avoid holding edges, go with creases and bevels
 - Evenly space edge loops and try to keep every quad the same size
 - Use extra edge loops in areas of heavy deformation. For example transition areas and muscle joints
