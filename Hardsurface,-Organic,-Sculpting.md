@@ -43,6 +43,16 @@ ZBrush and Blender Hotkeys are [here](https://github.com/Epicrex/3DArtistsHandbo
 - [Brushes](#Brushes)
 - [Videos](#Videos)
 
+
+# Best ZBrush Youtubers
+- [Michael Pavlovich](https://www.youtube.com/c/MichaelPavlovich)
+- [Flipped Normals](https://www.youtube.com/c/FlippedNormals)
+- [Royal Skies LLC](https://www.youtube.com/c/RoyalSkiesLLC)
+- [Speed Char](https://www.youtube.com/c/SpeedChar)
+- [Danny May 3D](https://www.youtube.com/c/DannyMac3d)
+- [Folgore CGI](https://www.youtube.com/c/TheFolgore94)
+- [Pixologic ZBrush](https://www.youtube.com/c/PixologicZBrush)
+
 # ------ BASIC ACTIONS ------
 
 # Adding Basic Shapes
@@ -391,15 +401,3 @@ Search for Brushes/ Insert Brushes on Artstation and Gumroad
 - [Sculpting Brushes for Dragons, Lizards(paid/free demo)](https://www.artstation.com/marketplace/p/XPXl/vdm-and-sculpting-brushes-for-dragons-lizards-and-etc?utm_source=artstation&utm_medium=referral&utm_campaign=homepage&utm_term=marketplace)
 - [Igor Golovkov (free + paid)](https://www.artstation.com/astiil/store)
 - [Flipped Normal Shop Sin Brushes (free + paid)](https://flippednormals.com/downloads/tag/skin/)
-
-
-## Videos
-
-
-- [Michael Pavlovich](https://www.youtube.com/c/MichaelPavlovich)
-- [Flipped Normals](https://www.youtube.com/c/FlippedNormals)
-- [Royal Skies LLC](https://www.youtube.com/c/RoyalSkiesLLC)
-- [Speed Char](https://www.youtube.com/c/SpeedChar)
-- [Danny May 3D](https://www.youtube.com/c/DannyMac3d)
-- [Folgore CGI](https://www.youtube.com/c/TheFolgore94)
-- [Pixologic ZBrush](https://www.youtube.com/c/PixologicZBrush)
