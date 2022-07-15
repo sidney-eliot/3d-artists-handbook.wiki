@@ -172,7 +172,7 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 
 # SCULPTED HAIR
 ## About sculpted hair
-Great as final hair but also almost extremely good as a base/ block out for all other hair types
+Fully Sculpted hair is fine as final hair but where it really shines is as as a base/ block out for all other hair types
 ## How to use
 
 # PARTICLE SYSTEM HAIR
