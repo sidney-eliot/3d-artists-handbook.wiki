@@ -78,3 +78,31 @@ Auto saves are saved at
 ???
 ```
 </details>
+
+# ZModeler
+## General
+- Hover over vertex, edge or face and click space to select which action they should do
+- Alt hold to paint poly group white, whiteout letting go click alt again to cycle through poly groups
+
+## Vertex options
+
+## Edge options
+### Bevel
+- Hold on edge to bevel
+- Click on another edge to repeat last bevel amount
+###Insert(Loop Cut)
+- Alt to dissolve edge
+
+## Face options
+### Q Mesh (Smart Extrude)
+- Pull on face to extrude
+- Push in face to delete block
+- Hold Shift to dissolve closet edge loop
+- Hold Alt to duplicate and separate faces
+- While extruding click alt to cycle through poly groups
+- Extrude does smart merges, smart merge chamfer step amount can be adjusted
+## Inset
+- One can chose to inset entire poly group
+- Clicking on other face gives them the last inset amount
+- Ctrl and shift for more
+##Bridge
