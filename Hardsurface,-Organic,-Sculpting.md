@@ -209,7 +209,7 @@ From high to low
 1. Add Multires modifier to low and and subdivision levels to it
 2. Add Shrinkwrap to low, select the high and apply it
 
-Or use addon
+Or use the [Sculpt Layers](https://blendermarket.com/products/sculpt-layers)
 
 # Fusing Meshes
 |Software|Method|Notes
