@@ -13,6 +13,8 @@ The workflow between ZBrush and Blender is [here](https://github.com/Epicrex/3DA
 ZBrush and Blender Hotkeys are [here](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki)
 
 # Table Of Content
+
+- [Best ZBrush Youtubers](#best-zbrush-youtubers)
 ### Basic Actions
 - [Adding Basic Shapes](#Adding-Basic-Shapes)
 - [Transformations](#Transformations)
