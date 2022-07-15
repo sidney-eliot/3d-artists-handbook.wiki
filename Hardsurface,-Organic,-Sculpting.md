@@ -1,7 +1,7 @@
 # Intro
 Here I will cover all possible ways to achieve general and specific tasks. There is no reason to only stick to Blender or ZBrush, thanks to GoB/ GoZ one can send selected parts of the model between them both with one click. Other software to consider using would be Fusion 360 and Maya.
 
-I will use 🟠 to indicate that is a blender action and ⚪ that is is a ZBrush action. (Who knows maybe I'll also add Maya into here at some point).
+I will use 🟠 to indicate that is a Blender action and ⚪ that is is a ZBrush action. (Who knows maybe I'll also add Maya into here at some point).
 
 What isn't covered here, is basic polygon modeling, watch videos for that.
 
@@ -46,22 +46,22 @@ ZBrush and Blender Hotkeys are [here](https://github.com/Epicrex/3DArtistsHandbo
 # Adding Basic Shapes
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪|Insert Brushes|Quick, directly into subTool, works great with mesh fusion and snaps to mesh
+|⚪|Insert Brushes|Quick, directly into SubTool, works great with mesh fusion and snaps to mesh
 |⚪🟠|Add Basic Shape|Append shape or Ctrl + A
 
 # Transformations
 |Software|Method|Notes
 |:-:|:-:|:-:
 |🟠|G/S/R|The fastest
-|⚪|Gizmo Tool
-|⚪|Legacy Transpose Tool|Old/Advanced Gizmo
-|⚪|Macros: Like Place on Floor|
+|⚪|Transpose Gizmo
+|⚪|Transpose Line|Advanced Tranpose Tool
+|⚪|Snap to Ground (macro)|(Macro > Macros > Snap to Ground)
 |⚪|Unify|Resets location and sets scale as close as possible to 2 units qubed
-|⚪|S.Pivot/ C.Pivot|Use `S.Pivot` button to reset the model’s rotation, symmetry, etc. based on the visible polygons. Press `C.Pivot` to return to how the model was originally. Great for doing Symmetry actions on subtools aren't at the center.
+|⚪|S.Pivot/ C.Pivot|Use `S.Pivot` button to reset the model’s rotation, symmetry, etc. based on the visible polygons. Press `C.Pivot` to return to how the model was originally. Great for doing Symmetry actions on SubTools that aren't at the center.
 
 
-### Legacy Transpose Tool
-Click the gizmo button (???) to get the legacy transpose tool 
+### Transpose Line
+Click the gizmo button (Transform>Gizmo Button) to switch to the transpose line 
 - Click hold to stick to surface
 - Outer circles to position transpose
 - Inner circles to modify object (shift works)
@@ -88,8 +88,8 @@ Click the gizmo button (???) to get the legacy transpose tool
 |Software|Method|Notes
 |:-:|:-:|:-:
 |🟠|Mirror Modifier|Allows for mirroring of mirrors and other complex mirror operations. Can also use empty's as mirror point
-|⚪|Mirror|Flips the subTool from one side to the other, depending on the selected mirror axis. Uses the world center as mirror point
-|⚪|Mirror and Weld|Perfectly mirrors the subtool from the +X to -X axis along the world center. Welding together both half's 
+|⚪|Mirror|Flips the SubTool from one side to the other, depending on the selected mirror axis. Uses the world center as mirror point
+|⚪|Mirror and Weld|Perfectly mirrors the SubTool from the +X to -X axis along the world center. Welding together both half's 
 
 **Tip:** To circumvent the issue of not being able to set ones own mirror axis in ZBrush, use S.Pivot/C.Pivot
 
@@ -151,7 +151,7 @@ Creases can transfer between ZBrush and Blender. Note that creases in Blender ca
 |⚪|ZModler Edge Crease|
 |⚪|Crease by Polygroups/???|
 |⚪🟠|Simple Polyloop/ Chamfer|
-|🟠|Selection Tools + Crease|Quite good in blender because it has the best edge selection tools
+|🟠|Selection Tools + Crease|Quite good in Blender because it has the best edge selection tools
 
 
 # Thickness
@@ -168,10 +168,10 @@ Creases can transfer between ZBrush and Blender. Note that creases in Blender ca
 From high to low
 
 ⚪ >
-1. Apply subD levels to sub tool
+1. Apply subD levels to subTool
 2. ZRemesh model
-3. Duplicate sub tool
-4. Go to the original sub tool (the one with history) and go back before the ZRemesh
+3. Duplicate SubTool
+4. Go to the original SubTool (the one with history) and go back before the ZRemesh
 5. Hide all other objects except for these 2
 6. Then select the ZRemeshed duplicate. Add 1 subD level and click ProjectAll. Repeat this step however often
 
@@ -184,7 +184,7 @@ From high to low
 
 🟠 >
 
-**Recreate ZBrushes subdivisions in Blender**
+**Recreate ZBrush's subdivisions in Blender**
 
 1. AddMultires modifier to low and and subdivision levels to it
 2. Add Shrinkwrap to low, select the high and apply it
