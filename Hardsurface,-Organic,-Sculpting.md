@@ -169,7 +169,7 @@ Creases can transfer between ZBrush and Blender. Note that creases in Blender ca
 |⚪🟠|Mask + Transpose/ Move
 |⚪|Thick Skin|Caps the distance a mesh can go out or in, use this with other tools
 |⚪|Extract|(Tool > SubTool > Extract)
-|⚪|Mesh Project|A mask brush
+|⚪|Mesh Project|A mask brush. [Mesh Project video here](https://www.youtube.com/watch?v=CTnYP4vXFsU) 1:49 min
 |⚪|Topology Brush
 
 ### Mesh Project
@@ -394,3 +394,12 @@ Search for Brushes/ Insert Brushes on Artstation and Gumroad
 
 
 ## Videos
+
+
+- [Michael Pavlovich](https://www.youtube.com/c/MichaelPavlovich)
+- [Flipped Normals](https://www.youtube.com/c/FlippedNormals)
+- [Danny May 3D](https://www.youtube.com/c/DannyMac3d)
+- [Royal Skies LLC](https://www.youtube.com/c/RoyalSkiesLLC)
+- [Folgore CGI](https://www.youtube.com/c/TheFolgore94)
+- [Speed Char](https://www.youtube.com/c/SpeedChar)
+- [Pixologic ZBrush](https://www.youtube.com/c/PixologicZBrush)
