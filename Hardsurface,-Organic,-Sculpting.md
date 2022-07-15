@@ -214,7 +214,7 @@ Or use the [Sculpt Layers](https://blendermarket.com/products/sculpt-layers)
 # Fusing Meshes
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪|Mesh Fusion|Only works with 2 meshes at once
+|⚪|Mesh Fusion|Only works with 2 meshes at once. [Mesh Fusion Tutorial](https://www.youtube.com/watch?v=frxGss8_XBY&). [Video of nicely using it here](https://www.youtube.com/watch?v=sp0pwSGoaRM&t=242s)
 |⚪🟠|DynaMesh/Remesh|DynaMesh/Remesh will fuse meshes when they are close enough
 
 ### ⚪ Fusion
