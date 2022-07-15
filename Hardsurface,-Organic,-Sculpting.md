@@ -398,8 +398,8 @@ Search for Brushes/ Insert Brushes on Artstation and Gumroad
 
 - [Michael Pavlovich](https://www.youtube.com/c/MichaelPavlovich)
 - [Flipped Normals](https://www.youtube.com/c/FlippedNormals)
-- [Danny May 3D](https://www.youtube.com/c/DannyMac3d)
 - [Royal Skies LLC](https://www.youtube.com/c/RoyalSkiesLLC)
-- [Folgore CGI](https://www.youtube.com/c/TheFolgore94)
 - [Speed Char](https://www.youtube.com/c/SpeedChar)
+- [Danny May 3D](https://www.youtube.com/c/DannyMac3d)
+- [Folgore CGI](https://www.youtube.com/c/TheFolgore94)
 - [Pixologic ZBrush](https://www.youtube.com/c/PixologicZBrush)
