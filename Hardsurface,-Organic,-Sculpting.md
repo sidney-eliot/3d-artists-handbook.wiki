@@ -34,7 +34,7 @@ ZBrush and Blender Hotkeys are [here](https://github.com/Epicrex/3DArtistsHandbo
 - [Bend Object Along The Surface Of Another](#Bend-Object-Along-The-Surface-Of-Another)
 - [Clean Surface Transition Between 2 Objects](#Clean-Surface-Transition-Between-2-Objects)
 - [Wireframe](#Wireframe)
-- [Clothing, Amror or Retopology](#Clothing,-Amror-or-Retopology)
+- [Clothing, Armor or Retopology](#Clothing,-Armor-or-Retopology)
 - [Interesting Skin Clothing Effect](#Interesting-Skin-Clothing-Effect)
 
 ### Sculpting
@@ -107,7 +107,7 @@ Click the gizmo button (Transform>Gizmo Button) to switch to the transpose line
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪|Clip/Trim/Knife/Slice|Use `Knife` to remove parts of the mesh. If knife doesn't work use `trim`(Only do straight cuts with trim!(No Alt)). If you want to remove a part of the mesh but want to keep the topology intact use `clip`. Use `slice` to add in edge cuts.
-|⚪|Cuttings With DynaMesh + Polygroups|Slice mesh to get 2 polygroups, then DynaMesh with Enable Groups, Blur = 0 . If results are not as desired first set DynaMesh to a high value and then go back down
+|⚪|Cuttings With DynaMesh + Polygroups|Slice mesh to get 2 Polygroups, then DynaMesh with Enable Groups, Blur = 0 . If results are not as desired first set DynaMesh to a high value and then go back down
 |🟠|Box/Lasso Trim, Line Project|The trim tools are like ZBrush's knife tool but create Ngons. The Line Project works like ZBrush's clip
 |🟠|Edge Split|Mark edge as sharp, add edge split + solidify + bevel modidier
 
@@ -129,7 +129,7 @@ Click the gizmo button (Transform>Gizmo Button) to switch to the transpose line
 - A better version of trim
 - (Knife currently is not stable so always quick save before using it)
 ### Slice 
-- Creates a clean edge loop through the mesh (and creates a new poly group)
+- Creates a clean edge loop through the mesh (and creates a new Polygroup)
 
 # Edge Control
 Edge control can be achieved through adding crease, edge loops or bevels.
@@ -168,12 +168,12 @@ Creases can transfer between ZBrush and Blender. Note that creases in Blender ca
 From high to low
 
 ⚪ >
-1. Apply subD levels to subTool
+1. Apply SDiv levels to subTool
 2. ZRemesh model
 3. Duplicate SubTool
 4. Go to the original SubTool (the one with history) and go back before the ZRemesh
 5. Hide all other objects except for these 2
-6. Then select the ZRemeshed duplicate. Add 1 subD level and click ProjectAll. Repeat this step however often
+6. Then select the ZRemeshed duplicate. Add 1 SDiv level and click ProjectAll. Repeat this step however often
 
 
 🟠 >
@@ -186,7 +186,7 @@ From high to low
 
 **Recreate ZBrush's subdivisions in Blender**
 
-1. AddMultires modifier to low and and subdivision levels to it
+1. Add Multires modifier to low and and subdivision levels to it
 2. Add Shrinkwrap to low, select the high and apply it
 
 Or use addon
@@ -200,7 +200,7 @@ Or use addon
 ### ⚪ Fusion
 0. Turn off DynaMesh
 1. Place mesh with insert brush for example, have back faces facing target mesh
-2. Create a polygroup around area where fusion should happen
+2. Create a Polygroup around area where fusion should happen
 3. Clear mask, then clear mask again for fusion
 
 
@@ -313,11 +313,11 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 |⚪|
 
 
-# Clothing, Amror or Retopology
+# Clothing, Armor or Retopology
 
 |Software|Method|Notes
 |:-:|:-:|:-:
-|🟠|Shrinkwrap + SubD|Use Shrinkwrap and SubD with others mods like bevel and face snapping (set to closest). Be aware that results can be better when doing subD (1 level), shrinkwrap and then subD (many levels) again
+|🟠|Shrinkwrap + SDiv|Use Shrinkwrap and SDiv with others mods like bevel and face snapping (set to closest). Be aware that results can be better when doing SDiv (1 level), shrinkwrap and then SDiv (many levels) again
 
 
 # Interesting Skin Clothing Effect
