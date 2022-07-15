@@ -4,6 +4,8 @@
 - [Sculpted Hair](#SCULPTED-HAIR)
 - [Particle System Hair](#PARTICLE-SYSTEM-HAIR)
 
+[Hair Video Playlist](https://www.youtube.com/playlist?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu)
+
 # HAIR CARDS
 ## About Hair Cards
 Hair cards, is a hair method where texture maps of hair strands are mapped to a flat hair mesh(including different passes like normals). These textures are then added to planes per material and the planes are then subdivided.
@@ -170,6 +172,7 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 
 # SCULPTED HAIR
 ## About sculpted hair
+Great as final hair but also almost extremely good as a base/ block out for all other hair types
 ## How to use
 
 # PARTICLE SYSTEM HAIR
@@ -197,13 +200,6 @@ Children:
 </details>
 
 # Links
-<details>
-<summary>Videos</summary>
-
-- [Playlist](https://www.youtube.com/playlist?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu)
-- https://www.youtube.com/watch?v=tiuNm7ZD9qw&list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu
-</details>
-<details>
 <summary>Finished hair styles</summary>
 
 - https://blendermarket.com/products/35-hair-cards-for-blender-blend-files-
