@@ -19,7 +19,7 @@
 - [**Blender <--> ZBrush Workflow**](ZBrush-To-Blender-Workflow)
 - [**Blender Sculpting**](Sculpting)
 - [**Hair**](Hair)
-- [**Skin**](Skin)
+- [**⚠ Skin**](Skin)
 
 
 ### Texture
