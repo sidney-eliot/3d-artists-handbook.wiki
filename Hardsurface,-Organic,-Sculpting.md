@@ -143,7 +143,7 @@ Click the gizmo button (Transform > Gizmo Button) to switch between the transpos
 - Removes knifed mesh and closes holes with it's own algorithm
 - A better version of trim
 - (Knife currently is not stable so always quick save before using it)
-- For cutting 45 degree angles with curve knife in all directions, following degrees are good to remember(45°, 135°, 225°, 315°)
+- For cutting 45° angles with curve knife in all directions, following degrees are good to remember(45°, 135°, 225°, 315°)
 ### Slice 
 - Creates a clean edge loop through the mesh (and creates a new Polygroup)
 
