@@ -3,7 +3,7 @@
 UV Unwrapping is best in blender, by far. When UV unwrapping it is good practice to use UV checker maps to better see distortion. Make sure that every part of the model that shares the same atlas texture map has the same UV checker map size.
 
 ## Placing seams
-### Helpful stuff: 
+### Helpful stuff
 - Seams can be selected in select menu (Shift + G or Select > Select Similar > Seam)
 - Seams can be placed at edges that surpass an angle threshold (Select > Select Sharp Edges or Shift + G)
 - Smart UV unwrap can often do the job for hard surface objects
