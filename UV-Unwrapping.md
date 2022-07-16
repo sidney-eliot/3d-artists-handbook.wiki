@@ -99,4 +99,4 @@ Straightens out quad UV strips at the cost of small distortion.
 Allows one to fit UVs more tightly together and makes UV unwraps look better. It's often also needed for specific textures(patterns) that should appear correctly on the object.
 
 ## Zen UV
-- Wonder full UV unwrapping tool, I'll cover it at some point. [Here](https://www.youtube.com/c/SergeyTyapkin/videos) is the channel of the creator.
+- Wonder full UV unwrapping tool, I'll cover it at some point. [Here](https://www.youtube.com/c/SergeyTyapkin/videos) is the channel of the creator
