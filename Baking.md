@@ -7,10 +7,12 @@ Make sure to have red [Baking prep page](https://github.com/Epicrex/3DArtistsHan
 - Not enough AO rays
 - Not enough texture resolution
 
-If your AO has the issue of having grid pattern's because the low isn't high enough, then one could make the low higher res mesh, but that creates new problems like terrible looking edge bevels. This indeed is such a big problem, that not even riot games has clean AO maps for their league of legends champions. This is the AO form pyke's mount with a slight brightness adjustment for better visualization.
+If your AO has the issue of having grid pattern's because the low isn't high enough, then one could make the low higher res mesh, but that creates new problems like terrible looking edge bevels. This indeed is such a big problem, that not even riot games has clean AO maps for their league of legends champions. This is the AO form Pyke's mount with a slight brightness adjustment for better visualization.
 
 <details>
 <summary>Pyke's mount Nensi AO</summary>
+
+The Pyke model is officially downloadable on [Riots page](https://www.riotgames.com/en/artedu/character-art)
 
 ![image](https://user-images.githubusercontent.com/85735034/179347009-71ca1291-1e1c-493c-923c-9252042d4e32.png)
 
