@@ -15,6 +15,7 @@ If your AO has the issue of having grid pattern's because the low isn't high eno
 ![image](https://user-images.githubusercontent.com/85735034/179346536-1568f7a8-96d7-43e6-af26-3e95a3cd2d77.png)
 
 </details>
+
 As you can see, the low mesh face polygons are visible in the AO map.
 
 I have come up with a fix however. The trick is to do 2 bakes of the AO map, one with everything as it should be and the another bake with every high object having extra subdivisions. This will most likely make the high look bad at some spot, but that doesn't matter. Then when we have the 2 AO maps, we open them in photoshop as 2 layers. The desired AO map at the top and the AO map with subdivisions below. Then add a black mask to the top layer and paint flat surfaces that have the grid problem white. This will make the smooth surface of the subdivisions AO map shine through. Use gray tones and switch between hard/ soft brushes when painting.
