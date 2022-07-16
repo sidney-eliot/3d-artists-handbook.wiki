@@ -53,6 +53,7 @@ ZBrush and Blender Hotkeys are [here](https://github.com/Epicrex/3DArtistsHandbo
 - [Speed Char](https://www.youtube.com/c/SpeedChar)
 - [Danny May 3D](https://www.youtube.com/c/DannyMac3d)
 - [Folgore CGI](https://www.youtube.com/c/TheFolgore94)
+- [Ryan Kingslien](https://www.youtube.com/c/RyanKingslienVertexSchool/videos)
 - [Pixologic ZBrush](https://www.youtube.com/c/PixologicZBrush)
 
 # ------ BASIC ACTIONS ------
