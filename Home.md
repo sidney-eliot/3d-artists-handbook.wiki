@@ -13,7 +13,7 @@ This is probably best suited for intermediate and advanced 3d artist's. If you a
 
 If you don't understand a term give the [Glossary](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms) a visit.
 
-Feel free to point out things that might me not be the best practice or plain incorrect and I will fix those spots - [Discussion Area](https://github.com/Epicrex/3DArtistsHandbook/discussions/1).
+Feel free to point out things that might not be the best practice or plain incorrect and I will fix those spots - [Discussion Area](https://github.com/Epicrex/3DArtistsHandbook/discussions/1).
 
 _Note that things/ entire pages are unfinished. (The title "Sort In" denotes that those elements have not yet been integrated into the rest of the page)_
 
