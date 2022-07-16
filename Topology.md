@@ -1,8 +1,5 @@
 [**Topology Terms**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms#topology)
 
-# Topology Methods
-These methods are great for the low object but one should be careful of using them for the high because subD often doesn't play well with topology that isn't nicely quaded with 4 edge poles. And anyway this is to reduce topology count and that doesn't really matter for the high.
-
 # Poles
 ### What are poles
 N-Poles(3 edges), E-Poles(5+ edges).
@@ -42,6 +39,9 @@ Good spots for poles are hidden areas, like under the armpit, between the legs a
 
 - Tris aren't always bad it's more that with a tris always a pole comes which is bad
 - try out i and o for loopcut
+
+# Topology Methods
+These methods are great for the low object but one should be careful of using them for the high because subD often doesn't play well with topology that isn't nicely quaded with 4 edge poles. And anyway this is to reduce topology count and that doesn't really matter for the high.
 
 # Links
 - https://topologyguides.com/
