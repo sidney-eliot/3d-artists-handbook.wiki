@@ -6,6 +6,7 @@ Make sure to have red [Baking prep page](https://github.com/Epicrex/3DArtistsHan
 - Play with ignore groups (located under every high object)
 - Not enough AO rays
 - Not enough texture resolution
+- Bad preparation. [Texturing/ Baking Preperations](Texturing-and-Baking-Preparations)
 
 If your AO has the issue of having grid pattern's because the low isn't high enough, then one could make the low higher res mesh, but that creates new problems like terrible looking edge bevels. This indeed is such a big problem, that not even riot games has clean AO maps for their league of legends champions. This is the AO form Pyke's mount with a slight brightness adjustment for better visualization.
 
@@ -22,10 +23,12 @@ As you can see, the low mesh face polygons are visible in the AO map.
 
 I have come up with a fix however. The trick is to do 2 bakes of the AO map, one with everything as it should be and the another bake with every high object having extra subdivisions. This will most likely make the high look bad at some spot, but that doesn't matter. Then when we have the 2 AO maps, we open them in photoshop as 2 layers. The desired AO map at the top and the AO map with subdivisions below. Then add a black mask to the top layer and paint flat surfaces that have the grid problem white. This will make the smooth surface of the subdivisions AO map shine through. Use gray tones and switch between hard/ soft brushes when painting.
 
+This issue doesn't just arise with AO but also other maps, so import all the other affected maps with their high subdivisions pair and use the same mask used for the AO instead of repainting the mask for all maps.
+
 ## Why my Normal map looks bad?
 - Bad baked corners can be a result of not enough texture resolution
 - Usage of SubD
-
+- Bad preparation. [Texturing/ Baking Preperations](Texturing-and-Baking-Preparations)
 
 ## What Passes to use?
 <details>
