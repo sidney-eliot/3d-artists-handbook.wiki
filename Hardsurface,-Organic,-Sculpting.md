@@ -75,7 +75,7 @@ ZBrush and Blender Hotkeys are [here](https://github.com/Epicrex/3DArtistsHandbo
 
 
 ### Transpose Line
-Click the gizmo button (Transform > Gizmo Button) to switch to the transpose line 
+Click the gizmo button (Transform > Gizmo Button) to switch between the transpose line and gizmo 
 - Click hold to stick to surface
 - Outer circles to position transpose
 - Inner circles to modify object (shift works)
