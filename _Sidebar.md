@@ -30,8 +30,8 @@
 
 ### Presentation
 - [**Rigging**](Rigging)
-- [**Animating, Posing**](Animating,-Posing)
-- [**Lighting**](Lighting)
+- [**⚠ Animating, Posing**](Animating,-Posing)
+- [**⚠ Lighting**](Lighting)
 
 ### Post
 - [**Rendering, Compositing, Uploading**](Rendering,-Compositing,-Uploading)
