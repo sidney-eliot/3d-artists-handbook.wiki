@@ -9,7 +9,7 @@ I am a self tough artist, I know just how hard it is, having to piece together a
 ~
 </details>
 
-This is probably best suited for intermediate and advanced 3d artists. If you are a 2D artist look [here](https://github.com/Epicrex/3DArtistsHandbook/wiki#all-relevant-stuff-from-this-handbook-for-2d-artists). My 3d workflow mostly consists of following software: Blender, ZBrsuh, Marmoset, Substance Painter, Photoshop and Unreal. So this handbook will cover workflows in said software. However allot is software independent.
+This is probably best suited for intermediate and advanced 3d artist's. If you are a 2D artist look [here](https://github.com/Epicrex/3DArtistsHandbook/wiki#all-relevant-stuff-from-this-handbook-for-2d-artists). My 3d workflow mostly consists of following software: Blender, ZBrsuh, Marmoset, Substance Painter, Photoshop and Unreal. So this handbook will cover workflows in said software. However allot is software independent.
 
 If you don't understand a term give the [Glossary](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms) a visit.
 
