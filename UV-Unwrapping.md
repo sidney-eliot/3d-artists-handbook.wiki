@@ -51,8 +51,8 @@ Scaling UV's on separate meshes that go on the same texture map is fine, however
 When scaling make sure to always evenly scale along all axis
 
 ## Things to be aware of
-- Not having object transform scale set to 1 for all object on the same UV map will result in size issues when unwrapping
-- For baking only low needs to be UV unwrapped
+- Not having objects transform scale set to 1 for all object on the same UV map, will result in size differences between UV islands when unwrapping
+- For baking only the low needs to be UV unwrapped
 
 # UV Unwrapping Tools
 ## UV Pack Master (Blender UV Unwrapping addon)
@@ -97,3 +97,6 @@ When scaling make sure to always evenly scale along all axis
 ## UV Squares (Blender UV Unwrapping addon)
 Straightens out quad UV strips at the cost of small distortion.
 Allows one to fit UVs more tightly together and makes UV unwraps look better. It's often also needed for specific textures(patterns) that should appear correctly on the object.
+
+## Zen UV
+- Wonder full UV unwrapping tool, I'll cover it at some point. [Here](https://www.youtube.com/c/SergeyTyapkin/videos) is the channel of the creator.
