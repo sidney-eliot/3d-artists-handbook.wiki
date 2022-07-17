@@ -381,7 +381,7 @@ Organic sculpting is something best learned by simply sculpting and watching oth
 - Jump around the sculpt  instead of finishing one are. This has 2 main reasons reason one is one should first get the main shapes correct before moving on to smaller shapes and reasons 2 is if one works on one area one stops seeing mistakes
 - Regularly check silhouette and proportions by zooming out, moving the head away from the screen and turning on ZBrush's silhouette preview
 
-[How you should Sculpt EVERYTHING!](https://www.youtube.com/watch?v=zwn7EZczPjY&list=PLveghVPT3X7ZT_SheZDFm4P7FoCRkuj3M) (J Hill - 27min)
+[How you should Sculpt EVERYTHING](https://www.youtube.com/watch?v=zwn7EZczPjY&list=PLveghVPT3X7ZT_SheZDFm4P7FoCRkuj3M) (J Hill - 27min)
 
 [15 Blender and Zbrush Sculpting Tips No One Talks About](https://www.youtube.com/watch?v=rkMH77hZ9xc) (Outgang  - 7min)
 
