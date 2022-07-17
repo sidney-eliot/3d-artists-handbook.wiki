@@ -52,6 +52,7 @@ ZBrush and Blender Hotkeys are [here](https://github.com/Epicrex/3DArtistsHandbo
 - [Royal Skies LLC](https://www.youtube.com/c/RoyalSkiesLLC)
 - [Speed Char](https://www.youtube.com/c/SpeedChar)
 - [Outgang](https://www.youtube.com/c/Outgang)
+- [J Hill](https://www.youtube.com/c/artofjhill/videos)
 - [Danny May 3D](https://www.youtube.com/c/DannyMac3d)
 - [Folgore CGI](https://www.youtube.com/c/TheFolgore94)
 - [Ryan Kingslien](https://www.youtube.com/c/RyanKingslienVertexSchool/videos)
