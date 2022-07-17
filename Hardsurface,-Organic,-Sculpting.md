@@ -372,10 +372,16 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 
 
 # ------ SCULPTING ------
+Organic sculpting is something best learned by simply sculpting and watching others sculpt
 
-I will not cover organic sculpting because that is something one has to learn by doing and watching videos of others doing it. But here are some resources:
+## Tips
+- Try to adjust brush strength as little as possible and instead setup your stylus correctly
+- Don't have the mindset that every sculpt will be a portfolio piece
+- Jump around the sculpt  instead of finishing one are. This has 2 main reasons reason one is one should first get the main shapes correct before moving on to smaller shapes and reasons 2 is if one works on one area one stops seeing mistakes
+- Regularly check silhouette and proportions by zooming out, moving the head away from the screen and turning on ZBrush's silhouette preview
 
-
+- [How you should Sculpt EVERYTHING!](https://www.youtube.com/watch?v=zwn7EZczPjY&list=PLveghVPT3X7ZT_SheZDFm4P7FoCRkuj3M) (J Hill - 27min)
+- [15 Blender and Zbrush Sculpting Tips No One Talks About](https://www.youtube.com/watch?v=rkMH77hZ9xc) (Outgang  - 7min)
 
 ## BRUSHES
 ### Main Brushes
@@ -411,12 +417,7 @@ Search for Brushes/ Insert Brushes on Artstation and Gumroad
 ## Sculpting Videos
 For youtubers look [here](#best-zbrush-youtubers)
 
-- [How you should Sculpt EVERYTHING!](https://www.youtube.com/watch?v=zwn7EZczPjY&list=PLveghVPT3X7ZT_SheZDFm4P7FoCRkuj3M) (J Hill - 27min)
-
-- [15 Blender and Zbrush Sculpting Tips No One Talks About](https://www.youtube.com/watch?v=rkMH77hZ9xc) (Outgang  - 7min)
 
 - [Principles of Sculpting | Complete Guide to Zbrush 2022](https://www.youtube.com/watch?v=rkiNs3AQg_o&list=PLveghVPT3X7ZT_SheZDFm4P7FoCRkuj3M) (1h 26min)
-
 - [Top Tips for Improving Your Sculpts in ZBrush](https://www.youtube.com/watch?v=3boCwp9uLsY&list=PLveghVPT3X7ZT_SheZDFm4P7FoCRkuj3M) (Flipped Normals - 31min)
-
 - [Zbrush- General Organic Sculpting Tips](https://www.youtube.com/watch?v=Lj2WPYJfCj0&list=PLveghVPT3X7ZT_SheZDFm4P7FoCRkuj3M) (Arrimus 3D - 25min)
