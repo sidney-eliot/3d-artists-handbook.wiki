@@ -51,6 +51,7 @@ ZBrush and Blender Hotkeys are [here](https://github.com/Epicrex/3DArtistsHandbo
 - [Flipped Normals](https://www.youtube.com/c/FlippedNormals)
 - [Royal Skies LLC](https://www.youtube.com/c/RoyalSkiesLLC)
 - [Speed Char](https://www.youtube.com/c/SpeedChar)
+- [Outgang](https://www.youtube.com/c/Outgang)
 - [Danny May 3D](https://www.youtube.com/c/DannyMac3d)
 - [Folgore CGI](https://www.youtube.com/c/TheFolgore94)
 - [Ryan Kingslien](https://www.youtube.com/c/RyanKingslienVertexSchool/videos)
@@ -405,3 +406,10 @@ Search for Brushes/ Insert Brushes on Artstation and Gumroad
 - [Sculpting Brushes for Dragons, Lizards(paid/free demo)](https://www.artstation.com/marketplace/p/XPXl/vdm-and-sculpting-brushes-for-dragons-lizards-and-etc?utm_source=artstation&utm_medium=referral&utm_campaign=homepage&utm_term=marketplace)
 - [Igor Golovkov (free + paid)](https://www.artstation.com/astiil/store)
 - [Flipped Normal Shop Sin Brushes (free + paid)](https://flippednormals.com/downloads/tag/skin/)
+
+## Sculpting Videos
+For youtubers look [here](#best-zbrush-youtubers)
+- [How you should Sculpt EVERYTHING!](https://www.youtube.com/watch?v=zwn7EZczPjY&list=PLveghVPT3X7ZT_SheZDFm4P7FoCRkuj3M&index=28)
+- [15 Blender and Zbrush Sculpting Tips No One Talks About](https://www.youtube.com/watch?v=rkMH77hZ9xc)
+- [Principles of Sculpting | Complete Guide to Zbrush 2022](https://www.youtube.com/watch?v=rkiNs3AQg_o&list=PLveghVPT3X7ZT_SheZDFm4P7FoCRkuj3M&index=29&t=1785s)
+- [Zbrush- General Organic Sculpting Tips](https://www.youtube.com/watch?v=Lj2WPYJfCj0&list=PLveghVPT3X7ZT_SheZDFm4P7FoCRkuj3M&index=5&t=663s)
