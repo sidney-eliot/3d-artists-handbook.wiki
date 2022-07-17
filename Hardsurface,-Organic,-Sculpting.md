@@ -42,8 +42,9 @@ ZBrush and Blender Hotkeys are [here](https://github.com/Epicrex/3DArtistsHandbo
 - [Interesting Skin Clothing Effect](#Interesting-Skin-Clothing-Effect)
 
 ### Sculpting
+- [Sculpting Tips](#Sculpting-Tips)
 - [Brushes](#Brushes)
-- [Videos](#Videos)
+- [Sculpting Videos](#Sculpting-Videos)
 
 
 # Best ZBrush Youtubers
@@ -374,7 +375,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 # ------ SCULPTING ------
 Organic sculpting is something best learned by simply sculpting and watching others sculpt
 
-## Tips
+## Sculpting Tips
 - Try to adjust brush strength as little as possible and instead setup your stylus correctly
 - Don't have the mindset that every sculpt will be a portfolio piece
 - Jump around the sculpt  instead of finishing one are. This has 2 main reasons reason one is one should first get the main shapes correct before moving on to smaller shapes and reasons 2 is if one works on one area one stops seeing mistakes
