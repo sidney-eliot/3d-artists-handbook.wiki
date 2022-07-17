@@ -71,7 +71,7 @@ ZBrush and Blender Hotkeys are [here](https://github.com/Epicrex/3DArtistsHandbo
 |Software|Method|Notes
 |:-:|:-:|:-:
 |🟠|G/S/R|The fastest
-|⚪|Transpose Gizmo
+|⚪|Transpose Gizmo| If the gizmo is acting strangely it may be because of focal shift
 |⚪|Transpose Line|Advanced Tranpose Tool
 |⚪|Snap to Ground (macro)|(Macro > Macros > Snap to Ground)
 |⚪|Unify|Resets location and sets scale as close as possible to 2 units qubed
