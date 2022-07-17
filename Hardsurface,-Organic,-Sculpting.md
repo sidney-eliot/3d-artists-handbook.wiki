@@ -250,7 +250,7 @@ Used for fishnet stockings, fences and nets.
 🟠 >
 
 **Square grid to Diamond grid (quad based)**
-- Un-Subdivide and Iterations to 1
+- Un-Subdivide and in the pop up window, set Iterations to 1
 - Poke Faces then Tris to Quads
 - Armored Vitaly Poke (best result)(Armored scripts addon)
 
