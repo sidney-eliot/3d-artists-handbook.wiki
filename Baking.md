@@ -1,5 +1,13 @@
-Make sure to have red [Baking prep page](Texturing-and-Baking-Preparations) before baking for the best result.
-# GENERAL
+ℹ **Make sure to have red the [Baking prep page](Texturing-and-Baking-Preparations) before baking for the best result.** ℹ
+
+# Where to Bake
+Marmoset Toolbag has the best baking and troubleshooting tools. Followed by Marmoset, Substance Painter is also acceptable. Stay away from most 3d modeler bakers. Blender for example can bake with some addons which I won't even mention. Do not bake in Blender if you care about your time and sanity. 
+
+If one plans on baking the textures in other software which one should, then **STAY AWAY FROM BLENDER SHADER NODES**. Because except for if one want's to bake inside blender there is currently no way of exporting blenders shader nodes to proper baking software.
+
+
+
+# General
 ## Why my Ambient Occlusion looks bad?
 - High poly mesh not high enough
 - Not enough samples
@@ -60,7 +68,7 @@ Use 32bit Open EXR if the software doesn't support that use PSD or 32 bit PNG ma
 
 If 32 bit channels is the desired depth than you are done if not open it in PS or CSP and change mode from 32bits to desired bit depth make sure to switch the method to Exposure and Gamma. This downresing will result in terrible dithering, which can be easily be removed. PS: Use the color bucket with the color R:128 G:128 B:255, a tolerance of 10, Anti-alias off and contiguous off. Then color fill the flat space which is blue.
 
-# MARMOSET SPECIFIC
+# Marmoset Specific
 [Official Marmoset baking guide](https://marmoset.co/posts/toolbag-baking-tutorial/)
 
 ## Texture Map Setup
