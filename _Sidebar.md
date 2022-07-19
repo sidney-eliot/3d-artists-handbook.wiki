@@ -9,7 +9,6 @@
 - [**Optimization**](Optimization)
 - [**Color**](Color)
 - [**Texture Maps**](Texture-Maps)
-- [**PBR**](PBR)
 - [**Image Extension**](Image-Extensions)
 
 
