@@ -5,14 +5,16 @@
 - Disable objects from viewport (display symbol)
 - Don't overdue it with subD levels and rather increase render subD levels
 
-# Clean up interface
-- Window>Toggle Windowed Fullscreen
-- Ctrl + Space
-- N
-- T
-- Viewport Gizmos>Navigate
-- Viewport Overlays > Text Info
-- Right click on header to disable parts at the top
+# Clean Up Interface
+- Enter Fullscreen mode (Window > Toggle Windowed Fullscreen)
+- Maximize current window inside of blender (Ctrl + Space)
+- Hide Left/ Right Tabs (T/ N)
+- Toggle visible gizmos in viewport (Viewport Gizmos(menu)). Things to turn off: Navigate
+- Toggle overlays in viewport (Viewport Overlays(menu)). Things to turn off: Grid, Floor, Axes X Y Z, Text Info
+- Right click on the header to disable parts at the top
+
+
+
 
 # Blender Texture Map Node Setup
 Mostly you will want flat materials (textures that don't manipulate the mesh), however sometimes one wants the textures to manipulate the mesh. The following 3 textures node setups are in blender.
@@ -71,26 +73,17 @@ Filmic Log
 ---
 
 # Problem Fixes
-### Mirror not mirroring
-- Make sure origin is set correctly
-- Try changing clipping and merge mirror setting
-- Apply transforms
+### General
+- If any modifier or action aren't working properly it might be because one or multiple transforms should be applied first
+- Check if the origin/ world origin is at the desired location if a modifier/ action fails
+- Maybe there are vertices that overlap each other but aren't connected (fix with: Ctrl + M > Merge by distance)
+- Check if face orientation is correct (Viewport Overlays > Face Orientation)
+- Bad topology, quads work best with all modifiers/ actions
+- Sometimes shading looks bad because viewport shading options like cavity are on
+- For curves it is good to turn on handles (Edit Mode > Viewport Overlays > Handles/ Handles Normals)
 
-### Zooming in issue
-- Switch to Orthographic View
-- Use View Frame Selected
 
-### Bevel behaving strangely
-- Apply Scale
-- Face isn't a quad
-- Face normal rotation is wrong
-- Turn of cavity in viewport shading options
-
-### Array not working with empty as reference
-- Apply Location
-- To perform a circle rotation array both the object and empty need to share the same origin
-
-### Bad shading
+### Correcting Shading
 - Shade smooth
 - Turn on auto smooth/ change degree amount (Object Data Properties: Normals>Auto Smooth)
 - Average face Area (Alt + N)
@@ -99,12 +92,8 @@ Filmic Log
 - Use data transfer modifier
 - Use Hard Ops Sharpen
 
-### Curve Problems
-In Viewport Overlays set Handles to all and turn on Normals
 
 
-
-If one plans on baking the textures in other software which one should, then **STAY AWAY FROM BLENDER SHADER NODES**. Because except for if one want's to bake inside blender there is currently no way of exporting blenders shader nodes to proper baking software.
 
 # Principled nodes(Standalone)
 ### Principled BSDF
