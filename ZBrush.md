@@ -17,7 +17,7 @@ The process is the same for Hotkeys and Color Themes.
 
 
 # General Things To Be Aware Of
-- The workflow between ZBrush and Blender is [here](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
+- The workflow between ZBrush and Blender is [here](ZBrush-To-Blender-Workflow)
 - It is good to stay on the left side of the model(right side from the characters perspective). Reason: Mirror and Weld
 
 # Importing Brushes
