@@ -14,7 +14,7 @@ Other great pages:
 - Try to keep the silhouette of the high and low mesh as close to each other as possible
 - Try to strategically use subD modifiers, they will allot of the times be the cause for badly baked edges. For pieces that don't play a big role in the silhouette subD is fine
 - When possible try to have as many mesh pieces that aren't connected as the high, connected as the low. This will reduce poly count, increase texture space and make weight painting/ animating so much easier
-- Delete all polys that aren't seen, sometimes this means adding in a bit of extra cuts to remove more faces. `some extra cuts < more texture space`
+- Delete all polys that aren't seen, sometimes this means adding in a bit of extra cuts to remove more faces. `Some Extra Cuts < More Texture Space`
 - Triangulate the high mesh and make sure the low has no N-gons. Every software triangulates differently so Triangulating in the modeling software instead of auto triangulation in marmoset will avoid issues (If you are using Maya, you may want to lock the mesh normals first, as the mesh normals change upon triangulation). However this comes with the con of not being able to nicely showcase the wireframe. So one should only Triangulate the high. When you notice quads on the low are triangulating badly manually triangulate those quads in the modeling software
 
 ### Floaters
