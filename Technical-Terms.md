@@ -383,6 +383,36 @@ Rougher Objects: Concrete, wood, leather
 </details>
 
 
+<details>
+<summary>Light Ray</summary>
+
+---
+
+- In air light rays travel as straight lines
+
+- A light ray that hits a surface is called the `incident ray` and the light that bounces of a surface is called the `reflected ray`
+
+- When the light ray hits an `opaque surface` the `reflected angle` is the `same` as the `incidence angle`
+
+- When a light ray hits opaque surface one of two events occur:
+1. Incident light ray hit surface and `bounces off` in the same angle `(reflected light)`
+2. The light ray `passes through` the surface in a straight line `(refracted light)`
+
+- Absorption of the light ray doesn’t occur on the material surface
+
+### Examples
+```
+Objects that reflect light: Polished metal, glass, water
+
+Objects that refracture light: Lenses, prism
+```
+<img src="https://i.imgur.com/TdwyXUn.png" height="400">
+
+---
+
+</details>
+
+
 # Topology
 
 
