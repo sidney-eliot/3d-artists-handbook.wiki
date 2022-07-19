@@ -1,4 +1,4 @@
-# Performance
+# Performance (framerate)
 - Use as few materials as possible
 - Use as few texture maps as possible. By using atlas maps to get many small items together in one texture/material/shader
 - Batch a lot of small objects together on run time to reduce drawcall amount. (This has nothing to do with merging object in modeling software)
