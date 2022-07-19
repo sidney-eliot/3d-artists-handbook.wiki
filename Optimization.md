@@ -32,7 +32,7 @@ I didn't add platform because basically all are both PC and Console.
 |Call of Duty: Ghosts - 2013|LOD0 = 23k
 |The Order 1886 - 2015|100k
 |Rainbow Six Siege - 2015|40k|3 2k maps
-|Street Fighter 5 - Capcom - 2016|80k (more than half in head)
+|Street Fighter 5 - Capcom - 2016|80k (more than half of that in head)
 |Dishonored 2 - Arcane Studio - 2016||||[Artstation](https://www.artstation.com/artwork/QwAqr)
 |Final Fantasy 15 - Square Enix - 2016|100k per character of that 20k for hair|||[Source](http://gematsu.com/2014/12/final-fantasy-xv-detailed-famitsu)
 |Nier: Automata - PlatinumGames - 2017|100k
