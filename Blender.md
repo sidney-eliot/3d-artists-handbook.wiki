@@ -17,7 +17,7 @@
 # Blender Texture Map Node Setup
 Mostly you will want flat materials (textures that don't manipulate the mesh), however sometimes one wants the textures to manipulate the mesh. The following 3 textures node setups are in blender.
 
-### Flat Material
+### PBR Material
 <img src="https://i.imgur.com/WYEEBeo.png" height="600">
 
 ### Geometry displacement material
