@@ -5,7 +5,7 @@ For the interface, if the size of the display you use for ZBrush is 1920 x 1080,
 
 The main thing about this interface is that I made a custom menu with every tool in it that is often used sorted into groups. The menu is at the top and called "MyInterface", I recommend giving it some hotkey you will never press and then in the driver settings for your tablet, mapping that hotkey to the back button of your stylus.
 
-The hotkey file simply contains this menu hotkeys so you don't need that file
+The hotkey file simply contains this menu hotkeys so you don't need that file.
 
 
 
