@@ -1,5 +1,5 @@
 # Using My Configs
-My configs(interface, hotkeys) are here.
+My configs(interface, hotkeys) are [here](https://github.com/Epicrex/3DArtistsHandbook/tree/main/ZBrush%20Configs).
 
 For the interface, if the size of the display you use for ZBrush is 1920 x 1080, you are good to go if not then you will have to adjust the document size so you don't have massive gray borders around the 3D viewport.
 
@@ -8,9 +8,6 @@ The main thing about this interface is that I made a custom menu with every tool
 The hotkey file simply contains this menu hotkeys so you don't need that file
 
 
-
-The hotkey file simply has my custom interface mapped to a shortcut, so you don't need that file.
-https://github.com/Epicrex/3DArtistsHandbook/tree/main/ZBrush%20Configs
 
 # Configuring UI
 1. Enable `Configure UI` and do changes
