@@ -114,4 +114,5 @@ Auto saves are saved at
 - One can chose to inset entire poly group
 - Clicking on other face gives them the last inset amount
 - Ctrl and shift for more
+
 ##Bridge
