@@ -28,7 +28,7 @@ Recommended paddings/ margins:
 
 Baking software often adds a margins of it's own, when one lays out the UV's with a nice margin this extra margin should be disabled.
 
-[Link](http://wiki.polycount.com/wiki/Edge_padding)
+[Edge Padding (Polycount wiki)](http://wiki.polycount.com/wiki/Edge_padding)
 
 ## Mirroring UV's
 Before UV unwrapping one has 2 choices, applying the mirror and UV unwrapping or UV unwrapping and applying the mirror at export. 
@@ -99,4 +99,4 @@ Straightens out quad UV strips at the cost of small distortion.
 Allows one to fit UVs more tightly together and makes UV unwraps look better. It's often also needed for specific textures(patterns) that should appear correctly on the object.
 
 ## Zen UV
-- Wonder full UV unwrapping tool, I'll cover it at some point. [Here](https://www.youtube.com/c/SergeyTyapkin/videos) is the channel of the creator
+- Wonder full UV unwrapping tool, I'll cover it at some point. [Here's](https://www.youtube.com/c/SergeyTyapkin/videos) the channel of the creator
