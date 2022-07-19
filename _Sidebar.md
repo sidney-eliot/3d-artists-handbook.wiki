@@ -6,7 +6,7 @@
 - [**Technical Side of Character Design**](Technical-Side-of-Character-Design)
 - [**⚠ Artistic Side of Character Design**](Artistic-Side-of-Character-Design)
 - [**Topology**](Topology)
-- [**⚠ Optimization**](Optimization)
+- [**Optimization**](Optimization)
 - [**Color**](Color)
 - [**Texture Maps**](Texture-Maps)
 - [**PBR**](PBR)
