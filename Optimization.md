@@ -10,7 +10,8 @@ http://wiki.polycount.com/wiki/PolygonCount#Typical_Triangle_Counts
 
 # Industry Examples (Characters)
 
-[Polycount in games list](https://polycount.com/discussion/141061/polycounts-in-next-gen-games-thread)
+- [Polycount in games list](https://polycount.com/discussion/141061/polycounts-in-next-gen-games-thread)
+
 I didn't add platform because basically all are both PC and Console.
 
 |Example|Texture Maps|Polycount(tris)/ LOD's|Map Channels/ Bit Depths|Links
