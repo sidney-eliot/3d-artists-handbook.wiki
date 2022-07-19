@@ -48,7 +48,7 @@ If a piece is more hardsurface, and you decide to not use ZBrush, but your model
 - [Real-Time Character Production Workflow (Samurai)](https://discover.therookies.co/2021/05/06/real-time-character-production-workflow-for-games/)
 
 
-# Breakdown/ Presentation
+# Breakdown/ Showcase
 - [The Rookies Project Breakdowns](https://www.therookies.co/projects)
 - [Red Leaves](https://www.therookies.co/projects/24395)
 - [The Princess of Ambrosia](https://www.therookies.co/projects/26638)
