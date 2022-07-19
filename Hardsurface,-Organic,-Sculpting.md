@@ -8,9 +8,8 @@ Even though allot is possible in both you should still be using ZBrush for the b
 What isn't covered here, is basic polygon modeling, watch videos for that.
 
 
-The workflow between ZBrush and Blender is [here](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
-
-ZBrush and Blender Hotkeys are [here](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki)
+- The workflow between ZBrush and Blender is [here](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
+- ZBrush and Blender Hotkeys are [here](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki)
 
 # Table Of Content
 
