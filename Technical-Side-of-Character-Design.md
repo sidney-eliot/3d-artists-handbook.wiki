@@ -1,7 +1,7 @@
-# Important conventions to follow
-- Use A pose, it is the most neutral pose and the closet pose to industry standard rigs like the UE rig. T pose is also bad because it makes sculpting the shoulders very hard
-- Make sure measurements are correct, around 1.7m for an average character (This will make shadows, physics and more more accurate. And has many other benefits)
-- Make sure character is pointing to the front
+# Important Conventions To Follow
+- Use `A pose`, it's the most neutral pose and the closet pose to industry standard rigs like the UE rig. T pose is also bad because it makes sculpting the shoulders very hard
+- Make sure measurements are correct, `around 1.7m` for an average character (This will make shadows, physics and more more accurate. And has many other benefits)
+- Make sure the character is `pointing to the front`
 - Work on the left side of the character (from the characters perspective) and mirror to the right, this helps with blender addons, marmoset skew painting and more. In ZBrush however work on the right side because of mirror and weld
 - Keep center of model always at center of world. In 3D modeling applications this is easy, but in software like ZBrush it's a bit more of a challenge
 - Keep entire base mesh and use hide modifier to remove parts
@@ -10,25 +10,20 @@
 
 
 
-
-
-# Pitfalls to watch out for
-- Always make sure to remove shrinkwrap offset before applying the modifier
-- Always apply transforms when it makes sense (For example it is good practice apply scale before beveling if possible)
+# Pitfalls To Watch Out For
+- Always apply transforms when it makes sense (For example it is good practice apply scale before beveling if possible). However often it makes sense to not apply rotation, so one an quickly go back to a neutral orientation for modeling
 - Apply all mirrors before rigging
+- Always make sure to remove shrinkwrap offset before applying the modifier
 
-# Questions to ask when doing a model for others
-- What texture res
-- Polycount budget
-- Map types
-- Texture dimensions, mostly 1x1 but sometimes games use different ratios
+# Questions To Ask When Doing A Model For Others
+- What texture resolution to use
+- The Polycount budget
+- Desired Map types
+- The texture dimensions (Mostly 1x1 but sometimes games use different ratios)
 - If a base body below the armor is important (for switching outfits)
 
 
-
-
-
-# Rundown of the optimal Workflow
+# Rundown Of The Optimal Workflow
 Depending on if the model is hardsurface or organic the workflow will look a bit different. However it is totally possible to do everything with the organic workflow. The organic workflow is mainly in ZBrush or if you don't have ZBrush, then blenders sculptor.
 
 1. Use a combination of ZBrush and your favourite modeling application to finish the high model
@@ -43,33 +38,33 @@ All these steps are covered in this wiki.
 If a piece is more hardsurface, and you decide to not use ZBrush, but your modeling software, then make sure not to care about topology when modeling. Only make sure the high with all it's bevels and SubD looks good. Is is however a good idea to work as non destructively as possible(and when going destructive to keep backups of the the non destructive pieces). Because then for the retopology the high pieces can be salvaged to save allot of time.
 
 
+# Character Creation Process
+### Videos
+### Articles
+- [Marmoset Character Creation Articles](https://marmoset.co/category/toolbag-tutorials/character/)
+- [Stylized Character Presentation in Toolbag](https://marmoset.co/posts/stylized-character-presentation-in-toolbag/)
+- [Real-Time Character Production Workflow (Samurai)](https://discover.therookies.co/2021/05/06/real-time-character-production-workflow-for-games/)
 
 
+- https://80.lv/
 
-
+# Breakdown/ Presentation
+- [Red Leaves](https://www.therookies.co/projects/24395)
+- [The Princess of Ambrosia](https://www.therookies.co/projects/26638)
+- [Eilesti - The Local Druid](https://www.therookies.co/projects/22802)
+- [Skywind - Hlaalu Dresses](https://www.therookies.co/projects/28231)
+- [](https://www.therookies.co/projects/29411)
+- ['Fire and Blood' (Real-time)](https://www.therookies.co/projects/24581)
+- [princess Ira and Amina](https://www.therookies.co/projects/29502)
+- [Steampunk Huntress](https://3dtotal.com/tutorials/t/3d-character-sculpting-a-guide#article-introduction)
+- [Character Presentation With Animation In Toolbag](https://marmoset.co/posts/level-up-your-character-presentation-with-animation-in-toolbag/)
 
 # Resources
 
 
 # ⚠ Sort In
-
-
-Links
-- https://marmoset.co/posts/stylized-character-presentation-in-toolbag/
-- https://marmoset.co/category/toolbag-tutorials/character/
-- https://discover.therookies.co/2021/05/06/real-time-character-production-workflow-for-games/
-- https://www.therookies.co/projects/26638
-- https://www.therookies.co/projects/22802
-- https://www.therookies.co/projects/28231
-- https://www.therookies.co/projects/29411
-- https://www.therookies.co/projects/24581
-- https://www.therookies.co/projects/29502
-- https://3dtotal.com/tutorials/t/3d-character-sculpting-a-guide#article-introduction
-- https://marmoset.co/posts/level-up-your-character-presentation-with-animation-in-toolbag/
-- https://80.lv/
-
 other
-- https://www.therookies.co/projects/24395
+
 
 # Other
 - Have as much as logically possible merged together, to make rigging easy
