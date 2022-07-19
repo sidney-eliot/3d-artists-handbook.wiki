@@ -1,7 +1,7 @@
 ℹ **Make sure to have red the [Baking prep page](Texturing-and-Baking-Preparations) before baking for the best result.** ℹ
 
 # Where to Bake
-Marmoset Toolbag has the best baking and troubleshooting tools. Followed by Marmoset, Substance Painter is also acceptable. Stay away from most 3d modeler bakers. Blender for example can bake with some addons which I won't even mention. Do not bake in Blender if you care about your time and sanity. 
+Marmoset Toolbag yields the best bakes and has the best baking troubleshooting tools. Followed by Marmoset, Substance Painter is also acceptable. Stay away from most 3d modeling software bakers. Blender for example, can bake with some addons which I won't even mention. Do not bake in Blender if you care about your time and sanity. 
 
 # General
 ## Why my Ambient Occlusion looks bad?
