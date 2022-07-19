@@ -102,7 +102,7 @@ COLOR|RGB|HEX
 
 
 
-# SORT IN
+# ⚠ SORT IN ⚠
 
 #### Hue
 - Changing the Tint, Shade or Tone of a color changes the Chroma/ Colorfulness
