@@ -1,4 +1,4 @@
-# Performance
+# Increase Performance
 - Turn off statistics (surprisingly grants big boost)
 - When possible apply modifier
 - When sculpting use multires modifier
