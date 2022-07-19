@@ -54,20 +54,13 @@ If a piece is more hardsurface, and you decide to not use ZBrush, but your model
 - [The Princess of Ambrosia](https://www.therookies.co/projects/26638)
 - [Eilesti - The Local Druid](https://www.therookies.co/projects/22802)
 - [Skywind - Hlaalu Dresses](https://www.therookies.co/projects/28231)
-- [](https://www.therookies.co/projects/29411)
 - ['Fire and Blood' (Real-time)](https://www.therookies.co/projects/24581)
 - [princess Ira and Amina](https://www.therookies.co/projects/29502)
 - [Steampunk Huntress](https://3dtotal.com/tutorials/t/3d-character-sculpting-a-guide#article-introduction)
 - [Character Presentation With Animation In Toolbag](https://marmoset.co/posts/level-up-your-character-presentation-with-animation-in-toolbag/)
 
-# Resources
-
 
 # ⚠ Sort In
-other
-
-
-# Other
 - Have as much as logically possible merged together, to make rigging easy
 - Have as little overlaying geo as possible, to avoid rigging issues
 
