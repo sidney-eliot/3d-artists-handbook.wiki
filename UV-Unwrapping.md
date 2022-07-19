@@ -43,7 +43,7 @@ Best practice is to mix it up, object that connect at the middle and mirror form
 - A good workflow is to apply mirrors for all objects and then to stack UV's with tools that search for same UV's and stack them
 - Don't place seams for both sides. Either place them before mirroring or symmetrize topology so both sides have the same seam (Hard ops Alt+ X)
 
-[Link](https://www.youtube.com/watch?v=Rmv1Cxb3kb0)
+[Video about mirrored UV's](https://www.youtube.com/watch?v=Rmv1Cxb3kb0)
 
 ## Scaling UV's
 Scaling UV's on separate meshes that go on the same texture map is fine, however scaling UV islands that touch each other on the same mesh will when texturing result in allot of issues with most of the procedural materials.
