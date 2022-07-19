@@ -44,12 +44,11 @@ If a piece is more hardsurface, and you decide to not use ZBrush, but your model
 
 - [80 lv Character Articles](https://80.lv/articles/character-art/)
 - [Marmoset Character Creation Articles](https://marmoset.co/category/toolbag-tutorials/character/)
-- [Stylized Character Presentation in Toolbag](https://marmoset.co/posts/stylized-character-presentation-in-toolbag/)
-
+- [Real-Time Character Production Workflow (Samurai)](https://discover.therookies.co/2021/05/06/real-time-character-production-workflow-for-games/)
 
 
 # Breakdown/ Showcase
-- [Real-Time Character Production Workflow (Samurai)](https://discover.therookies.co/2021/05/06/real-time-character-production-workflow-for-games/)
+- [Stylized Character Presentation in Toolbag](https://marmoset.co/posts/stylized-character-presentation-in-toolbag/)
 - [Steampunk Huntress](https://3dtotal.com/tutorials/t/3d-character-sculpting-a-guide#article-introduction)
 - [Character Presentation With Animation In Toolbag](https://marmoset.co/posts/level-up-your-character-presentation-with-animation-in-toolbag/)
 - [The Rookies Project Breakdowns](https://www.therookies.co/projects)
