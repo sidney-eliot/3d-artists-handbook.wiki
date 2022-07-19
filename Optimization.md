@@ -10,9 +10,20 @@ http://wiki.polycount.com/wiki/PolygonCount#Typical_Triangle_Counts
 
 # Industry Examples (Characters)
 
+https://polycount.com/discussion/141061/polycounts-in-next-gen-games-thread
+I didn't add platform because basically all are both PC and Console.
+
 |Example|Texture Maps|Polycount(tris)/ LOD's|Map Channels/ Bit Depths|Links
 |:-:|:-:|:-:|:-:|:-:
-|Overwatch - Blizzard - PC - 2016|2048x2048 (Emissive is usually reduced to 1024 or 512) The same set is made for weapons at 1024x1024. Heroes with visible skin also get a blood map (24-bit RGB) that our skin shader uses to fake sub-surface scattering. All textures must be under 30MB after block compression. |4 LOD's: LOD 0 = 45k, LOD 1 = 22k, LOD 2 = 11k, LOD 3 = 5.5k. Plus around 15k for weapon|Color (24-bit RGB) + Ambient Occlusion (8-bit gray), combined into a 32-bit RGBA map. Specular (8-bit gray) + Roughness (8-bit gray), combined into a 16-bit map. Emissive (8-bit gray)|[source](https://polycount.com/discussion/170394/technical-study-overwatch-image-heavy)
-|Resident Evil Village - Capcom - PC - 2021|Lady Dimitrescu is 350k. And the Duke is 300k
-|League of Legend - Riot - PC|
-|Killzone Shadow Fall- Guerrilla Games - PS4 - 2013|LOD1 = 40,000, LOD7 = 150
+|Overwatch - Blizzard - 2016|4 LOD's: LOD 0 = 45k, LOD 1 = 22k, LOD 2 = 11k, LOD 3 = 5.5k. Plus around 15k for weapon|2k (Emissive is usually reduced to 1024 or 512) The same set is made for weapons at 1024x1024. Heroes with visible skin also get a blood map (24-bit RGB) that our skin shader uses to fake sub-surface scattering. All textures must be under 30MB after block compression|Color (24-bit RGB) + Ambient Occlusion (8-bit gray), combined into a 32-bit RGBA map. Specular (8-bit gray) + Roughness (8-bit gray), combined into a 16-bit map. Emissive (8-bit gray)|[source](https://polycount.com/discussion/170394/technical-study-overwatch-image-heavy)
+|Resident Evil Village - Capcom - 2021|Lady Dimitrescu is 350k. And the Duke is 300k
+|League of Legend - Riot|
+|Killzone Shadow Fall - Guerrilla Games - 2013|LOD1 = 40k, LOD7 = 150
+|Call of Duty: Ghosts - 2013|LOD0 = 23k
+|The Order 1886 - 2015|100k
+|Rainbow Six Siege - 2015|40k|3 2k maps
+|Street Fighter 5 - Capcom - 2016|80k (more than half in head)
+|Dishonored 2 - Arcane Studio - 2016|||https://www.artstation.com/artwork/QwAqr
+|Final Fantasy 15 - Square Enix - 2016|100k per character of that 20k for hair|||[Source](http://gematsu.com/2014/12/final-fantasy-xv-detailed-famitsu)
+|Nier: Automata - PlatinumGames - 2017|100k
+|Horizon : Zero Dawn - Guerrilla Games - 2017|Thunderjaw = 550k, Alloy's Hair = 100k|||[Source](https://www.technobuffalo.com/horizon-zero-dawn-eyes-on-preview-post-post-apocalyptic),[Source 2](https://www.artstation.com/artwork/EDbk4)
