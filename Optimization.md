@@ -8,20 +8,14 @@
 # Perfomance
 
 
-# Examples
+# Industry Examples
+
+##
+
+|Example|Texture Maps|Polycount/ LOD's|Map Channels/ Bit Depths|Links
+|:-:|:-:|:-:|:-:|:-:
+|Overwatch - Blizzard|2048x2048 (Emissive is usually reduced to 1024 or 512) The same set is made for weapons at 1024x1024. Heroes with visible skin also get a blood map (24-bit RGB) that our skin shader uses to fake sub-surface scattering. All textures must be under 30MB after block compression. |4 LOD's: LOD 0 = 45k, LOD 1 = 22k, LOD 2 = 11k, LOD 3 = 5.5k. Plus around 15k for weapon|Color (24-bit RGB) + Ambient Occlusion (8-bit gray), combined into a 32-bit RGBA map. Specular (8-bit gray) + Roughness (8-bit gray), combined into a 16-bit map. Emissive (8-bit gray)|[source](https://polycount.com/discussion/170394/technical-study-overwatch-image-heavy)
+|League of Legend - Riot|
 
 # Sort in
-### Overwatch
-- Highest LOD 30k plus 15k for weapon
-- 4 LODs so: LOD 0 = 45k, LOD 1 = 22k, LOD 2 = 11k, LOD 3 = 5.5k
-- All textures must be under 30MB after block compression
-- 2048x2048 (Emissive is usually reduced to 1024 or 512) The same set is made for weapons at 1024x1024.
-Heroes with visible skin also get a blood map (24-bit RGB) that our skin shader uses to fake sub-surface scattering.
-```
-Color (24-bit RGB) + Ambient Occlusion (8-bit gray), combined into a 32-bit RGBA image.
-Normal map
-Specular (8-bit gray) + Roughness (8-bit gray), combined into a 16-bit image.
-Emissive (8-bit gray)
-```
 
-https://polycount.com/discussion/170394/technical-study-overwatch-image-heavy
