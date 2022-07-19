@@ -3,10 +3,6 @@
 # Where to Bake
 Marmoset Toolbag has the best baking and troubleshooting tools. Followed by Marmoset, Substance Painter is also acceptable. Stay away from most 3d modeler bakers. Blender for example can bake with some addons which I won't even mention. Do not bake in Blender if you care about your time and sanity. 
 
-If one plans on baking the textures in other software which one should, then **STAY AWAY FROM BLENDER SHADER NODES**. Because except for if one want's to bake inside blender there is currently no way of exporting blenders shader nodes to proper baking software.
-
-
-
 # General
 ## Why my Ambient Occlusion looks bad?
 - High poly mesh not high enough
