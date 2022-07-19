@@ -1,16 +1,22 @@
-# ⚠COMPLETELY UNFINISHED⚠
-# Poligons
-http://wiki.polycount.com/wiki/PolygonCount#Typical_Triangle_Counts
+# Performance
+- Use as few materials as possible
+- Use as few texture maps as possible. By using atlas maps to get many small items together in one texture/material/shader
+- Batch a lot of small objects together on run time to reduce drawcall amount. (This has nothing to do with merging object in modeling software)
+- 99% of the scene should use one and the same shader
+- Don't use alpha. 99% of the stuff people use alpha for these days could be done with actual geometry and it would both look better and perform better
+- Use as little transparent stuff as possible (fire for example needs it) 
+- Clean poly flow will ensure better triangle strip generation. Which saves memory and transform time. Yes sometimes MORE geometry can result in less memory use and less performance loss if done right!
+- Character mesh optimization has different rules than those environments (this is partially because world geometry is mostly static)
 
-# Size
-
-
-# Perfomance
-
-
+ 
 # Industry Examples (Characters)
+- [Polycount links](http://wiki.polycount.com/wiki/PolygonCount#Typical_Triangle_Counts)
 
-- [Polycount in games list](https://polycount.com/discussion/141061/polycounts-in-next-gen-games-thread)
+- [Games polycount list 1](https://polycount.com/discussion/126662/triangle-counts-for-assets-from-various-videogames)
+- [Games polycount list 2](https://polycount.com/discussion/141061/polycounts-in-next-gen-games-thread)
+
+- [Beautiful, Yet Friendly Part 2](http://www.ericchadwick.com/examples/provost/byf1.html)
+- [Beautiful, Yet Friendly Part 2](http://www.ericchadwick.com/examples/provost/byf2.html)
 
 I didn't add platform because basically all are both PC and Console.
 
