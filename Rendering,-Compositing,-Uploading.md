@@ -1,8 +1,8 @@
 # Sections
-- [Rendering](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rendering%2C-Compositing%2C-Uploading/#rendering)
-- [Compositing](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rendering%2C-Compositing%2C-Uploading/#compositing)
-- [Export/ Upload](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rendering%2C-Compositing%2C-Uploading/#final-export)
-- [Great Showcase Examples](https://github.com/Epicrex/3DArtistsHandbook/wiki/Rendering,-Compositing,-Uploading#example-of-great-model-showcases)
+- [Rendering](#rendering)
+- [Compositing](#compositing)
+- [Export/ Upload](#final-export)
+- [Great Showcase Examples](#example-of-great-model-showcases)
 
 # Rendering
 ## Where to render
