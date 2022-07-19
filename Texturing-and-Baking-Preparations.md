@@ -64,7 +64,7 @@ Sometimes however with more complex objects the generated cage will not work, th
 
 # UV Unwrapping
 
-More in the [UV](https://github.com/Epicrex/3DArtistsHandbook/wiki/UV-Unwrapping) page
+More in the [UV](UV-Unwrapping) page
 
 
 # Naming Conventions
