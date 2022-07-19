@@ -1,3 +1,7 @@
+To help choose your color themes use [coolors.co](https://coolors.co/generate) or alternatively [Adobes color picker](https://color.adobe.com/create/color-wheel)
+- 
+- 
+
 # Color Models
 There are three commonly used color models digital artists use: HSV, HSL and RGB. Note that all these color models are in the RGB color space.
 
@@ -127,9 +131,6 @@ Saturation is changed by tint, shade and tone. Saturation is the purity/ intensi
 Brilliance judged relative to the maximum brightness possible, where as brightness is relative to the brightness of a similarly illuminated white object.
 
 
+# ⚠ Sort in 
 
-
-# Links 
-- https://color.adobe.com/create/color-wheel
-- https://coolors.co/729ea1-b5bd89-dfbe99-ec9192-db5375
 - https://www.sensationalcolor.com/hue-value-chroma/
