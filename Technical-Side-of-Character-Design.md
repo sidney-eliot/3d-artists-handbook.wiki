@@ -71,8 +71,7 @@ Links
 other
 - https://www.therookies.co/projects/24395
 
-# Sort in 
-
+# Other
 - Have as much as logically possible merged together, to make rigging easy
 - Have as little overlaying geo as possible, to avoid rigging issues
 
