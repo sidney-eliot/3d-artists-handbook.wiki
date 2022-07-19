@@ -37,7 +37,7 @@ Ambient Occlusion ON
 </details>
 
 <details>
-<summary>Ray Tracing: Ray Traced Shadows/ Reflection/ Lighting</summary>
+<summary>Ray Tracing: Ray Traced Shadows/ Reflections/ Lighting</summary>
 
 ---
 
