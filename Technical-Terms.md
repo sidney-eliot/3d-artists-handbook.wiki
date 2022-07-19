@@ -356,6 +356,33 @@ Frosted glass, sunglasses, notebook paper, lampshade
 
 </details>
 
+
+<details>
+<summary>Specular Reflection</summary>
+
+---
+
+- The more planar the surface is the more the incidence angle equals the reflected angle (law of reflection)
+- Most surfaces are irregular
+- Rougher surfaces have `larger highlights` and are `dimmer` and `less reflective`
+- Smoother surfaces are `brighter` and `more reflective`
+
+
+Examples
+```
+Smoother Objects: Polished metal, glass, water
+
+Rougher Objects: Concrete, wood, leather
+```
+
+<img src="https://i.imgur.com/S3d4KwF.png" height="500">
+
+
+---
+
+</details>
+
+
 # Topology
 
 
