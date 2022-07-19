@@ -1,3 +1,9 @@
+# Links
+- [Polycount links](http://wiki.polycount.com/wiki/PolygonCount#Typical_Triangle_Counts)
+
+- [Beautiful, Yet Friendly Part 2](http://www.ericchadwick.com/examples/provost/byf1.html)
+- [Beautiful, Yet Friendly Part 2](http://www.ericchadwick.com/examples/provost/byf2.html)
+
 # Performance (framerate)
 - Use as few materials as possible
 - Use as few texture maps as possible. By using atlas maps to get many small items together in one texture/material/shader
@@ -10,13 +16,10 @@
 
  
 # Industry Examples (Characters)
-- [Polycount links](http://wiki.polycount.com/wiki/PolygonCount#Typical_Triangle_Counts)
 
 - [Games polycount list 1](https://polycount.com/discussion/126662/triangle-counts-for-assets-from-various-videogames)
 - [Games polycount list 2](https://polycount.com/discussion/141061/polycounts-in-next-gen-games-thread)
 
-- [Beautiful, Yet Friendly Part 2](http://www.ericchadwick.com/examples/provost/byf1.html)
-- [Beautiful, Yet Friendly Part 2](http://www.ericchadwick.com/examples/provost/byf2.html)
 
 I didn't add platform because basically all are both PC and Console.
 
