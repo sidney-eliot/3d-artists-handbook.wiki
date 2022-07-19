@@ -15,7 +15,7 @@ If you don't understand a term give the [Glossary](https://github.com/Epicrex/3D
 
 Feel free to point out things that might not be the best practice or plain incorrect and I will fix those spots - [Discussion Area](https://github.com/Epicrex/3DArtistsHandbook/discussions/1).
 
-_Note that things/ entire pages are unfinished. (The title "Sort In" denotes that those elements have not yet been integrated into the rest of the page)_
+_Note that things/ entire pages are unfinished. (The symbol ⚠ denotes that those elements/ pages have not yet been finished/ integrated)_
 
 ## Main
 - Pages on the right 🡒
