@@ -1,3 +1,7 @@
+# Where To Texture
+Substance Painter, 3D coat, Quixel Mixer and x are great texture. You could even do the first or entire part of texturing in ZBrush. Don't use Blender shaders nodes to texture model if you want texture maps for the model (use it outside of blender). This is because currently there is no way of exporting Blenders shader nodes to a proper baker, and baking in Blender is a nightmare.
+
+
 # Substance Painter
 ## Importing
 Start by creating a new file.
