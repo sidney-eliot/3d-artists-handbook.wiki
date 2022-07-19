@@ -400,7 +400,7 @@ A pole is a set of edges that merge into a single vertex. Avoiding poles with si
 
 
 <details>
-<summary>Convex/ Convex hull</summary>
+<summary>Convex/ Convex Hull</summary>
 
 ---
 
