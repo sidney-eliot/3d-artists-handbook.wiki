@@ -67,7 +67,7 @@ Colors which, when combined or mixed, cancel each other out or boost a one of th
 One of the things it is used for is to make things stand out.
 
 ## Official Synergy Types
-A great place to create these synergies and understand how they work is [here](https://color.adobe.com/create/color-wheel).
+A great place to create these synergies and understand how they work is [Adobe's color picker](https://color.adobe.com/create/color-wheel).
 
 ### Complementary
 - Dark Purple - Yellow, Lime Green - Light Purple
