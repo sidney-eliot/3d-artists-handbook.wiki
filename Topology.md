@@ -42,7 +42,7 @@ Good spots for poles are hidden areas, like under the armpit, between the legs a
 So with that in mind, in theory the cap topology on the right is better(it also has 2 less triangles). However the difference doesn't really matter that much and the latter topology takes more time.
 ![grafik](https://user-images.githubusercontent.com/85735034/179994320-92914b6a-d4cf-4416-8c36-30dbb8b8a8af.png)
 
-For the high cylinder however the most optimal cap would look something like this:
+For the high cylinder however the most optimal cap would look something like this (Blender grid fill operation):
 
 ![grafik](https://user-images.githubusercontent.com/85735034/179998100-4f5e18f2-2ac4-4ae0-bf1e-b5d101e57ca7.png)
 
