@@ -159,7 +159,7 @@ Elements that create weight:
 </details>
 
 # Positioning And Movement Direction
-Going from the left to the right vs right to left an portray different things in a image. Things like emotion, intent, power. (This can also apply to the direction a character is facing)
+Moving to the left/ right, forward/ backward and so on, can portray different things in an image/ animation. Things like emotion, intent, power. (This can also apply to the direction in which the character is facing).
 
 ### Left/ Right
 - **Moving from left to `RIGHT`:** Progression Of Time, Progress, Normality, To The Action _(Example: Soldiers running into battle to the right)_
