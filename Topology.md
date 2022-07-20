@@ -35,8 +35,7 @@ Good spots for poles are hidden areas, like under the armpit, between the legs a
 ![grafik](https://user-images.githubusercontent.com/85735034/166419783-4ef97324-2714-49db-a648-86bf5fc413cc.png)
 </details>
 
-# Optimal Triangle Shape
-The most optimal triangle shape is a triangle with all of it's sides having the same edge length.
+
 
 #  ⚠ Unfinished, Sort in
 - Avoid holding edges, go with creases and bevels
