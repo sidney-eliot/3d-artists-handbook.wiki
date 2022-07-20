@@ -1,5 +1,17 @@
 [**Topology Terms**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms#topology)
 
+# Topology Types
+
+There are different types of topology which depend on use case. 
+
+**For Games Industry:**
+
+First their is the high res mesh. This mesh has to play nice with sDiv, bevels and other mods that the mesh needs to utilize, it is only used for baking and as a base for the retopology of the low res mesh. Then there is the low res mesh, the low is the game ready topology and needs to be optimized but doesn't have to work with modifiers/ sDiv. 
+
+**For Film Industry:** 
+
+The high res mesh is the same as in the games industry, only used of baking and as a retopology base. The low however needs to be modifier/ sDiv friendly and isn't to restricted on poly optimization.
+
 # Poles
 ### What are poles
 N-Poles(3 edges), E-Poles(5+ edges).
