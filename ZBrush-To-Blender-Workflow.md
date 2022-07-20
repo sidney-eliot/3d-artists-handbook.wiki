@@ -4,7 +4,7 @@
 
 --
 - [General Things To Be Aware Of](#general-things-to-be-aware-of)
-- [Units and Size](#Units-and-Size)
+- [Units and Size](#Units-Size)
 - [World Center](#World-Center)
 - [Export Scale and Offset](#Export-Scale-and-Offset)
 - [Manual Exporting and Importing](#Manual-Exporting-and-Importing)
@@ -13,11 +13,11 @@
 # ABOUT ZBRUSH
 First it is important to understand some things about ZBrush
 
-## General things to be aware of
+## General Things To Be Aware Of
 
 - It is impossible to have Ngons in ZBrush. ZBrush only works with tris and quads (ZBrush can convert Ngons at import)
 
-## Units and Size
+## Units/ Size
 ### About Units
 ZBrush works with a generic/their own unit system which is called units. It is important that the entire model is always around the size of `2 units cubed` (XYZ size). Don't be to specific about this however 5 units is still fine. Staying close to this size helps tools, brushes and DynaMesh to work properly.
 
