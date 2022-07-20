@@ -148,7 +148,7 @@ Elements that create weight:
 <img src="https://i.imgur.com/VabRnAc.png" width="800">
 </details>
 
-# Left or right
+# Positioning and Movement Direction
 Going from the left to the right vs right to left an portray different things in a image. Things like emotion, intent, power. (This can also apply to the direction a character is facing)
 
 ### Left/ Right
