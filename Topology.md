@@ -35,6 +35,9 @@ Good spots for poles are hidden areas, like under the armpit, between the legs a
 ![grafik](https://user-images.githubusercontent.com/85735034/166419783-4ef97324-2714-49db-a648-86bf5fc413cc.png)
 </details>
 
+# Optimal Triangle Shape
+The most optimal triangle shape is a triangle with all of it's sides having the same edge length.
+
 #  ⚠ Unfinished, Sort in
 - Avoid holding edges, go with creases and bevels
 - Evenly space edge loops and try to keep every quad the same size
@@ -57,6 +60,12 @@ These methods are great for the low object but one should be careful of using th
 
 # Links
 - https://topologyguides.com/
+
+---
+
+A Very Technical Side of Mesh Rendering:
+
+- [GPU Performance for Game Artists](http://www.fragmentbuffer.com/gpu-performance-for-game-artists/)
 
 ---
 - https://www.youtube.com/watch?v=5G9ziFbJJmM
