@@ -6,7 +6,7 @@
 - [General Things To Be Aware Of](#general-things-to-be-aware-of)
 - [Units and Size](#Units-Size)
 - [World Center](#World-Center)
-- [Export Scale and Offset](#Export-Scale-and-Offset)
+- [Export Scale and Offset](#Export-Scale-Offset)
 - [Manual Exporting and Importing](#Manual-Exporting-and-Importing)
 
 
@@ -47,7 +47,7 @@ The floor dynamically reposition to always be below to the lowest point of the l
 - Floor reflects user actions, World Center is static
 
 
-## Export Scale and Offset
+## Export Scale/ Offset
 Export Scale is a multiplier for the scale the model exports as. Distance offset does the same just for location. Both are located at Tool>Export. If it exports into Blender as
 - Export scale of 0 is a unset value and acts the same as export scale of 1
 - Export scales/ offsets are individual for every Tool
