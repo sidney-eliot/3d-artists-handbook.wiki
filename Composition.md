@@ -1,5 +1,5 @@
 # Table Of Contents
-- [Focal Elements, Emphasis](#Focal-Elements,-Emphasis)
+- [Focal Elements, Emphasis](#Focal-Elements-Emphasis)
 - [Balance](#Balance)
 - [Positioning And Movement Direction](#Positioning-And-Movement-Direction)
 - [Tilt Shift Camera](#Tilt-Shift-Camera)
