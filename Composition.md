@@ -7,7 +7,7 @@
 # Focal Elements/ Emphasis
 Focal Elements/ Emphasis dictates the rough order at which the eye looks at the different elements of the artwork. It's achieved through:
 
-- [Colors/ Saturation/ Contrasts](#Color,-Saturation,-Contrast)
+- [Colors/ Saturation/ Contrasts](#Color-Saturation-Contrast)
 - [Placement Of Key Elements](#Placement-Of-Key-Elements)
 - [Negative Space](#Negative-Space)
 - [Energy Lines](#Energy-Lines)
@@ -28,7 +28,7 @@ Focal Elements/ Emphasis dictates the rough order at which the eye looks at the 
 - https://www.youtube.com/watch?v=VArISvUuyr0
 </details>
 
-## Color, Saturation, Contrast
+## Color/ Saturation/ Contrast
 Bolder colors for more important things and duller/ muted color for unimportant things. If the entire piece is very dark then lighter colors will draw attention and when it is very light darker colors will draw attention
 
 ## Placement Of Key Elements
