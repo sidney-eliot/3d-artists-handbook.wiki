@@ -1,7 +1,7 @@
 # Links
 - [Polycount/Optimization Article Links](http://wiki.polycount.com/wiki/PolygonCount#Typical_Triangle_Counts)
 
-- [Beautiful, Yet Friendly Part 2](http://www.ericchadwick.com/examples/provost/byf1.html)
+- [Beautiful, Yet Friendly Part 1](http://www.ericchadwick.com/examples/provost/byf1.html)
 - [Beautiful, Yet Friendly Part 2](http://www.ericchadwick.com/examples/provost/byf2.html)
 
 # Performance (Framerate)
