@@ -16,7 +16,6 @@ Don't use Blender shaders nodes to texture model if you want texture maps for th
 - [Hand Painting Tifa in Blender](https://www.youtube.com/watch?v=PyNyFhx-f-8) (13min)
 
 # Substance Painter
-No matter if you hand paint or use procedural layers to texture these things are important to know.
 ## Importing
 Start by creating a new file.
   - Document resolution defines the default texture resolution an can be changed at any time
