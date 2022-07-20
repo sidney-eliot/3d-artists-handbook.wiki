@@ -46,3 +46,6 @@
 - [**Addons**](https://github.com/Epicrex/3DArtistsHandbookAddonEdition/wiki)
 - [**Extras**](https://github.com/Epicrex/3DArtistsHandbookExtraEdition/wiki)
 - [**Unreal**](https://github.com/Epicrex/UnrealEngine/wiki)
+
+### Specs
+- [My Setup](My Setup)
