@@ -62,12 +62,6 @@ These methods are great for the low object but one should be careful of using th
 - https://topologyguides.com/
 
 ---
-
-A Very Technical Side of Mesh Rendering:
-
-- [GPU Performance for Game Artists](http://www.fragmentbuffer.com/gpu-performance-for-game-artists/)
-
----
 - https://www.youtube.com/watch?v=5G9ziFbJJmM
 - https://www.youtube.com/watch?v=iuGuxTzA2kY
 - https://www.youtube.com/watch?v=gDT0Pz1UtWM&t=1135s
