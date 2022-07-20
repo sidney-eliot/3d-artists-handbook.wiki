@@ -188,6 +188,7 @@ Creases can transfer between ZBrush and Blender. Note that creases in Blender ca
 |⚪|Extract|(Tool > SubTool > Extract)
 |⚪|Mesh Project|A mask brush. [Mesh Project video here](https://www.youtube.com/watch?v=CTnYP4vXFsU) 1:49 min
 |⚪|Topology Brush
+|⚪|Slice + QMesh new Polygroup
 
 ### Mesh Project
 |Hotkey|Name
