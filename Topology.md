@@ -35,6 +35,21 @@ Good spots for poles are hidden areas, like under the armpit, between the legs a
 ![grafik](https://user-images.githubusercontent.com/85735034/166419783-4ef97324-2714-49db-a648-86bf5fc413cc.png)
 </details>
 
+# The Optimal Triangle/ Quad Shape
+- The most optimal triangle shape is a triangle with all of it's sides having the same edge length. (also called equilateral triangle) 
+- The most optimal quad shape is a quad with all of it's sides having the same edge length
+
+So with that in mind, in theory the cap topology on the right is better(it also has 2 less triangles). However the difference doesn't really matter that much and the latter topology takes more time.
+![grafik](https://user-images.githubusercontent.com/85735034/179994320-92914b6a-d4cf-4416-8c36-30dbb8b8a8af.png)
+
+For the high cylinder however the most optimal cap would look something like this:
+
+![grafik](https://user-images.githubusercontent.com/85735034/179998100-4f5e18f2-2ac4-4ae0-bf1e-b5d101e57ca7.png)
+
+As one can see here nicely:
+![grafik](https://user-images.githubusercontent.com/85735034/179999171-74fcaa12-1515-42d0-8048-8ded40ff5abe.png)
+
+
 
 
 #  ⚠ Unfinished, Sort in
