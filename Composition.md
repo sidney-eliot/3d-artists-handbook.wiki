@@ -5,7 +5,7 @@
 - [Tilt Shift Camera](#Tilt-Shift-Camera)
 
 # Focal Elements/ Emphasis
-Focal Elements/ Emphasis dictates the rough order at which the eye looks at the different elements of the artwork. It's achieved through:
+Focal Elements/ Emphasis dictates the rough order at which the eye looks at the different elements of the artwork. This doesn't just apply to static renders but composition can also be achieved in games and even outside of cut senses. It's achieved through:
 
 - [Colors/ Saturation/ Contrasts](#Color-Saturation-Contrast)
 - [Placement Of Key Elements](#Placement-Of-Key-Elements)
