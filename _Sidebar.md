@@ -33,7 +33,7 @@
 - [**⚠ Lighting**](Lighting)
 
 ### Post
-- [**Rendering, Compositing, Uploading**](Rendering,-Compositing,-Uploading)
+- [**RenderingA Compositing/ Uploading**](Rendering,-Compositing,-Uploading)
 - [**Blender to Unreal Pipeline**](Blender-to-Unreal-Pipeline)
 
 ### Software Specific Knowledge
