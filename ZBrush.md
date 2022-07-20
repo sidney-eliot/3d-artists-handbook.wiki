@@ -41,6 +41,8 @@ Brushes that are in the lightbox brush tab
 - Save as ZTL every once and a while during the day as well as clicking the QuickSave button before doing risky actions
 - At the end of the day save as ZPR and ZTL
 - If during the day ZBrush crashes use auto saves to get back undo history
+
+If you don't care about history only use ZTL and auto saves.
 </details>
 
 <details>
