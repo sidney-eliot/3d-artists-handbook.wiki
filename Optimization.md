@@ -46,3 +46,6 @@ I didn't add platform because basically all are both PC and Console.
 |Fortnite - Epic Games - 2017|LOD0 = 23k
 |Fractured Space - 2016|Spaceship = 30-280k
 |Star Citizen|Spaceship = 30mil
+
+# The Optimal Triangle Shape
+The most optimal triangle shape is a triangle with all of it's sides having the same edge length.
