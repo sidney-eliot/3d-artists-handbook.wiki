@@ -4,9 +4,9 @@
 
 --
 - [General Things To Be Aware Of](#general-things-to-be-aware-of)
-- [Units and Size](#Units-Size)
+- [Units/ Size](#Units-Size)
 - [World Center](#World-Center)
-- [Export Scale and Offset](#Export-Scale-Offset)
+- [Export Scale/ Offset](#Export-Scale-Offset)
 - [Manual Exporting and Importing](#Manual-Exporting-and-Importing)
 
 
@@ -21,10 +21,10 @@ First it is important to understand some things about ZBrush
 ### About Units
 ZBrush works with a generic/their own unit system which is called units. It is important that the entire model is always around the size of `2 units cubed` (XYZ size). Don't be to specific about this however 5 units is still fine. Staying close to this size helps tools, brushes and DynaMesh to work properly.
 
-### Viewing Units/Size
+### Viewing Units/ Size
 There are 2 ways of viewing the units of SubTools. Either in the Size tab (Tool>Geometry>Size), or by using the legacy transpose tool. The legacy transpose tool will show a different units value than the size tab because it calculates `Units Size * Export Scale` instead of `Units Size`. Use booth depending on what value you want
 
-### Changing Units/Size
+### Changing Units/ Size
 Units can be changed through a multitude of ways:
 
 - The Gizmo tool has the ability to scale one or every Subtool at once, combining that with changing the location from which the scale is performed makes it a good option
