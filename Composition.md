@@ -149,13 +149,13 @@ Elements that create weight:
 </details>
 
 # Left or right
-Going from the left to the right (or facing to the left) can portray different things in a image.
+Going from the left to the right vs right to left an portray different things in a image. Things like emotion, intent, power. (This can also apply to the direction a character is facing)
 
-- To the right: progression of time, time, progress, normality, to the action
-- To the left: Moving back in time, abnormality, regression, back to safety
+- **From left to `RIGHT`:** Progression Of Time, Progress, Normality, To The Action _(Example: Soldiers running to the right)_
+- **From right to `LEFT`:** Moving Back In Time, Regression, Abnormality, Back To Safety _(Example: Soldiers carrying wounded to the left)_
 
-- Left side of the screen good
-- Right side of the screen bad
+- **`Left` side of the screen:** Good
+- **`Right` side of the screen:** Bad
 
 
 Language reads from the left to the right, books begin at the left and end at the right, evolution images, in platformers one starts on the left and ends on the right, on graphs time increases as one moves to the right)
