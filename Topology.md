@@ -46,7 +46,7 @@ For the high cylinder however the most optimal cap would look something like thi
 
 ![grafik](https://user-images.githubusercontent.com/85735034/179998100-4f5e18f2-2ac4-4ae0-bf1e-b5d101e57ca7.png)
 
-As one can see nicely here it has the best result with mods:
+As one can nicely see here it has the best result with mods:
 ![grafik](https://user-images.githubusercontent.com/85735034/179999171-74fcaa12-1515-42d0-8048-8ded40ff5abe.png)
 
 
