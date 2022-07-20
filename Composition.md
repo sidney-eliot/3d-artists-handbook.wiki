@@ -154,8 +154,9 @@ Going from the left to the right vs right to left an portray different things in
 - **From left to `RIGHT`:** Progression Of Time, Progress, Normality, To The Action _(Example: Soldiers running into battle to the right)_
 - **From right to `LEFT`:** Moving Back In Time, Regression, Abnormality, Back To Safety _(Example: Soldiers carrying wounded to the left)_
 
-- **`Left` side of the screen:** Good
-- **`Right` side of the screen:** Bad
+- **`Right` side of the screen:** Good, Positive
+- **`Left` side of the screen:** Bad, Negative
+
 
 
 Language reads from the left to the right, books begin at the left and end at the right, evolution images, in platformers one starts on the left and ends on the right, on graphs time increases as one moves to the right)
