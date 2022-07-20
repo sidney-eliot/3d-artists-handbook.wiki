@@ -1,8 +1,14 @@
 # Links
 - [Polycount/Optimization Article Links](http://wiki.polycount.com/wiki/PolygonCount#Typical_Triangle_Counts)
-
 - [Beautiful, Yet Friendly Part 1](http://www.ericchadwick.com/examples/provost/byf1.html)
 - [Beautiful, Yet Friendly Part 2](http://www.ericchadwick.com/examples/provost/byf2.html)
+
+
+---
+
+A Very Technical Side of Mesh Rendering:
+
+- [GPU Performance for Game Artists](http://www.fragmentbuffer.com/gpu-performance-for-game-artists/)
 
 # Performance (Framerate)
 - Use as few materials as possible
