@@ -1,5 +1,5 @@
 # Where To Texture
-Substance Painter, Quixel Mixer are the best layer based textures and 3D-Coat, Photoshop, ZBrush and Blender are very good for hand painted textures. There is also Substance Designer but that is allot more complex, it is used to make procedural materials.
+Substance Painter, Quixel Mixer are the best layer based textures and 3D-Coat, Photoshop, ZBrush and Blender are very good for hand painted textures. There is also Substance Designer but that is allot more complex, it is used to make procedural materials a good alternative to Substance Designer is Materialize.
 
 Don't use Blender shaders nodes to texture model if you want texture maps for the model (use it outside of blender). This is because currently there is no way of exporting Blenders shader nodes to a proper baker, and baking in Blender is a nightmare.
 
