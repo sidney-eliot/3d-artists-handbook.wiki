@@ -151,7 +151,7 @@ Elements that create weight:
 # Left or right
 Going from the left to the right vs right to left an portray different things in a image. Things like emotion, intent, power. (This can also apply to the direction a character is facing)
 
-- **From left to `RIGHT`:** Progression Of Time, Progress, Normality, To The Action _(Example: Soldiers running to the right)_
+- **From left to `RIGHT`:** Progression Of Time, Progress, Normality, To The Action _(Example: Soldiers running into battle to the right)_
 - **From right to `LEFT`:** Moving Back In Time, Regression, Abnormality, Back To Safety _(Example: Soldiers carrying wounded to the left)_
 
 - **`Left` side of the screen:** Good
