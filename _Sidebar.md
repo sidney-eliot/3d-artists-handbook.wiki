@@ -14,7 +14,7 @@
 
 
 ### Process
-- [**Organic/ Hardsurface/ Sculpting**](Hardsurface--Organic--Sculpting)
+- [**Organic/ Hardsurface/ Sculpting**](Hardsurface-Organic-Sculpting)
 - [**Blender <--> ZBrush Workflow**](ZBrush-To-Blender-Workflow)
 - [**Blender Sculpting**](Sculpting)
 - [**Hair**](Hair)
