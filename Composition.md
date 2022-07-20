@@ -149,17 +149,18 @@ Elements that create weight:
 </details>
 
 # Left or right
-Going from the left to the right is (or facing to the left)
-(Language reads from the left to the right, books begin at the left and end a t the right, evolution images, in platformers one starts on the left and ends on the right, on graphs time increases as one moves to the right)
+Going from the left to the right (or facing to the left) can portray different things in a image.
 
-To the right: progression of time, time, progress, normality, to the action
-To the left: Moving back in time, abnormality, regression, back to safety
+- To the right: progression of time, time, progress, normality, to the action
+- To the left: Moving back in time, abnormality, regression, back to safety
 
-Left side of the screen good
-Right side of the screen bad
+- Left side of the screen good
+- Right side of the screen bad
 
-https://youtu.be/Ys8-a0yD-MM
-https://nofilmschool.com/2016/02/left-or-right-why-characters-lateral-movement-screen-matters-film
+
+Language reads from the left to the right, books begin at the left and end at the right, evolution images, in platformers one starts on the left and ends on the right, on graphs time increases as one moves to the right)
+- https://youtu.be/Ys8-a0yD-MM
+- https://nofilmschool.com/2016/02/left-or-right-why-characters-lateral-movement-screen-matters-film
 
 # Tilt Shift Camera
 Used to get straight lines in renders and for panoramas. It can also be done in compositing but that's a worst case scenario. To do this the camera should optimally be at an 90° angle, then change the shift amount on the desired axis. (In Blender this is in the camera tab)
