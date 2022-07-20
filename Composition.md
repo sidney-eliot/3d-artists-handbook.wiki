@@ -151,15 +151,28 @@ Elements that create weight:
 # Left or right
 Going from the left to the right vs right to left an portray different things in a image. Things like emotion, intent, power. (This can also apply to the direction a character is facing)
 
-- **From left to `RIGHT`:** Progression Of Time, Progress, Normality, To The Action _(Example: Soldiers running into battle to the right)_
-- **From right to `LEFT`:** Moving Back In Time, Regression, Abnormality, Back To Safety _(Example: Soldiers carrying wounded to the left)_
+### Left/ Right
+- **Moving from left to `RIGHT`:** Progression Of Time, Progress, Normality, To The Action _(Example: Soldiers running into battle to the right)_
+- **Moving from right to `LEFT`:** Moving Back In Time, Regression, Abnormality, Back To Safety _(Example: Soldiers carrying wounded to the left)_
 
 - **`Right` side of the screen:** Good, Positive
 - **`Left` side of the screen:** Bad, Negative
+### Forward/ Backward
+- **Moving `Forward`/ `Towards` the Camera`:** Power, Domination/ Dominance, Aggression
+- **Moving `Backward`/ `Away` from the Camera:** Weakness
 
+### Top/ Bottom
+- **Moving `Up`/ being at the `Top`/ being `looked up` at:** Dominance, Power 
+- **Moving `Down`/ being at the `Bottom`/ `looking down` on:** Weak
 
+### Why Is This/ Exmaples
+- Language reads from the left to the right
+- Books begin at the left and end at the right
+- Evolution images show evolution starting at the left
+- In platformers one starts on the left and ends on the right
+- On graphs time increases as one moves to the right
 
-Language reads from the left to the right, books begin at the left and end at the right, evolution images, in platformers one starts on the left and ends on the right, on graphs time increases as one moves to the right)
+### Links
 - https://youtu.be/Ys8-a0yD-MM
 - https://nofilmschool.com/2016/02/left-or-right-why-characters-lateral-movement-screen-matters-film
 
