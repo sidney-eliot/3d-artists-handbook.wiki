@@ -4,7 +4,7 @@
 - [Positioning And Movement Direction](#Positioning-And-Movement-Direction)
 - [Tilt Shift Camera](#Tilt-Shift-Camera)
 
-# Focal Elements, Emphasis
+# Focal Elements/ Emphasis
 Focal Elements/ Emphasis dictates the rough order at which the eye looks at the different elements of the artwork. It's achieved through:
 
 - [Colors/ Saturation/ Contrasts](#Color,-Saturation,-Contrast)
