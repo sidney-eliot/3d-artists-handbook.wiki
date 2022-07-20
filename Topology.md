@@ -6,11 +6,11 @@ There are different types of topology which depend on use case.
 
 **For Games Industry:**
 
-First their is the high res mesh. This mesh has to play nice with sDiv, bevels and other mods that the mesh needs to utilize, it is only used for baking and as a base for the retopology of the low res mesh. Then there is the low res mesh, the low is the game ready topology and needs to be optimized but doesn't have to work with modifiers/ sDiv. 
+First their is the high res mesh. This mesh has to play nice with sDiv, bevels and other modifiers that the mesh needs to utilize, it is only used for baking and as a base for the retopology of the low res mesh. Then there is the low res mesh, the low res mesh is the game ready topology and needs to be optimized, but doesn't have to work with modifiers/ sDiv. 
 
 **For Film Industry:** 
 
-The high res mesh is the same as in the games industry, only used of baking and as a retopology base. The low however needs to be modifier/ sDiv friendly and isn't to restricted on poly optimization.
+The high res mesh is the same as in the games industry, only used of baking and as a retopology base. The low however needs to be modifier/ sDiv friendly and isn't to restricted on poly optimization. Though baking is used in the film industry it definitely is used allot less, and it has to be sDiv/ bevel friendly because for a movie one can't have sharp edge silhouettes.
 
 # Poles
 ### What are poles
