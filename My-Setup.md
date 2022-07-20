@@ -3,7 +3,7 @@
 - Reference Board: [PureRef](https://www.pureref.com/)
 - Reference Manager (through tags): [Adobe Bridge](https://www.adobe.com/products/bridge.html)
 - Screenshots: [LightShot](https://app.prntscr.com/en/index.html), [GreenShot](https://getgreenshot.org/), Win + Shift + S, Print key
-- Getting Screen Pixel Color: [JCPicker](https://annystudio.com/software/colorpicker/)
+- Getting Screen Pixel Color: [JCPicker](https://annystudio.com/software/colorpicker/), if software has built in screen color picker use that instead
 - Color Palette Picker: [Coolors](https://coolors.co/), [Adobe Colors](https://color.adobe.com/create/color-wheel)
 
 # My Setup For Sculpting / Texturing
