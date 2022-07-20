@@ -50,5 +50,5 @@ I didn't add platform because basically all are both PC and Console.
 # The Optimal Triangle Shape
 The most optimal triangle shape is a triangle with all of it's sides having the same edge length.
 
-So with that in mind in theory the the on the right is better. However the difference doesn't really matter and the latter retopology takes allot more time.
+So with that in mind, in theory the cap topology on the right is better. However the difference doesn't really matter that much and the latter topology takes more time.
 ![grafik](https://user-images.githubusercontent.com/85735034/179994320-92914b6a-d4cf-4416-8c36-30dbb8b8a8af.png)
