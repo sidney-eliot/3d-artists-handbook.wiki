@@ -1,18 +1,24 @@
-# Focal Elements/ Emphasis
-The order at which the eye looks at the different elements of the artwork.
-Can be achieved through:
+# Table Of Contents
+- [Focal Elements, Emphasis](#Focal-Elements,-Emphasis)
+- [Balance](#Balance)
+- [Positioning And Movement Direction](#Positioning-And-Movement-Direction)
+- [Tilt Shift Camera](#Tilt-Shift-Camera)
 
-- Colors/ Saturation/ Contrasts 
-- Placement
-- Energy Lines
-- Guiding Lines 
-- Negative Space
+# Focal Elements, Emphasis
+Focal Elements/ Emphasis dictates the rough order at which the eye looks at the different elements of the artwork. It's achieved through:
+
+- [Colors/ Saturation/ Contrasts](#Color,-Saturation,-Contrast)
+- [Placement Of Key Elements](#Placement-Of-Key-Elements)
+- [Negative Space](#Negative-Space)
+- [Energy Lines](#Energy-Lines)
+- [Guiding Lines](#Guiding-Lines)
+- [Framing](#Framing)
 - Camera Focus
 - Motion
 - Faces/ Figures
-- Framing
-- Geometric shapes
+- Geometric Shapes
 
+[Bad Examples](#Bad-Example)
 <details>
 <summary>Links</summary>
 
@@ -22,10 +28,10 @@ Can be achieved through:
 - https://www.youtube.com/watch?v=VArISvUuyr0
 </details>
 
-## Colors/ Saturation/ Contrasts 
+## Color, Saturation, Contrast
 Bolder colors for more important things and duller/ muted color for unimportant things. If the entire piece is very dark then lighter colors will draw attention and when it is very light darker colors will draw attention
 
-## Placement
+## Placement Of Key Elements
 ### Golden Ratio/ Golden Mean
 Having important points at the ratio of 1 to one edge and 1.68 to the opposite edge
 <details>
@@ -122,7 +128,7 @@ Found in the pose of the character. Or roads, rivers
 <img src="https://i.imgur.com/VWdLqxD.png" width="800">
 </details>
 
-## Bad example
+## Bad Example
 <details>
 <summary>Example</summary>
 <img src="https://i.imgur.com/nMLf2gc.png" width="800">
@@ -148,7 +154,7 @@ Elements that create weight:
 <img src="https://i.imgur.com/VabRnAc.png" width="800">
 </details>
 
-# Positioning and Movement Direction
+# Positioning And Movement Direction
 Going from the left to the right vs right to left an portray different things in a image. Things like emotion, intent, power. (This can also apply to the direction a character is facing)
 
 ### Left/ Right
