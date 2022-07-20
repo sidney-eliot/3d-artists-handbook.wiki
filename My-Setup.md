@@ -1,7 +1,16 @@
+# Utility Software
+
+- Reference Board: [PureRef](https://www.pureref.com/)
+- Reference Manager (through tags): [Adobe Bridge](https://www.adobe.com/products/bridge.html)
+- Screenshots: [LightShot](https://app.prntscr.com/en/index.html), [GreenShot](https://getgreenshot.org/), Win + Shift + S, Print key
+- Getting Screen Pixel Color: [JCPicker](https://annystudio.com/software/colorpicker/)
+- Color Palette Pickers [Coolors](https://coolors.co/), [Adobe Colors](https://color.adobe.com/create/color-wheel)
+
 # My Setup For Sculpting / Texturing
-I use a keyboard in my left hand and my Drawing Tablet with my right hand. The pen of mine has 2 buttons.
+For sculpting/ texturing I use a keyboard in my left hand and my drawing tablet with my right hand. Having the 3D software open on the drawing tablet and reference on my main monitor. Having my mouse close by for when I have to do something on the monitor.
 
 # My Setup For Modeling
+For modeling I use my keyboard, mouse and monitor.
 
 # The Hardware I Use
 - Huion Kamas Pro 22 _(Graphics tablet With Screen - 21.5 inch - 1920x 1080)_
