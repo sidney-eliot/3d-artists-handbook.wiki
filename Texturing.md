@@ -1,8 +1,22 @@
 # Where To Texture
-Substance Painter, Quixel Mixer, 3D-Coat and Photoshop are great for texturing. You could even do the first or entire part of texturing in ZBrush. Don't use Blender shaders nodes to texture model if you want texture maps for the model (use it outside of blender). This is because currently there is no way of exporting Blenders shader nodes to a proper baker, and baking in Blender is a nightmare.
+Substance Painter, Quixel Mixer are the best layer based textures and 3D-Coat, Photoshop, ZBrush and Blender are very good for hand painted textures.
 
+Don't use Blender shaders nodes to texture model if you want texture maps for the model (use it outside of blender). This is because currently there is no way of exporting Blenders shader nodes to a proper baker, and baking in Blender is a nightmare.
+
+# Layer Based Texturing Resources
+- [Introduction to Substance Painter](https://www.youtube.com/watch?v=RQ-hRk0WHJ8) (50min)
+- [Substance Painter Playlist - Flipped Normals](https://www.youtube.com/playlist?list=PLBX-X8mPyxIpM3dszDoS2V5KQ_cdqGsGa)
+- [Quixel Mixer Introduction](https://www.youtube.com/watch?v=azPwrgrStS0) (20min)
+
+# Hand Painted Texturing Resources
+- [Texturing Dragon Entire Process](https://www.youtube.com/watch?v=nnfkkvCvijc) (4h 30min)
+- [Riot Artist Hand Painting Environment](https://youtu.be/5aueBosHDAM?t=135) (55min)
+- [Stylized Station's Channel](https://www.youtube.com/c/StylizedStation)
+- [Hand Painting in Substance](https://www.youtube.com/watch?v=hLfKU4yrlFM) (10min)
+- [Hand Painting Tifa in Blender](https://www.youtube.com/watch?v=PyNyFhx-f-8) (13min)
 
 # Substance Painter
+No matter if you hand paint or use procedural layers to texture these things are important to know.
 ## Importing
 Start by creating a new file.
   - Document resolution defines the default texture resolution an can be changed at any time
@@ -30,5 +44,4 @@ After importing the model into substance the maps need to be baked so materials 
 
 ### Black and white mask
 
-
-# Layer stack order
+## Layer stack order
