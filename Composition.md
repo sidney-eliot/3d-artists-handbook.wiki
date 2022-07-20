@@ -17,7 +17,10 @@ Focal Elements/ Emphasis dictates the rough order at which the eye looks at the 
 - Motion
 - Faces/ Figures
 - Geometric Shapes
-- [Other Examples](#other)
+
+
+[Other Examples](#other)
+
 
 [Bad Examples](#Bad-Example)
 <details>
