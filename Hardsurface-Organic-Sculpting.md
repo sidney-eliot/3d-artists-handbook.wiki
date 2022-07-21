@@ -49,7 +49,7 @@ What isn't covered here, is basic polygon modeling, watch videos for that.
 # Best ZBrush Youtubers
 - [Michael Pavlovich](https://www.youtube.com/c/MichaelPavlovich)
 - [Flipped Normals](https://www.youtube.com/c/FlippedNormals)
-- [Royal Skies LLC](https://www.youtube.com/c/RoyalSkiesLLC)
+- [Royal Skies](https://www.youtube.com/c/RoyalSkiesLLC)
 - [Speed Char](https://www.youtube.com/c/SpeedChar)
 - [Outgang](https://www.youtube.com/c/Outgang)
 - [J Hill](https://www.youtube.com/c/artofjhill/videos)
