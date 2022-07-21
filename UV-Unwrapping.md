@@ -1,9 +1,18 @@
-# Srategy
-## Info
+# Table Of Content
+- [Intro](#Intro)
+- [Placing Seams](#Placing-Seams)
+- [Paddings/ Margins](#Paddings-Margins)
+- [Mirroring UVs](#Mirroring-UVs)
+- [Scaling UVs](#Scaling-UVs)
+- [Things To Be Aware Of](#Things-To-Be-Aware-Of)
+- [Blender UV Unwrapping Tools](#Blender-UV-Unwrapping-Tools)
+
+
+# Intro
 UV Unwrapping is best in blender, by far. When UV unwrapping it is good practice to use UV checker maps to better see distortions ([good UV checker map here](https://polycount.com/discussion/186513/free-checker-pattern-texture)). Make sure that every part of the model that shares the same atlas texture map has the same UV checker map size.
 
-## Placing seams
-### Helpful stuff
+# Placing Seams
+### Helpful Stuff
 - Seams can be selected in select menu (Shift + G or Select > Select Similar > Seam)
 - Seams can be placed at edges that surpass an angle threshold (Select > Select Sharp Edges or Shift + G)
 - Smart UV unwrap can often do the job for hard surface objects
@@ -14,7 +23,7 @@ UV Unwrapping is best in blender, by far. When UV unwrapping it is good practice
 ### Rules
 - Make islands as big as possible. This reduces space because every island needs its own padding. For very long islands however, it still makes sense to split them into smaller islands. Another pro of bigger islands is that there are less islands so less seams.
 
-## Paddings/ Margins
+# Paddings/ Margins
 Padding is important to avoid bleeding which is visible as seems on the model. Correct padding is also important for getting nice bevels when baking. Padding is between every UV island and margin between all islands and the texture borders. The amount of padding depends on the texture resolution. It also depends on how much downresing will happen. If the highest resolution is 4k and there is a low settings which downreses/mips the texture to let's say 256px, then more padding is needed. How the texture will be viewed is also important, if it's a roof tile on an atlas environment sheet, it's viewed at extremely acute angles and will be mipped/filtered to hell then more padding is generally good.
 
 Recommended paddings/ margins:
@@ -30,7 +39,7 @@ Baking software often adds a margins of it's own, when one lays out the UV's wit
 
 [Edge Padding (Polycount wiki)](http://wiki.polycount.com/wiki/Edge_padding)
 
-## Mirroring UV's
+# Mirroring UVs
 Before UV unwrapping one has 2 choices, applying the mirror and UV unwrapping or UV unwrapping and applying the mirror at export. 
 
 Applying the mirror at export has the advantage that there is twice as much texture space because the UV's from the left and right are staked on top of each other, thus allowing to use smaller/ less textures or to just have a better resolution. However this has it's issues, generated textures for example don't look natural because everything perfectly mirrors to the other side
@@ -45,16 +54,16 @@ Best practice is to mix it up, object that connect at the middle and mirror form
 
 [Video about mirrored UV's](https://www.youtube.com/watch?v=Rmv1Cxb3kb0)
 
-## Scaling UV's
+# Scaling UVs
 Scaling UV's on separate meshes that go on the same texture map is fine, however scaling UV islands that touch each other on the same mesh will when texturing result in allot of issues with most of the procedural materials.
 
 When scaling make sure to always evenly scale along all axis
 
-## Things to be aware of
+# Things To Be Aware Of
 - Not having objects transform scale set to 1 for all object on the same UV map, will result in size differences between UV islands when unwrapping
 - For baking only the low needs to be UV unwrapped
 
-# UV Unwrapping Tools
+# Blender UV Unwrapping Tools
 ## UV Pack Master (Blender UV Unwrapping addon)
 ### General
 - Enable Heuristic for better pack results
