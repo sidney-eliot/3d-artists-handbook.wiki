@@ -27,7 +27,7 @@ What isn't covered here, is basic polygon modeling, watch videos for that.
 - [Reprojection Detail](#Reprojection-Detail)
 - [Recreating Subdivision Levels](#Recreating-Subdivision-Levels)
 - [Fusing Meshes](#Fusing-Meshes)
-- [ZBrush ZModeler](#ZBrush-ZModeler)
+- [ZModeler (ZBrush's Modeling Brush)](#zmodeler-zbrushs-modeling-brush)
 
 ### Specific Actions
 - [Diamond Grid](#Diamond-Grid)
@@ -243,6 +243,44 @@ Or use the [Sculpt Layers](https://blendermarket.com/products/sculpt-layers)
 3. Clear mask, then clear mask again for fusion
 
 
+# ZModeler (ZBrush's Modeling Brush)
+## Introduction To ZModeler
+**Royal Skies has a great [playlist](https://www.youtube.com/playlist?list=PLZpDYt0cyiuvWir5Lmzf7NM7j27FOn2fp) covering everything about the ZModeler as quickly as possible.**
+
+
+- Hover over vertex, edge or face and press space to open the ZModeler action menu
+- Alt hold to paint poly group white, whiteout letting go click alt again to cycle through poly groups
+
+<details>
+<summary>ZModeler Actions</summary>
+
+## Vertex Actions
+
+## Edge Actions
+### Bevel
+- Hold on edge to bevel
+- Click on another edge to repeat last bevel amount
+
+### Insert(Loop Cut)
+- Alt to dissolve edge
+
+## Face Actions
+### Q Mesh (Smart Extrude)
+- Pull on face to extrude
+- Push in face to delete block
+- Hold Shift to dissolve closet edge loop
+- Hold Alt to duplicate and separate faces
+- While extruding click alt to cycle through poly groups
+- Extrude does smart merges, smart merge chamfer step amount can be adjusted
+
+## Inset
+- One can chose to inset entire poly group
+- Clicking on other face gives them the last inset amount
+- Ctrl and shift for more
+
+</details>
+
+
 # ------ SPECIFIC ACTIONS ------
 
 # Diamond Grid
@@ -373,7 +411,6 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 |:-:|:-:|:-:
 |🟠|Edge Split At Perfect Angle|Edge Split mod set to specific angle amount. Other mods to use with this: Solidify, Sub D, Bevel, Shrink Wrap
 
-# ZBrush ZModeler
 
 
 # ------ SCULPTING ------
