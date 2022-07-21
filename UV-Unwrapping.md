@@ -12,7 +12,7 @@
 UV Unwrapping is best in blender, by far. When UV unwrapping it is good practice to use UV checker maps to better see distortions ([good UV checker map here](https://polycount.com/discussion/186513/free-checker-pattern-texture)). Make sure that every part of the model that shares the same atlas texture map has the same UV checker map size.
 
 # Placing Seams
-### Helpful Stuff
+### Helpful Stuff For Placing Seams
 - Seams can be selected in select menu (Shift + G or Select > Select Similar > Seam)
 - Seams can be placed at edges that surpass an angle threshold (Select > Select Sharp Edges or Shift + G)
 - Smart UV unwrap can often do the job for hard surface objects
@@ -20,7 +20,7 @@ UV Unwrapping is best in blender, by far. When UV unwrapping it is good practice
 - Seams can be recreated on the model based on the UV Islands, helpful for when seams are lost or extracting smart UV unwrap seams (UV > Seams from Islands)
 - One can cycle through different UV unwraps for one model, helpful for getting the best UV unwrap (Object Data Properties > UV Maps)
 
-### Rules
+### Rules For Placing Seams
 - Make islands as big as possible. This reduces space because every island needs its own padding. For very long islands however, it still makes sense to split them into smaller islands. Another pro of bigger islands is that there are less islands so less seams.
 
 # Paddings/ Margins
@@ -48,7 +48,7 @@ Applying the mirror before is often needed for specific designs and makes textur
 
 Best practice is to mix it up, object that connect at the middle and mirror form left to right should not have stacked UV's, however objects that are farther away from the middle can have stacked UV's. Another option is to split and object into two parts. And give the center a unique UV but stack the split object at the sides, this however comes with a hole another set of problems and should only be used if UV space optimization is key
 
-#### Helpful stuff: 
+### Helpful Stuff For Mirroring UVs
 - A good workflow is to apply mirrors for all objects and then to stack UV's with tools that search for same UV's and stack them
 - Don't place seams for both sides. Either place them before mirroring or symmetrize topology so both sides have the same seam (Hard ops Alt+ X)
 
@@ -64,48 +64,48 @@ When scaling make sure to always evenly scale along all axis
 - For baking only the low needs to be UV unwrapped
 
 # Blender UV Unwrapping Tools
-## UV Pack Master (Blender UV Unwrapping addon)
+## UV Pack Master (Blender Addon)
 ### General
 - Enable Heuristic for better pack results
 - Click validate UVs to find UV errors
 
-### Stack similar/same UV islands
+### Stack Similar/ Same UV Islands
 - Align Similar
 - Lock Overlapping: Exact or Any Part
 - Pack
 
-### UV Unwrap onto any texture ratio/ size
+### UV Unwrap Onto Any Texture Ratio/ Size
 - Add Texture and UV unwrap object
 - Under Non-Square Packing enable use texture ratio and click adjust islands to texture
 - Pack
 
-### Add new islands to a UV already packed
+### Add New Islands To A UV Already Packed
 - Under Advanced options enable pack to others
 - Select the new UV island
 - Pack
 
-### Pack UVs across multiple UDIMs
+### Pack UVs Across Multiple UDIMs
 - Under Packing Box Set packing box to UDIM tile and use the arrows to navigate across tiles
 - Select the UVs you want to pack on a UDIM
 - Pack
 
-### Padding between UVs
+### Padding Between UVs
 - Select UVs
 - Under Pixel Margin set Pixel Margin to 10 and Pixel padding to 1
 - Pack
 
-### Define rotation step per island
+### Define Rotation Step Per Island
 - Under Rotation Step enable it
 - Show rotation to view, G is default and reset will put it back to g
 - Select island enter rotation step value and set rotation
 
-### Lock groups
+### Lock Groups
 - This is great to keep duplicates stacked when packing
 - Watch out to not have things locked that shouldn't be, when problems occur look at the groups
 
-## UV Squares (Blender UV Unwrapping addon)
+## UV Squares (Blender Addon)
 Straightens out quad UV strips at the cost of small distortion.
 Allows one to fit UVs more tightly together and makes UV unwraps look better. It's often also needed for specific textures(patterns) that should appear correctly on the object.
 
-## Zen UV
+## Zen UV (Blender Addon)
 - Wonder full UV unwrapping tool, I'll cover it at some point. [Here's](https://www.youtube.com/c/SergeyTyapkin/videos) the channel of the creator
