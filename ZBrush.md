@@ -3,9 +3,6 @@
 - [General Things To Be Aware Of](#General-Things-To-Be-Aware-Of)
 - [Configuring UI](#Configuring-UI)
 - [Importing Brushes](#Importing-Brushes)
--[](#)
--[](#)
--[](#)
 
 # General Things To Be Aware Of
 - The workflow between ZBrush and Blender is [here](ZBrush-To-Blender-Workflow)
