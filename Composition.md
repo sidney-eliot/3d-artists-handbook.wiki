@@ -176,7 +176,7 @@ Moving to the left/ right, forward/ backward and so on, can portray different th
 - **Moving `Down`/ being at the `Bottom`/ `looking down` on:** Weak
 
 ### Why Is This/ Exmaples
-- Language reads from the left to the right
+- Most languages read from left to right
 - Books begin at the left and end at the right
 - Evolution images show evolution starting at the left
 - In platformers one starts on the left and ends on the right
