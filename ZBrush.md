@@ -1,11 +1,15 @@
-# Using My Interface
-My configs are [here](https://github.com/Epicrex/3DArtistsHandbook/tree/main/ZBrush%20Configs), you only need the interface file.
+# Table Of Content
 
-For the interface, if the size of the display you use for ZBrush is 1920 x 1080, you are good to go. If not, then you will need to adjust the document size, so you don't have massive gray borders around the 3D viewport ([video about that here](https://www.youtube.com/watch?v=04wFtkdict0)).
+- [General Things To Be Aware Of](#General-Things-To-Be-Aware-Of)
+- [Configuring UI](#Configuring-UI)
+- [Importing Brushes](#Importing-Brushes)
+-[](#)
+-[](#)
+-[](#)
 
-The main thing about this interface is that I made a custom menu with every tool in it that is often used sorted into groups. The menu is at the top and called "MyInterface", I recommend giving it some hotkey you will never press and then in the driver settings for your tablet, mapping that hotkey to the back button of your stylus.
-
-
+# General Things To Be Aware Of
+- The workflow between ZBrush and Blender is [here](ZBrush-To-Blender-Workflow)
+- It is good to stay on the left side of the model(right side from the characters perspective). Reason: Mirror and Weld
 
 # Configuring UI
 1. Enable `Configure UI` and do changes
@@ -16,9 +20,7 @@ The main thing about this interface is that I made a custom menu with every tool
 The process is the same for Hotkeys and Color Themes.
 
 
-# General Things To Be Aware Of
-- The workflow between ZBrush and Blender is [here](ZBrush-To-Blender-Workflow)
-- It is good to stay on the left side of the model(right side from the characters perspective). Reason: Mirror and Weld
+
 
 # Importing Brushes
 
@@ -89,6 +91,15 @@ Auto saves are saved at
 ???
 ```
 </details>
+
+# Using My Interface
+My configs are [here](https://github.com/Epicrex/3DArtistsHandbook/tree/main/ZBrush%20Configs), you only need the interface file.
+
+For the interface, if the size of the display you use for ZBrush is 1920 x 1080, you are good to go. If not, then you will need to adjust the document size, so you don't have massive gray borders around the 3D viewport ([video about that here](https://www.youtube.com/watch?v=04wFtkdict0)).
+
+The main thing about this interface is that I made a custom menu with every tool in it that is often used sorted into groups. The menu is at the top and called "MyInterface", I recommend giving it some hotkey you will never press and then in the driver settings for your tablet, mapping that hotkey to the back button of your stylus.
+
+
 
 # ZModeler
 ## General
