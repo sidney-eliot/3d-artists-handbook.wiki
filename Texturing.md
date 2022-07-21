@@ -9,7 +9,8 @@ Don't use Blender shaders nodes to texture model if you want texture maps for th
 - [Quixel Mixer Introduction](https://www.youtube.com/watch?v=azPwrgrStS0) (20min)
 
 # Hand Painted Texturing Resources
-- [Texturing Dragon Entire Process](https://www.youtube.com/watch?v=nnfkkvCvijc) (4h 30min)
+- [hand Painting Dragon, Entire Process](https://www.youtube.com/watch?v=nnfkkvCvijc) (4h 30min)
+- [Blizzard-Style Characters Process](https://www.youtube.com/watch?v=HwZ9Sj03cBQ) (28min)
 - [Riot Artist Hand Painting Environment](https://youtu.be/5aueBosHDAM?t=135) (55min)
 - [Stylized Station's Channel](https://www.youtube.com/c/StylizedStation)
 - [Hand Painting in Substance](https://www.youtube.com/watch?v=hLfKU4yrlFM) (10min)
