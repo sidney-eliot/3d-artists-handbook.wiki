@@ -1,3 +1,11 @@
+# Table Of Content
+- [Important Conventions To Follow](#Important-Conventions-To-Follow)
+- [Pitfalls To Watch Out For](#Pitfalls-To-Watch-Out-For)
+- [Questions To Ask When Doing Models For Others](#Questions-To-Ask-When-Doing-Models-For-Others)
+- [Rundown Of The Optimal Workflow](#Rundown-Of-The-Optimal-Workflow)
+- [Character Creation Process Resources](#Character-Creation-Process-Resources)
+
+
 # Important Conventions To Follow
 - Use `A pose`, it's the most neutral pose and the closet pose to industry standard rigs like the UE rig. T pose is also bad because it makes sculpting the shoulders very hard
 - Make sure measurements are correct, `around 1.7m` for an average character (This will make shadows, physics and more more accurate. And has many other benefits)
@@ -15,7 +23,7 @@
 - Apply all mirrors before rigging
 - Always make sure to remove shrinkwrap offset before applying the modifier
 
-# Questions To Ask When Doing A Model For Others
+# Questions To Ask When Doing Models For Others
 - What texture resolution to use
 - The Polycount budget
 - Desired Map types
@@ -38,7 +46,7 @@ All these steps are covered in this wiki.
 If a piece is more hardsurface, and you decide to not use ZBrush, but your modeling software, then make sure not to care about topology when modeling. Only make sure the high with all it's bevels and SubD looks good. Is is however a good idea to work as non destructively as possible(and when going destructive to keep backups of the the non destructive pieces). Because then for the retopology the high pieces can be salvaged to save allot of time.
 
 
-# Character Creation Process
+# Character Creation Process Resources
 ### Videos
 ### Articles
 
