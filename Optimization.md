@@ -1,6 +1,6 @@
 # Table Of Content
 - [Performance (Frame Rate)](#Performance-Frame-Rate)
-- [Industry Examples (Characters)](#Industry-Examples-Characters)
+- [Industry Examples](#Industry-Examples-Characters)
 - [Links](#Links)
 
 
