@@ -19,7 +19,7 @@ Focal Elements/ Emphasis dictates the rough order at which the eye looks at the 
 - Geometric Shapes
 
 
-[Other Examples](#other)
+[Other Examples](#Other-Elements-Emphasis-Examples)
 
 
 [Bad Examples](#Bad-Example)
@@ -133,21 +133,22 @@ An object that guides the eye to a position, when correctly placed they can make
 - Openings to the sky among dense buildings
 - Dense trees at the left and right leading to a point in the middle
 
+<img src="https://i.imgur.com/LmGfllD.png" width="600">
+
 <details>
-<summary>Example</summary>
-<img src="https://i.imgur.com/LmGfllD.png" width="800">
+<summary>Other Framing Examples</summary>
+<img src="https://user-images.githubusercontent.com/85735034/180187046-cb1cae18-9770-4059-9ce1-574076c4a955.png" width="500">
+
+<img src="https://user-images.githubusercontent.com/85735034/180188210-5a740068-e02d-47c6-b352-c0fad20d70ab.png" width="600">
 </details>
 
-## Other
+## Other Elements/ Emphasis Examples
+
 <details>
 <summary>Example</summary>
-
 <img src="https://i.imgur.com/hP2YsbN.png" width="800">
 <img src="https://i.imgur.com/UbH2d8e.png" width="800">
 <img src="https://i.imgur.com/Ubj5Hf2.png" width="800">
-
-
-
 <img src="https://i.imgur.com/vFrHluc.png" width="800">
 <img src="https://i.imgur.com/Q2ALWdU.png" width="800">
 <img src="https://i.imgur.com/VWdLqxD.png" width="800">
