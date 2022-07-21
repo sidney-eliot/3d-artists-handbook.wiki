@@ -1,4 +1,4 @@
-# Table of contents
+# Table Of Contents
 
 - [Topology Types](#Topology-Types)
 - [Poles](#Poles)
