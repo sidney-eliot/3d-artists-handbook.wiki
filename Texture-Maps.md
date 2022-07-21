@@ -1,3 +1,9 @@
+# Table  Of Content
+- [Overview](#Overview)
+- [Maps](#Maps)
+- [Utility Maps](#Utility-Maps)
+- [Unused Maps](#Unused-Maps)
+
 # Overview
 Texture maps are commonly referred to as "map", "skin", "atlas" or "trim sheet".
 
@@ -80,7 +86,7 @@ more info: Subdermal maps are used in skin shaders, representing the layer under
 color space:
 ```
 
-# UTILITY MAPS
+# Utility Maps
 ### Mask
 ```
 known as: Mask, Control map, Utility map
@@ -95,7 +101,9 @@ known as: Color ID, Object ID, Material ID, ID
 ### Curvature
 ### Thickness
 ### Position
-# UNUSED MAPS
+
+
+# Unused Maps
 
 ### Diffuse Map
 ```
