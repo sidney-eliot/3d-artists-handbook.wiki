@@ -19,6 +19,7 @@ Don't use Blender shaders nodes to texture model if you want texture maps for th
 # Substance Painter
 ## Importing
 Start by creating a new file.
+  - Select model to use for texturing
   - Document resolution defines the default texture resolution an can be changed at any time
   - Normal map type mostly should be OpenGL but full list is 
   - If the maps where baked in another software they can be selected here or added later
