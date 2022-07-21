@@ -1,4 +1,4 @@
-# Table Of Contents
+# Table Of Content
 - [Focal Elements, Emphasis](#Focal-Elements-Emphasis)
 - [Balance](#Balance)
 - [Positioning And Movement Direction](#Positioning-And-Movement-Direction)
