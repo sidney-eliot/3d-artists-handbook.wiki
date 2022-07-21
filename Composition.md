@@ -158,6 +158,7 @@ An object that guides the eye to a position, when correctly placed they can make
 <details>
 <summary>Example</summary>
 <img src="https://i.imgur.com/nMLf2gc.png" width="800">
+<img src="https://user-images.githubusercontent.com/85735034/180189325-dab28efd-099a-4fe6-ab43-fa72cb87c556.png" width="800">
 </details>
 
 
