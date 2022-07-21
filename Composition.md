@@ -38,12 +38,14 @@ Bolder colors for more important things and duller/ muted color for unimportant 
 ## Placement Of Key Elements
 ### Golden Ratio/ Golden Mean
 Having important points at the ratio of 1 to one edge and 1.68 to the opposite edge
+
+<img src="https://i.imgur.com/74gmyAZ.png" width="400">
+
 <details>
-<summary>Example</summary>
-<img src="https://i.imgur.com/Kn6DNJb.jpg" width="800">
-<img src="https://i.imgur.com/GAHenZk.jpg" width="800">
-<img src="https://i.imgur.com/74gmyAZ.png" width="800">
-<img src="https://i.imgur.com/8NwNpaO.jpg" width="800">
+<summary>Other Golden Ratio Examples</summary>
+<img src="https://i.imgur.com/Kn6DNJb.jpg" width="700">
+<img src="https://i.imgur.com/8NwNpaO.jpg" width="700">
+<img src="https://i.imgur.com/GAHenZk.jpg" width="700">
 </details>
 
 ### Rule of Thirds
@@ -54,50 +56,68 @@ Rule of thirds is not just used to place important points, but also to determine
 - Ratio of one color vs another color
 
 1/3 stands out more than the 2/3.
+
+<img src="https://i.imgur.com/V1sNuVS.png" width="400">
+
 <details>
-<summary>Example</summary>
-<img src="https://i.imgur.com/V1sNuVS.png" width="800">
-<img src="https://i.imgur.com/qmofSZD.png" width="800">
-<img src="https://i.imgur.com/iYAG6Vl.jpg" width="800">
-<img src="https://i.imgur.com/51PSmWe.png" width="800">
+<summary>Other Rule of Thirds Examples</summary>
 <img src="https://i.imgur.com/cJqxQov.png" width="800">
+<img src="https://i.imgur.com/51PSmWe.png" width="700">
+<img src="https://i.imgur.com/qmofSZD.png" width="700">
+<img src="https://i.imgur.com/iYAG6Vl.jpg" width="700">
+
+
 
 </details>
 
 ### Pyramid
 Good for characters.
+
+<img src="https://i.imgur.com/lXnPERU.png" width="250">
+
 <details>
-<summary>Example</summary>
-<img src="https://i.imgur.com/lXnPERU.png" width="800">
-<img src="https://i.imgur.com/4jXTWym.png" width="800">
+<summary>Other Pyramid Examples</summary>
+<img src="https://i.imgur.com/4jXTWym.png" width="400">
 </details>
 
-### Symetry
-Good to signal power, of a building for example.
+### Symmetry
+Good to signal power, of a building for example. Symmetry line can be anywhere.
+
+<img src="https://i.imgur.com/24iSvf4.png" width="250">
+
 <details>
-<summary>Example</summary>
-<img src="https://i.imgur.com/r9A1m46.png" width="800">
-<img src="https://i.imgur.com/24iSvf4.png" width="800">
-<img src="https://i.imgur.com/SdnzW5H.png" width="800">
+<summary>Other Symmetry Examples</summary>
+<img src="https://i.imgur.com/SdnzW5H.png" width="700">
+<img src="https://i.imgur.com/r9A1m46.png" width="700">
+
+
 </details>
 
 ### Full Frame
+<img src="https://user-images.githubusercontent.com/85735034/180183225-2e64c7b5-b8b5-4899-b812-b643d59ef67c.png" width="250">
+
 <details>
-<summary>Example</summary>
-<img src="https://i.imgur.com/ianL7dF.png" width="800">
+<summary>Other Full Frame Examples</summary>
+<img src="https://i.imgur.com/ianL7dF.png" width="500">
 </details>
 
 ## Negative Space
 Positive space is subject or point of interest and negative space is the surrounding area. More negative space gives image space to breath and less negative space makes it more claustrophobic.
 
 ## Energy Lines
-Found in the pose of the character. Or roads, rivers 
+Found in the pose of the character. Can however also appear in the environment with roads, rivers
+
+<img src="https://i.imgur.com/fp8rsQ4.png" width="400">
+
 <details>
-<summary>Example</summary>
-<img src="https://i.imgur.com/fp8rsQ4.png" width="800">
+<summary>Other Energy Line Examples</summary>
+
 </details>
 
-## Guiding Lines 
+## Guiding Line
+
+An object that guides the eye to a position, when correctly placed they can make the eye travel around the image the way the artist wants them to. An all time favourite is open umbrellas, because they so nicely guide the eye back into the artwork with their arch and can be held at any angle.
+
 <details>
 <summary>Example</summary>
 <img src="https://i.imgur.com/3v0f7XT.jpg" width="800">
