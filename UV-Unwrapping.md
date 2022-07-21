@@ -6,10 +6,10 @@
 - [Scaling UVs](#Scaling-UVs)
 - [Things To Be Aware Of](#Things-To-Be-Aware-Of)
 - [Blender UV Unwrapping Tools](#Blender-UV-Unwrapping-Tools)
-
+- [Good UV Unwrap Examples](#Good-UV-Unwrap-Examples)
 
 # Intro
-UV Unwrapping is best in blender, by far. When UV unwrapping it is good practice to use UV checker maps to better see distortions ([good UV checker map here](https://polycount.com/discussion/186513/free-checker-pattern-texture)). Make sure that every part of the model that shares the same atlas texture map has the same UV checker map size.
+UV Unwrapping is best in blender, by far. When UV unwrapping it is good practice to use UV checker maps to better see distortions (good UV checker map [here](https://polycount.com/discussion/186513/free-checker-pattern-texture)). Make sure that every part of the model that shares the same atlas texture map has the same UV checker map size.
 
 # Placing Seams
 ### Helpful Stuff For Placing Seams
@@ -109,3 +109,5 @@ Allows one to fit UVs more tightly together and makes UV unwraps look better. It
 
 ## Zen UV (Blender Addon)
 - Wonder full UV unwrapping tool, I'll cover it at some point. [Here's](https://www.youtube.com/c/SergeyTyapkin/videos) the channel of the creator
+
+# Good UV Unwrap Examples
