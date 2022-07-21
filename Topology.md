@@ -1,4 +1,12 @@
-[**Topology Terms**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms#topology)
+# Table of contents
+
+- [Topology Types](#Topology-Types)
+- [Poles](#Poles)
+- [Terminating/ Rerouting Edge Loops](#Terminating-Rerouting-Edge-Loops)
+- [The Optimal Triangle/ Quad Shape](#The-Optimal-Triangle-Quad-Shape)
+
+
+[**Glossary Topology Terms**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms#topology)
 
 # Topology Types
 
