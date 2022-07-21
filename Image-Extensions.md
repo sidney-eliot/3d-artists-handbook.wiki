@@ -1,4 +1,10 @@
-# Best formats
+# Table Of Content
+- [Best Formats](#Best-Formats)
+- [Factors](#Factors)
+- [Links](#Links)
+
+
+# Best Formats
 
 **Open EXR:**
 - HDR and linear
@@ -25,7 +31,7 @@
 **TIFF:**
 - Straight Alpha, Premultiplied Alpha
 
-### Software support
+### Software Support
 - _**Marmoset (Export):**_ TGA(8bit), PNG(8bit, 16bit), PSD (8bit, 16bit, 32bit)
 - _**Blender:**_ All
 - _**Substance Painter:**_
@@ -49,7 +55,7 @@ So 16bit is 250 times bigger than 8bit and 32bit is 15 million times bigger than
 ## Compression/ Encoding
 Compression can be lossless or lossy. Lossless allows to reconstruct the original values as is. Lossy compression leverages that the human perception doesn't notice slight quality degradation. It can therefore reach higher compression ratios. Lossless vs lossy does not influence the save speed but compression speeds up save time. 
 
-## Alpha (Occlusion/ Transparency/ Opacity
+## Alpha (Occlusion/ Transparency/ Opacity)
 Straight alpha/ Unassociated alpha/ Un-matted alpha):
 - Can't model pixels that are simultaneously emissive and semi-transparent
 
@@ -63,7 +69,7 @@ Take this image with a grain of salt
 <img src="https://i.imgur.com/9KgTJ1c.png">
 
 
-# LINKS
+# Links
 - https://blender.stackexchange.com/questions/148231/what-image-format-encodes-the-fastest-or-at-least-faster-png-is-too-slow
 - https://devtalk.blender.org/t/why-are-there-options-for-non-color-and-raw-color-spaces-for-image-textures-arent-they-the-same/9991/8
 - https://www.exr-io.com/features/
