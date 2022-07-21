@@ -27,6 +27,7 @@ What isn't covered here, is basic polygon modeling, watch videos for that.
 - [Reprojection Detail](#Reprojection-Detail)
 - [Recreating Subdivision Levels](#Recreating-Subdivision-Levels)
 - [Fusing Meshes](#Fusing-Meshes)
+- [ZBrush ZModeler](#ZBrush-ZModeler)
 
 ### Specific Actions
 - [Diamond Grid](#Diamond-Grid)
@@ -372,7 +373,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 |:-:|:-:|:-:
 |🟠|Edge Split At Perfect Angle|Edge Split mod set to specific angle amount. Other mods to use with this: Solidify, Sub D, Bevel, Shrink Wrap
 
-
+# ZBrush ZModeler
 
 
 # ------ SCULPTING ------
