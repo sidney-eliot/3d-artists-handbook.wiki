@@ -31,15 +31,20 @@ Good spots for poles are hidden areas, like under the armpit, between the legs a
 <details>
 <summary>Example</summary>
 
-![grafik](https://user-images.githubusercontent.com/85735034/166419675-e6751c52-1950-4a9b-956a-66db06637f5c.png)
-![grafik](https://user-images.githubusercontent.com/85735034/166419783-4ef97324-2714-49db-a648-86bf5fc413cc.png)
+<img src="https://user-images.githubusercontent.com/85735034/166419675-e6751c52-1950-4a9b-956a-66db06637f5c.png" width="850">
+<img src="https://user-images.githubusercontent.com/85735034/166419783-4ef97324-2714-49db-a648-86bf5fc413cc.png" width="850">
+
 </details>
 
+
+# Terminating/ Rerouting Edge Loops
+Terminating edge loops is important when doing the final retopologized version of the mesh. There are a couple of patterns to achieve this, these patterns can also be used to increase loops instead of decreasing as well as for rerouting loops.
 # The Optimal Triangle/ Quad Shape
 - The most optimal triangle shape is a triangle with all of it's sides having the same edge length. (Also called equilateral triangle) 
 - The most optimal quad shape is a quad with all of it's sides having the same edge length. (Also called square quad)
 
 So with that in mind, in theory the cap topology on the right is better (it also has 2 less triangles). However the difference doesn't really matter that much and the latter topology takes more time.
+
 
 <img src="https://user-images.githubusercontent.com/85735034/179994320-92914b6a-d4cf-4416-8c36-30dbb8b8a8af.png" width="750">
 
