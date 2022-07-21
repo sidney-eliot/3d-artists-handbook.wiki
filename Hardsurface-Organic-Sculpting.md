@@ -47,7 +47,7 @@ What isn't covered here, is basic polygon modeling, watch videos for that.
 - [Sculpting Videos](#Sculpting-Videos)
 
 
-# Best ZBrush Youtubers
+# Best Channels For ZBrush
 - [Michael Pavlovich](https://www.youtube.com/c/MichaelPavlovich)
 - [Flipped Normals](https://www.youtube.com/c/FlippedNormals)
 - [Royal Skies](https://www.youtube.com/c/RoyalSkiesLLC)
