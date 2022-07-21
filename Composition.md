@@ -163,23 +163,25 @@ An object that guides the eye to a position, when correctly placed they can make
 
 
 # Balance
-Some elements in an image create weight and need to be balanced by other elements. A way to find these points is to turn up the contrast and blur.
+Some elements in an image create weight and need to be balanced by other elements.
+
 Elements that create weight:
 - Colors/ Saturation/ Contrasts 
 - Size
 - Faces/ Figures
 
-<details>
-<summary>Balanced</summary>
-<img src="https://i.imgur.com/kIpRJ56.png" width="800">
-<img src="https://i.imgur.com/17FiBPi.png" width="800">
-</details>
+<img src="https://i.imgur.com/kIpRJ56.png" width="550">
+
+A way to find unbalanced points, is to turn up the contrast and blur.
+
+<img src="https://i.imgur.com/rE78cSp.png" width="400">
+<img src="https://i.imgur.com/VabRnAc.png" width="400">
 
 <details>
-<summary>Unbalanced</summary>
-<img src="https://i.imgur.com/rE78cSp.png" width="800">
-<img src="https://i.imgur.com/VabRnAc.png" width="800">
+<summary>Other Balanced Examples</summary>
+<img src="https://i.imgur.com/17FiBPi.png" width="500">
 </details>
+
 
 # Positioning And Movement Direction
 Moving to the left/ right, forward/ backward and so on, can portray different things in an image/ animation. Things like emotion, intent, power. (This can also apply to the direction in which the character is facing).
