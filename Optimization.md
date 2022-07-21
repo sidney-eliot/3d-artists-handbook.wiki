@@ -1,16 +1,10 @@
-# Links
-- [Polycount/Optimization Article Links](http://wiki.polycount.com/wiki/PolygonCount#Typical_Triangle_Counts)
-- [Beautiful, Yet Friendly Part 1](http://www.ericchadwick.com/examples/provost/byf1.html)
-- [Beautiful, Yet Friendly Part 2](http://www.ericchadwick.com/examples/provost/byf2.html)
+# Table Of Content
+- [Performance (Frame Rate)](#Performance-Frame-Rate)
+- [Industry Examples (Characters)](#Industry-Examples-Characters)
+- [Links](#Links)
 
 
----
-
-A Very Technical Side of Mesh Rendering:
-
-- [GPU Performance for Game Artists](http://www.fragmentbuffer.com/gpu-performance-for-game-artists/)
-
-# Performance (Framerate)
+# Performance (Frame Rate)
 - Use as few materials as possible
 - Use as few texture maps as possible. By using atlas maps to get many small items together in one texture/material/shader
 - Batch a lot of small objects together on run time to reduce drawcall amount. (This has nothing to do with merging object in modeling software)
@@ -46,3 +40,15 @@ I didn't add platform because basically all are both PC and Console.
 |Fortnite - Epic Games - 2017|LOD0 = 23k
 |Fractured Space - 2016|Spaceship = 30-280k
 |Star Citizen|Spaceship = 30mil
+
+# Links
+- [Polycount/Optimization Article Links](http://wiki.polycount.com/wiki/PolygonCount#Typical_Triangle_Counts)
+- [Beautiful, Yet Friendly Part 1](http://www.ericchadwick.com/examples/provost/byf1.html)
+- [Beautiful, Yet Friendly Part 2](http://www.ericchadwick.com/examples/provost/byf2.html)
+
+
+---
+
+A Very Technical Side of Mesh Rendering:
+
+- [GPU Performance for Game Artists](http://www.fragmentbuffer.com/gpu-performance-for-game-artists/)
