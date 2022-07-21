@@ -13,7 +13,7 @@ What isn't covered here, is basic polygon modeling, watch videos for that.
 
 # Table Of Content
 
-- [Best ZBrush Youtubers](#best-zbrush-youtubers)
+- [Best Channels For ZBrush](#Best-Channels-For-ZBrush)
 ### Basic Actions
 - [Adding Basic Shapes](#Adding-Basic-Shapes)
 - [Transformations](#Transformations)
@@ -458,7 +458,7 @@ Search for Brushes/ Insert Brushes on Artstation and Gumroad
 - [Flipped Normal Shop Sin Brushes (free + paid)](https://flippednormals.com/downloads/tag/skin/)
 
 ## Sculpting Videos
-For good youtube channels look [here](#best-zbrush-youtubers)
+For good youtube channels look [here](#Best-Channels-For-ZBrush)
 
 
 - [Principles of Sculpting | Complete Guide to Zbrush 2022](https://www.youtube.com/watch?v=rkiNs3AQg_o&list=PLveghVPT3X7ZT_SheZDFm4P7FoCRkuj3M) (1h 26min)
