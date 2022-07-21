@@ -245,7 +245,7 @@ Or use the [Sculpt Layers](https://blendermarket.com/products/sculpt-layers)
 
 # ZModeler (ZBrush's Modeling Brush)
 ## Introduction To ZModeler
-**Royal Skies has a great [playlist](https://www.youtube.com/playlist?list=PLZpDYt0cyiuvWir5Lmzf7NM7j27FOn2fp) covering everything about the ZModeler as quickly as possible.**
+**Royal Skies has a great [`playlist`](https://www.youtube.com/playlist?list=PLZpDYt0cyiuvWir5Lmzf7NM7j27FOn2fp) covering everything about the ZModeler as quickly as possible.**
 
 
 - Hover over vertex, edge or face and press space to open the ZModeler action menu
