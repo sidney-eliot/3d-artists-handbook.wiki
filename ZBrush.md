@@ -122,7 +122,7 @@ Auto saves are saved at
 - Clicking on other face gives them the last inset amount
 - Ctrl and shift for more
 
-##Bridge
+## Bridge
 
 
 # Using My Interface
