@@ -105,7 +105,7 @@ Good to signal power, of a building for example. Symmetry line can be anywhere.
 Positive space is subject or point of interest and negative space is the surrounding area. More negative space gives image space to breath and less negative space makes it more claustrophobic.
 
 ## Energy Lines
-Found in the pose of the character. Can however also appear in the environment with roads, rivers
+Found in the pose of the character, can however also appear in the environment as rivers and roads for example.
 
 <img src="https://i.imgur.com/fp8rsQ4.png" width="400">
 
@@ -114,16 +114,17 @@ Found in the pose of the character. Can however also appear in the environment w
 
 </details>
 
-## Guiding Line
+## Guiding Lines
 
 An object that guides the eye to a position, when correctly placed they can make the eye travel around the image the way the artist wants them to. An all time favourite is open umbrellas, because they so nicely guide the eye back into the artwork with their arch and can be held at any angle.
 
+<img src="https://i.imgur.com/chrQhpp.jpg" width="450">
+
 <details>
-<summary>Example</summary>
-<img src="https://i.imgur.com/3v0f7XT.jpg" width="800">
-<img src="https://i.imgur.com/chrQhpp.jpg" width="800">
-<img src="https://i.imgur.com/Dj5PXk2.png" width="800">
-<img src="https://i.imgur.com/8P490Ot.png" width="800">
+<summary>Other Guiding Line Examples</summary>
+<img src="https://i.imgur.com/3v0f7XT.jpg" width="700">
+<img src="https://i.imgur.com/Dj5PXk2.png" width="700">
+<img src="https://i.imgur.com/8P490Ot.png" width="700">
 </details>
 
 ## Framing
