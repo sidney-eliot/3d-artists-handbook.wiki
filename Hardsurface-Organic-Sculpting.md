@@ -426,7 +426,7 @@ Organic sculpting is something best learned by simply sculpting and watching oth
 
 [15 Blender and Zbrush Sculpting Tips No One Talks About](https://www.youtube.com/watch?v=rkMH77hZ9xc) (Outgang  - 7min)
 
-## BRUSHES
+## Brushes
 ### Main Brushes
 - Clay Buildup
 - Standard 
@@ -447,7 +447,7 @@ Organic sculpting is something best learned by simply sculpting and watching oth
 - Pinch
 - Scribe Chisel
 
-### Great Brush packs
+### Great Brush Packs
 Search for Brushes/ Insert Brushes on Artstation and Gumroad
 
 - [Orb Brush Pack (free)](https://orb.gumroad.com/l/nOkHw)
