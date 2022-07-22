@@ -31,10 +31,10 @@
 - [**⚠ Rigging**](Rigging)
 - [**⚠ Animating, Posing**](Animating,-Posing)
 - [**⚠ Lighting**](Lighting)
+- [**Blender to Unreal Pipeline**](Blender-to-Unreal-Pipeline)
 
 ### Post
 - [**Rendering/ Compositing/ Posting**](Rendering,-Compositing,-Uploading)
-- [**Blender to Unreal Pipeline**](Blender-to-Unreal-Pipeline)
 
 ### Software Specific Knowledge
 - [**ZBrush**](ZBrush)
