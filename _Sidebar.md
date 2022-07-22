@@ -23,7 +23,7 @@
 
 ### Texture
 - [**UV Unwrapping**](UV-Unwrapping)
-- [**Texturing/ Baking Preperations**](Texturing-and-Baking-Preparations)
+- [**Texturing/ Baking Preparations**](Texturing-and-Baking-Preparations)
 - [**Baking**](Baking)
 - [**Texturing**](Texturing)
 
