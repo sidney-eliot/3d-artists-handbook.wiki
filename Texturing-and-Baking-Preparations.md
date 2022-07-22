@@ -110,7 +110,7 @@ Select faces in edit mode, then switch to vertex paint mode and toggle mask sele
 - Remove all materials from both low and high before export. Alternatively one can also delete them in the baker or disable material export
 
 # Extra
-- If shading looks of at the center mirror point of some objects, add a sharp edge along the center line
+- If shading looks bad at the center mirror point of some objects, add a sharp edge along the center line
 
 # Exporting
 - Export all high objects that should be on the same atlas do the same for the low in separate file (```Armor_low.obj```  ```Armor_high.obj```)
