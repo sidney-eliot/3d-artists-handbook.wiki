@@ -1,10 +1,20 @@
+
+
+# Table Of Content
 ℹ **Make sure to have red the [Baking prep page](Texturing-and-Baking-Preparations) before baking for the best result.** ℹ
 
-# Where to Bake
+- [Where To Bake](#Where-To-Bake)
+- [Why My Ambient Occlusion Looks Bad?](#Why-My-Ambient-Occlusion-Looks-Bad)
+- [Why My Normal Map Looks Bad?](#Why-My-Normal-Map-Looks-Bad)
+- [What Passes To Use?](#What-Passes-To-Use)
+- [A Great Way To Bake Normals For Every Situation](#A-Great-Way-To-Bake-Normals-For-Every-Situation)
+- [Marmoset Specific](#Marmoset-Specific)
+
+
+# Where To Bake
 Marmoset Toolbag yields the best bakes and has the best baking troubleshooting tools. Followed by Marmoset, Substance Painter is also acceptable. Stay away from most 3d modeling software bakers. Blender for example, can bake with some addons which I won't even mention. Do not bake in Blender if you care about your time and sanity. 
 
-# General
-## Why my Ambient Occlusion looks bad?
+# Why My Ambient Occlusion Looks Bad?
 - High poly mesh not high enough
 - Not enough samples
 - Play with ignore groups (located under every high object)
@@ -29,12 +39,12 @@ I have come up with a fix however. The trick is to do 2 bakes of the AO map, one
 
 This issue doesn't just arise with AO but also other maps, so import all the other affected maps with their high subdivisions pair and use the same mask used for the AO instead of repainting the mask for all maps.
 
-## Why my Normal map looks bad?
+# Why My Normal Map Looks Bad?
 - Bad baked corners can be a result of not enough texture resolution
 - Usage of SubD
 - Bad preparation. [Texturing/ Baking Preperations](Texturing-and-Baking-Preparations)
 
-## What Passes to use?
+# What Passes To Use?
 <details>
 <summary>Bake Passes</summary>
 
@@ -58,7 +68,7 @@ These passes are only needed if one wants to texture in marmoset or is working w
 
 </details>
 
-## A great way to bake normals for every situation
+# A Great Way To Bake Normals For Every Situation
 
 Use 32bit Open EXR if the software doesn't support that use PSD or 32 bit PNG make sure the image is made of floats and not bytes in blender this is visible behind the channels. Also always go for 32 bit even if you don't want the final normal map to be 32 bit.
 
