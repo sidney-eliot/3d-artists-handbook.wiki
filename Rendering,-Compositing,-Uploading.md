@@ -1,4 +1,4 @@
-# Sections
+# Table Of Content
 - [Rendering](#rendering)
 - [Compositing](#compositing)
 - [Export/ Upload](#final-export)
