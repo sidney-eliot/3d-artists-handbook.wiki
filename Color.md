@@ -1,5 +1,5 @@
 # Quickly Get Wonderful Color Palettes
-To help choose your color palettes use [coolors.co](https://coolors.co/generate) or alternatively [Adobes color picker](https://color.adobe.com/create/color-wheel)
+**To help choose your color palettes use [coolors.co](https://coolors.co/generate) or alternatively [Adobes color picker](https://color.adobe.com/create/color-wheel)**
 
 # Color Models
 There are three commonly used color models digital artists use: HSV, HSL and RGB. Note that all these color models are in the RGB color space.
