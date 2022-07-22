@@ -1,5 +1,5 @@
 # Table Of Content
-- [Intro](#Intro)
+- [Overview](#Overview)
 - [Placing Seams](#Placing-Seams)
 - [Paddings/ Margins](#Paddings-Margins)
 - [Mirroring UVs](#Mirroring-UVs)
@@ -8,7 +8,7 @@
 - [Blender UV Unwrapping Tools](#Blender-UV-Unwrapping-Tools)
 - [Good UV Unwrap Examples](#Good-UV-Unwrap-Examples)
 
-# Intro
+# Overview
 UV Unwrapping is best in blender, by far. When UV unwrapping it is good practice to use UV checker maps to better see distortions (good UV checker map [here](https://polycount.com/discussion/186513/free-checker-pattern-texture)). Make sure that every part of the model that shares the same atlas texture map has the same UV checker map size.
 
 # Placing Seams
