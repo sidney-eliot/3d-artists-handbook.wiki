@@ -28,7 +28,7 @@
 - [**Texturing**](Texturing)
 
 ### Presentation
-- [**Rigging**](Rigging)
+- [**⚠ Rigging**](Rigging)
 - [**⚠ Animating, Posing**](Animating,-Posing)
 - [**⚠ Lighting**](Lighting)
 
