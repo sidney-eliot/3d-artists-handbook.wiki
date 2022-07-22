@@ -1,4 +1,4 @@
-# Intro
+# Overview
 Here I will cover all possible ways to achieve general and specific tasks. There is no reason to only stick to Blender or ZBrush, thanks to GoB/ GoZ one can send selected parts of the model between them both with one click. Other software to consider using would be Fusion 360 and Maya.
 
 I will use 🟠 to indicate that is a Blender action and ⚪ that is is a ZBrush action. (Who knows maybe I'll also add Maya into here at some point).
