@@ -124,7 +124,7 @@ Click the gizmo button (Transform > Gizmo Button) to switch between the transpos
 # Cutting
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪|Clip/Trim/Knife/Slice|Use `Knife` to remove parts of the mesh. If knife doesn't work use `trim`(Only do straight cuts with trim!(No Alt)). If you want to remove a part of the mesh but want to keep the topology intact use `clip`. Use `slice` to add in edge cuts.
+|⚪|Clip/Trim/Knife/Slice|Use `Knife` to remove parts of the mesh. If knife doesn't work use `trim`(Only do straight cuts with trim!(No Alt)). If you want to remove a part of the mesh but want to keep the topology intact use `clip`. Use `slice` to add in edge cuts.  (Remember that all of these actions can be inverted with alt)
 |⚪|Cuttings With DynaMesh + Polygroups|Slice mesh to get 2 Polygroups, then DynaMesh with Enable Groups, Blur = 0 . If results are not as desired first set DynaMesh to a high value and then go back down
 |⚪|Deleting with Selection|Use Selection Tools and then `Del Hidden` (Tool > Geometry > Modify Topology)
 |🟠|Box/Lasso Trim, Line Project|The trim tools are like ZBrush's knife tool but create Ngons. The Line Project works like ZBrush's clip
