@@ -88,8 +88,35 @@ The main thing about this interface is that I made a custom menu with every tool
 
 
 # ⚠ Sort In
-# Brushes/ Alphas / Insert Brushes
+# Brush/ Alpha/ Insert Brushes/ VDM Brushes /Nano Mesh
+## Comparison
+- VDM Brush extensions: .zbp
+- VDM Brushes allow for overhangs
 
+## VDM (Vector Displacement Mesh): 
+
+### How To Import VDM Brushes
+### How To Make Custom VDM Brushes
+1. Switch to a Plane3D Tool (Make PolyMesh3D)
+2. Sculpt desired detail onto plane. Make sure to not touch the borders of the plane, masking them can help. Alternatively one can mask everything except for the borders and use `Morph to Grid` (Tool > Deformation). `Relax Plane Grid` can also help. Also make sure to sculpt onto the plane from the correct direction. Keep on adding in more planes as SubTools with different detail if you want
+3. Select a chisel brush
+4. Make sure that the Tool only contains SubTools that should go into the VDM brush
+5. Create the VDM brush with `Create MultiAlpha Brush` (Brush > Create)
+6. Optional: Give the Brush an icon of the current view (Brush > Alt click on SetIcon)
+7. Save the VDM brush (Brush > Save As) and give it a fitting name
+
+- [Making Custom Vector Brushes (Flipped Normals)](https://www.youtube.com/watch?v=jBXs8cUm0CI) 17min
+- [Making Custom Vector Brushes (Pixologic)](https://www.youtube.com/watch?v=FB07uGbFje8) 12min
+
+## Alphas
+### How To Import Alphas
+### How To Make Alphas
+There are 2 ways of making alphas. Either by making them in a 2D software like photoshop or generating them in software like substance designer. Or generating them from a 3D mesh.
+
+- [Making Of Alpha in PS for ZBrush](https://www.youtube.com/watch?v=a7CT8MruMcI)
+
+
+## Other
 Brushes that load at startup. Only put brushes in here you use allot.
 ```
 .\Zbrush\ZStartup\BrushPresets
