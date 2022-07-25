@@ -1,7 +1,6 @@
 # Table Of Content
 - [General Things To Be Aware Of](#General-Things-To-Be-Aware-Of)
 - [Configuring UI](#Configuring-UI)
-- [Importing Brushes](#Importing-Brushes)
 - [Saving/ Backups/ ZPR vs ZTL](#Saving-Backups-ZPR-vs-ZTL)
 - [Using My Interface](#Using-My-Interface)
 
