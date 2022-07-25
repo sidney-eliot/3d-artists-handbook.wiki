@@ -20,18 +20,6 @@ The process is the same for Hotkeys and Color Themes.
 
 
 
-# Importing Brushes
-
-Brushes that load at startup. Only put brushes in here you use allot.
-```
-.\Zbrush\ZStartup\BrushPresets
-```
-Brushes that are in the lightbox brush tab
-```
-.\Zbrush\ZBrushes
-```
-# Importing Alphas
-
 
 # Saving/ Backups/ ZPR vs ZTL
 
@@ -98,3 +86,19 @@ My configs are [here](https://github.com/Epicrex/3DArtistsHandbook/tree/main/ZBr
 For the interface, if the size of the display you use for ZBrush is 1920 x 1080, you are good to go. If not, then you will need to adjust the document size, so you don't have massive gray borders around the 3D viewport ([video about that here](https://www.youtube.com/watch?v=04wFtkdict0)).
 
 The main thing about this interface is that I made a custom menu with every tool in it that is often used sorted into groups. The menu is at the top and called "MyInterface", I recommend giving it some hotkey you will never press and then in the driver settings for your tablet, mapping that hotkey to the back button of your stylus.
+
+
+# ⚠ Sort In
+# Brushes/ Alphas / Insert Brushes
+
+Brushes that load at startup. Only put brushes in here you use allot.
+```
+.\Zbrush\ZStartup\BrushPresets
+```
+Brushes that are in the lightbox brush tab
+```
+.\Zbrush\ZBrushes
+```
+# Importing Alphas
+
+
