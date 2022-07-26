@@ -157,7 +157,7 @@ Edge control can be achieved through adding crease, edge loops or bevels.
 ## Beveling
 |Software|Method|Notes
 |:-:|:-:|:-:
-|🟠|Bevel Modifier/ Ctrl+B|Best control of bevel shape and location
+|🟠|Bevel Modifier/ Ctrl+B|Best control of bevel shape and location. Needs good topology however
 |⚪|Bevel Menu|(Geometry > Crease)(Geometry > Dynamic Subdiv)
 |⚪|Bevel Pro|(ZPlugin > BevelPro) [Full tutorial on Bevel Pro](https://www.youtube.com/watch?v=6uvPmEqD4nY)
 |⚪|ZModeler Edge Bevel|Use `Insert` with `Interactive Elevation` to give bevel an arc
