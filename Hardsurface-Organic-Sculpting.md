@@ -152,7 +152,7 @@ Click the gizmo button (Transform > Gizmo Button) to switch between the transpos
 - Creates a clean edge loop through the mesh (and creates a new Polygroup)
 
 # Edge Control
-Edge control can be achieved through adding crease, edge loops or bevels.
+Edge control can be achieved through adding bevels/ chamfers, creases or edge loops.
 
 ## Beveling
 |Software|Method|Notes
