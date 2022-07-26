@@ -45,3 +45,6 @@ _Note that things/ entire pages are unfinished. (The symbol ⚠ denotes that tho
 - [Photoshop Hotkeys](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/Photoshop-Hotkeys)
 - [Clip Studio Paint Hotkeys](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/Clip-Studio-Paint-Hotekys)
 - [Art Courses](https://github.com/Epicrex/3DArtistsHandbookExtraEdition/wiki/Art-Courses)
+
+## Awesome Blender Github By mdsanima
+- [Awesome Blender]https://github.com/agmmnn/awesome-blender
