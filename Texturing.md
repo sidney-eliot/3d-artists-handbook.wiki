@@ -2,8 +2,8 @@
 - [Where To Texture](#Where-To-Texture)
 - [Layer Based Texturing Resources](#Layer-Based-Texturing-Resources)
 - [Hand Painted Texturing Resources](#Hand-Painted-Texturing-Resources)
-- [Substance Painter](#Substance-Painter)
-- [3D Coat](#3D-Coat)
+- [Texturing In Substance Painter](#Texturing-In-Substance-Painter)
+- [Texturing In 3D Coat](#Texturing-In-3D-Coat)
 
 # Where To Texture
 [Substance Painter](https://www.adobe.com/products/substance3d-designer.html) and [Quixel Mixer](https://quixel.com/mixer) are the best layer based textures. [3D Coat](https://3dcoat.com/), Photoshop, [ZBrush](https://pixologic.com/features/) and Blender as well as Substance Painter are the best for hand painted textures. There is also [Substance Designer](https://www.adobe.com/products/substance3d-designer.html) but that is allot more complex, it's used to make procedural materials. A good alternative to Substance Designer is [Material Maker](https://www.materialmaker.org/).
@@ -23,7 +23,7 @@ Don't use Blender shaders nodes to texture models if you want texture maps for t
 - [Hand Painting in Substance](https://www.youtube.com/watch?v=hLfKU4yrlFM) (10min)
 - [Hand Painting Tifa in Blender](https://www.youtube.com/watch?v=PyNyFhx-f-8) (13min)
 
-# Substance Painter
+# Texturing In Substance Painter
 ## Importing
 Start by creating a new file.
   - Select model to use for texturing
@@ -53,4 +53,4 @@ After importing the model into substance the maps need to be baked so materials 
 ### Black and white mask
 
 ## Layer Stack Order
-# 3D Coat
+# Texturing In 3D Coat
