@@ -22,7 +22,7 @@
 |-|Art Station User|Art Station Pro User|Sketchfab User|Youtube
 |:-:|:-:|:-:|:-:|:-:
 |Max size (mb)|10mb|||-
-|Res (px)|400 x 400 - 1920 x 1080|400 x 400 - 10k x 10k ||4000x4000(?)
+|Res (px)|400 x 400 - 1920 x 1080|400 x 400 - 10k x 10k ||8k
 |Max clip res (px)|2k|4k|-|-
 |Max clip length (min)|1min|1min|-|-
 |Max MarmosetViewer size (mb)|15|50||-
