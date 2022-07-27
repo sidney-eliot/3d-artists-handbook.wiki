@@ -6,7 +6,7 @@
 
 [**Different Hair Creation Methods Playlist**](https://www.youtube.com/playlist?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu)
 
-# HAIR CARDS
+# HAIR CARDS [^](#Table-Of-Content)
 ## About Hair Cards
 Hair cards, is a hair method where texture maps of hair strands are mapped to a flat hair mesh(including different passes like normals). These textures are then added to planes per material and the planes are then subdivided.
 
@@ -153,7 +153,7 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 </details>
 
 
-# STYLIZED HAIR (Curves/ Arrays)
+# STYLIZED HAIR (Curves/ Arrays) [^](#Table-Of-Content)
 ## About
 ## How to use
 <details>
@@ -170,12 +170,12 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 
 </details>
 
-# SCULPTED HAIR
+# SCULPTED HAIR [^](#Table-Of-Content)
 ## About sculpted hair
 Fully Sculpted hair is fine as final hair but where it really shines is as as a base/ block out for all other hair types
 ## How to use
 
-# PARTICLE SYSTEM HAIR
+# PARTICLE SYSTEM HAIR [^](#Table-Of-Content)
 ## About Particle Hair
 Particle Hair can be very time consuming and frustrating to make, as well as no being the best option for games. However it is useful for making hair cards. Particle hair is great if the hair will be involved in allot of physics actions like wind blowing around the hair.
 
@@ -199,7 +199,7 @@ Children:
 
 </details>
 
-# Links
+# Links [^](#Table-Of-Content)
 <summary>Finished hair styles</summary>
 
 - https://blendermarket.com/products/35-hair-cards-for-blender-blend-files-
