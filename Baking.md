@@ -6,7 +6,7 @@
 - [Where To Bake](#Where-To-Bake)
 - [Why My Ambient Occlusion Looks Bad?](#Why-My-Ambient-Occlusion-Looks-Bad)
 - [Why My Normal Map Looks Bad?](#Why-My-Normal-Map-Looks-Bad)
-- [What Passes To Use](#What-Passes-To-Use)
+- [What Passes To Use](#what-passes-to-use-)
 - [A Great Way To Bake Normals For Every Situation](#A-Great-Way-To-Bake-Normals-For-Every-Situation)
 - [Marmoset Specific](#Marmoset-Specific)
 
