@@ -8,7 +8,7 @@
 - [Units/ Size](#Units-Size)
 - [World Center](#World-Center)
 - [Export Scale/ Offset](#Export-Scale-Offset)
-- [Manual Exporting and Importing](#Manual-Exporting-and-Importing)
+- [Manual Exporting/ Importing](#Manual-Exporting-Importing)
 
 
 # GoB, An Example Of A Great Workflow
@@ -85,7 +85,7 @@ Videos covering this:
 - [Long Video that goes into more detail](https://www.youtube.com/watch?v=EXjfH_X2hkM) (50min)
 
 
-# Manual Exporting and Importing
+# Manual Exporting/ Importing
 ZBrush works best with FBX. OBJ/ Extended OBJ can't export things like polygroups. Also, importing OBJ's will merge all objects into one SubTool, FBX imports every object as a separate SubTool.
 
 Let's say manually we import an object into ZBrush that is 1.8m high. ZBrush will make it's units as close to 2 as possible so one can nicely work with it, the important thing however is that it will change the export scale for that object to for this example 0.8. It will also properly adjust the offset values. This is done so when exported back to the original application the model came from, the scale and location stays preserved.
