@@ -1,7 +1,7 @@
 # Table Of Content
-- [Performance](#Performance-Frame-Rate)
-- [Industry Examples](#Industry-Examples-Characters)
-- [Links](#Links)
+- [Performance](#Performance-Frame-Rate-)
+- [Industry Examples](#Industry-Examples-Characters-)
+- [Links](#Links-)
 
 # Performance (Frame Rate) [^](#Table-Of-Content)
 - Use as few materials as possible
