@@ -144,5 +144,3 @@ Brushes that are put in the lightbox brush tab are only loaded when selected, th
 ```
 .\Zbrush\ZBrushes
 ```
-
-# ⚠ Sort In
