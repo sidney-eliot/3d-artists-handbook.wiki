@@ -1,10 +1,10 @@
 # Table Of Content
-- [Rendering](#rendering)
-- [Compositing](#compositing)
-- [Export/ Upload](#final-export)
-- [Great Showcase Examples](#example-of-great-model-showcases)
+- [Rendering](#rendering-)
+- [Compositing](#compositing-)
+- [Export/ Upload](#final-export-)
+- [Great Showcase Examples](#example-of-great-model-showcases-)
 
-# Rendering
+# Rendering [^](#Table-Of-Content)
 ## Where to render
 |Renderer|Rendering|Real-Time Rendering|Showcase|Notes
 |:-:|:-:|:-:|:-:|:-:
@@ -168,7 +168,7 @@ Extra Info:
 - Adjust render settings. They are available in the camera tab, Lens and Post Effects but also in export tab. Note that some settings won't carry over into the viewer file like chromatic aberration
 
 
-# Compositing
+# Compositing [^](#Table-Of-Content)
 ## Where to Composite
 - Photoshop (the best)
 - Clip Studio Paint
@@ -181,7 +181,7 @@ Photoshop is by far the best, however one needs the [EXR IO](https://www.exr-io.
 
 ## Adjustment Layers
 
-# Final Export
+# Final Export [^](#Table-Of-Content)
 - Make sure image is a JPG
 - Make sure video is a MP4/MOV/GIF
 (GIF being quite big but providing a loop functionality, however many sites also allow for MP4's to loop)
@@ -191,7 +191,7 @@ Photoshop is by far the best, however one needs the [EXR IO](https://www.exr-io.
 
 
 
-# Example of great model showcases
+# Example of great model showcases [^](#Table-Of-Content)
 
 [Showcase playlist](https://www.youtube.com/playlist?list=PLveghVPT3X7bzbViFXOMNKP5IQqLDzr1f)
 
