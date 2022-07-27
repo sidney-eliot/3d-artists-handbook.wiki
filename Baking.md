@@ -6,15 +6,15 @@
 - [Where To Bake](#Where-To-Bake)
 - [Why My Ambient Occlusion Looks Bad?](#Why-My-Ambient-Occlusion-Looks-Bad)
 - [Why My Normal Map Looks Bad?](#Why-My-Normal-Map-Looks-Bad)
-- [What Passes To Use?](#What-Passes-To-Use)
+- [What Passes To Use](#What-Passes-To-Use)
 - [A Great Way To Bake Normals For Every Situation](#A-Great-Way-To-Bake-Normals-For-Every-Situation)
 - [Marmoset Specific](#Marmoset-Specific)
 
 
-# Where To Bake
+# Where To Bake [^](#Table-Of-Content)
 Marmoset Toolbag yields the best bakes and has the best baking troubleshooting tools. Followed by Marmoset, Substance Painter is also acceptable. Stay away from most 3d modeling software bakers. Blender for example, can bake with some addons which I won't even mention. Do not bake in Blender if you care about your time and sanity. 
 
-# Why My Ambient Occlusion Looks Bad?
+# Why My Ambient Occlusion Looks Bad? [^](#Table-Of-Content)
 - High poly mesh not high enough
 - Not enough samples
 - Play with ignore groups (located under every high object)
@@ -39,12 +39,12 @@ I have come up with a fix however. The trick is to do 2 bakes of the AO map, one
 
 This issue doesn't just arise with AO but also other maps, so import all the other affected maps with their high subdivisions pair and use the same mask used for the AO instead of repainting the mask for all maps.
 
-# Why My Normal Map Looks Bad?
+# Why My Normal Map Looks Bad? [^](#Table-Of-Content)
 - Bad baked corners can be a result of not enough texture resolution
 - Usage of SubD
 - Bad preparation. [Texturing/ Baking Preperations](Texturing-and-Baking-Preparations)
 
-# What Passes To Use?
+# What Passes To Use [^](#Table-Of-Content)
 <details>
 <summary>Bake Passes</summary>
 
@@ -68,13 +68,13 @@ These passes are only needed if one wants to texture in marmoset or is working w
 
 </details>
 
-# A Great Way To Bake Normals For Every Situation
+# A Great Way To Bake Normals For Every Situation [^](#Table-Of-Content)
 
 Use 32bit Open EXR if the software doesn't support that use PSD or 32 bit PNG make sure the image is made of floats and not bytes in blender this is visible behind the channels. Also always go for 32 bit even if you don't want the final normal map to be 32 bit.
 
 If 32 bit channels is the desired depth than you are done if not open it in PS or CSP and change mode from 32bits to desired bit depth make sure to switch the method to Exposure and Gamma. This downresing will result in terrible dithering, which can be easily be removed. PS: Use the color bucket with the color R:128 G:128 B:255, a tolerance of 10, Anti-alias off and contiguous off. Then color fill the flat space which is blue.
 
-# Marmoset Specific
+# Marmoset Specific [^](#Table-Of-Content)
 [Official Marmoset baking guide](https://marmoset.co/posts/toolbag-baking-tutorial/)
 
 ## Texture Map Setup
