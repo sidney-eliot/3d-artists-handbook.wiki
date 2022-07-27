@@ -29,7 +29,7 @@
 |Embeding YT link|yes|yes||-
 
 ## Resolutions
-### Common Display types (16:9)
+### Common Display ratio(16:9)
 - 1920 x 1080 (2k/Full HD)
 - 2560 x 1440 (QHD/WQHD)
 - 3840 x 2160 (4k/Ultra HD)
