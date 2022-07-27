@@ -112,7 +112,7 @@ Select faces in edit mode, then switch to vertex paint mode and toggle mask sele
 # Extra [^](#Table-Of-Content)
 - If shading looks bad at the center mirror point of some objects, add a sharp edge along the center line
 
-# Exporting
+# Exporting [^](#Table-Of-Content)
 - Export all high objects that should be on the same atlas do the same for the low in separate file (```Armor_low.obj```  ```Armor_high.obj```)
 - Only the Mesh, UVs, Normals are needed (And optionally:  Materials/ Vertex Colors on the low, for the Color ID map)
 
