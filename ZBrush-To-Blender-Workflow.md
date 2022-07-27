@@ -1,14 +1,14 @@
 # Table of Content
 
 #### GoB Workflow
-- [GoB, An Example Of A Great Workflow](#gob-an-example-of-a-great-workflow)
+- [GoB, An Example Of A Great Workflow](#gob-an-example-of-a-great-workflow-)
 
 #### Important things to understand about ZBrush for proper use of GoB
-- [General Things To Be Aware Of](#general-things-to-be-aware-of)
-- [Units/ Size](#Units-Size)
-- [World Center](#World-Center)
-- [Export Scale/ Offset](#Export-Scale-Offset)
-- [Manual Exporting/ Importing](#Manual-Exporting-Importing)
+- [General Things To Be Aware Of](#general-things-to-be-aware-of-)
+- [Units/ Size](#Units-Size-)
+- [World Center](#World-Center-)
+- [Export Scale/ Offset](#Export-Scale-Offset-)
+- [Manual Exporting/ Importing](#Manual-Exporting-Importing-)
 
 
 # GoB, An Example Of A Great Workflow [^](#Table-Of-Content)
