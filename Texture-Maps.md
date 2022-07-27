@@ -1,8 +1,8 @@
 # Table  Of Content
-- [Overview](#Overview)
-- [Maps](#Maps)
-- [Utility Maps](#Utility-Maps)
-- [Unused Maps](#Unused-Maps)
+- [Overview](#Overview-)
+- [Maps](#Maps-)
+- [Utility Maps](#Utility-Maps-)
+- [Unused Maps](#Unused-Maps-)
 
 # Overview [^](#Table-Of-Content)
 Texture maps are commonly referred to as "map", "skin", "atlas" or "trim sheet".
