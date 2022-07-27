@@ -47,4 +47,4 @@ _Note that things/ entire pages are unfinished. (The symbol ⚠ denotes that tho
 - [Art Courses](https://github.com/Epicrex/3DArtistsHandbookExtraEdition/wiki/Art-Courses)
 
 ## Awesome Blender Github By mdsanima
-- [Awesome Blender]https://github.com/agmmnn/awesome-blender
+- [Awesome Blender](https://github.com/agmmnn/awesome-blender)
