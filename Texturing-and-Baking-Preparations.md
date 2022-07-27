@@ -1,13 +1,13 @@
 # Table Of Content
-- [Great Resources](#Great-Resources)
-- [Mesh](#Mesh)
-- [Normals](#Normals)
-- [UV Unwrapping](#UV-Unwrapping)
-- [Naming Conventions](#Naming-Conventions)
-- [Color ID Mapping](#Color-ID-Mapping)
-- [Materials](#Materials)
-- [Extra](#Extra)
-- [Exporting](#Exporting)
+- [Great Resources](#Great-Resources-)
+- [Mesh](#Mesh-)
+- [Normals](#Normals-)
+- [UV Unwrapping](#UV-Unwrapping-)
+- [Naming Conventions](#Naming-Conventions-)
+- [Color ID Mapping](#Color-ID-Mapping-)
+- [Materials](#Materials-)
+- [Extra](#Extra-)
+- [Exporting](#Exporting-)
 
 # Great Resources [^](#Table-Of-Content)
 
