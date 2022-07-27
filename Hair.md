@@ -202,8 +202,6 @@ Children:
 </details>
 
 # Resources [^](#Table-Of-Content)
-<summary>Finished hair styles</summary>
+### Finished hair styles
 
 - https://blendermarket.com/products/35-hair-cards-for-blender-blend-files-
-
-</details>
