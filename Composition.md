@@ -4,7 +4,7 @@
 - [Positioning And Movement Direction](#Positioning-And-Movement-Direction)
 - [Tilt Shift Camera](#Tilt-Shift-Camera)
 
-# Focal Elements/ Emphasis
+# Focal Elements/ Emphasis [^](#Table-Of-Content)
 Focal Elements/ Emphasis dictates the rough order at which the eye looks at the different elements of the artwork. This doesn't just apply to static renders but composition can also be achieved in games and even outside of cut senses. It's achieved through:
 
 - [Colors/ Saturation/ Contrasts](#Color-Saturation-Contrast)
@@ -162,7 +162,7 @@ An object that guides the eye to a position, when correctly placed they can make
 </details>
 
 
-# Balance
+# Balance [^](#Table-Of-Content)
 Some elements in an image create weight and need to be balanced by other elements.
 
 Elements that create weight:
@@ -183,7 +183,7 @@ A way to find unbalanced points, is to turn up the contrast and blur.
 </details>
 
 
-# Positioning And Movement Direction
+# Positioning And Movement Direction [^](#Table-Of-Content)
 Moving to the left/ right, forward/ backward and so on, can portray different things in an image/ animation. Things like emotion, intent, power. (This can also apply to the direction in which the character is facing).
 
 ### Left/ Right
@@ -211,7 +211,7 @@ Moving to the left/ right, forward/ backward and so on, can portray different th
 - https://youtu.be/Ys8-a0yD-MM
 - https://nofilmschool.com/2016/02/left-or-right-why-characters-lateral-movement-screen-matters-film
 
-# Tilt Shift Camera
+# Tilt Shift Camera [^](#Table-Of-Content)
 Used to get straight lines in renders/ photographs and for panoramas. It can also be done in compositing but that's a worst case scenario. To do this the camera should optimally be at an 90° angle, then change the shift amount on the desired axis. (In Blender this is in the camera tab)
 
 <img src="https://i.imgur.com/mu9BKud.png" width="950">
