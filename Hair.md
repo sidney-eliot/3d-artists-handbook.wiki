@@ -1,10 +1,10 @@
 # Table Of Content
 
-- [Hair Cards](#HAIR-CARDS)
-- [Curve Hair](#STYLIZED-HAIR-(Curves/-Arrays))
-- [Sculpted Hair](#SCULPTED-HAIR)
-- [Particle System Hair](#PARTICLE-SYSTEM-HAIR)
-- [Resources](#Resources)
+- [Hair Cards](#HAIR-CARDS-)
+- [Curve Hair](#STYLIZED-HAIR-Curves-Arrays-)
+- [Sculpted Hair](#SCULPTED-HAIR-)
+- [Particle System Hair](#PARTICLE-SYSTEM-HAIR-)
+- [Resources](#Resources-)
 
 **My Different Hair Creation Methods** [**Playlist**](https://www.youtube.com/playlist?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu)
 
