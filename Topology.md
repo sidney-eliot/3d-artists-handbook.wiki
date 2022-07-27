@@ -8,7 +8,7 @@
 
 [**Glossary Topology Terms**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms#topology)
 
-# Topology Types
+# Topology Types [^](#Table-Of-Content)
 
 There are different types of topology which depend on use case. 
 
@@ -20,7 +20,7 @@ First their is the high res mesh. This mesh has to play nice with sDiv, bevels a
 
 The high res mesh is the same as in the games industry, only used of baking and as a retopology base. The low however needs to be modifier/ sDiv friendly and isn't to restricted on poly optimization. Though baking is used in the film industry it definitely is used allot less, and it has to be sDiv/ bevel friendly because for a movie one can't have sharp edge silhouettes.
 
-# Poles
+# Poles [^](#Table-Of-Content)
 ### What Are Poles
 Poles also called stars consist of two types: `N-Poles (3 edges)` and `E-Poles (5+ edges)`.
 
@@ -48,7 +48,7 @@ Good spots for poles are hidden areas, like under the armpit, between the legs a
 </details>
 
 
-# Terminating/ Rerouting Edge Loops
+# Terminating/ Rerouting Edge Loops [^](#Table-Of-Content)
 Terminating edge loops is important when doing the final retopologized version of a mesh. There are 2 patterns to achieve this, these patterns can also be used to increase loops instead of decreasing as well as for rerouting loops.
 
 The first pattern is:
@@ -61,7 +61,7 @@ And the second pattern (diamond reroute):
 
 Edge rerouting is best avoided on curved surfaces and best done on flat surfaces. Edge rerouting is unnecessary for the high but added to that it will also make mods like sDiv look bad. (There are however exceptions, if one is using a sDiv control workflow, rerouting is quite useful)
 
-# The Optimal Triangle/ Quad Shape
+# The Optimal Triangle/ Quad Shape [^](#Table-Of-Content)
 - The most optimal triangle shape is a triangle with all of it's sides having the same edge length. (Also called equilateral triangle) 
 - The most optimal quad shape is a quad with all of it's sides having the same edge length. (Also called square quad)
 
