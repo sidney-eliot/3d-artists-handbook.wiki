@@ -11,7 +11,7 @@
 - [Manual Exporting/ Importing](#Manual-Exporting-Importing)
 
 
-# GoB, An Example Of A Great Workflow
+# GoB, An Example Of A Great Workflow [^](#Table-Of-Content)
 The reason why GoZ/[GoB](https://github.com/JoseConseco/GoB/releases) is so good is because it allows for the seamless use of all of blenders modeling and sculpting tools as well as all of ZBrush's modeling and sculpting tools.
 
 ### Things To Be Aware Of
@@ -35,7 +35,7 @@ The reason why GoZ/[GoB](https://github.com/JoseConseco/GoB/releases) is so good
 
 4. When done with the changes in Blender, make sure the mesh is clean. Then select one or multiple objects and click the GoB export button(top right). If you don't rename the object in Blender it will replace the SubTool with the newly imported one, if you rename it ZBrush will import it as a new SubTool. Note that the history of will be lost.
 
-# General Things To Be Aware Of
+# General Things To Be Aware Of [^](#Table-Of-Content)
 
 - It is impossible to have Ngons in ZBrush. ZBrush only works with tris and quads (ZBrush can convert Ngons at import)
 
@@ -58,7 +58,7 @@ Units can be changed through a multitude of ways:
 Most of these methods will also work for correcting the location. Another great tool for correcting location is the `Set To Ground` in the `Macro` tab. It only works for one SubTool however.
 
 
-# World Center
+# World Center [^](#Table-Of-Content)
 ### Primary and Secondary center points
 ZBrush has a primary center point and a secondary center point. The primary center point is the World Center, and is locked to the X-0 Y-0 Z-0 point. The secondary center point is the floor, it has the X and Z axis locked to 0, but the Y(up) axis can freely move.
 
@@ -69,7 +69,7 @@ The floor dynamically reposition to always be below to the lowest point of the l
 - Floor reflects user actions, World Center is static
 
 
-# Export Scale/ Offset
+# Export Scale/ Offset [^](#Table-Of-Content)
 Export Scale is a multiplier for the scale the model exports as. Distance offset does the same just for location. Both are located at Tool>Export. If it exports into Blender as
 - Export scale of 0 is a unset value and acts the same as export scale of 1
 - Export scales/ offsets are individual for every Tool
@@ -85,7 +85,7 @@ Videos covering this:
 - [Long Video that goes into more detail](https://www.youtube.com/watch?v=EXjfH_X2hkM) (50min)
 
 
-# Manual Exporting/ Importing
+# Manual Exporting/ Importing [^](#Table-Of-Content)
 ZBrush works best with FBX. OBJ/ Extended OBJ can't export things like polygroups. Also, importing OBJ's will merge all objects into one SubTool, FBX imports every object as a separate SubTool.
 
 Let's say manually we import an object into ZBrush that is 1.8m high. ZBrush will make it's units as close to 2 as possible so one can nicely work with it, the important thing however is that it will change the export scale for that object to for this example 0.8. It will also properly adjust the offset values. This is done so when exported back to the original application the model came from, the scale and location stays preserved.
