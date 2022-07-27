@@ -23,7 +23,7 @@ What isn't covered here, is basic polygon modeling, watch videos for that.
 - [Duplicate or Repeat](#Duplicate-or-Repeat-)
 - [Cutting](#Cutting-)
 - [Edge Control](#Edge-Control-)
-- [Thickness](#Thickness)
+- [Thickness](#Thickness-)
 - [Reprojection Detail](#Reprojection-Detail-)
 - [Recreating Subdivision Levels](#Recreating-Subdivision-Levels-)
 - [Fusing Meshes](#Fusing-Meshes-)
