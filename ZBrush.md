@@ -1,5 +1,6 @@
 # Table Of Content
 - [General Things To Be Aware Of](#General-Things-To-Be-Aware-Of)
+- [Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes](Brushes-Alphas-Insert-Mesh-Brushes-VDM-Brushes-Nano-Meshes)
 - [Configuring UI](#Configuring-UI)
 - [Saving/ Backups/ ZPR vs ZTL](#Saving-Backups-ZPR-vs-ZTL)
 - [Using My Interface](#Using-My-Interface)
@@ -87,10 +88,10 @@ For the interface, if the size of the display you use for ZBrush is 1920 x 1080,
 The main thing about this interface is that I made a custom menu with every tool in it that is often used sorted into groups. The menu is at the top and called "MyInterface", I recommend giving it some hotkey you will never press and then in the driver settings for your tablet, mapping that hotkey to the back button of your stylus.
 
 
-# ⚠ Sort In
-# Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Mesh
-## Comparison
-Alphas can pull out shapes onto the mesh, VMD _(Vector Displacement Mesh)_ Brushes works similarly just that they allow for overhangs, so much more complex shapes are possible.
+
+# Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes
+## Overview
+Alphas can pull out shapes onto the mesh, VMD _(Vector Displacement Mesh)_ Brushes works similarly just that they allow for overhangs, so much more complex shapes are possible. Insert Mesh brushes place objects on other surfaces, but with some tweaking they can also become insert mesh curve brushes for creating chains, ropes and more. Nano Meshes are similar to insert mesh brushes, just that they place the object on every face, great for creating patterns or things like fishnet stockings.
 
 - All Brushes use the `.zbp` file extension (which stands for ZBrush Preference file)
 - All Alphas use .psd per standard but .png is also fine
@@ -119,8 +120,10 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 2. Make sure it's orientation and scale is correct
 3. Save the insert mesh(Brush > Create InsertMesh)
 
-- [Creating Insert Mesh Brushes](https://www.youtube.com/watch?v=qwchznvX-jQ)
+- [All about Insert Mesh Brushes](https://www.youtube.com/watch?v=qwchznvX-jQ)
+- [All about Insert Mesh Curve Brushes](https://www.youtube.com/watch?v=BL46Qnef6N0)
 
+### Creating Nano Meshes
 
 ### Creating Custom Brushes
 1. Clone a brush
@@ -128,7 +131,7 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 3. Save Brush (Brush>Save As) and give it a fitting name
 
 
-## Brush Locations
+## Brush Save Locations
 Here your custom brushes are stored that load on startup into the Brush Menu. Only put brushes in here you use often
 ```
 .\Zbrush\ZStartup\BrushPresets
@@ -141,3 +144,5 @@ Brushes that are put in the lightbox brush tab are only loaded when selected, th
 ```
 .\Zbrush\ZBrushes
 ```
+
+# ⚠ Sort In
