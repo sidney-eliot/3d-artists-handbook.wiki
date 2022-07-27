@@ -13,33 +13,33 @@ What isn't covered here, is basic polygon modeling, watch videos for that.
 
 # Table Of Content
 
-- [Best Channels For ZBrush](#Best-Channels-For-ZBrush)
+- [Best Channels For ZBrush](#Best-Channels-For-ZBrush-)
 ### Basic Actions
-- [Adding Basic Shapes](#Adding-Basic-Shapes)
-- [Transformations](#Transformations)
-- [Deformations](#Deformations)
-- [Remeshing](#Remeshing)
-- [Mirroring](#Mirroring)
-- [Duplicate or Repeat](#Duplicate-or-Repeat)
-- [Cutting](#Cutting)
-- [Edge Control](#Edge-Control)
+- [Adding Basic Shapes](#Adding-Basic-Shapes-)
+- [Transformations](#Transformations-)
+- [Deformations](#Deformations-)
+- [Remeshing](#Remeshing-)
+- [Mirroring](#Mirroring-)
+- [Duplicate or Repeat](#Duplicate-or-Repeat-)
+- [Cutting](#Cutting-)
+- [Edge Control](#Edge-Control-)
 - [Thickness](#Thickness)
-- [Reprojection Detail](#Reprojection-Detail)
-- [Recreating Subdivision Levels](#Recreating-Subdivision-Levels)
-- [Fusing Meshes](#Fusing-Meshes)
-- [ZModeler (ZBrush's Modeling Brush)](#zmodeler-zbrushs-modeling-brush)
+- [Reprojection Detail](#Reprojection-Detail-)
+- [Recreating Subdivision Levels](#Recreating-Subdivision-Levels-)
+- [Fusing Meshes](#Fusing-Meshes-)
+- [ZModeler (ZBrush's Modeling Brush)](#zmodeler-zbrushs-modeling-brush-)
 
 ### Specific Actions
-- [Diamond Grid](#Diamond-Grid)
-- [Cushion](#Cushion)
-- [Bevel Transitions](#Bevel-Transitions)
-- [Connecting circle with square or low detail circle](#Connecting-circle-with-square-or-low-detail-circle)
-- [Rotation Reset Trick](#Rotation-Reset-Trick)
-- [Bend Object Along The Surface Of Another](#Bend-Object-Along-The-Surface-Of-Another)
-- [Clean Surface Transition Between 2 Objects](#Clean-Surface-Transition-Between-2-Objects)
-- [Wireframe](#Wireframe)
-- [Clothing, Armor or Retopology](#Clothing,-Armor-or-Retopology)
-- [Interesting Skin Clothing Effect](#Interesting-Skin-Clothing-Effect)
+- [Diamond Grid](#Diamond-Grid-)
+- [Cushion](#Cushion-)
+- [Bevel Transitions](#Bevel-Transitions-)
+- [Connecting circle with square or low detail circle](#Connecting-circle-with-square-or-low-detail-circle-)
+- [Rotation Reset Trick](#Rotation-Reset-Trick-)
+- [Bend Object Along The Surface Of Another](#Bend-Object-Along-The-Surface-Of-Another-)
+- [Clean Surface Transition Between 2 Objects](#Clean-Surface-Transition-Between-2-Objects-)
+- [Wireframe](#Wireframe-)
+- [Clothing, Armor or Retopology](#Clothing,-Armor-or-Retopology-)
+- [Interesting Skin Clothing Effect](#Interesting-Skin-Clothing-Effect-)
 
 ### Sculpting
 - [Sculpting Tips](#Sculpting-Tips)
@@ -47,7 +47,7 @@ What isn't covered here, is basic polygon modeling, watch videos for that.
 - [Sculpting Videos](#Sculpting-Videos)
 
 
-# Best Channels For ZBrush
+# Best Channels For ZBrush [^](#Table-Of-Content)
 - [Michael Pavlovich](https://www.youtube.com/c/MichaelPavlovich)
 - [Flipped Normals](https://www.youtube.com/c/FlippedNormals)
 - [Royal Skies](https://www.youtube.com/c/RoyalSkiesLLC)
