@@ -88,7 +88,7 @@ The main thing about this interface is that I made a custom menu with every tool
 
 
 # ⚠ Sort In
-# Brush/ Alpha/ Insert Brushes/ VDM Brushes /Nano Mesh
+# Brush/ Alpha/ Insert Brush/ VDM Brush/ Nano Mesh
 ## Comparison
 - VDM Brush extensions: .zbp
 - VDM Brushes allow for overhangs
