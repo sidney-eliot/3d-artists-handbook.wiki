@@ -1,15 +1,15 @@
 # Table Of Content
-- [General Things To Be Aware Of](#General-Things-To-Be-Aware-Of)
-- [Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes](#Brushes-Alphas-Insert-Mesh-Brushes-VDM-Brushes-Nano-Meshes)
-- [Configuring UI](#Configuring-UI)
-- [Saving/ Backups/ ZPR vs ZTL](#Saving-Backups-ZPR-vs-ZTL)
-- [Using My Interface](#Using-My-Interface)
+- [General Things To Be Aware Of](#General-Things-To-Be-Aware-Of-)
+- [Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes](#Brushes-Alphas-Insert-Mesh-Brushes-VDM-Brushes-Nano-Meshes-)
+- [Configuring UI](#Configuring-UI-)
+- [Saving/ Backups/ ZPR vs ZTL](#Saving-Backups-ZPR-vs-ZTL-)
+- [Using My Interface](#Using-My-Interface-)
 
-# General Things To Be Aware Of
+# General Things To Be Aware Of [^](#Table-Of-Content)
 - The workflow between ZBrush and Blender is [here](ZBrush-To-Blender-Workflow)
 - It is good to stay on the left side of the model(right side from the characters perspective). Reason: Mirror and Weld
 
-# Configuring UI
+# Configuring UI [^](#Table-Of-Content)
 1. Enable `Configure UI` and do changes
 2. Then store the UI for yourself somewhere
 3. Finally click `Store Config` so Zbrush starts with that UI
@@ -21,7 +21,7 @@ The process is the same for Hotkeys and Color Themes.
 
 
 
-# Saving/ Backups/ ZPR vs ZTL
+# Saving/ Backups/ ZPR vs ZTL [^](#Table-Of-Content)
 
 <details>
 <summary>Strategy</summary>
@@ -80,7 +80,7 @@ Auto saves are saved at
 
 
 
-# Using My Interface
+# Using My Interface [^](#Table-Of-Content)
 My configs are [here](https://github.com/Epicrex/3DArtistsHandbook/tree/main/ZBrush%20Configs), you only need the interface file.
 
 For the interface, if the size of the display you use for ZBrush is 1920 x 1080, you are good to go. If not, then you will need to adjust the document size, so you don't have massive gray borders around the 3D viewport ([video about that here](https://www.youtube.com/watch?v=04wFtkdict0)).
@@ -89,7 +89,7 @@ The main thing about this interface is that I made a custom menu with every tool
 
 
 
-# Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes
+# Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes [^](#Table-Of-Content)
 ## Overview
 Alphas can pull out shapes onto the mesh, VMD _(Vector Displacement Mesh)_ Brushes works similarly just that they allow for overhangs, so much more complex shapes are possible. Insert Mesh brushes place objects on other surfaces, but with some tweaking they can also become insert mesh curve brushes for creating chains, ropes and more. Nano Meshes are similar to insert mesh brushes, just that they place the object on every face, great for creating patterns or things like fishnet stockings.
 
