@@ -9,7 +9,7 @@
 - [Extra](#Extra)
 - [Exporting](#Exporting)
 
-# Great Resources
+# Great Resources [^](#Table-Of-Content)
 
 **Great Polycount Pages**
    - [Understanding averaged normals and ray projection](https://polycount.com/discussion/81154/understanding-averaged-normals-and-ray-projection-who-put-waviness-in-my-normal-map)
@@ -21,7 +21,7 @@
    - [Marmoset Official Baking Page](https://marmoset.co/posts/toolbag-baking-tutorial/)
    - [A Practical Guide On Normal Mapping for Games](https://docs.google.com/document/d/0B02lElvs8BcvYllmQWpXUGxod3M/edit?resourcekey=0-qyVFd0vGiqJl56hPbOnRWw)
 
-# Mesh
+# Mesh [^](#Table-Of-Content)
 - Try to keep the silhouette of the high and low mesh as close to each other as possible
 - Try to strategically use subD modifiers, they will allot of the times be the cause for badly baked edges. For pieces that don't play a big role in the silhouette subD is fine
 - When possible try to have as many mesh pieces that aren't connected as the high, connected as the low. This will reduce poly count, increase texture space and make weight painting/ animating so much easier
@@ -32,7 +32,7 @@
 - Floaters create AO map height offset (makes AO map look bad around floater)
 - Make sure floater has the exact angle of the the face below
 
-# Normals
+# Normals [^](#Table-Of-Content)
 Normals or shading is very important and can dramatically alter the bake. Bad normals will result in a multitude of issues, some of them being grid patterns, black spots, bad angles of baked detail.
 
 The ultimate rule of thumb:
@@ -73,12 +73,12 @@ Sometimes however with more complex objects the generated cage will not work, th
 - Import a custom cage
 - Split the object into separate parts
 
-# UV Unwrapping
+# UV Unwrapping [^](#Table-Of-Content)
 
 More in the [UV](UV-Unwrapping) page
 
 
-# Naming Conventions
+# Naming Conventions [^](#Table-Of-Content)
 The name indicates the low and high match however it does not indicate what is put on the same atlas, that depends on what was exported together in the same file. Numbers can be added to match more highs with a low. Use batch renamer to rename objects.
 - Needs to end with ```..._low``` or can also be ```..._low_...``` (Marmoset)
 - Not case sensitive
@@ -94,7 +94,7 @@ Armor_low_001
 Armor_low_002 (mostly the low will only have one piece)
 ```
 
-# Color ID Mapping
+# Color ID Mapping [^](#Table-Of-Content)
 This is a convenience step which makes masking easier and more precise. Though this step saves time, it sometimes doesn't because of having to fiddle with masking the colors, for more organic models hand panting masks often is faster an gives the same results. 
 
 Make sure the color Id map only has flat colors, so no anti aliasing. If the baker doesn't support that, substance painter has a tolerance slider for the id map which is ok as a last resort. 
@@ -105,11 +105,11 @@ Assign different materials to parts of the topology, color can be blank for all.
 ### Method 2 (Vertex Colors)
 Select faces in edit mode, then switch to vertex paint mode and toggle mask selected faces. Then press Shift + K to fill with selected color. To keep colors consistent, add them to the vertex color palette.
 
-# Materials
+# Materials [^](#Table-Of-Content)
 - The high object needs a blank material, however bakers like marmoset will do this for you
 - Remove all materials from both low and high before export. Alternatively one can also delete them in the baker or disable material export
 
-# Extra
+# Extra [^](#Table-Of-Content)
 - If shading looks bad at the center mirror point of some objects, add a sharp edge along the center line
 
 # Exporting
