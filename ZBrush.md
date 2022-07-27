@@ -96,7 +96,7 @@ Alphas can pull out shapes onto the mesh, VMD _(Vector Displacement Mesh)_ Brush
 - All Brushes use the `.zbp` file extension (which stands for ZBrush Preference file)
 - All Alphas use .psd per standard but .png is also fine
 
-### Creating Custom VDM Brushes
+## Creating Custom VDM Brushes
 1. Switch to a Plane3D Tool (Make PolyMesh3D)
 2. Sculpt desired detail onto plane. Make sure to not touch the borders of the plane, masking them can help. Alternatively one can mask everything except for the borders and use `Morph to Grid` (Tool > Deformation). `Relax Plane Grid` can also help. Also make sure to sculpt onto the plane from the correct direction. Keep on adding in more planes as SubTools with different detail if you want
 3. Select a chisel brush
@@ -109,13 +109,13 @@ Alphas can pull out shapes onto the mesh, VMD _(Vector Displacement Mesh)_ Brush
 - [Making Custom Vector Brushes (Pixologic)](https://www.youtube.com/watch?v=FB07uGbFje8) 12min
 
 
-### Creating Custom Alphas
+## Creating Custom Alphas
 There are 2 ways of making alphas. The first way is by making them in a 2D software like photoshop or generating them in software like substance designer. And the second way is by generating them from a 3D mesh.
 
 - [Making Of Alphas in PS for ZBrush](https://www.youtube.com/watch?v=a7CT8MruMcI)
 - [Making Of Alphas in ZBrush](https://www.youtube.com/watch?v=QyMmeoHrWjk)
 
-### Creating Custom Insert Mesh Brushes
+## Creating Custom Insert Mesh Brushes
 1. Make the mesh that should become a insert brush
 2. Make sure it's orientation and scale is correct
 3. Save the insert mesh(Brush > Create InsertMesh)
@@ -123,9 +123,9 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 - [All about Insert Mesh Brushes](https://www.youtube.com/watch?v=qwchznvX-jQ)
 - [All about Insert Mesh Curve Brushes](https://www.youtube.com/watch?v=BL46Qnef6N0)
 
-### Creating Nano Meshes
+## Creating Nano Meshes
 
-### Creating Custom Brushes
+## Creating Custom Brushes
 1. Clone a brush
 2. Change it's settings
 3. Save Brush (Brush>Save As) and give it a fitting name
