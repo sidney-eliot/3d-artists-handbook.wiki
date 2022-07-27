@@ -6,7 +6,7 @@
 - [Character Creation Process Resources](#Character-Creation-Process-Resources)
 
 
-# Important Conventions To Follow
+# Important Conventions To Follow [^](#Table-Of-Content)
 - Use `A pose`, it's the most neutral pose and the closet pose to industry standard rigs like the UE rig. T pose is also bad because it makes sculpting the shoulders very hard
 - Make sure measurements are correct, `around 1.7m` for an average character (This will make shadows, physics and more more accurate. And has many other benefits)
 - Make sure the character is `pointing to the front`
@@ -18,12 +18,12 @@
 
 
 
-# Pitfalls To Watch Out For
+# Pitfalls To Watch Out For [^](#Table-Of-Content)
 - Always apply transforms when it makes sense (For example it is good practice apply scale before beveling if possible). However often it makes sense to not apply rotation, so one an quickly go back to a neutral orientation for modeling
 - Apply all mirrors before rigging
 - Always make sure to remove shrinkwrap offset before applying the modifier
 
-# Questions To Ask When Doing Models For Others
+# Questions To Ask When Doing Models For Others [^](#Table-Of-Content)
 - What texture resolution to use
 - The Polycount budget
 - Desired Map types
@@ -31,7 +31,7 @@
 - If a base body below the armor is important (for switching outfits)
 
 
-# Rundown Of The Optimal Workflow
+# Rundown Of The Optimal Workflow [^](#Table-Of-Content)
 Depending on if the model is hardsurface or organic the workflow will look a bit different. However it is totally possible to do everything with the organic workflow. The organic workflow is mainly in ZBrush or if you don't have ZBrush, then blenders sculptor.
 
 1. Use a combination of ZBrush and your favourite modeling application to finish the high model
@@ -46,7 +46,7 @@ All these steps are covered in this wiki.
 If a piece is more hardsurface, and you decide to not use ZBrush, but your modeling software, then make sure not to care about topology when modeling. Only make sure the high with all it's bevels and SubD looks good. Is is however a good idea to work as non destructively as possible(and when going destructive to keep backups of the the non destructive pieces). Because then for the retopology the high pieces can be salvaged to save allot of time.
 
 
-# Character Creation Process Resources
+# Character Creation Process Resources [^](#Table-Of-Content)
 ### Videos
 ### Articles
 
@@ -55,7 +55,7 @@ If a piece is more hardsurface, and you decide to not use ZBrush, but your model
 - [Real-Time Character Production Workflow (Samurai)](https://discover.therookies.co/2021/05/06/real-time-character-production-workflow-for-games/)
 
 
-# Breakdown/ Showcase
+# Breakdown/ Showcase [^](#Table-Of-Content)
 - [Stylized Character Presentation in Toolbag](https://marmoset.co/posts/stylized-character-presentation-in-toolbag/)
 - [Steampunk Huntress](https://3dtotal.com/tutorials/t/3d-character-sculpting-a-guide#article-introduction)
 - [Character Presentation With Animation In Toolbag](https://marmoset.co/posts/level-up-your-character-presentation-with-animation-in-toolbag/)
