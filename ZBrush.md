@@ -129,11 +129,11 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 
 
 ## Brush Locations
-Here your custom brushes are stored that load on startup into brush menu. Only put brushes in here you use often
+Here your custom brushes are stored that load on startup into the Brush Menu. Only put brushes in here you use often
 ```
 .\Zbrush\ZStartup\BrushPresets
 ```
-Here the default brushes are stored that load on startup into the Brush menu. Don't touch this folder
+Here the default brushes are stored that load on startup into the Brush Menu. Don't touch this folder
 ```
 .\ZBrush"Year"\ZData\BrushPresets
 ```
