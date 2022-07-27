@@ -1,10 +1,10 @@
 # Table Of Content
-- [Best Formats](#Best-Formats)
-- [Factors](#Factors)
+- [Best Formats](#Best-Formats-)
+- [Factors](#Factors-)
    - [Bit Depth](#Bit-Depth)
    - [Compression/ Encoding](#Compression-Encoding)
    - [Alpha (Occlusion/ Transparency/ Opacity)](#Alpha-Occlusion-Transparency-Opacity)
-- [Links](#Links)
+- [Links](#Links-)
 
 
 # Best Formats [^](#Table-Of-Content)
