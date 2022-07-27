@@ -3,7 +3,7 @@
 - [Industry Examples](#Industry-Examples-Characters)
 - [Links](#Links)
 
-# Performance (Frame Rate)
+# Performance (Frame Rate) [^](#Table-Of-Content)
 - Use as few materials as possible
 - Use as few texture maps as possible. By using atlas maps to get many small items together in one texture/material/shader
 - Batch a lot of small objects together on run time to reduce drawcall amount. (This has nothing to do with merging object in modeling software)
@@ -14,7 +14,7 @@
 - Character mesh optimization has different rules than those environments (this is partially because world geometry is mostly static)
 
  
-# Industry Examples (Characters)
+# Industry Examples (Characters) [^](#Table-Of-Content)
 
 - [Games polycount list 1](https://polycount.com/discussion/126662/triangle-counts-for-assets-from-various-videogames)
 - [Games polycount list 2](https://polycount.com/discussion/141061/polycounts-in-next-gen-games-thread)
@@ -40,7 +40,7 @@ I didn't add platform because basically all are both PC and Console.
 |Fractured Space - 2016|Spaceship = 30-280k
 |Star Citizen|Spaceship=30mil
 
-# Links
+# Links [^](#Table-Of-Content)
 
 - [Polycount/Optimization Article Links](http://wiki.polycount.com/wiki/PolygonCount#Typical_Triangle_Counts)
 - [Beautiful, Yet Friendly Part 1](http://www.ericchadwick.com/examples/provost/byf1.html)
