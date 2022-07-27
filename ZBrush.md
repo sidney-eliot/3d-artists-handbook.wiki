@@ -111,7 +111,7 @@ The main thing about this interface is that I made a custom menu with every tool
 ## Alphas
 ### How To Import Alphas
 ### How To Make Alphas
-There are 2 ways of making alphas. Either by making them in a 2D software like photoshop or generating them in software like substance designer. Or generating them from a 3D mesh.
+There are 2 ways of making alphas. The first way is by making them in a 2D software like photoshop or generating them in software like substance designer. And the second way is by generating them from a 3D mesh.
 
 - [Making Of Alpha in PS for ZBrush](https://www.youtube.com/watch?v=a7CT8MruMcI)
 
