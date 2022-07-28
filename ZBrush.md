@@ -161,3 +161,9 @@ Brushes that are put in the lightbox brush tab are only loaded when selected, th
 **What's Not The Cause:** Amount of SubTools(tested 400), amount of Tools(tested 40), amount of polygons in SubTools(tested 150 mil)
 
 **What Does It Do:** It makes ZBrush insta crash the next time you or ZBrush quick/ manual saves
+
+### ZBrush file ZZZ instead of ZTL
+
+ZZZ files are temporary Zbrush files, it's how it names ZTLs while he's writing into them (=saving).
+If your file hasn't been renamed to ZTL, it's probably that the save process didn't end correctly, and it seems highly unlikely that you'll be able to open it (you can always try renaming it to ZTL yourself and opening it in Zbrush, but I doubt that will work). ~ _Bal_
+
