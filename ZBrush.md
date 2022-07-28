@@ -147,3 +147,12 @@ Brushes that are put in the lightbox brush tab are only loaded when selected, th
 ```
 .\Zbrush\ZBrushes
 ```
+
+# Errors
+
+### To many items in AllList
+**Cause:** Unknown
+
+**What isn't the cause:** Amount of SubTools(tested 400), amount of Tools(tested 40), amount of polygons in SubTools(tested 150 mil), undo history (tested 600)
+
+**What does it do:** It make ZBrush insta crash the next time you or ZBrush quick/ manual saves
