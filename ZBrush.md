@@ -160,4 +160,4 @@ Brushes that are put in the lightbox brush tab are only loaded when selected, th
 
 **What's Not The Cause:** Amount of SubTools(tested 400), amount of Tools(tested 40), amount of polygons in SubTools(tested 150 mil)
 
-**What does it do:** It makes ZBrush insta crash the next time you or ZBrush quick/ manual saves
+**What Does It Do:** It makes ZBrush insta crash the next time you or ZBrush quick/ manual saves
