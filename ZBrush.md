@@ -151,8 +151,10 @@ Brushes that are put in the lightbox brush tab are only loaded when selected, th
 # Errors
 
 ### To many items in AllList
+**Fix:** Save file without history (Isn't a fix)
+
 **Cause:** Unknown
 
-**What isn't the cause:** Amount of SubTools(tested 400), amount of Tools(tested 40), amount of polygons in SubTools(tested 150 mil), undo history (tested 600)
+**What isn't the cause:** Amount of SubTools(tested 400), amount of Tools(tested 40), amount of polygons in SubTools(tested 150 mil)
 
 **What does it do:** It make ZBrush insta crash the next time you or ZBrush quick/ manual saves
