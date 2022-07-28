@@ -158,6 +158,6 @@ Brushes that are put in the lightbox brush tab are only loaded when selected, th
 
 **Possible Cause:** File size to big (started happening around the 2GB mark for me)
 
-**What isn't the cause:** Amount of SubTools(tested 400), amount of Tools(tested 40), amount of polygons in SubTools(tested 150 mil)
+**What's Not The Cause:** Amount of SubTools(tested 400), amount of Tools(tested 40), amount of polygons in SubTools(tested 150 mil)
 
 **What does it do:** It makes ZBrush insta crash the next time you or ZBrush quick/ manual saves
