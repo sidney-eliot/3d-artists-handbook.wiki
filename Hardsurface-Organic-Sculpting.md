@@ -20,6 +20,7 @@ What isn't covered here, is basic polygon modeling, watch videos for that.
 - [Deformations](#Deformations-)
 - [Remeshing](#Remeshing-)
 - [Mirroring](#Mirroring-)
+- [Booleans](#Booleans-)
 - [Duplicate or Repeat](#Duplicate-or-Repeat-)
 - [Cutting](#Cutting-)
 - [Edge Control](#Edge-Control-)
@@ -110,6 +111,9 @@ Click the gizmo button (Transform > Gizmo Button) to switch between the transpos
 |⚪|Mirror And Weld|Perfectly mirrors the SubTool from the +X to -X axis along the world center. Welding together both half's 
 
 **Tip:** To circumvent the issue of not being able to set ones own mirror axis in ZBrush, use S.Pivot/C.Pivot
+
+# Booleans [^](#Table-Of-Content)
+ToDo
 
 
 # Duplicate or Repeat [^](#Table-Of-Content)
