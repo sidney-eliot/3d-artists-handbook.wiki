@@ -19,7 +19,7 @@
 - [**Blender Sculpting**](Sculpting)
 - [**Hair**](Hair)
 - [**⚠ Skin**](Skin)
-- [**⚠ Anime Style Characters**](Anime-Style-Characters)
+- [**Anime Style Characters**](Anime-Style-Characters)
 
 
 ### Texture
