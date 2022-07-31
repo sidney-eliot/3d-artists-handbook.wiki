@@ -1,4 +1,4 @@
-# Intro
+# Overview
 I haven't done much yet with anime styled characters but nonetheless here are some good resources.
 
 # Resources
