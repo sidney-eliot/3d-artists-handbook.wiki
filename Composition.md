@@ -36,7 +36,7 @@ Focal Elements/ Emphasis dictates the rough order at which the eye looks at the 
 Bolder colors for more important things and duller/ muted color for unimportant things. If the entire piece is very dark then lighter colors will draw attention and when it is very light darker colors will draw attention
 
 ## Placement Of Key Elements [^](#Focal-Elements-Emphasis-)
-### Golden Ratio/ Golden Mean
+### (Fibonacci) Golden Ratio/ Golden Mean
 Having important points at the ratio of 1 to one edge and 1.68 to the opposite edge
 
 <img src="https://i.imgur.com/74gmyAZ.png" width="400">
@@ -46,6 +46,10 @@ Having important points at the ratio of 1 to one edge and 1.68 to the opposite e
 <img src="https://i.imgur.com/Kn6DNJb.jpg" width="700">
 <img src="https://i.imgur.com/8NwNpaO.jpg" width="700">
 <img src="https://i.imgur.com/GAHenZk.jpg" width="700">
+
+And one more for laughs
+
+<img src="https://user-images.githubusercontent.com/85735034/182143042-8fe351aa-cd29-47f7-ad53-b3b2a83f6609.png" width="700">
 </details>
 
 ### Rule of Thirds
@@ -117,11 +121,17 @@ Good to signal power, of a building for example. Symmetry line can be anywhere.
 </details>
 
 ### Full Frame
+
+Full frame allows the viewer to focus on what is important and to se more detail. It is almost only used for characters and creatures. A great thing about full frame composition is that it can be achieved with basically every finished painting by cutting away sides and doing some small tweaks if, though preparing for a full frame instead of it being afterthought is still better.
+
 <img src="https://user-images.githubusercontent.com/85735034/180183225-2e64c7b5-b8b5-4899-b812-b643d59ef67c.png" width="250">
 
 <details>
 <summary>Other Full Frame Examples</summary>
+<img src="https://user-images.githubusercontent.com/85735034/182144014-43bf7e59-c6e4-464b-a93e-244acabecb07.png" width="400">
 <img src="https://i.imgur.com/ianL7dF.png" width="500">
+<img src="https://user-images.githubusercontent.com/85735034/182143460-c1dc3ffa-d2e7-413d-aeb4-10933662d32c.png" width="300">
+
 </details>
 
 ## Negative Space [^](#Focal-Elements-Emphasis-)
