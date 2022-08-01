@@ -247,7 +247,7 @@ Moving to the left/ right, forward/ backward and so on, can portray different th
 - https://nofilmschool.com/2016/02/left-or-right-why-characters-lateral-movement-screen-matters-film
 
 # Tilt Shift Camera [^](#Table-Of-Content)
-Used to get straight lines in renders/ photographs and for panoramas. It can also be done in compositing but that's a worst case scenario. To do this the camera should optimally be at an 90° angle, then change the shift amount on the desired axis. (In Blender this is in the camera tab)
+Used to get straight lines in renders/ photographs and for panoramas. It's mainly used for architecture. It can also be done in compositing but that's a worst case scenario. To do this the camera should optimally be at an 90° angle, then change the shift amount on the desired axis. (In Blender this is in the camera tab)
 
 <img src="https://i.imgur.com/mu9BKud.png" width="950">
 
