@@ -140,7 +140,7 @@ Positive space is subject or point of interest and negative space is the surroun
 ## Energy Lines [^](#Focal-Elements-Emphasis-)
 Found in the pose of the character, can however also appear in the environment as rivers and roads for example.
 
-<img src="https://i.imgur.com/fp8rsQ4.png" width="400">
+<img src="https://i.imgur.com/fp8rsQ4.png" width="450">
 
 <details>
 <summary>Other Energy Line Examples</summary>
