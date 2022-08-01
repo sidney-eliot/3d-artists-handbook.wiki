@@ -7,22 +7,22 @@
 # Focal Elements/ Emphasis [^](#Table-Of-Content)
 Focal Elements/ Emphasis dictates the rough order at which the eye looks at the different elements of the artwork. This doesn't just apply to static renders but composition can also be achieved in games and even outside of cut senses. It's achieved through:
 
-- [Colors/ Saturation/ Contrasts](#Color-Saturation-Contrast)
-- [Placement Of Key Elements](#Placement-Of-Key-Elements)
-- [Negative Space](#Negative-Space)
-- [Energy Lines](#Energy-Lines)
-- [Guiding Lines](#Guiding-Lines)
-- [Framing](#Framing)
+- [Colors/ Saturation/ Contrasts](#Color-Saturation-Contrast-)
+- [Placement Of Key Elements](#Placement-Of-Key-Elements-)
+- [Negative Space](#Negative-Space-)
+- [Energy Lines](#Energy-Lines-)
+- [Guiding Lines](#Guiding-Lines-)
+- [Framing](#Framing-)
 - Camera Focus
 - Motion
 - Faces/ Figures
 - Geometric Shapes
 
 
-[Other Examples](#Other-Elements-Emphasis-Examples)
+[Other Examples](#Other-Elements-Emphasis-Examples-)
 
 
-[Bad Examples](#Bad-Example)
+[Bad Examples](#Bad-Example-)
 <details>
 <summary>Links</summary>
 
@@ -32,10 +32,10 @@ Focal Elements/ Emphasis dictates the rough order at which the eye looks at the 
 - https://www.youtube.com/watch?v=VArISvUuyr0
 </details>
 
-## Color/ Saturation/ Contrast
+## Color/ Saturation/ Contrast [^](#Focal-Elements-Emphasis-)
 Bolder colors for more important things and duller/ muted color for unimportant things. If the entire piece is very dark then lighter colors will draw attention and when it is very light darker colors will draw attention
 
-## Placement Of Key Elements
+## Placement Of Key Elements [^](#Focal-Elements-Emphasis-)
 ### Golden Ratio/ Golden Mean
 Having important points at the ratio of 1 to one edge and 1.68 to the opposite edge
 
@@ -70,15 +70,38 @@ Rule of thirds is not just used to place important points, but also to determine
 
 </details>
 
-### Pyramid
+### Triangle/ Pyramid
 Good for characters.
 
 <img src="https://i.imgur.com/lXnPERU.png" width="250">
 
 <details>
-<summary>Other Pyramid Examples</summary>
+<summary>Other Triangle Examples</summary>
+<img src="https://user-images.githubusercontent.com/85735034/182139889-27f040e9-080b-4ac6-9f06-177cafad0586.png" width="250">
+<img src="https://user-images.githubusercontent.com/85735034/182140015-b623f318-a044-4f86-94e1-cd0282d91ed1.png" width="300">
+<img src="https://user-images.githubusercontent.com/85735034/182140577-bbc60a03-4abb-4735-b2b7-d7298f940e06.png" width="400">
+<img src="https://user-images.githubusercontent.com/85735034/182140104-30b37bce-1afe-44d3-b288-109e1b27019d.png" width="500">
 <img src="https://i.imgur.com/4jXTWym.png" width="400">
 </details>
+
+A reason why the triangle is so good, is because it's a sturdy shape:
+
+<img src="https://user-images.githubusercontent.com/85735034/182140243-b0cac4f1-d573-4fe2-8c8f-300443a8a224.png" width="220">
+
+
+
+### Flipped Triangle/ Pyramid
+A more dynamic version of the triangle. The triangle can also be tilted which can make it a bit more interesting.
+
+<img src="https://user-images.githubusercontent.com/85735034/182140447-4ab5aba8-4c27-47b5-9893-73ff10393581.png" width="300">
+
+<details>
+<summary>Other Flipped Triangle Examples</summary>
+<img src="https://user-images.githubusercontent.com/85735034/182140798-47aa2fc4-b4c1-4fcd-be4b-aa8ae2c13250.png" width="350">
+</details>
+
+
+
 
 ### Symmetry
 Good to signal power, of a building for example. Symmetry line can be anywhere.
@@ -101,10 +124,10 @@ Good to signal power, of a building for example. Symmetry line can be anywhere.
 <img src="https://i.imgur.com/ianL7dF.png" width="500">
 </details>
 
-## Negative Space
+## Negative Space [^](#Focal-Elements-Emphasis-)
 Positive space is subject or point of interest and negative space is the surrounding area. More negative space gives image space to breath and less negative space makes it more claustrophobic.
 
-## Energy Lines
+## Energy Lines [^](#Focal-Elements-Emphasis-)
 Found in the pose of the character, can however also appear in the environment as rivers and roads for example.
 
 <img src="https://i.imgur.com/fp8rsQ4.png" width="400">
@@ -114,7 +137,7 @@ Found in the pose of the character, can however also appear in the environment a
 
 </details>
 
-## Guiding Lines
+## Guiding Lines [^](#Focal-Elements-Emphasis-)
 
 An object that guides the eye to a position, when correctly placed they can make the eye travel around the image the way the artist wants them to. An all time favourite is open umbrellas, because they so nicely guide the eye back into the artwork with their arch and can be held at any angle.
 
@@ -127,7 +150,7 @@ An object that guides the eye to a position, when correctly placed they can make
 <img src="https://i.imgur.com/8P490Ot.png" width="700">
 </details>
 
-## Framing
+## Framing [^](#Focal-Elements-Emphasis-)
 - Vignettes
 - Big windows
 - Openings to the sky among dense buildings
@@ -142,7 +165,7 @@ An object that guides the eye to a position, when correctly placed they can make
 <img src="https://user-images.githubusercontent.com/85735034/180188210-5a740068-e02d-47c6-b352-c0fad20d70ab.png" width="600">
 </details>
 
-## Other Elements/ Emphasis Examples
+## Other Elements/ Emphasis Examples [^](#Focal-Elements-Emphasis-)
 
 <details>
 <summary>Example</summary>
@@ -154,7 +177,7 @@ An object that guides the eye to a position, when correctly placed they can make
 <img src="https://i.imgur.com/VWdLqxD.png" width="800">
 </details>
 
-## Bad Example
+## Bad Example [^](#Focal-Elements-Emphasis-)
 <details>
 <summary>Example</summary>
 <img src="https://i.imgur.com/nMLf2gc.png" width="800">
