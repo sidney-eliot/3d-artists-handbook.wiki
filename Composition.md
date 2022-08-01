@@ -205,13 +205,15 @@ Elements that create weight:
 
 <img src="https://i.imgur.com/kIpRJ56.png" width="550">
 
-A way to find unbalanced points, is to turn up the contrast and blur.
+A way to find unbalanced points, is to turn up the contrast and blur. 
+
+As we can see in the example below the presence of only one big light on the left makes the image very unbalanced:
 
 <img src="https://i.imgur.com/rE78cSp.png" width="400">
 <img src="https://i.imgur.com/VabRnAc.png" width="400">
 
 <details>
-<summary>Other Balanced Examples</summary>
+<summary>Other (good) Balanced Examples</summary>
 <img src="https://i.imgur.com/17FiBPi.png" width="500">
 </details>
 
