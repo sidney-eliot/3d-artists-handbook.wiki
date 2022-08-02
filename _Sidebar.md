@@ -29,7 +29,7 @@
 - 🖌️ [**Texturing**](Texturing)
 
 ### Presentation
-- v[**Rigging**](Rigging)
+- 🦴 [**Rigging**](Rigging)
 - ⚠ [**Animating, Posing**](Animating,-Posing)
 - ⚠ [**Lighting**](Lighting)
 - [**Blender to Unreal Pipeline**](Blender-to-Unreal-Pipeline)
@@ -42,7 +42,7 @@
 - [**Blender**](Blender)
 
 ### Other relevant wikis
-- 🦴 [**Anatomy**](https://github.com/Epicrex/AnatomyForArtists/wiki)
+- 💪 [**Anatomy**](https://github.com/Epicrex/AnatomyForArtists/wiki)
 - ⌨️ [**Hotkeys**](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki)
 - 🔮 [**Addons**](https://github.com/Epicrex/3DArtistsHandbookAddonEdition/wiki)
 - [**Extras**](https://github.com/Epicrex/3DArtistsHandbookExtraEdition/wiki)
