@@ -3,7 +3,7 @@ Here I will cover all possible ways to achieve general and specific tasks. There
 
 I will use 🟠 to indicate that is a Blender action and ⚪ that it's a ZBrush action. (Who knows maybe I'll also add Maya into here at some point)
 
-Even though allot is possible in both software, you should still be using ZBrush for the bulk of the work because it's faster and allows for more creative.
+Even though allot is possible in both of these software, you should still be using ZBrush for the bulk of the work because it's faster and allows for more creative.
 
 _What isn't covered here is basic polygon modeling, watch videos for that._
 
