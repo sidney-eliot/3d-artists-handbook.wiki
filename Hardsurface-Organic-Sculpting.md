@@ -9,7 +9,7 @@ _What isn't covered here is basic polygon modeling, watch videos for that._
 
 
 - The workflow between ZBrush and Blender is [here](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
-- And here are the [ZBrush](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/ZBrush-Hotkeys) and [Blender](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/Blender-Hotkeys) hotkeys I use regularly
+- And here are the [Blender](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/Blender-Hotkeys) and [ZBrush](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/ZBrush-Hotkeys) hotkeys I use regularly
 
 # Table Of Content
 
