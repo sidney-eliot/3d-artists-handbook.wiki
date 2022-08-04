@@ -134,28 +134,38 @@ If the animation looks kind of off, or you think something can be improved, then
 ### High Heels
 <details>
 <summary>Open</summary>
+
 Resources:
+
 - https://www.youtube.com/watch?v=CzbzRevmOhc
 - https://forums.unrealengine.com/t/high-heels-and-flat-feet-help/147715
 - https://www.reddit.com/r/unrealengine/comments/m1qqk0/highheels_and_non_highheels_animations_help/
 - https://forum.reallusion.com/320306/Unreal-4-Retarget-CC-20-Highheel-Flatheel-Characters
+
 </details>
 
 ### Hair Physics
 <details>
 <summary>Open</summary>
+
 Resources:
+
 https://www.youtube.com/watch?v=T5pCaj0trAQ
+
 </details>
 
 ### Breast/But Jiggle
 <details>
 <summary>Open</summary>
+
 Jiggle physic can either by integrated into the animation, simulated or a combination of both. For physics to work the rig needs bones and weight painting for breasts/ but
+
 Resources:
+
 - https://www.youtube.com/watch?v=BFE5e-XUcwo
 - https://www.youtube.com/watch?v=8NB0Z79Gzk8
 - https://www.youtube.com/watch?v=kM4owhT2bR8
+
 </details>
 
 ### Accessories/ Extra body parts (Necklaces, Wings, Tails,...)
@@ -165,7 +175,7 @@ Resources:
 
 
 # WHAT'S NEXT?
-The next section will cover how to actually use your animation ready character, either for animations/ still renders or as a player controlled character in Unreal Engine 5
+The next section (not done yet) will cover how to actually use your animation ready character, either for animations/ still renders or as a player controlled character in Unreal Engine 5. 
 
 # Links to definitely check out to understand how it works
 - [Unreal explaining skeletons/ animation theory 1](https://www.youtube.com/watch?v=FDbpHamn2eY)
