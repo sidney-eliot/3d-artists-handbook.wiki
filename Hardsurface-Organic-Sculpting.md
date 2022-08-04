@@ -5,7 +5,7 @@ I will use 🟠 to indicate that is a Blender action and ⚪ that is is a ZBrush
 
 Even though allot is possible in both you should still be using ZBrush for the bulk of the work because it's faster and allows for more creative.
 
-What isn't covered here, is basic polygon modeling, watch videos for that.
+What isn't covered here is basic polygon modeling, watch videos for that.
 
 
 - The workflow between ZBrush and Blender is [here](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
