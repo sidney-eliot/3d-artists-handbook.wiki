@@ -80,7 +80,7 @@ What isn't covered here, is basic polygon modeling, watch videos for that.
 
 
 ### Transpose Line
-Video on Transpose line [here](https://www.youtube.com/watch?v=FVaTCf90l7Q).
+Video on Transpose line [here](https://www.youtube.com/watch?v=FVaTCf90l7Q)
 
 Click the gizmo button (Transform > Gizmo Button) to switch between the transpose line and gizmo 
 - Click hold to stick to surface
