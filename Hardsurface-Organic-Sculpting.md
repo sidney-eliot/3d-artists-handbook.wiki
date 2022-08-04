@@ -96,12 +96,12 @@ Click the gizmo button (Transform > Gizmo Button) to switch between the transpos
 # Remeshing [^](#Table-Of-Content)
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪|ZRemesher|The best auto retopology tool
-|⚪🟠|DynaMesh/ Remesh|Great for early stages of sculpting. Blenders Remesh takes very long and yields not the best of results
-|⚪🟠|Sculptris Pro/ Dyntopo| Not ever needed, never use as beginner because it develops bad habits
-|🟠|Decimate Modifier|Reduces mesh density without losing mesh shape
+|⚪🟠|**Z:** ZRemesher/ **B:** Quad Remesher Addon|The best auto retopology tool. Quad Remesher is a blender addon made by the maker of ZRemesher
+|⚪🟠|**Z:** DynaMesh/ **B:** Remesh|Great for early stages of sculpting. Blenders Remesh takes very long and yields not the best of results. Both of these remeshers are best for the block out/ silhouette finding stages. They also both only work when the mesh has no holes.
+|⚪🟠|**Z:** Sculptris Pro/ **B:** Dyntopo| Not ever needed, never use as beginner because it develops bad habits
 |🟠⚪|Retopology by hand|Very good in blender, but also quite good in ZBrush with the retopology Brush. There is also a great software dedicated to retopology by hand called [Topo Gun](http://www.topogun.com/)
-|🟠|Quad Remesher Addon|An addon by the maker of ZRemesh
+|🟠|Decimate Modifier|Reduces mesh density without losing mesh shape
+
 
 # Mirroring [^](#Table-Of-Content)
 |Software|Method|Notes
