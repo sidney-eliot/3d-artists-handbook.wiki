@@ -174,8 +174,6 @@ Resources:
 </details>
 
 
-# WHAT'S NEXT?
-The next section (not done yet) will cover how to actually use your animation ready character, either for animations/ still renders or as a player controlled character in Unreal Engine 5. 
 
 # Links to definitely check out to understand how it works
 - [Unreal explaining skeletons/ animation theory 1](https://www.youtube.com/watch?v=FDbpHamn2eY)
@@ -192,6 +190,9 @@ The next section (not done yet) will cover how to actually use your animation re
 - [Unreal retargeting(UE5)](https://www.youtube.com/watch?v=N7WdyAeeDrw&t)
 - [Maya to unreal](https://www.youtube.com/watch?v=w3a1oHyxPl8)
 
+
+# WHAT'S NEXT?
+The next section (not done yet) will cover how to actually use your animation ready character, either for animations/ still renders or as a player controlled character in Unreal Engine 5. 
 
 # ⚠ Sort in ⚠
 
