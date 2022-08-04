@@ -7,7 +7,7 @@
 - Color Palette Picker: [Coolors](https://coolors.co/), [Adobe Colors](https://color.adobe.com/create/color-wheel)
 
 # My Setup For Sculpting / Texturing
-For sculpting/ texturing I use a keyboard in my left hand and my drawing tablet with my right hand. Having the 3D software open on the drawing tablet and reference on my main monitor. Having my mouse close by for when I have to do something on the monitor.
+For sculpting/ texturing I use a keyboard in my left hand and my drawing tablet with my right hand. Having the 3D software open on the drawing tablet and reference on my main monitor and my mouse close by for when I have to do something on the monitor.
 
 # My Setup For Modeling
 For modeling I use my keyboard, mouse and monitor.
