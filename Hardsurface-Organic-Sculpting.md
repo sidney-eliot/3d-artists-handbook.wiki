@@ -66,7 +66,7 @@ What isn't covered here, is basic polygon modeling, watch videos for that.
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪|Insert Brushes|Quick, directly into SubTool, works great with mesh fusion and snaps to mesh
-|⚪🟠|Add Basic Shape|Append shape or Ctrl + A
+|⚪🟠|Add Basic Shape|**Z:** Append shape, **B:** Ctrl + A
 
 # Transformations [^](#Table-Of-Content)
 |Software|Method|Notes
@@ -80,6 +80,8 @@ What isn't covered here, is basic polygon modeling, watch videos for that.
 
 
 ### Transpose Line
+Video on Transpose line [here](https://www.youtube.com/watch?v=FVaTCf90l7Q).
+
 Click the gizmo button (Transform > Gizmo Button) to switch between the transpose line and gizmo 
 - Click hold to stick to surface
 - Outer circles to position transpose
