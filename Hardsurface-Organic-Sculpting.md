@@ -120,7 +120,7 @@ ToDo
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪|Repeat Last Brush Stroke|1 key. Works for insert brushes as well: Click sticky button above transpose gizmo, then drag out new boolean(Ctrl + Drag) and press 1
-|⚪🟠|Duplicate|ZBrush: Move object with Transpose Gizmo + Alt. Blender: Shift + D
+|⚪🟠|Duplicate|**ZBrush:** Move object with Transpose Gizmo + Alt. **Blender:** Shift + D
 |🟠|Live Duplicate|Alt + D
 |⚪🟠|Arrays
 
@@ -186,8 +186,8 @@ Creases can transfer between ZBrush and Blender. Note that creases in Blender ca
 # Thickness [^](#Table-Of-Content)
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪🟠|Extrude|ZBrush: ZModeler QMesh/ Extrude. Blender: Extrude or extrude menu for more options (Alt + E)
-|⚪🟠|Push Along Surface Normals or Shrink/Flatten|Blender:(Alt+ S) Enabling `Offset Even` in the pop up window can often yield better results. ZBrush: While using QMesh or Extrude hold Shift
+|⚪🟠|Extrude|**ZBrush:** ZModeler QMesh/ Extrude. **Blender:** Extrude or extrude menu for more options (Alt + E)
+|⚪🟠|Push Along Surface Normals or Shrink/Flatten|**Blender:**(Alt+ S) Enabling `Offset Even` in the pop up window can often yield better results. **ZBrush:** While using QMesh or Extrude hold Shift
 |⚪🟠|Mask + Transpose/ Move
 |⚪|Thick Skin|Caps the distance a mesh can go out or in, use this with other tools
 |⚪|Extract|(Tool > SubTool > Extract)
