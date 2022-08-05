@@ -22,7 +22,7 @@ The process is the same for Hotkeys and Color Themes.
 
 
 
-# Saving/ Backups/ ZPR vs ZTL [^](#Table-Of-Content)
+# 💾 Saving/ Backups/ ZPR vs ZTL [^](#Table-Of-Content)
 
 <details>
 <summary>Strategy</summary>
