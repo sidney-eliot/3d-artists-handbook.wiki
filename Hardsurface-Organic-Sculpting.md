@@ -441,7 +441,7 @@ Organic sculpting is something best learned by simply sculpting and watching oth
 ### Surface Smoothing
 - Smooth
 - Trim Dynamic _(B TD)_
-- hPolish (same as flatten but respects hard edges, alt for different behaviour) _(bHP)_
+- hPolish (same as flatten but respects hard edges, alt for different behaviour) _(B HP)_
 - Flatten _(B FA)_
 - Planar _(B PL)_
 
