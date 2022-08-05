@@ -3,7 +3,7 @@
 ### Theory
 - 📄 [**Glossary**](Technical-Terms)
 - 🌆 [**Composition**](Composition)
-- [**Technical Side of Character Design**](Technical-Side-of-Character-Design)
+- 📊 [**Technical Side of Character Design**](Technical-Side-of-Character-Design)
 - ⚠ [**Artistic Side of Character Design**](Artistic-Side-of-Character-Design)
 - [**Topology/ Retopology**](Topology)
 - 👩🏽‍💻 [**Optimization**](Optimization)
@@ -38,8 +38,8 @@
 - [**Rendering/ Compositing/ Posting**](Rendering,-Compositing,-Uploading)
 
 ### Software Specific Knowledge
-- [**ZBrush**](ZBrush)
-- [**Blender**](Blender)
+- ⚪ [**ZBrush**](ZBrush)
+- 🟠 [**Blender**](Blender)
 
 ### Other relevant wikis
 - 💪 [**Anatomy**](https://github.com/Epicrex/AnatomyForArtists/wiki)
