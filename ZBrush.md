@@ -4,7 +4,7 @@
 - [Configuring UI](#-Configuring-UI-)
 - [Saving/ Backups/ ZPR vs ZTL](#-Saving-Backups-ZPR-vs-ZTL-)
 - [Using My Interface](#Using-My-Interface-)
-- [Errors](#Errors-)
+- [Errors](#-Errors-)
 
 # General Things To Be Aware Of [^](#Table-Of-Content)
 - The workflow between ZBrush and Blender is [here](ZBrush-To-Blender-Workflow)
@@ -149,7 +149,7 @@ Brushes that are put in the lightbox brush tab are only loaded when selected, th
 .\Zbrush\ZBrushes
 ```
 
-# Errors [^](#Table-Of-Content)
+# ❌ Errors [^](#Table-Of-Content)
 
 ### To many items in AllList
 **Fix:** Save file without history (Isn't a fix)
