@@ -1,7 +1,7 @@
 # Table Of Content
 - [General Things To Be Aware Of](#General-Things-To-Be-Aware-Of-)
-- [Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes](#Brushes-Alphas-Insert-Mesh-Brushes-VDM-Brushes-Nano-Meshes-)
-- [Configuring UI](#Configuring-UI-)
+- [Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes](#-Brushes-Alphas-Insert-Mesh-Brushes-VDM-Brushes-Nano-Meshes-)
+- [Configuring UI](#-Configuring-UI-)
 - [Saving/ Backups/ ZPR vs ZTL](#-Saving-Backups-ZPR-vs-ZTL-)
 - [Using My Interface](#Using-My-Interface-)
 - [Errors](#Errors-)
@@ -10,7 +10,7 @@
 - The workflow between ZBrush and Blender is [here](ZBrush-To-Blender-Workflow)
 - It is good to stay on the left side of the model(right side from the characters perspective). Reason: Mirror and Weld
 
-# Configuring UI [^](#Table-Of-Content)
+# ⚙ Configuring UI [^](#Table-Of-Content)
 1. Enable `Configure UI` and do changes
 2. Then store the UI for yourself somewhere
 3. Finally click `Store Config` so Zbrush starts with that UI
@@ -90,7 +90,7 @@ The main thing about this interface is that I made a custom menu with every tool
 
 
 
-# Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes [^](#Table-Of-Content)
+# 🖌 Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes [^](#Table-Of-Content)
 ## Overview
 Alphas can pull out shapes onto the mesh, VMD _(Vector Displacement Mesh)_ Brushes works similarly just that they allow for overhangs, so much more complex shapes are possible. Insert Mesh brushes place objects on other surfaces, but with some tweaking they can also become insert mesh curve brushes for creating chains, ropes and more. Nano Meshes are similar to insert mesh brushes, just that they place the object on every face, great for creating patterns or things like fishnet stockings.
 
