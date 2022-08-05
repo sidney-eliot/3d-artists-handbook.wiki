@@ -451,6 +451,7 @@ Organic sculpting is something best learned by simply sculpting and watching oth
 - Bevel Arc/ Flat _(B BA/ B BF)_
 - Pinch _(B PI)_
 - Scribe Chisel _(B SC)_
+- History Recal(_B HR_)
 
 ### Great Brush Packs
 Search for Brushes/ Insert Brushes on Artstation and Gumroad
