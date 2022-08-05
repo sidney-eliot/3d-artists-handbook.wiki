@@ -434,24 +434,23 @@ Organic sculpting is something best learned by simply sculpting and watching oth
 
 ## Brushes
 ### Main Brushes
-- Clay Buildup
-- Standard 
-- Dam Standard
+- Clay Buildup _(B CB)_
+- Standard _(B ST)_
+- Dam Standard _(B DS)_
 
 ### Surface Smoothing
 - Smooth
-- Trim Dynamic
-- hPolish (same as flatten but respects hard edges, alt for different behaviour)
-- Flatten 
-- Planar
+- Trim Dynamic _(B TD)_
+- hPolish (same as flatten but respects hard edges, alt for different behaviour) _(bHP)_
+- Flatten _(B FA)_
+- Planar _(B PL)_
 
 ### Special Brushes
-- Inflate
-- Layer
-- Bevel Arc
-- Bevel Flat
-- Pinch
-- Scribe Chisel
+- Inflate _(B IN)_
+- Layer _(B LA)_
+- Bevel Arc/ Flat _(B BA/ B BF)_
+- Pinch _(B PI)_
+- Scribe Chisel _(B SC)_
 
 ### Great Brush Packs
 Search for Brushes/ Insert Brushes on Artstation and Gumroad
