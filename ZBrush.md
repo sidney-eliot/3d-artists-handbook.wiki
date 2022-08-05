@@ -2,7 +2,7 @@
 - [General Things To Be Aware Of](#General-Things-To-Be-Aware-Of-)
 - [Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes](#Brushes-Alphas-Insert-Mesh-Brushes-VDM-Brushes-Nano-Meshes-)
 - [Configuring UI](#Configuring-UI-)
-- [Saving/ Backups/ ZPR vs ZTL](#Saving-Backups-ZPR-vs-ZTL-)
+- [Saving/ Backups/ ZPR vs ZTL](#-Saving-Backups-ZPR-vs-ZTL-)
 - [Using My Interface](#Using-My-Interface-)
 - [Errors](#Errors-)
 
