@@ -1,4 +1,4 @@
-# Rigging Humanoid with Blender's Rigify Addon
+# Rigging Humanoid with Blender's Rigify (Addon)
 
 ## Theory
 Object division:
