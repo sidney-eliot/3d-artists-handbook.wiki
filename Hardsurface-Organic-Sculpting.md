@@ -56,7 +56,7 @@ _What isn't covered here is basic polygon modeling, watch videos for that._
 - [Speed Char](https://www.youtube.com/c/SpeedChar)
 - [Outgang](https://www.youtube.com/c/Outgang)
 - [J Hill](https://www.youtube.com/c/artofjhill/videos)
-- [Danny May](https://www.youtube.com/c/DannyMac3d)
+- [Danny Mac](https://www.youtube.com/c/DannyMac3d)
 - [Folgore CGI](https://www.youtube.com/c/TheFolgore94)
 - [Ryan Kingslien](https://www.youtube.com/c/RyanKingslienVertexSchool/videos)
 - [Pixologic ZBrush](https://www.youtube.com/c/PixologicZBrush) 
