@@ -21,7 +21,8 @@ _What isn't covered here is basic polygon modeling, watch videos for that._
 - [Remeshing](#Remeshing-)
 - [Mirroring](#Mirroring-)
 - [Booleans](#Booleans-)
-- [Duplicate or Repeat](#Duplicate-or-Repeat-)
+- [Duplicate/ Repeat](#Duplicate-Repeat-)
+- [Split/ Merge](#Split-Merge-)
 - [Cutting](#Cutting-)
 - [Edge Control](#Edge-Control-)
 - [Thickness](#Thickness-)
@@ -126,6 +127,18 @@ ToDo
 |🟠|Live Duplicate|Alt + D
 |⚪🟠|Arrays
 
+# Split/ Merge [^](#Table-Of-Content)
+- Split = Separate
+- Merge = Join
+
+|Software|Method|Notes
+|:-:|:-:|:-:
+|⚪🟠|**Z:** Split Hidden, **Z:** Split Masked/ Unmasked, **B:** Separate Selected|**Z:** Tool > SubTool > Split, B:
+|⚪🟠|**Z:** Split By Polygroups, **B:** Separate By Loose Parts, **B:** Separate By Material|Great for splitting SubTools in many different SubTools
+|-|-|-
+|🟠|Join Selected
+|⚪|Merge Down (In Hierarchy)|Watch out, the history of the lower/ not selected object is lost
+|⚪|Merge Visible (In Viewport)|Watch out, the history of all but the selected object is lost
 
 # Cutting [^](#Table-Of-Content)
 |Software|Method|Notes
