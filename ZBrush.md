@@ -111,7 +111,7 @@ Alphas can pull out shapes onto the mesh, VMD _(Vector Displacement Mesh)_ Brush
 
 
 ## Creating Custom Alphas
-There are 2 ways of making alphas. The first way is by making them in a 2D software like photoshop or generating them in software like substance designer. And the second way is by generating them from a 3D mesh.
+There are 2 ways of making alphas. The first way is by making them in a 2D software like Photoshop or generating them in software like substance designer. And the second way is by generating them from a 3D mesh.
 
 - [Making Of Alphas in PS for ZBrush](https://www.youtube.com/watch?v=a7CT8MruMcI)
 - [Making Of Alphas in ZBrush](https://www.youtube.com/watch?v=QyMmeoHrWjk)
@@ -160,10 +160,9 @@ Brushes that are put in the lightbox brush tab are only loaded when selected, th
 
 **What's Not The Cause:** Amount of SubTools(tested 400), amount of Tools(tested 40), amount of polygons in SubTools(tested 150 mil)
 
-**What Does It Do:** It makes ZBrush insta crash the next time you or ZBrush quick/ manual saves
+**What Does It Do:** It makes ZBrush immediately crash the next time you or ZBrush quick/ manual saves
 
-### ZBrush file ZZZ instead of ZTL
+### ZBrush file extension .ZZZ instead of .ZTL
 
-ZZZ files are temporary Zbrush files, it's how it names ZTLs while he's writing into them (=saving).
-If your file hasn't been renamed to ZTL, it's probably that the save process didn't end correctly, and it seems highly unlikely that you'll be able to open it (you can always try renaming it to ZTL yourself and opening it in Zbrush, but I doubt that will work). ~ _Bal_
+ZZZ files are temporary ZBrush files, it's how ZBrush names ZTLs while it's writing into them (saving). When the file stays ZZZ after the process has finished it means something went wrong while saving and the file is most likely corrupted.
 
