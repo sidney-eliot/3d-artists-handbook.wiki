@@ -11,7 +11,7 @@
 - Don't use alpha. 99% of the stuff people use alpha for these days could be done with actual geometry and it would both look better and perform better
 - Use as little transparent stuff as possible (fire for example needs it) 
 - Clean poly flow will ensure better triangle strip generation. Which saves memory and transform time. Yes sometimes MORE geometry can result in less memory use and less performance loss if done right!
-- Character mesh optimization has different rules than those environments (this is partially because world geometry is mostly static)
+- Character mesh optimization has different rules than those for environments (this is partially because world geometry is mostly static)
 
  
 # Industry Examples (Characters) [^](#Table-Of-Content)
