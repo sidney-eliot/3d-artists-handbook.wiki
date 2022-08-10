@@ -23,10 +23,10 @@
 
 # Mesh [^](#Table-Of-Content)
 - Try to keep the silhouette of the high and low mesh as close to each other as possible
-- Try to strategically use subD modifiers, they will allot of the times be the cause for badly baked edges. For pieces that don't play a big role in the silhouette subD is fine
+- Try to strategically use SubDiv modifiers, they will allot of the times be the cause for badly baked edges. For pieces that don't play a big role in the silhouette SubDiv is fine
 - When possible try to have as many mesh pieces that aren't connected as the high, connected as the low. This will reduce poly count, increase texture space and make weight painting/ animating so much easier
 - Delete all polys that aren't seen, sometimes this means adding in a bit of extra cuts to remove more faces. `Some Extra Cuts < More Texture Space`
-- Triangulate the high mesh and make sure the low has no N-gons. Every software triangulates differently so Triangulating in the modeling software instead of auto triangulation in marmoset will avoid issues (If you are using Maya, you may want to lock the mesh normals first, as the mesh normals change upon triangulation). This however comes with the con of not being able to nicely showcase the wireframe. So one should only Triangulate the high. When you notice quads on the low are triangulating badly manually triangulate those quads in the modeling software
+- Triangulate the high mesh and make sure the low has no Ngons. Every software triangulates differently so Triangulating in the modeling software instead of auto triangulation in marmoset will avoid issues (If you are using Maya, you may want to lock the mesh normals first, as the mesh normals change upon triangulation). This however comes with the con of not being able to nicely showcase the wireframe. So one should only Triangulate the high. When you notice quads on the low are triangulating badly manually triangulate those quads in the modeling software
 
 ### Floaters
 - Floaters create AO map height offset (makes AO map look bad around floater)
@@ -53,7 +53,7 @@ A smoothing/shading split always needs a UV split but a UV split doesn't always 
 - Shading
 - Baking cage
 - Normal direction (fix by flipping normals Alt + N)
-- Skews (realtime editing of normals)
+- Skews (real time editing of normals)
 
 ### -> SHADING
 
@@ -66,7 +66,7 @@ After UV unwrapping, select the seams and mark them as sharp edges. This works f
 #### Organic:
 
 ### -> BAKING CAGE
-The cage helps for raycasting to know from where to cast the rays and when to kill the ray. The cage should extend far enough to cover the highest points of the high poly mesh. The cage is almost always a bigger/ solidified version of the low and should never be done by hand if the baker doesn't generate a cage for you then that baker is not a good baker. Making cages is not hard but when working with many objects it's a complete waste of time. Marmoset and Substance generate cages, bakers like blender and maya currently do not. 
+The cage helps for ray casting to know from where to cast the rays and when to kill the ray. The cage should extend far enough to cover the highest points of the high poly mesh. The cage is almost always a bigger/ solidified version of the low and should never be done by hand if the baker doesn't generate a cage for you then that baker is not a good baker. Making cages is not hard but when working with many objects it's a complete waste of time. Marmoset and Substance generate cages, bakers like blender and maya currently do not. 
 
 Sometimes however with more complex objects the generated cage will not work, then one can either:
 - Hand paint the cage distance
