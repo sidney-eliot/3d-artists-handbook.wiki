@@ -153,7 +153,7 @@ Brushes that are put in the lightbox brush tab are only loaded when selected, th
 
 ## "To many items in AllList" error
 ### Fix
-Save file without history (Isn't a fix)
+Save file without history (Isn't a good fix)
 
 ### Cause
 Unknown
