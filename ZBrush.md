@@ -60,23 +60,23 @@ If you don't care about history only use ZTL and auto saves.
 <details>
 <summary>Location</summary>
 
-Svae ZPR
+Save ZPR
 ```
 File > Save As
 ```
-
 Save ZTL
 ```
 Tool > Save As
 ```
-You can also increase the AutoSave Time
+You can also increase the Quick Save Time
 ```
-Preference > ???
-```
+Preference > QuickSave > Maximum Duration
+``` 
 Auto saves are saved at
 ```
 ???
 ```
+
 </details>
 
 
