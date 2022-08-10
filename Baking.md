@@ -20,7 +20,7 @@ Marmoset Toolbag yields the best bakes and has the best baking troubleshooting t
 - Play with ignore groups (located under every high object)
 - Not enough AO rays
 - Not enough texture resolution
-- Bad preparation. [Texturing/ Baking preparation](Texturing-and-Baking-Preparations)
+- Bad preparation. [Texturing/ Baking Preparations](Texturing-and-Baking-Preparations)
 
 If your AO has the issue of having grid pattern's because the low isn't high enough, then one could make the low higher res mesh, but that creates new problems like terrible looking edge bevels. This indeed is such a big problem, that not even riot games has clean AO maps for their league of legends champions. This is the AO form Pyke's mount with a slight brightness adjustment for better visualization.
 
@@ -41,8 +41,8 @@ This issue doesn't just arise with AO but also other maps, so import all the oth
 
 # Why My Normal Map Looks Bad? [^](#Table-Of-Content)
 - Bad baked corners can be a result of not enough texture resolution
-- Usage of SubD
-- Bad preparation. [Texturing/ Baking Preparation](Texturing-and-Baking-Preparations)
+- Usage of SubDiv
+- Bad preparation. [Texturing/ Baking Preparations](Texturing-and-Baking-Preparations)
 
 # What Passes To Use [^](#Table-Of-Content)
 <details>
