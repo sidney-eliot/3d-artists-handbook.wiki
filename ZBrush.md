@@ -151,18 +151,23 @@ Brushes that are put in the lightbox brush tab are only loaded when selected, th
 
 # ❌ Errors [^](#Table-Of-Content)
 
-### To many items in AllList
-**Fix:** Save file without history (Isn't a fix)
+## "To many items in AllList" error
+### Fix
+Save file without history (Isn't a fix)
 
-**Cause:** Unknown
+### Cause
+Unknown
 
-**Possible Cause:** File size to big (started happening around the 2GB mark for me)
+### Possible Cause
+File size to big (started happening around the 2GB mark for me)
 
-**What's Not The Cause:** Amount of SubTools(tested 400), amount of Tools(tested 40), amount of polygons in SubTools(tested 150 mil)
+### What's Not The Cause
+Amount of SubTools(tested 400), amount of Tools(tested 40), amount of polygons in SubTools(tested 150 mil)
 
-**What Does It Do:** It makes ZBrush immediately crash the next time you or ZBrush quick/ manual saves
+### What Does It Do
+It makes ZBrush immediately crash the next time you or ZBrush quick/ manual saves
 
-### ZBrush file extension .ZZZ instead of .ZTL
+## ZBrush file extension .ZZZ instead of .ZTL
 
 ZZZ files are temporary ZBrush files, it's how ZBrush names ZTLs while it's writing into them (saving). When the file extensions stays .ZZZ after the process has finished it means something went wrong while saving and the file is most likely corrupted.
 
