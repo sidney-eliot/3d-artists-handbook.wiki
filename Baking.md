@@ -20,7 +20,7 @@ Marmoset Toolbag yields the best bakes and has the best baking troubleshooting t
 - Play with ignore groups (located under every high object)
 - Not enough AO rays
 - Not enough texture resolution
-- Bad preparation. [Texturing/ Baking Preperations](Texturing-and-Baking-Preparations)
+- Bad preparation. [Texturing/ Baking preparation](Texturing-and-Baking-Preparations)
 
 If your AO has the issue of having grid pattern's because the low isn't high enough, then one could make the low higher res mesh, but that creates new problems like terrible looking edge bevels. This indeed is such a big problem, that not even riot games has clean AO maps for their league of legends champions. This is the AO form Pyke's mount with a slight brightness adjustment for better visualization.
 
@@ -35,14 +35,14 @@ The Pyke model is officially downloadable on [Riots page](https://www.riotgames.
 
 As you can see, the low mesh face polygons are visible in the AO map.
 
-I have come up with a fix however. The trick is to do 2 bakes of the AO map, one with everything as it should be and the another bake with every high object having extra subdivisions. This will most likely make the high look bad at some spot, but that doesn't matter. Then when we have the 2 AO maps, we open them in photoshop as 2 layers. The desired AO map at the top and the AO map with subdivisions below. Then add a black mask to the top layer and paint flat surfaces that have the grid problem white. This will make the smooth surface of the subdivisions AO map shine through. Use gray tones and switch between hard/ soft brushes when painting.
+I have come up with a fix however. The trick is to do 2 bakes of the AO map, one with everything as it should be and the another bake with every high object having extra subdivisions. This will most likely make the high look bad at some spot, but that doesn't matter. Then when we have the 2 AO maps, we open them in Photoshop as 2 layers. The desired AO map at the top and the AO map with subdivisions below. Then add a black mask to the top layer and paint flat surfaces that have the grid problem white. This will make the smooth surface of the subdivisions AO map shine through. Use gray tones and switch between hard/ soft brushes when painting.
 
 This issue doesn't just arise with AO but also other maps, so import all the other affected maps with their high subdivisions pair and use the same mask used for the AO instead of repainting the mask for all maps.
 
 # Why My Normal Map Looks Bad? [^](#Table-Of-Content)
 - Bad baked corners can be a result of not enough texture resolution
 - Usage of SubD
-- Bad preparation. [Texturing/ Baking Preperations](Texturing-and-Baking-Preparations)
+- Bad preparation. [Texturing/ Baking Preparation](Texturing-and-Baking-Preparations)
 
 # What Passes To Use [^](#Table-Of-Content)
 <details>
@@ -72,7 +72,7 @@ These passes are only needed if one wants to texture in marmoset or is working w
 
 Use 32bit Open EXR if the software doesn't support that use PSD or 32 bit PNG make sure the image is made of floats and not bytes in blender this is visible behind the channels. Also always go for 32 bit even if you don't want the final normal map to be 32 bit.
 
-If 32 bit channels is the desired depth than you are done if not open it in PS or CSP and change mode from 32bits to desired bit depth make sure to switch the method to Exposure and Gamma. This downresing will result in terrible dithering, which can be easily be removed. PS: Use the color bucket with the color R:128 G:128 B:255, a tolerance of 10, Anti-alias off and contiguous off. Then color fill the flat space which is blue.
+If 32 bit channels is the desired depth than you are done if not open it in PS or CSP and change mode from 32bits to desired bit depth make sure to switch the method to Exposure and Gamma. This down-resing will result in terrible dithering, which can be easily be removed. PS: Use the color bucket with the color R:128 G:128 B:255, a tolerance of 10, Anti-alias off and contiguous off. Then color fill the flat space which is blue.
 
 # Marmoset Specific [^](#Table-Of-Content)
 [Official Marmoset baking guide](https://marmoset.co/posts/toolbag-baking-tutorial/)
@@ -92,7 +92,7 @@ This is not needed for most normal map baking workflows
 <summary>Bake Settings</summary>
 
 Use low settings for test bakes
-- Turn on Multilayer PSD when using PSD's
+- Turn on Multilayer PSD when using PSDs
 - Bit depth: 32
 - Samples:64
 - Dither: Off (turn on for low bit depths)
@@ -108,7 +108,7 @@ Use low settings for test bakes
 
 
 ## Skews
-Skews is a Marmoset only feature that allows for the normals to be edited realtime and immeditaly shows the rebaked result. This however does not replace the initial correction of normals.
+Skews is a Marmoset only feature that allows for the normals to be edited real time and immediately shows the re baked result. This however does not replace the initial correction of normals.
 
 Skews can be toggled in the low menu and can be edited there as well. Editing the skew will make it red and make the normal point in a 90° angle form the face. The skew should (if at all) be painted at spots where screws, rivets and other detail is baked.
 
