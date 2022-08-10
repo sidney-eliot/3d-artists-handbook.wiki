@@ -42,7 +42,7 @@ After importing the model into substance the maps need to be baked so materials 
 - Click the square box beside a layer to enter geometry mask mode
 - One can select by using the viewport or by selecting it in the right sub menu
 - Selecting in the viewport is done by clicking LMB or by holding and pulling LMB. This can also be inversed with ctrl. One can also deselect all but the selected by alt clicking in the right sub menu. Other selection options are also located under the three lines at the top of the right sub menu.
-- There are different mask types: By Mesh Names, by UV Tiles/ UDIM's
+- There are different mask types: By Mesh Names, by UV Tiles/ UDIMs
 - The number in front of the geometry mask icon indicates the amount of objects that are visible in the mask
 - Non destructive, so when one paint on a area and then disables it the painted data is not lost
 - To exit, click on the layer
