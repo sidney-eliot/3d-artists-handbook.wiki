@@ -3,7 +3,7 @@
 - When possible apply modifier
 - When sculpting use multires modifier
 - Disable objects from viewport (display symbol)
-- Don't overdue it with subD levels and rather increase render subD levels
+- Don't overdue it with subD levels and rather increase render SubDiv levels
 
 # Clean Up Interface
 - Enter Fullscreen mode (Window > Toggle Windowed Fullscreen)
@@ -45,7 +45,7 @@ Subdivide mesh
 ```
 Extra Cycles setting: Materials Properties>Settings>Displacement
 
-# Blender Color Spacees
+# Blender Color Spaces
 ```
 sRGB:
 ```
@@ -104,13 +104,13 @@ This node is also know as a x and uses the metallic workflow. By combining other
 - Base Color -> Color
 - Subsurface -> Subsurface scattering
 - Metallic -> Metalness
-- Specular -> How much refelction is possible
+- Specular -> How much reflection is possible
 - Specular Tint ->
-- Roughness -> Increrase/decrease sharpness of light refelction
+- Roughness -> Increase/ decrease sharpness of light reflection
 - Anisotropic -> Amount of anisotropy for specular reflection. Higher values give elongated highlights along the tangent direction (Cycles only)
 - Anisotropic Rotation -> Rotates the direction of anisotropy (Cycles only)
 - Sheen -> For cloth like materials near edges
-- Clearcoat -> Adds glossy specular layer ontop of everything (used for car/ boat paint)
+- Clearcoat -> Adds glossy specular layer on top of everything (used for car/ boat paint)
 - IOR - > Index of refraction for transmission
 - Transmission -> turn material in glass like object
 - Emission/ Emission Strength -> The color and strength of the emitted light (bloom needs to be enabled for this to work properly)
@@ -128,7 +128,7 @@ Used for metals, mirrors and plastic
 ### Principled Diffuse
 
 ### Principled Hair BSDF
-- Allways use for hair
+- Always use for hair
 
 ### Emission
 - Used for lights and emissive objects
@@ -146,7 +146,7 @@ Used for metals, mirrors and plastic
 ### Hue Saturation Value
 
 ### RGB Curves
-- Color rorrect R/G/B channels
+- Color correct R/G/B channels
 
 ### Color Ramp
 
