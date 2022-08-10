@@ -4,7 +4,7 @@ I'm Sidney/ Epicrex, a Character Artist and this knowledge pool is for me, you a
 <summary>More about this handbook</summary>
 ~
 
-I'm a self taught artist, I know just how hard can be, having to piece together all the snippets one gets from all kind of sources. So I made this handbook to cover the entire workflow. But not just that, also things like composition, character design theory, anatomy and more. Now I'm not saying that this is the be end all, but it definitely can be your main support line that you compliment with a bit of your own research.
+I'm a self taught artist. I know just how hard can be, having to piece together all the snippets one gets from all kind of sources. So I made this handbook to cover the entire workflow. But not just that, also things like composition, character design theory, anatomy and more. Now I'm not saying that this is the be end all, but it definitely can be your main support line that you compliment with a bit of your own research.
 
 ~
 </details>
