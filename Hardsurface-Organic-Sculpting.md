@@ -226,12 +226,12 @@ Creases can transfer between ZBrush and Blender. Note that creases in Blender ca
 From high to low
 
 ⚪ >
-1. Apply SDiv levels to subTool
+1. Apply SubDiv levels to subTool
 2. ZRemesh model
 3. Duplicate SubTool
 4. Go to the original SubTool (the one with history) and go back before the ZRemesh
 5. Hide all other objects except for these 2
-6. Then select the ZRemeshed duplicate. Add 1 SDiv level and click ProjectAll. Repeat this step however often
+6. Then select the ZRemeshed duplicate. Add 1 SubDiv level and click ProjectAll. Repeat this step however often
 
 
 🟠 >
@@ -415,7 +415,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 
 |Software|Method|Notes
 |:-:|:-:|:-:
-|🟠|Shrinkwrap + SDiv|Use Shrinkwrap and SDiv with others mods like bevel and face snapping (set to closest). Be aware that results can be better when doing SDiv (1 level), shrinkwrap and then SDiv (many levels) again
+|🟠|Shrinkwrap + SubDiv|Use Shrinkwrap and SubDiv with others mods like bevel and face snapping (set to closest). Be aware that results can be better when doing SubDiv (1 level), Shrinkwrap and then SubDiv (many levels) again
 
 
 # Interesting Skin Clothing Effect [^](#Table-Of-Content)
