@@ -164,5 +164,5 @@ Brushes that are put in the lightbox brush tab are only loaded when selected, th
 
 ### ZBrush file extension .ZZZ instead of .ZTL
 
-ZZZ files are temporary ZBrush files, it's how ZBrush names ZTLs while it's writing into them (saving). When the file stays ZZZ after the process has finished it means something went wrong while saving and the file is most likely corrupted.
+ZZZ files are temporary ZBrush files, it's how ZBrush names ZTLs while it's writing into them (saving). When the file extensions stays .ZZZ after the process has finished it means something went wrong while saving and the file is most likely corrupted.
 
