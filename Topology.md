@@ -14,11 +14,63 @@ There are different types of topology which depend on use case.
 
 ### For Real Time Use (Games Industry):
 
-First their is the high res mesh. This mesh has to play nice with sDiv, bevels and other modifiers that the mesh needs to utilize. It's only used for baking and as a base for the retopology of the low res mesh. Then there is the low res mesh, the low res mesh is the game ready topology and needs to be optimized, and doesn't have to work with modifiers (sDiv, bevels). 
+First their is the high res mesh. This mesh has to play nice with sDiv, bevels and other modifiers that the mesh needs to utilize. It's only used for baking and as a base for the retopology of the low res mesh. Then there is the low res mesh, the low res mesh is the game ready topology and needs to be optimized, and doesn't have to work with modifiers (sDiv, bevels).
+
 
 ### For Pre Rendered Content (Films Industry):
 
 The high res mesh is the same as in the games industry, only used of baking and as a retopology base. The low however needs to be modifier/ sDiv friendly and isn't to restricted on poly optimization. Though baking is used in the film industry it definitely is used allot less. The reason for why it has to be sDiv/ bevel friendly, is because for a movie one can't have sharp edge silhouettes, so for rendering a subDiv is added.
+
+Some examples of `Professional Films Industry` topology:
+
+<details>
+<summary>Further Professional Films Industry Topology</summary>
+
+All by the artist [Andrew Hodgson](https://www.artstation.com/andrewhodgson/blog)
+
+<img src="https://user-images.githubusercontent.com/85735034/183865798-4cbffcef-0abd-417a-bc72-e9da772c203d.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183865813-d7bec002-2c5e-4c90-933e-8a0bfa22b9dd.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183865816-53236471-6fd2-4bcc-a89a-ed68dc53515e.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183865833-e5cf82e6-50e9-448c-bd69-08357bd2cde0.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183865846-40a52c9e-544c-4364-8603-9f42d22a5216.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183865864-db8a701b-b35d-4582-a6a5-7252fafd1ff3.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183865878-cf45c8a5-7852-467a-b8bc-52486b30cb3d.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183865893-7c2240b2-c9e5-4021-a013-4e9c9af4b958.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183865905-5bd7c535-a41e-4fec-bbeb-316c28925b9c.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183865921-b2510324-62f1-4e38-b4b5-f9b6ab637e45.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183865937-f4be0f46-7624-411b-a216-dd369c324df0.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183866011-bff3fea7-2b2e-4584-a884-6223e65d9cae.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183866032-aa89b558-d659-4db5-a1dd-d0ea9944f05e.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183866062-d41c6a2a-fe9f-4ff1-ba91-e2253d39bc5d.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183866086-ea3ea1dc-da4e-40f1-8d9c-de6a9b961fc9.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183866098-4df617b6-11d7-4e6f-82c6-eb0d6f1a4877.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183866116-5c22d064-ee69-4b5d-b6a9-f91d24f6ac06.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183866133-23efad5a-69a4-440f-abf3-b022b16de5f1.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183866147-16c20033-e9be-435e-b13d-e0205114bd61.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183866169-fbdf83ec-40fb-411a-b88f-6424607c9a4b.jpg" width="1300">
+</details>
+
+
+<details>
+<summary>Professional Films Industry Topology: Production Ready vs Concept</summary>
+
+All by the artist [Andrew Hodgson](https://www.artstation.com/andrewhodgson/blog)
+
+<img src="https://user-images.githubusercontent.com/85735034/183863228-00f96f1f-a7bc-4f69-b67a-c5069dbb97ce.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183863259-802e2e82-aae7-46d9-9fe0-b41123809f55.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183863280-d35cca7a-62ef-42f5-bd42-8a678f88d700.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183863300-358d1336-5305-4c1b-a960-aea30071a69c.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183863316-f126eb35-643f-4de6-8c83-3ec0ec4972b3.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183863335-9758717b-de08-4e21-a741-f067334684ca.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183863346-4c35761d-cc43-4202-9ba1-159b90731471.jpg" width="1300">
+<img src="https://user-images.githubusercontent.com/85735034/183863243-d69c3435-4e44-4813-84e8-e1b528f29bbe.jpg" width="1300">
+
+</details>
+
+<img src="https://user-images.githubusercontent.com/85735034/183862158-235635a9-9d16-4314-bf06-a023f1e32f49.jpg" width="1000">
+
+topology by [Andrew Hodgson](https://www.artstation.com/andrewhodgson/blog)
+
 
 # Poles [^](#Table-Of-Content)
 ### What Are Poles
