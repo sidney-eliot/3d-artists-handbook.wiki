@@ -44,6 +44,6 @@ Chose a clay like matcap that makes it easy to see things like crevices in the m
 
 # Some Great Addons for Sculpting
 - Brush Manager
-- Sculpt Layers (Import ZBrush subD levels)
+- Sculpt Layers (Import ZBrush SubDiv levels)
 - Sculpt/Paint wheel (Easy access to sculpting tools)
 
