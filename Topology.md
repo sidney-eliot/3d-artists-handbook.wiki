@@ -30,7 +30,7 @@ A pole is a set of edges that merge into a single vertex. Avoiding poles with si
 - (E) When extruding
 - (E) When using triangles and Ngons (it is possible to integrate them without poles)
 - (N) At edges (a cube for example has 8 N-Poles)
-- (N) Allow for surfaces with greater than 90° angle to connect
+- (N) Surfaces with greater than 90° angle to connecting
 
 A good way to find poles is to use selection tools or to add a subD which will immediately reveal all poles as super dense topology areas
 
