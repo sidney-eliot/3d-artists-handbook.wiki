@@ -59,7 +59,7 @@ And the second pattern (diamond reroute):
 
 <img src="https://user-images.githubusercontent.com/85735034/180172441-238d063b-2052-4a07-bbf1-517242a64fe5.png" width="250">
 
-Edge rerouting is best avoided on curved surfaces and best done on flat surfaces. Edge rerouting is unnecessary for the high but added to that it will also make mods like sDiv look bad. (There are however exceptions, if one is using a sDiv control workflow, rerouting is quite useful)
+Edge rerouting is best avoided on curved surfaces and best done on flat surfaces. Edge rerouting is unnecessary for the high but added to that it will also make modifiers like sDiv look bad. (There are however exceptions, if one is using a sDiv control workflow, rerouting is quite useful)
 
 # The Optimal Triangle/ Quad Shape [^](#Table-Of-Content)
 - The most optimal triangle shape is a triangle with all of it's sides having the same edge length. (Also called equilateral triangle) 
