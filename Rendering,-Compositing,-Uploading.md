@@ -103,14 +103,14 @@ Best with marmoset viewer. Marmoset can also render wireframe as texture maps. B
 |Passes|Use|Explanation
 |:-:|:-:|:-:
 |Combined|yes|All render passes
-|Z/Depth|yes|Great for atmospherics/ volumetrics and object blending. Mist pass is the same as z/depth pass just that the z/depth pass is not configureable while the mist pass is. Mist pass depth adjustments in world panel, set start to 0m and depth to farthest point in scene. Also z/depth pass isn not anti aliased
+|Z/ Depth|yes|Great for atmospherics/ volumetrics and object blending. Mist pass is the same as z/depth pass just that the z/depth pass is not configureable while the mist pass is. Mist pass depth adjustments in world panel, set start to 0m and depth to farthest point in scene. Also z/ depth pass isn't anti aliased
 |Mist|yes|" "
 |Normal|no|
-|Diffuse/Specular|yes/no|
+|Diffuse/ Specular|yes/ no|
 |Volume Light||
 |Transmittance|-|Only needed when using volumetrics
 |Scatter|-|Only needed when using volumetrics
-|Emission|yes|Makes adding post bloom very easy and acurate
+|Emission|yes|Makes adding post bloom very easy and accurate
 |Environment|no|Very similar to alpha pass
 |Shadow|yes|Making shadows softer, essential when blending many renders
 |Ambient Occlusion|yes|Add depth to image
@@ -124,7 +124,7 @@ Best with marmoset viewer. Marmoset can also render wireframe as texture maps. B
 |File Format|OpenEXR Multilayer
 |Color|RGBA
 |Color Depth|Float (Full)
-|Codec|PIZ/ZIP(lossless) or DWAA (lossy), DWAA is one of the smallest image formats and looks almost identical to the lossless exr codecs
+|Codec|PIZ/ ZIP(lossless) or DWAA (lossy), DWAA is one of the smallest image formats and looks almost identical to the lossless EXR codecs
 
 
 ### Rendering (Bloom in compositing software)
@@ -142,8 +142,8 @@ This is a viable way but I don't use it anymore and use the one above instead. T
 Take into consideration that working with EXR files especially Multilayer EXR is very advanced (at the benefit of more artistic control) and should only be used if one is a bit more experienced.
 
 - Toggle background transparency under Render>Film>Transparent
-- Set render output as Open EXR with RGBA, Float (full), PIZ/ZIP/DWAA
-- In the compositor output 2 EXR's, one with the image with back background and one with transparency, like in this image (renders 2 EXR files)
+- Set render output as Open EXR with RGBA, Float (full), PIZ/ ZIP/ DWAA
+- In the compositor output 2 EXRs, one with the image with back background and one with transparency, like in this image (renders 2 EXR files)
 <details>
 <summary>Node Setup</summary>
 <img src="https://i.imgur.com/ru3WTmy.png" width="800">
@@ -154,7 +154,7 @@ Take into consideration that working with EXR files especially Multilayer EXR is
 - Then Pull in the alpha EXR into PS with default [EXR IO](https://www.exr-io.com/) settings and split alpha off
 - Now bring both together
 - The color EXR has to have Linear Dodge(Add) blending mode and has to be above the alpha EXR
-- Finally Put a exposure adjustment layer at the top and make Gamma Correction 0.51, because this is a 32bit image photoshop will not be smart enough to make things look correctly so this layer always has to be at the top
+- Finally Put a exposure adjustment layer at the top and make Gamma Correction 0.51, because this is a 32bit image Photoshop will not be smart enough to make things look correctly so this layer always has to be at the top
 
 Extra Info: 
 - Converting the image mode to 16bit will remove all EXR features so while working it should stay at 32bit
@@ -163,7 +163,7 @@ Extra Info:
 </details>
 
 ## Rendering in Marmoset
-## Rendering with Marmoset Realtime Viewer
+## Rendering with Marmoset Real time Viewer
 - Add a camera, camera spawn location is viewport view
 - Adjust render settings. They are available in the camera tab, Lens and Post Effects but also in export tab. Note that some settings won't carry over into the viewer file like chromatic aberration
 
@@ -183,11 +183,11 @@ Photoshop is by far the best, however one needs the [EXR IO](https://www.exr-io.
 
 # Final Export [^](#Table-Of-Content)
 - Make sure image is a JPG
-- Make sure video is a MP4/MOV/GIF
+- Make sure video is a MP4/ MOV/ GIF
 (GIF being quite big but providing a loop functionality, however many sites also allow for MP4's to loop)
 - Wipe metadata
 - Use export instead of save as 
-- Export as sRGB not as Embeded Color Profile
+- Export as sRGB not as `Embeded Color Profile`
 
 
 
