@@ -168,7 +168,7 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 - To change the hair shape edit the circle curve in edit mode
 - Ctrl + T to change rotation, Alt + S to change scale, Alt + S + 0 for perfect tip
 - Lower Curve and circle curve resolution to around 3 and use sub d mod on the hair curve
-- Make sure to use resolution increase instead of subD on Bevel Profile object for hair curve
+- Make sure to use resolution increase instead of SubDiv on Bevel Profile object for hair curve
 
 </details>
 
