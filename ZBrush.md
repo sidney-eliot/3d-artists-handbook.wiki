@@ -124,6 +124,10 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 - [All about Insert Mesh Brushes](https://www.youtube.com/watch?v=qwchznvX-jQ)
 - [All about Insert Mesh Curve Brushes](https://www.youtube.com/watch?v=BL46Qnef6N0)
 
+## Creating Curve Insert Brushes
+- Delete top and bottom faces so there are no internal faces when it repeats
+
+
 ## Creating Nano Meshes
 - [Nano Meshes short](https://www.youtube.com/watch?v=HPmlMD3f4xs) (Michael Pavlovich) 3min
 - [Nano Meshes](https://www.youtube.com/watch?v=wv3uNqr1Rf4) (Michael Pavlovich) 10min
