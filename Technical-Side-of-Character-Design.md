@@ -43,7 +43,7 @@ Depending on if the model is hardsurface or organic the workflow will look a bit
 
 All these steps are covered in this wiki.
 
-If a piece is more hardsurface, and you decide to not use ZBrush, but your modeling software, then make sure not to care about topology when modeling. Only make sure the high with all it's bevels and SubD looks good. Is is however a good idea to work as non destructively as possible(and when going destructive to keep backups of the the non destructive pieces). Because then for the retopology the high pieces can be salvaged to save allot of time.
+If a piece is more hardsurface, and you decide to not use ZBrush, but your modeling software, then make sure not to care about topology when modeling. Only make sure the high with all it's bevels and SubDiv looks good. Is is however a good idea to work as non destructively as possible(and when going destructive to keep backups of the the non destructive pieces). Because then for the retopology the high pieces can be salvaged to save allot of time.
 
 
 # Character Creation Process Resources [^](#Table-Of-Content)
