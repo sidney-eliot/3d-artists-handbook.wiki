@@ -12,11 +12,11 @@
 
 There are different types of topology which depend on use case. 
 
-### For Games Industry (For Real Time Use):
+### For Real Time Use (Games Industry):
 
 First their is the high res mesh. This mesh has to play nice with sDiv, bevels and other modifiers that the mesh needs to utilize. It's only used for baking and as a base for the retopology of the low res mesh. Then there is the low res mesh, the low res mesh is the game ready topology and needs to be optimized, and doesn't have to work with modifiers (sDiv, bevels). 
 
-### For Films Industry (For Pre Rendered Content):
+### For Pre Rendered Content (Films Industry):
 
 The high res mesh is the same as in the games industry, only used of baking and as a retopology base. The low however needs to be modifier/ sDiv friendly and isn't to restricted on poly optimization. Though baking is used in the film industry it definitely is used allot less. The reason for why it has to be sDiv/ bevel friendly, is because for a movie one can't have sharp edge silhouettes, so for rendering a subDiv is added.
 
