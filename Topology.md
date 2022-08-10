@@ -65,7 +65,7 @@ Edge rerouting is best avoided on curved surfaces and best done on flat surfaces
 - The most optimal triangle shape is a triangle with all of it's sides having the same edge length. (Also called equilateral triangle) 
 - The most optimal quad shape is a quad with all of it's sides having the same edge length. (Also called square quad)
 
-So with that in mind, in theory the cap topology on the right is better (it also has 2 less triangles). However the difference doesn't really matter that much and the latter topology takes more time.
+So with that in mind, in theory the cap topology on the right is better (it also has 2 less triangles). However the difference doesn't really matter that much and the latter topology takes more time to make.
 
 
 <img src="https://user-images.githubusercontent.com/85735034/179994320-92914b6a-d4cf-4416-8c36-30dbb8b8a8af.png" width="750">
