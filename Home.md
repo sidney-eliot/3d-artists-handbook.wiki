@@ -18,7 +18,7 @@ Feel free to point out things that might not be the best practice or plain incor
 _Note that things/ entire pages are unfinished. (The symbol ⚠ denotes that those elements/ pages have not yet been finished/ integrated)_
 
 ## Main
-- Pages on the right 🡒
+- Pages on the right ->
 
   _(Or bottom on mobile)_
 
