@@ -1,10 +1,73 @@
 # Table Of Content
-- [General Things To Be Aware Of](#General-Things-To-Be-Aware-Of-)
 - 🖌 [Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes](#-Brushes-Alphas-Insert-Mesh-Brushes-VDM-Brushes-Nano-Meshes-)
+- [General Things To Be Aware Of](#General-Things-To-Be-Aware-Of-)
 - ⚙ [Configuring UI](#-Configuring-UI-)
 - 💾 [Saving/ Backups/ ZPR vs ZTL](#-Saving-Backups-ZPR-vs-ZTL-)
 - [Using My Interface](#Using-My-Interface-)
 - ❌ [Errors](#-Errors-)
+
+# 🖌 Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes [^](#Table-Of-Content)
+## Overview
+Alphas can pull out shapes onto the mesh, VMD _(Vector Displacement Mesh)_ Brushes works similarly just that they allow for overhangs, so much more complex shapes are possible. Insert Mesh brushes place objects on other surfaces, but with some tweaking they can also become insert mesh curve brushes for creating chains, ropes and more. Nano Meshes are similar to insert mesh brushes, just that they place the object on every face, great for creating patterns or things like fishnet stockings.
+
+- All Brushes use the `.zbp` file extension (which stands for ZBrush Preference file)
+- All Alphas use .psd per standard but .png is also fine
+
+## Creating Custom VDM Brushes
+1. Switch to a Plane3D Tool (Make PolyMesh3D)
+2. Sculpt desired detail onto plane. Make sure to not touch the borders of the plane, masking them can help. Alternatively one can mask everything except for the borders and use `Morph to Grid` (Tool > Deformation). `Relax Plane Grid` can also help. Also make sure to sculpt onto the plane from the correct direction. Keep on adding in more planes as SubTools with different detail if you want
+3. Select a chisel brush
+4. Make sure that the Tool only contains SubTools that should go into the VDM brush
+5. Create the VDM brush with `Create MultiAlpha Brush` (Brush > Create)
+6. Optional: Give the Brush an icon of the current view (Brush > Alt click on SetIcon)
+7. Save the VDM brush (Brush > Save As) and give it a fitting name
+
+- [Making Custom Vector Brushes (Flipped Normals)](https://www.youtube.com/watch?v=jBXs8cUm0CI) 17min
+- [Making Custom Vector Brushes (Pixologic)](https://www.youtube.com/watch?v=FB07uGbFje8) 12min
+
+
+## Creating Custom Alphas
+There are 2 ways of making alphas. The first way is by making them in a 2D software like Photoshop or generating them in software like substance designer. And the second way is by generating them from a 3D mesh.
+
+- [Making Of Alphas in PS for ZBrush](https://www.youtube.com/watch?v=a7CT8MruMcI)
+- [Making Of Alphas in ZBrush](https://www.youtube.com/watch?v=QyMmeoHrWjk)
+
+## Creating Custom Insert Mesh Brushes
+1. Make the mesh that should become a insert brush
+2. Make sure it's orientation and scale is correct
+3. Save the insert mesh(Brush > Create InsertMesh)
+
+- [All about Insert Mesh Brushes](https://www.youtube.com/watch?v=qwchznvX-jQ)
+- [All about Insert Mesh Curve Brushes](https://www.youtube.com/watch?v=BL46Qnef6N0)
+
+## Creating Curve Insert Brushes
+- Delete top and bottom faces so there are no internal faces when it repeats
+
+
+## Creating Nano Meshes
+- [Nano Meshes short](https://www.youtube.com/watch?v=HPmlMD3f4xs) (Michael Pavlovich) 3min
+- [Nano Meshes](https://www.youtube.com/watch?v=wv3uNqr1Rf4) (Michael Pavlovich) 10min
+- [All Michael Pavlovich videos to Nano Meshes](https://www.youtube.com/c/MichaelPavlovich/search?query=Nano%20Mesh)
+
+## Creating Custom Brushes
+1. Clone a brush
+2. Change it's settings
+3. Save Brush (Brush>Save As) and give it a fitting name
+
+
+## Brush Save Locations
+Here your custom brushes are stored that load on startup into the Brush Menu. Only put brushes in here you use often
+```
+.\Zbrush\ZStartup\BrushPresets
+```
+Here the default brushes are stored that load on startup into the Brush Menu. Don't touch this folder
+```
+.\ZBrush"Year"\ZData\BrushPresets
+```
+Brushes that are put in the lightbox brush tab are only loaded when selected, thus not bloating the project file
+```
+.\Zbrush\ZBrushes
+```
 
 # General Things To Be Aware Of [^](#Table-Of-Content)
 - The workflow between ZBrush and Blender is [here](ZBrush-To-Blender-Workflow)
@@ -90,68 +153,7 @@ The main thing about this interface is that I made a custom menu with every tool
 
 
 
-# 🖌 Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes [^](#Table-Of-Content)
-## Overview
-Alphas can pull out shapes onto the mesh, VMD _(Vector Displacement Mesh)_ Brushes works similarly just that they allow for overhangs, so much more complex shapes are possible. Insert Mesh brushes place objects on other surfaces, but with some tweaking they can also become insert mesh curve brushes for creating chains, ropes and more. Nano Meshes are similar to insert mesh brushes, just that they place the object on every face, great for creating patterns or things like fishnet stockings.
 
-- All Brushes use the `.zbp` file extension (which stands for ZBrush Preference file)
-- All Alphas use .psd per standard but .png is also fine
-
-## Creating Custom VDM Brushes
-1. Switch to a Plane3D Tool (Make PolyMesh3D)
-2. Sculpt desired detail onto plane. Make sure to not touch the borders of the plane, masking them can help. Alternatively one can mask everything except for the borders and use `Morph to Grid` (Tool > Deformation). `Relax Plane Grid` can also help. Also make sure to sculpt onto the plane from the correct direction. Keep on adding in more planes as SubTools with different detail if you want
-3. Select a chisel brush
-4. Make sure that the Tool only contains SubTools that should go into the VDM brush
-5. Create the VDM brush with `Create MultiAlpha Brush` (Brush > Create)
-6. Optional: Give the Brush an icon of the current view (Brush > Alt click on SetIcon)
-7. Save the VDM brush (Brush > Save As) and give it a fitting name
-
-- [Making Custom Vector Brushes (Flipped Normals)](https://www.youtube.com/watch?v=jBXs8cUm0CI) 17min
-- [Making Custom Vector Brushes (Pixologic)](https://www.youtube.com/watch?v=FB07uGbFje8) 12min
-
-
-## Creating Custom Alphas
-There are 2 ways of making alphas. The first way is by making them in a 2D software like Photoshop or generating them in software like substance designer. And the second way is by generating them from a 3D mesh.
-
-- [Making Of Alphas in PS for ZBrush](https://www.youtube.com/watch?v=a7CT8MruMcI)
-- [Making Of Alphas in ZBrush](https://www.youtube.com/watch?v=QyMmeoHrWjk)
-
-## Creating Custom Insert Mesh Brushes
-1. Make the mesh that should become a insert brush
-2. Make sure it's orientation and scale is correct
-3. Save the insert mesh(Brush > Create InsertMesh)
-
-- [All about Insert Mesh Brushes](https://www.youtube.com/watch?v=qwchznvX-jQ)
-- [All about Insert Mesh Curve Brushes](https://www.youtube.com/watch?v=BL46Qnef6N0)
-
-## Creating Curve Insert Brushes
-- Delete top and bottom faces so there are no internal faces when it repeats
-
-
-## Creating Nano Meshes
-- [Nano Meshes short](https://www.youtube.com/watch?v=HPmlMD3f4xs) (Michael Pavlovich) 3min
-- [Nano Meshes](https://www.youtube.com/watch?v=wv3uNqr1Rf4) (Michael Pavlovich) 10min
-- [All Michael Pavlovich videos to Nano Meshes](https://www.youtube.com/c/MichaelPavlovich/search?query=Nano%20Mesh)
-
-## Creating Custom Brushes
-1. Clone a brush
-2. Change it's settings
-3. Save Brush (Brush>Save As) and give it a fitting name
-
-
-## Brush Save Locations
-Here your custom brushes are stored that load on startup into the Brush Menu. Only put brushes in here you use often
-```
-.\Zbrush\ZStartup\BrushPresets
-```
-Here the default brushes are stored that load on startup into the Brush Menu. Don't touch this folder
-```
-.\ZBrush"Year"\ZData\BrushPresets
-```
-Brushes that are put in the lightbox brush tab are only loaded when selected, thus not bloating the project file
-```
-.\Zbrush\ZBrushes
-```
 
 # ❌ Errors [^](#Table-Of-Content)
 
