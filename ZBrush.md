@@ -17,14 +17,20 @@ Alphas can pull out shapes onto the mesh, VMD _(Vector Displacement Mesh)_ Brush
 ## Insert Mesh Brush
 A `Insert Mesh Brush` is a `Brush` that contains one or multiple meshes to chose from. These meshes can the be placed on the SubTool or used to perform precisely placed boolean operation of custom shapes on the SubTool.
 
-Examples of `Insert Mesh Brush`:
+`Insert Mesh Brush` examples:
 - Hardsurface Booleans
 
 ## Curve Insert Mesh Brush
 `Curve Insert Mesh Brushes` are `Insert Mesh Brushes` that are made in such a way to seamlessly repeat along a stylus stroke (arraying along a stroke). 
 
-Examples of `Curve Insert Mesh Brush`:
+`Curve Insert Mesh Brush` examples:
+- Chains
+- Ropes
+- Seams
+- Bandages
+- Scribe Chisel
 
+## VDM Brush
 
 ## Creating Custom VDM Brushes
 1. Switch to a Plane3D Tool (Make PolyMesh3D)
