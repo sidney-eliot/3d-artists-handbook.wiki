@@ -16,15 +16,16 @@ Alphas can pull out shapes onto the mesh, VMD _(Vector Displacement Mesh)_ Brush
 
 ## Brush Save Locations
 Here your custom brushes are stored, that load on startup into the Brush Menu (B hotkey). Only put brushes in here you use often
-```
+
+```php
 .\Zbrush\ZStartup\BrushPresets
 ```
 Here the default ZBrush brushes ZBrush ships with are stored, that load on startup into the Brush Menu (B hotkey). Don't touch this folder
-```
+```php
 .\ZBrush"Year"\ZData\BrushPresets
 ```
 Brushes that are put in the Lightbox brush tab are only loaded when selected, thus not bloating the project file. Added to that you can create your own folder hierarchy inside the Lightbox brush tab, to organize your brushes.
-```
+```php
 .\Zbrush\ZBrushes
 ```
 
@@ -32,7 +33,7 @@ Brushes that are put in the Lightbox brush tab are only loaded when selected, th
 A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to chose from. These meshes can the be placed on the SubTool or used to perform precisely placed boolean operations of custom shapes on the SubTool.
 
 **Insert Mesh Brush** examples:
-```
+```gql
 - Hardsurface Booleans
 ```
 
@@ -52,7 +53,7 @@ A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to c
 **Curve Insert Mesh Brushes** are **Insert Mesh Brushes **that are made in such a way to seamlessly repeat along a stylus stroke (arraying along a stroke). 
 
 **Curve Insert Mesh Brush** examples:
-```
+```gql
 - Chains
 - Ropes
 - Seams
@@ -68,6 +69,13 @@ A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to c
 </details>
 
 ## VDM Brush (Vector Displacement Mesh)
+
+**VDM Brush** examples:
+```gql
+- Dragon Scales
+- Sharp Teeth/ Spikes
+- Insert Ears/ Nose/ Horns
+```
 
 <details>
 <summary>Creating Custom VDM Brushes</summary>
@@ -88,6 +96,14 @@ A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to c
 
 ## Nano Mesh
 
+**Nano Mesh** examples:
+```gql
+- Patterns
+- Fishnet Stockings
+- Nets
+- Clothing Spikes
+```
+
 <details>
 <summary>Creating Custom Nano Meshes</summary>
 
@@ -97,7 +113,14 @@ A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to c
 
 </details>
 
-## Alphas Brush
+## Alpha Brush
+
+**Alpha Brush** examples:
+```gql
+- Hardsurface Detail
+- Skin Detail
+- Scratch Marks
+```
 
 <details>
 <summary>Creating Custom Alpha Brushes</summary>
@@ -111,6 +134,12 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 </details>
 
 ## Sculpting Brush
+
+**Sculpting Brush** examples:
+```gql
+Clay Strips
+Dam Standard
+```
 
 <details>
 <summary>Creating Custom Sculpting Brushes</summary>
