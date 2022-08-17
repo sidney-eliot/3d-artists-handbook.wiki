@@ -14,10 +14,24 @@ Alphas can pull out shapes onto the mesh, VMD _(Vector Displacement Mesh)_ Brush
 - All Brushes use the `.zbp` file extension (which stands for ZBrush Preference file)
 - All Alphas use .psd per standard but .png is also fine
 
-## Insert Mesh Brush
-A `Insert Mesh Brush` is a `Brush` that contains one or multiple meshes to chose from. These meshes can the be placed on the SubTool or used to perform precisely placed boolean operation of custom shapes on the SubTool.
+## Brush Save Locations
+Here your custom brushes are stored, that load on startup into the Brush Menu (B hotkey). Only put brushes in here you use often
+```
+.\Zbrush\ZStartup\BrushPresets
+```
+Here the default ZBrush brushes ZBrush ships with are stored, that load on startup into the Brush Menu (B hotkey). Don't touch this folder
+```
+.\ZBrush"Year"\ZData\BrushPresets
+```
+Brushes that are put in the Lightbox brush tab are only loaded when selected, thus not bloating the project file. Added to that you can create your own folder hierarchy inside the Lightbox brush tab, to organize your brushes.
+```
+.\Zbrush\ZBrushes
+```
 
-`Insert Mesh Brush` examples:
+## Insert Mesh Brush
+A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to chose from. These meshes can the be placed on the SubTool or used to perform precisely placed boolean operation of custom shapes on the SubTool.
+
+**Insert Mesh Brush** examples:
 - Hardsurface Booleans
 
 <details>
@@ -33,9 +47,9 @@ A `Insert Mesh Brush` is a `Brush` that contains one or multiple meshes to chose
 </details>
 
 ## Curve Insert Mesh Brush
-`Curve Insert Mesh Brushes` are `Insert Mesh Brushes` that are made in such a way to seamlessly repeat along a stylus stroke (arraying along a stroke). 
+**Curve Insert Mesh Brushes** are **Insert Mesh Brushes **that are made in such a way to seamlessly repeat along a stylus stroke (arraying along a stroke). 
 
-`Curve Insert Mesh Brush` examples:
+**Curve Insert Mesh Brush** examples:
 - Chains
 - Ropes
 - Seams
@@ -43,7 +57,7 @@ A `Insert Mesh Brush` is a `Brush` that contains one or multiple meshes to chose
 - Scribe Chisel
 
 <details>
-<summary>Creating Custom Insert Mesh Brushes</summary>
+<summary>Creating Custom Curve Insert Mesh Brushes</summary>
 
 - Delete top and bottom faces so there are no internal faces when it repeats
 
@@ -103,20 +117,6 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 
 </details>
 
-
-## Brush Save Locations
-Here your custom brushes are stored that load on startup into the Brush Menu. Only put brushes in here you use often
-```
-.\Zbrush\ZStartup\BrushPresets
-```
-Here the default brushes are stored that load on startup into the Brush Menu. Don't touch this folder
-```
-.\ZBrush"Year"\ZData\BrushPresets
-```
-Brushes that are put in the lightbox brush tab are only loaded when selected, thus not bloating the project file
-```
-.\Zbrush\ZBrushes
-```
 
 # General Things To Be Aware Of [^](#Table-Of-Content)
 - The workflow between ZBrush and Blender is [here](ZBrush-To-Blender-Workflow)
