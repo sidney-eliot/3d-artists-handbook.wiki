@@ -32,7 +32,9 @@ Brushes that are put in the Lightbox brush tab are only loaded when selected, th
 A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to chose from. These meshes can the be placed on the SubTool or used to perform precisely placed boolean operations of custom shapes on the SubTool.
 
 **Insert Mesh Brush** examples:
+```
 - Hardsurface Booleans
+```
 
 <details>
 <summary>Creating Custom Insert Mesh Brushes</summary>
@@ -50,11 +52,13 @@ A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to c
 **Curve Insert Mesh Brushes** are **Insert Mesh Brushes **that are made in such a way to seamlessly repeat along a stylus stroke (arraying along a stroke). 
 
 **Curve Insert Mesh Brush** examples:
+```
 - Chains
 - Ropes
 - Seams
 - Bandages
 - Scribe Chisel
+```
 
 <details>
 <summary>Creating Custom Curve Insert Mesh Brushes</summary>
