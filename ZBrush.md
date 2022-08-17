@@ -30,7 +30,7 @@ A `Insert Mesh Brush` is a `Brush` that contains one or multiple meshes to chose
 - Bandages
 - Scribe Chisel
 
-## VDM Brush
+## VDM Brush (Vector Displacement Mesh)
 
 ## Creating Custom VDM Brushes
 1. Switch to a Plane3D Tool (Make PolyMesh3D)
