@@ -1,11 +1,14 @@
 # Table Of Content
-- 🖌 [Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes](#-Brushes-Alphas-Insert-Mesh-Brushes-VDM-Brushes-Nano-Meshes-)
 - [General Things To Be Aware Of](#General-Things-To-Be-Aware-Of-)
+- 🖌 [Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes](#-Brushes-Alphas-Insert-Mesh-Brushes-VDM-Brushes-Nano-Meshes-)
 - ⚙ [Configuring UI](#-Configuring-UI-)
 - 💾 [Saving/ Backups/ ZPR vs ZTL](#-Saving-Backups-ZPR-vs-ZTL-)
 - [Using My Interface](#Using-My-Interface-)
 - ❌ [Errors](#-Errors-)
 
+# General Things To Be Aware Of [^](#Table-Of-Content)
+- The workflow between ZBrush and Blender is [here](ZBrush-To-Blender-Workflow)
+- It is good to stay on the left side of the model(right side from the characters perspective). Reason: Mirror and Weld
 
 # 🖌 Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes [^](#Table-Of-Content)
 ## Overview
@@ -150,10 +153,6 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 - [All Michael Pavlovich videos to Nano Meshes](https://www.youtube.com/c/MichaelPavlovich/search?query=Nano%20Mesh)
 
 </details>
-
-# General Things To Be Aware Of [^](#Table-Of-Content)
-- The workflow between ZBrush and Blender is [here](ZBrush-To-Blender-Workflow)
-- It is good to stay on the left side of the model(right side from the characters perspective). Reason: Mirror and Weld
 
 # ⚙ Configuring UI [^](#Table-Of-Content)
 1. Enable `Configure UI` and do changes
