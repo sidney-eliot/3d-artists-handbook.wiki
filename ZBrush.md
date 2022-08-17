@@ -11,7 +11,7 @@
 ## Overview
 Alphas can pull out shapes onto the mesh, VMD _(Vector Displacement Mesh)_ Brushes works similarly just that they allow for overhangs, so much more complex shapes are possible. Insert Mesh brushes place objects on other surfaces, but with some tweaking they can also become insert mesh curve brushes for creating chains, ropes and more. Nano Meshes are similar to insert mesh brushes, just that they place the object on every face, great for creating patterns or things like fishnet stockings.
 
-- All Brushes use the `.zbp` file extension (which stands for ZBrush Preference file)
+- All Brushes use the `.zbp` file extension (which stands for "ZBrush Preference" file)
 - All Alphas use .psd per standard but .png is also fine
 
 ## Brush Save Locations
