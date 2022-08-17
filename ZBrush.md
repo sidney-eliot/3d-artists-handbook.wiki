@@ -50,7 +50,7 @@ A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to c
 </details>
 
 ## Curve Insert Mesh Brush
-**Curve Insert Mesh Brushes** are **Insert Mesh Brushes **that are made in such a way to seamlessly repeat along a stylus stroke (arraying along a stroke). 
+**Curve Insert Mesh Brushes** are **Insert Mesh Brushes** that are made in such a way to seamlessly repeat along a stylus stroke (arraying along a stroke). 
 
 **Curve Insert Mesh Brush** examples:
 ```gql
