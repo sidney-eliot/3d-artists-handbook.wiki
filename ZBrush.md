@@ -29,7 +29,7 @@ Brushes that are put in the Lightbox brush tab are only loaded when selected, th
 ```
 
 ## Insert Mesh Brush
-A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to chose from. These meshes can the be placed on the SubTool or used to perform precisely placed boolean operation of custom shapes on the SubTool.
+A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to chose from. These meshes can the be placed on the SubTool or used to perform precisely placed boolean operations of custom shapes on the SubTool.
 
 **Insert Mesh Brush** examples:
 - Hardsurface Booleans
