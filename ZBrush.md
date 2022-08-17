@@ -50,7 +50,7 @@ A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to c
 </details>
 
 ## Curve Insert Mesh Brush
-**Curve Insert Mesh Brushes** are **Insert Mesh Brushes** that are made in such a way to seamlessly repeat along a stylus stroke (arraying along a stroke). 
+A **Curve Insert Mesh Brush** is a **Insert Mesh Brushes** that is made in such a way to seamlessly repeat along a stylus stroke (arraying along a stroke). 
 
 **Curve Insert Mesh Brush** examples:
 ```gql
@@ -118,8 +118,8 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 
 **Sculpting Brush** examples:
 ```gql
-Clay Strips
-Dam Standard
+- Clay Strips
+- Dam Standard
 ```
 
 <details>
