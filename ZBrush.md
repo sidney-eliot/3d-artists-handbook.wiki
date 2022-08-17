@@ -94,25 +94,6 @@ A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to c
 </details>
 
 
-## Nano Mesh
-
-**Nano Mesh** examples:
-```gql
-- Patterns
-- Fishnet Stockings
-- Nets
-- Clothing Spikes
-```
-
-<details>
-<summary>Creating Custom Nano Meshes</summary>
-
-- [Nano Meshes short](https://www.youtube.com/watch?v=HPmlMD3f4xs) (Michael Pavlovich) 3min
-- [Nano Meshes](https://www.youtube.com/watch?v=wv3uNqr1Rf4) (Michael Pavlovich) 10min
-- [All Michael Pavlovich videos to Nano Meshes](https://www.youtube.com/c/MichaelPavlovich/search?query=Nano%20Mesh)
-
-</details>
-
 ## Alpha Brush
 
 **Alpha Brush** examples:
@@ -150,6 +131,25 @@ Dam Standard
 
 </details>
 
+
+## Nano Mesh
+
+**Nano Mesh** examples:
+```gql
+- Patterns
+- Fishnet Stockings
+- Nets
+- Clothing Spikes
+```
+
+<details>
+<summary>Creating Custom Nano Meshes</summary>
+
+- [Nano Meshes short](https://www.youtube.com/watch?v=HPmlMD3f4xs) (Michael Pavlovich) 3min
+- [Nano Meshes](https://www.youtube.com/watch?v=wv3uNqr1Rf4) (Michael Pavlovich) 10min
+- [All Michael Pavlovich videos to Nano Meshes](https://www.youtube.com/c/MichaelPavlovich/search?query=Nano%20Mesh)
+
+</details>
 
 # General Things To Be Aware Of [^](#Table-Of-Content)
 - The workflow between ZBrush and Blender is [here](ZBrush-To-Blender-Workflow)
