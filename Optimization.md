@@ -6,7 +6,7 @@
 # Performance (Frame Rate) [^](#Table-Of-Content)
 - Use as few materials as possible
 - Use as few texture maps as possible. By using atlas maps to get many small items together in one texture/material/shader
-- Batch a lot of small objects together on run time to reduce drawcall amount. (This has nothing to do with merging object in modeling software)
+- Batch a lot of small objects together on run time to reduce drawcall amount. (This has nothing to do with merging objects in the modeling software)
 - 99% of the scene should use one and the same shader
 - Don't use alpha. 99% of the stuff people use alpha for these days could be done with actual geometry and it would both look better and perform better
 - Use as little transparent stuff as possible (fire for example needs it) 
