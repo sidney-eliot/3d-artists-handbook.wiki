@@ -20,6 +20,18 @@ A `Insert Mesh Brush` is a `Brush` that contains one or multiple meshes to chose
 `Insert Mesh Brush` examples:
 - Hardsurface Booleans
 
+<details>
+<summary>Creating Custom Insert Mesh Brushes</summary>
+
+1. Make the mesh that should become a insert brush
+2. Make sure it's orientation and scale is correct
+3. Save the insert mesh(Brush > Create InsertMesh)
+
+- [All about Insert Mesh Brushes](https://www.youtube.com/watch?v=qwchznvX-jQ)
+- [All about Insert Mesh Curve Brushes](https://www.youtube.com/watch?v=BL46Qnef6N0)
+
+</details>
+
 ## Curve Insert Mesh Brush
 `Curve Insert Mesh Brushes` are `Insert Mesh Brushes` that are made in such a way to seamlessly repeat along a stylus stroke (arraying along a stroke). 
 
@@ -30,16 +42,18 @@ A `Insert Mesh Brush` is a `Brush` that contains one or multiple meshes to chose
 - Bandages
 - Scribe Chisel
 
+<details>
+<summary>Creating Custom Insert Mesh Brushes</summary>
+
+- Delete top and bottom faces so there are no internal faces when it repeats
+
+</details>
+
 ## VDM Brush (Vector Displacement Mesh)
 
-## Nano Mesh Brush
+<details>
+<summary>Creating Custom VDM Brushes</summary>
 
-## Alphas Brush
-
-## Sculpting Brush
----
-
-## Creating Custom VDM Brushes
 1. Switch to a Plane3D Tool (Make PolyMesh3D)
 2. Sculpt desired detail onto plane. Make sure to not touch the borders of the plane, masking them can help. Alternatively one can mask everything except for the borders and use `Morph to Grid` (Tool > Deformation). `Relax Plane Grid` can also help. Also make sure to sculpt onto the plane from the correct direction. Keep on adding in more planes as SubTools with different detail if you want
 3. Select a chisel brush
@@ -51,34 +65,43 @@ A `Insert Mesh Brush` is a `Brush` that contains one or multiple meshes to chose
 - [Making Custom Vector Brushes (Flipped Normals)](https://www.youtube.com/watch?v=jBXs8cUm0CI) 17min
 - [Making Custom Vector Brushes (Pixologic)](https://www.youtube.com/watch?v=FB07uGbFje8) 12min
 
+</details>
 
-## Creating Custom Alphas
+
+## Nano Mesh
+
+<details>
+<summary>Creating Custom Nano Meshes</summary>
+
+- [Nano Meshes short](https://www.youtube.com/watch?v=HPmlMD3f4xs) (Michael Pavlovich) 3min
+- [Nano Meshes](https://www.youtube.com/watch?v=wv3uNqr1Rf4) (Michael Pavlovich) 10min
+- [All Michael Pavlovich videos to Nano Meshes](https://www.youtube.com/c/MichaelPavlovich/search?query=Nano%20Mesh)
+
+</details>
+
+## Alphas Brush
+
+<details>
+<summary>Creating Custom Alpha Brushes</summary>
+
 There are 2 ways of making alphas. The first way is by making them in a 2D software like Photoshop or generating them in software like substance designer. And the second way is by generating them from a 3D mesh.
 
 - [Making Of Alphas in PS for ZBrush](https://www.youtube.com/watch?v=a7CT8MruMcI)
 - [Making Of Alphas in ZBrush](https://www.youtube.com/watch?v=QyMmeoHrWjk)
 
-## Creating Custom Insert Mesh Brushes
-1. Make the mesh that should become a insert brush
-2. Make sure it's orientation and scale is correct
-3. Save the insert mesh(Brush > Create InsertMesh)
 
-- [All about Insert Mesh Brushes](https://www.youtube.com/watch?v=qwchznvX-jQ)
-- [All about Insert Mesh Curve Brushes](https://www.youtube.com/watch?v=BL46Qnef6N0)
+</details>
 
-## Creating Curve Insert Brushes
-- Delete top and bottom faces so there are no internal faces when it repeats
+## Sculpting Brush
 
+<details>
+<summary>Creating Custom Sculpting Brushes</summary>
 
-## Creating Nano Meshes
-- [Nano Meshes short](https://www.youtube.com/watch?v=HPmlMD3f4xs) (Michael Pavlovich) 3min
-- [Nano Meshes](https://www.youtube.com/watch?v=wv3uNqr1Rf4) (Michael Pavlovich) 10min
-- [All Michael Pavlovich videos to Nano Meshes](https://www.youtube.com/c/MichaelPavlovich/search?query=Nano%20Mesh)
-
-## Creating Custom Brushes
 1. Clone a brush
 2. Change it's settings
 3. Save Brush (Brush>Save As) and give it a fitting name
+
+</details>
 
 
 ## Brush Save Locations
