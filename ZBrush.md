@@ -32,6 +32,13 @@ A `Insert Mesh Brush` is a `Brush` that contains one or multiple meshes to chose
 
 ## VDM Brush (Vector Displacement Mesh)
 
+## Nano Mesh Brush
+
+## Alphas Brush
+
+## Sculpting Brush
+---
+
 ## Creating Custom VDM Brushes
 1. Switch to a Plane3D Tool (Make PolyMesh3D)
 2. Sculpt desired detail onto plane. Make sure to not touch the borders of the plane, masking them can help. Alternatively one can mask everything except for the borders and use `Morph to Grid` (Tool > Deformation). `Relax Plane Grid` can also help. Also make sure to sculpt onto the plane from the correct direction. Keep on adding in more planes as SubTools with different detail if you want
