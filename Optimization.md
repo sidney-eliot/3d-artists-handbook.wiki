@@ -4,7 +4,7 @@
 - [Links](#Links-)
 
 # Performance (Frame Rate) [^](#Table-Of-Content)
-Following things will increase performance for real time use, but will also decrease render times.
+Following things will increase performance for real time use.
 
 - Use as few materials as possible
 - Use as few texture maps as possible. By using atlas maps to get many small items together in one texture/ material/ shader
