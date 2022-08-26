@@ -7,7 +7,7 @@
 - ❌ [Errors](#-Errors-)
 
 # General Things To Be Aware Of [^](#Table-Of-Content)
-- The workflow between ZBrush and Blender is [here](ZBrush-To-Blender-Workflow)
+- My workflow between ZBrush and Blender is [here](ZBrush-To-Blender-Workflow)
 - It is good to stay on the left side of the model(right side from the characters perspective). Reason: Mirror and Weld
 
 # 🖌 Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes [^](#Table-Of-Content)
