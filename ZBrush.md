@@ -1,14 +1,14 @@
 # Table Of Content
 - [General Things To Be Aware Of](#General-Things-To-Be-Aware-Of-)
 - 🖌 [Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes](#-Brushes-Alphas-Insert-Mesh-Brushes-VDM-Brushes-Nano-Meshes-)
-- ⚙ [Configuring UI](#-Configuring-UI-)
 - 💾 [Saving/ Backups/ ZPR vs ZTL](#-Saving-Backups-ZPR-vs-ZTL-)
+- ⚙ [Configuring UI](#-Configuring-UI-)
 - [Using My Interface](#Using-My-Interface-)
 - ❌ [Errors](#-Errors-)
 
 # General Things To Be Aware Of [^](#Table-Of-Content)
 - My workflow between ZBrush and Blender is [here](ZBrush-To-Blender-Workflow)
-- It is good to stay on the left side of the model(right side from the characters perspective). Reason: Mirror and Weld
+- It's good to stay on the left side of the model (right side from the characters perspective). _Reason: Mirror and Weld_
 
 # 🖌 Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes [^](#Table-Of-Content)
 ## Overview
@@ -154,18 +154,6 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 
 </details>
 
-# ⚙ Configuring UI [^](#Table-Of-Content)
-1. Enable `Configure UI` and do changes
-2. Then store the UI for yourself somewhere
-3. Finally click `Store Config` so Zbrush starts with that UI
-4. There are situations where ZBrush does not start with your UI, in that case click `Load UI`
-
-The process is the same for Hotkeys and Color Themes.
-
-
-
-
-
 # 💾 Saving/ Backups/ ZPR vs ZTL [^](#Table-Of-Content)
 
 <details>
@@ -222,6 +210,16 @@ Auto saves are saved at
 ```
 
 </details>
+
+
+
+# ⚙ Configuring UI [^](#Table-Of-Content)
+1. Enable `Configure UI` and do changes
+2. Then store the UI for yourself somewhere
+3. Finally click `Store Config` so Zbrush starts with that UI
+4. There are situations where ZBrush does not start with your UI, in that case click `Load UI`
+
+The process is the same for Hotkeys and Color Themes.
 
 
 
