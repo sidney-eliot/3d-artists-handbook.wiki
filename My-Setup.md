@@ -1,7 +1,7 @@
 # Utility Software
 
 - Reference Board: [PureRef](https://www.pureref.com/)
-- Reference Manager (through tags): [Adobe Bridge](https://www.adobe.com/products/bridge.html)
+- Reference Manager (through tags): [Adobe Bridge](https://www.adobe.com/products/bridge.html) (I highly recommend managing your reference art with tags, allot of issues arise with folders)
 - Screenshots: [LightShot](https://app.prntscr.com/en/index.html), [GreenShot](https://getgreenshot.org/), Win + Shift + S, Print key
 - Getting Screen Pixel Color (from ref): [JCPicker](https://annystudio.com/software/colorpicker/), if software has built in screen color picker I use that instead
 - Color Palette Picker: [Coolors](https://coolors.co/), [Adobe Colors](https://color.adobe.com/create/color-wheel)
