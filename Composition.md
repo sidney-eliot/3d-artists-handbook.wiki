@@ -137,7 +137,7 @@ Full frame allows the viewer to focus on what is important and to se more detail
 </details>
 
 ## Negative Space [^](#Focal-Elements-Emphasis-)
-Positive space is subject or point of interest and negative space is the surrounding area. More negative space gives image space to breath and less negative space makes it more claustrophobic. Both can be good or bad depending on what mood the artwork should convey. 
+Positive space is a subject or point of interest and negative space is the surrounding area. More negative space gives the artwork space to breath while less negative space makes it more claustrophobic. Both can be good or bad depending on what kind of mood the artwork should convey. 
 
 - ToDo: Examples
 
