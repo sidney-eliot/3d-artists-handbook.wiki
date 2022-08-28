@@ -96,7 +96,7 @@ A reason why the triangle is so good, is because it's a sturdy shape:
 
 
 
-### Flipped Triangle/ Pyramid
+### Flipped Triangle
 A more dynamic version of the triangle. The triangle can also be tilted which can make it a bit more interesting.
 
 <img src="https://user-images.githubusercontent.com/85735034/182140447-4ab5aba8-4c27-47b5-9893-73ff10393581.png" width="300">
