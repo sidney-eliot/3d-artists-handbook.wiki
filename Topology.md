@@ -155,9 +155,11 @@ These methods are great for the low object but one should be careful of using th
 
 # Retopology
 ## ZRemesher Retopo
-Use ZRemesher during the process but not for the final retopology pass for characters.
+Use ZRemesher during the creation process or for sculpts that are simply for training, but not for the final retopology pass for characters.
 
 There are 2 methods of getting proper results with ZRemesher. Method 1 is to use the `ZRemesherGuides` tool and method 2 is to use PolyPaint.
+
+### ZRemesherGuides Method (Method1):
 
 ### PolyPaint Method (Method2):
 [Video on this method](https://www.youtube.com/watch?v=9kSaJ1b4QZU)
