@@ -8,7 +8,7 @@
 # Where To Texture [^](#Table-Of-Content)
 [Substance Painter](https://www.adobe.com/products/substance3d-designer.html), [Quixel Mixer](https://quixel.com/mixer) and [Marmoset Toolbag](https://marmoset.co/toolbag/texturing/) are the best layer based texturing software. [3D Coat](https://3dcoat.com/), Photoshop, [ZBrush](https://pixologic.com/features/) and Blender as well as Substance Painter are the best for hand painted textures. There is also [Substance Designer](https://www.adobe.com/products/substance3d-designer.html) but that is allot more complex, it's used to make procedural materials. A good alternative to Substance Designer is [Material Maker](https://www.materialmaker.org/).
 
-Don't use Blender shaders nodes to texture models if you want texture maps for the model. This is because currently there is no way of exporting Blenders shader nodes to a proper baker, and baking in Blender is a nightmare.
+Don't use Blender shaders nodes to texture models if you want texture maps for the model. This is because currently there is no way of exporting Blenders shader nodes to a proper bakers, and baking in Blender is a nightmare.
 
 # Layer Based Texturing Resources [^](#Table-Of-Content)
 - [Introduction to Substance Painter](https://www.youtube.com/watch?v=RQ-hRk0WHJ8) (50min)
