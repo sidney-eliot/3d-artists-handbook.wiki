@@ -153,6 +153,19 @@ As one can nicely see here, it has the best result with SubDiv and bevels:
 # Topology Methods
 These methods are great for the low object but one should be careful of using them for the high because SubDiv often doesn't play well with topology that isn't nicely quaded with 4 edge poles. And anyway this is to reduce topology count and that doesn't really matter for the high.
 
+# Retopology
+## ZRemesher Retopo
+Use ZRemesher during the process but not for the final retopology pass for characters.
+
+There are 2 methods of getting proper results with ZRemesher. Method 1 is to use the `ZRemesherGuides` tool and method 2 is to use PolyPaint.
+
+### PolyPaint Method (Method2):
+[Video on this method](https://www.youtube.com/watch?v=9kSaJ1b4QZU)
+1. Polypaint the lines you want ZRemesh to follow (It's good to turn off Tablet Rgb Intensity)
+2. `PolyGroupIt from Paint` with PolyGroupIt Plugin in the ZPlugin tab (default plugin)
+3.(optional) Tessimate SubTool for ZRemesh to go faster
+4. ZRemesh with `KeepGroups` on
+
 # Links
 - https://topologyguides.com/
 
