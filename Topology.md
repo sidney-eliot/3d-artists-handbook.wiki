@@ -168,10 +168,16 @@ There are 2 methods of getting proper results with ZRemesher. Method 1 is to use
 3.(optional) Tessimate SubTool for ZRemesh to go faster
 4. ZRemesh with `KeepGroups` on
 
-# Links
-- https://topologyguides.com/
+# Loops/ Topology Of Characters
+## Loops/ Topology Of the Face
+## Loops/ Topology Of The Body
+## Loops/ Topology Of The Hands
+## Loops/ Topology Of The Feet
 
----
-- https://www.youtube.com/watch?v=5G9ziFbJJmM
-- https://www.youtube.com/watch?v=iuGuxTzA2kY
-- https://www.youtube.com/watch?v=gDT0Pz1UtWM&t=1135s
+# Links
+### Videos
+[EVERYTHING You Need to Know About Topology](https://www.youtube.com/watch?v=6Kt0gW3_kio) (J Hill - 40min) 
+
+
+### Articles
+- https://topologyguides.com/
