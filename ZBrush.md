@@ -2,6 +2,8 @@
 - [General Things To Be Aware Of](#General-Things-To-Be-Aware-Of-)
 - 🖌 [Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes](#-Brushes-Alphas-Insert-Mesh-Brushes-VDM-Brushes-Nano-Meshes-)
 - 💾 [Saving/ Backups/ ZPR vs ZTL](#-Saving-Backups-ZPR-vs-ZTL-)
+- [Poly Paint](#Poly-Paint-)
+- [Rendering](#Rendering-)
 - ⚙ [Configuring UI](#-Configuring-UI-)
 - [Using My Interface](#Using-My-Interface-)
 - ❌ [Errors](#-Errors-)
@@ -211,17 +213,68 @@ Auto saves are saved at
 
 </details>
 
+# Poly Paint [^](#Table-Of-Content)
+### PolyPaint Info
+- Resolution of mesh affects resolution of PolyPaint
+- Clicking the brush icon beside the SubTool will toggle the PolyPaint of that SubTool
+- If the SubTool has no Polypaint on it or PolyPaint is disabled for that SubTool, then the SubTool will adjust to the currently selected color
+- A SubTool can not be PolyPainted on, before it has been filled with a base color
+- DynaMesh will not remove PolyPaint when the paint is visible, it will however remove all materials
+- ZRemesher will completely remove PolyPaint and materials
+- Unlike PolyPaint, Material Paint can either be or not be on a face which makes material transitions rough. Hide transitions, increase mesh detail or turn on Render Materials Blend-Radius
 
+### PolyPaint Setup Process
+1. Select the `Paint` Brush (Or Select the `Standard` brush, set its channel to `Rgb` and disable `Zadd`/ `Zsub`)
+2. Select the `Smooth` brush, disable `Zadd`/`Zsub`
+3. Fill SubTool with base color (Color > FillObject)
+4. Make sure a plain MatCap is selected (Material Tab)
+
+### Paint with materials
+Works the same as color painting.
+
+To paint with materials, switch to the brush channel `M`, fill the object with that material (FillObject) and then you can freely switch to other materials and paint with them.
+
+### Painting Options
+The paint options are in the `Draw`, `Color` and `Stroke` tab. Almost all sculpt options apply to painting as well.
+
+- Color (Color > Color Selector, Clicking on the Main or Secondary Color will open of the color selector window in big)
+- Switch Colors (`SwitchColor` switches between main and secondary color, `Alternate` makes Alt key switch between the 2 colors)
+- Color Picker (C key picks color on screen)
+- Opacity (Draw > Rgb Intensity)
+- Stroke Type (Dots, DragRect, Spray)
+- Brush Alpha
+
+### PolyPaint Links
+- [Polypainting/ Material Painting](https://www.youtube.com/watch?v=eQ7B3Y4aGZY) (Michael Pavlovich - 25min)
 
 # ⚙ Configuring UI [^](#Table-Of-Content)
 1. Enable `Configure UI` and do changes
 2. Then store the UI for yourself somewhere
-3. Finally click `Store Config` so Zbrush starts with that UI
+3. Finally click `Store Config` so ZBrush starts with that UI
 4. There are situations where ZBrush does not start with your UI, in that case click `Load UI`
 
 The process is the same for Hotkeys and Color Themes.
 
+# Rendering [^](#Table-Of-Content)
+### Rendering Info
+- Render is the size of the document
 
+### Render Settings
+- Antialiasing (SPix)
+- Subsurface Scattering (Sss)
+- Shadows
+- AOcclusion
+- Materials Blend-Radius
+- Wax Preview: Only for preview mode
+
+### Further Tweaking Settings
+
+### Lighting
+
+### ZBrush Render Links
+- [Rendering and Exporting](https://www.youtube.com/watch?v=uM-VonmG0jU) (7min)
+- [How to create a stunning CINEMATIC render](https://www.youtube.com/watch?v=HoIRjQdAL3k) (Digital Clay - 9min)
+- [ZBRUSH Rendering to PHOTOSHOP Compositing](https://www.youtube.com/watch?v=g4lxPB25Zp4) (1h 30min)
 
 # Using My Interface [^](#Table-Of-Content)
 My configs are [here](https://github.com/Epicrex/3DArtistsHandbook/tree/main/ZBrush%20Configs), you only need the interface file.
