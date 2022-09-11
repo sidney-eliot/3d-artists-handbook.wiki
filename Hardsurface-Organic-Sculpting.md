@@ -107,46 +107,43 @@ Click the gizmo button (Transform > Gizmo Button) to switch between the transpos
 
 
 # Edge Control [^](#Table-Of-Content)
-Edge control can be achieved through adding bevels/ chamfers, creases or edge loops.
+Edge control can be achieved through adding:
+- Bevels/ Chamfers
+- Creases
+- Edge Loops
 
-## Beveling
-
-### Beveling By Hand
+## Beveling (By Hand)
 Manually beveling gives the best control of the bevel shape and location, but needs good topology as a base.
-#### 🟠 Blender's Bevel
-Bevels in blender have allot of options like custom bevel shapes
-#### ⚪ ZModeler Edge Bevel
-ZModeler Edge Bevel can only do chamfers, with 7 profiles to chose from. (This is meant to be used with Subdiv)
-#### ⚪ Crease Menu Bevel
-(Tool > Geometry > Crease) Similar to the "ZModeler Edge Bevel", just that this places the bevel based on the creases. Remember to remove the crease.
-#### ⚪ Bevel/Chamfer Brush
-Great for quick bevels on models with bad topology
-#### ⚪ Other hard Brushes like hPolish
-Great for organic bevels
 
-### Beveling Dynamically/ Automatically
-#### 🟠 Blender Bevel Modifier
+### 🟠 Blender's Bevel
+Bevels in blender have allot of options like custom bevel shapes
+### ⚪ ZModeler Edge Bevel
+ZModeler Edge Bevel can only do chamfers, with 7 profiles to chose from. (This is meant to be used with Subdiv) (Use `Insert` with `Interactive Elevation` to give bevel an arc)
+### ⚪ Crease Menu Bevel
+(Tool > Geometry > Crease) Similar to the "ZModeler Edge Bevel", just that this places the bevel based on the creases. Remember to remove the crease.
+### ⚪ Bevel/Chamfer Brush
+Great for quick bevels on models with bad topology
+### ⚪ Hard Brushes like hPolish, TrimDynamic
+A sculpting approach to bevels. Makes the bevel look more organic and interesting 
+
+## Beveling (Dynamically/ Automatically)
+### 🟠 Blender Bevel Modifier
 Same as the manual bevel just that edges  for beveling are chosen by angle, vertex groups and so on.
-#### ⚪ Bevel Pro
+### ⚪ Bevel Pro
 (ZPlugin > BevelPro) [Full tutorial on Bevel Pro](https://www.youtube.com/watch?v=6uvPmEqD4nY). Works on terrible topology.
 - Prep: `Fix Mesh`, `Weld Points`
 - Prep: `Polish By Polygroups/ Features` when using DynaMeshed mesh
-#### ⚪ Dynamic Subdiv menu
+### ⚪ Dynamic Subdiv menu
 (Tool > Geometry > Dynamic Subdiv)This menus allows for all kinds of bevel and chamfers
-
-
-|⚪|ZModeler Edge Bevel|Use `Insert` with `Interactive Elevation` to give bevel an arc
-
 
 ## Creasing
 Creases can transfer between ZBrush and Blender. Note that creases in Blender can go from 0% to 100% but ZBrush can only have or not have a crease.
 
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪|ZModeler Edge Crease|
+|⚪🟠|Creasing By Hand|ZBrush: ZModeler Edge Crease, Blender: Shift + E. Quite good in Blender because it has the best edge selection tools
 |⚪|Crease by Polygroups/???|
-|⚪🟠|Simple Polyloop/ Chamfer|
-|🟠|Selection Tools + Crease|Quite good in Blender because it has the best edge selection tools
+|🟠|Crease With Selection Menu|
 
 # Mirroring [^](#Table-Of-Content)
 |Software|Method|Notes
