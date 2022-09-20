@@ -19,7 +19,7 @@
 
 
 # Pitfalls To Watch Out For [^](#Table-Of-Content)
-- Always apply transforms when it makes sense (For example it is good practice apply scale before beveling if possible). However often it makes sense to not apply rotation, so one an quickly go back to a neutral orientation for modeling
+- Always apply transforms in 3D modeling software when it makes sense (For example it is good practice apply scale before beveling if possible). However often it makes sense to not apply rotation, so one an quickly go back to a neutral orientation for modeling
 - Apply all mirrors before rigging
 - Always make sure to remove shrinkwrap offset before applying the modifier
 
