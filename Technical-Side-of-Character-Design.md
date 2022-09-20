@@ -28,7 +28,7 @@
 - The Polycount budget
 - Desired map types
 - The texture Ratio (Mostly 1x1 but sometimes games use different ratios)
-- If a base body below the armor is important (for switching outfits)
+- If a base body below the armor is important (for switching outfits and/or nude senses)
 
 
 # Rundown Of The Optimal Workflow [^](#Table-Of-Content)
