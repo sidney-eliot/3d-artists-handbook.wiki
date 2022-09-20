@@ -39,7 +39,7 @@ Depending on if the model is hardsurface or organic the workflow will look a bit
 3. Bake the high to the low to get maps like normal, ao, curvature, ...
 4. Texture the model
 5. Optionally weight paint, rig and animate it
-6. Render and/or bring into game engine
+6. Render and/or bring into a game engine
 
 All these steps are covered in this wiki.
 
