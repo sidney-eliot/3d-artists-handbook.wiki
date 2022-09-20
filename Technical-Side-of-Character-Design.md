@@ -26,8 +26,8 @@
 # Questions To Ask When Doing Models For Others [^](#Table-Of-Content)
 - What texture resolution to use
 - The Polycount budget
-- Desired Map types
-- The texture dimensions (Mostly 1x1 but sometimes games use different ratios)
+- Desired map types
+- The texture Ratio (Mostly 1x1 but sometimes games use different ratios)
 - If a base body below the armor is important (for switching outfits)
 
 
