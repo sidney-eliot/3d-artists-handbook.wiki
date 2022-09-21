@@ -59,10 +59,10 @@ So 16bit is 250 times bigger than 8bit and 32bit is 15 million times bigger than
 Compression can be lossless or lossy. Lossless allows to reconstruct the original values as is. Lossy compression leverages that the human perception doesn't notice slight quality degradation. It can therefore reach higher compression ratios. Lossless vs lossy does not influence the save speed but compression speeds up save time. 
 
 ## Alpha (Occlusion/ Transparency/ Opacity)
-Straight alpha/ Unassociated alpha/ Un-matted alpha):
+### Straight alpha/ Unassociated alpha/ Un-matted alpha
 - Can't model pixels that are simultaneously emissive and semi-transparent
 
-Premultiplied alpha/ Associated alpha/ Matted alpha
+### Premultiplied alpha/ Associated alpha/ Matted alpha
 - Can store pixels that are simultaneously emissive and semi-transparent
 - Suitable for VFX/Compositing
 
