@@ -40,6 +40,8 @@
 - _**Substance Painter:**_
 - _**ZBrush:**_
 - _**Unreal Engine:**_
+- _**Maya:**_
+- _**3D-Coat:**_
 
 # Factors [^](#Table-Of-Content)
 ## Bit Depth
