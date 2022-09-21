@@ -16,7 +16,7 @@
 - Premultiplied Alpha
 - All render passes
 - 16bit (acceptable quality) | 32bit (increased render time) 
-- PIZ lossless compression (bigger but better quality) | DWAA lossy compression (smaller but worse quality)
+- PIZ variant: lossless compression (bigger but better quality) | DWAA variant: lossy compression (smaller but worse quality)
 
 **TGA:**
 - Small size
