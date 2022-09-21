@@ -67,7 +67,7 @@ Compression can be lossless or lossy. Lossless allows to reconstruct the origina
 - Suitable for VFX/Compositing
 
 ## Comparison
-Take this image with a grain of salt
+⚠ Take this image with a grain of salt
 
 <img src="https://i.imgur.com/9KgTJ1c.png">
 
