@@ -35,7 +35,7 @@
 - Straight Alpha, Premultiplied Alpha
 
 ### Software Support
-- _**Marmoset (Export):**_ TGA(8bit), PNG(8bit, 16bit), PSD (8bit, 16bit, 32bit)
+- _**Marmoset Toolbag (Export):**_ TGA(8bit), PNG(8bit, 16bit), PSD (8bit, 16bit, 32bit)
 - _**Blender:**_ All
 - _**Substance Painter:**_
 - _**ZBrush:**_
