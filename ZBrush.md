@@ -297,14 +297,19 @@ The main thing about this interface is that I made a custom menu with every tool
 # ❌ Errors [^](#Table-Of-Content)
 
 ## "To many items in AllList" error
+
+### Info
+Latest recorded version: ZBrush 2022.0.1
+- Happens when saving .zpr (entire project)
+
 ### Fix
-Save file without history (Isn't a good fix)
+Save file without history, or delete Tools and SubTools you don't need anymore (Isn't a good fix)
 
 ### Cause
 Unknown
 
 ### Possible Cause
-File size to big (started happening around the 2GB mark for me)
+File size to big (started happening around the 2.2 - 2.5GB mark for me)
 
 ### What's Not The Cause
 Amount of SubTools(tested 400), amount of Tools(tested 40), amount of polygons in SubTools(tested 150 mil)
