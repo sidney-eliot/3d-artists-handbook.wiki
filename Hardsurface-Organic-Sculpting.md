@@ -25,6 +25,7 @@ _What isn't covered here is basic polygon modeling, watch videos for that._
 - [Duplicate/ Repeat](#Duplicate-Repeat-)
 - [Split/ Merge](#Split-Merge-)
 - [Cutting](#Cutting-)
+- [Morphing](#Morphing-)
 - [Thickness](#Thickness-)
 - [Reprojection Detail](#Reprojection-Detail-)
 - [Recreating Subdivision Levels](#Recreating-Subdivision-Levels-)
@@ -209,8 +210,28 @@ ToDo
 ### Slice 
 - Creates a clean edge loop through the mesh (and creates a new Polygroup)
 
+# Morphing [^](#Table-Of-Content)
+### ⚪ Morphs
+_(Morph menu is at `Tool > Morph Target`)_
 
 
+After a morph is stored with the `StoreMT` button, new strokes ignore each other. This allows for great use of brushes like chisel, layer and so on.
+
+**Without Morph Target:**
+
+![image](https://user-images.githubusercontent.com/85735034/192107920-138337bf-0afd-4f07-9c81-ac875f14617a.png)
+
+**With Morph Target Stored:**
+
+![image](https://user-images.githubusercontent.com/85735034/192107901-99f646ec-e2aa-4767-b22a-74afa45f5141.png)
+
+
+
+
+# Shape Keys/ Layers
+### 🟠 Shape Keys
+
+### ⚪ Layers
 
 # Thickness [^](#Table-Of-Content)
 |Software|Method|Notes
