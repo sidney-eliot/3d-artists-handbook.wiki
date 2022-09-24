@@ -473,7 +473,7 @@ Organic sculpting is something best learned by simply sculpting and watching oth
 ## Sculpting Tips
 - Try to adjust brush strength as little as possible and instead setup your stylus correctly
 - Don't have the mindset that every sculpt will be a portfolio piece
-- Jump around the sculpt  instead of finishing one are. This has 2 main reasons reason one is one should first get the main shapes correct before moving on to smaller shapes and reasons 2 is if one works on one area one stops seeing mistakes
+- Jump around the sculpt  instead of finishing one area. This has 2 main reasons reason one is one should first get the main shapes correct before moving on to smaller shapes and reasons 2 is, if one works on one area to long, one stops seeing mistakes
 - Regularly check silhouette and proportions by zooming out, moving the head away from the screen and turning on ZBrush's silhouette preview
 
 [How you should Sculpt EVERYTHING](https://www.youtube.com/watch?v=zwn7EZczPjY&list=PLveghVPT3X7ZT_SheZDFm4P7FoCRkuj3M) (J Hill - 27min)
