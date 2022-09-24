@@ -225,9 +225,9 @@ After a morph is stored with the `StoreMT` button, new strokes ignore each other
 
 ![image](https://user-images.githubusercontent.com/85735034/192107901-99f646ec-e2aa-4767-b22a-74afa45f5141.png)
 
+While a morph target is stored one can use the **Morph Brush** to bring back parts of the stored morph. Or in other words, erase strokes after storing the morph.
 
-
-
+Morphs and Layers have great synergy as showcased in this video: https://www.youtube.com/watch?v=8oU7ZnTSkHA
 # Shape Keys/ Layers
 ### 🟠 Shape Keys
 
