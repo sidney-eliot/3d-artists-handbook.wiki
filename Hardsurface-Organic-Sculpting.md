@@ -62,7 +62,7 @@ _What isn't covered here is basic polygon modeling, watch videos for that._
 - [Ryan Kingslien](https://www.youtube.com/c/RyanKingslienVertexSchool/videos)
 - [Pixologic ZBrush](https://www.youtube.com/c/PixologicZBrush) 
 
-# ------ BASIC ACTIONS ------
+# ------ BASIC ACTIONS ------ [^](#Table-Of-Content)
 
 # Adding Basic Shapes [^](#Table-Of-Content)
 |Software|Method|Notes
@@ -335,7 +335,7 @@ Or use the [Sculpt Layers](https://blendermarket.com/products/sculpt-layers)
 </details>
 
 
-# ------ SPECIFIC ACTIONS ------
+# ------ SPECIFIC ACTIONS ------ [^](#Table-Of-Content)
 
 # Diamond Grid [^](#Table-Of-Content)
 Used for fishnet stockings, fences and nets.
