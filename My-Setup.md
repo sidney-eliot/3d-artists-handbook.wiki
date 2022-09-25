@@ -16,7 +16,7 @@ For sculpting/ texturing I use a keyboard in my left hand and my drawing tablet 
 For modeling I use my keyboard, mouse and monitor.
 
 # The Hardware I Use
-- Huion Kamas Pro 22 _(Graphics tablet With Screen - 21.5 inch - 1920x 1080)_
+- Huion Kamas Pro 22 _(Graphics Tablet With Screen - 21.5 inch - 1920x 1080)_
 - 64GB RAM _(Crucial Ballistix - 4 * 16GB - DDR4)_
 - Mechanical Keyboard _(Master keys 730 - 10 key less - Cherry MX Red Switches)_
 - Wireless Mouse _(Basilisk X Hyperspeed)_
