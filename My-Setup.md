@@ -9,6 +9,22 @@
 - Preview all kinds of Image Extensions (supports: .psd/.tga/.tiff/.bmp/+defaults+more): SageThumbs
 - Nightlight for your eyes: [F.Lux](https://justgetflux.com/)
 
+# Project Folder Structure
+Always keep your project files organized. And use the same folder structure among your different projects.
+
+Modeling,sculpting
+   -> Blender
+   -> ZBrush
+   -> Exports
+Ref
+Renders
+Texturing
+   -> MarmosetToolbag
+   ->SubstancePainter
+   ->3DCoat
+
+
+
 # My Setup For Sculpting / Texturing
 For sculpting/ texturing I use a keyboard in my left hand and my drawing tablet with my right hand. Having the 3D software open on the drawing tablet and reference on my main monitor and my mouse close by for when I have to do something on the monitor.
 
