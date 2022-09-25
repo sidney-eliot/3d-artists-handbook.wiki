@@ -6,7 +6,7 @@
 - Getting Screen Pixel Color (from ref): [JCPicker](https://annystudio.com/software/colorpicker/), if the software has a built in screen color picker I use that instead
 - Color Palette Picker: [Coolors](https://coolors.co/), [Adobe Colors](https://color.adobe.com/create/color-wheel)
 - EXR Image Reader: [DJV](https://darbyjohnston.github.io/DJV/)
-- Preview all kinds of Image Extensions(supports: .psd/.tga/.tiff/.bmp/+defaults): SageThumbs
+- Preview all kinds of Image Extensions (supports: .psd/.tga/.tiff/.bmp/+defaults): SageThumbs
 - Nightlight for your eyes: [F.Lux](https://justgetflux.com/)
 
 # My Setup For Sculpting / Texturing
