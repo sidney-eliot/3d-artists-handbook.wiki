@@ -5,9 +5,9 @@
 - Screenshots: [LightShot](https://app.prntscr.com/en/index.html), [GreenShot](https://getgreenshot.org/), Win + Shift + S, Print key
 - Getting Screen Pixel Color (from ref): [JCPicker](https://annystudio.com/software/colorpicker/), if the software has a built in screen color picker I use that instead
 - Color Palette Picker: [Coolors](https://coolors.co/), [Adobe Colors](https://color.adobe.com/create/color-wheel)
-- Nightlight for your eyes: [F.Lux](https://justgetflux.com/)
 - EXR Image Reader: [DJV](https://darbyjohnston.github.io/DJV/)
 - Preview all kinds of Image Extensions(supports: .psd/.tga/.tiff/.bmp/+defaults): SageThumbs
+- Nightlight for your eyes: [F.Lux](https://justgetflux.com/)
 
 # My Setup For Sculpting / Texturing
 For sculpting/ texturing I use a keyboard in my left hand and my drawing tablet with my right hand. Having the 3D software open on the drawing tablet and reference on my main monitor and my mouse close by for when I have to do something on the monitor.
