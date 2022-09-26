@@ -1,9 +1,9 @@
 # Table Of Content
 - [General Things To Be Aware Of](#General-Things-To-Be-Aware-Of-)
 - 🖌 [Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes](#-Brushes-Alphas-Insert-Mesh-Brushes-VDM-Brushes-Nano-Meshes-)
+- 💾 [Saving/ Backups/ ZPR vs ZTL](#-Saving-Backups-ZPR-vs-ZTL-)
 - [Poly Paint](#Poly-Paint-)
 - [Rendering](#Rendering-)
-- 💾 [Saving/ Backups/ ZPR vs ZTL](#-Saving-Backups-ZPR-vs-ZTL-)
 - ⚙ [Configuring UI](#-Configuring-UI-)
 - [Using My Interface](#Using-My-Interface-)
 - ❌ [Errors](#-Errors-)
@@ -157,6 +157,53 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 </details>
 
 
+# 💾 Saving/ Backups/ ZPR vs ZTL [^](#Table-Of-Content)
+### Strategy
+- Save as ZTL every once and a while during the day as well as clicking the QuickSave button before doing risky actions
+- At the end of the day save as ZPR and ZTL
+- If during the day ZBrush crashes use auto saves to get back undo history
+
+If you don't care about history only use ZTL and auto saves. And if you do care about history then still occasionally save as ZTL because it's not to uncommon for ZPR's to get corrupted, not work on other systems/ OS's or newer ZBrush versions.
+
+### ZPR vs ZTL
+- ZPR = Entire Project
+- ZTL = Selected Tool
+
+|Feature|ZPR|ZTL
+|:-:|:-:|:-:
+|Tools|All|Selected Only
+|File Size|Big|Light weight
+|Undo History|✓|
+|Project Settings|✓|
+|Non-Default Materials|✓|
+|Gird Image Reference|✓|
+|Keyframes|✓|
+|Poly Groups|✓|✓
+|Textures, Displacement and Normal Maps|✓|✓
+|Poly Paint|✓|✓
+|Creasing|✓|✓
+|Export Scale/Offset values|✓|✓
+</details>
+
+### Location
+
+Save ZPR
+```
+File > Save As
+```
+Save ZTL
+```
+Tool > Save As
+```
+You can also increase the Quick Save Time
+```
+Preference > QuickSave > Maximum Duration
+``` 
+Auto saves are saved at
+```
+???
+```
+
 # Poly Paint [^](#Table-Of-Content)
 ### PolyPaint Info
 - Resolution of mesh affects resolution of PolyPaint
@@ -214,53 +261,7 @@ The paint options are in the `Draw`, `Color` and `Stroke` tab. Almost all sculpt
 - [ZBRUSH Rendering to PHOTOSHOP Compositing](https://www.youtube.com/watch?v=g4lxPB25Zp4) (1h 30min)
 
 
-# 💾 Saving/ Backups/ ZPR vs ZTL [^](#Table-Of-Content)
 
-### Strategy
-- Save as ZTL every once and a while during the day as well as clicking the QuickSave button before doing risky actions
-- At the end of the day save as ZPR and ZTL
-- If during the day ZBrush crashes use auto saves to get back undo history
-
-If you don't care about history only use ZTL and auto saves. And if you do care about history then still occasionally save as ZTL because it's not to uncommon for ZPR's to get corrupted, not work on other systems/ OS's or newer ZBrush versions.
-
-### ZPR vs ZTL
-- ZPR = Entire Project
-- ZTL = Selected Tool
-
-|Feature|ZPR|ZTL
-|:-:|:-:|:-:
-|Tools|All|Selected Only
-|File Size|Big|Light weight
-|Undo History|✓|
-|Project Settings|✓|
-|Non-Default Materials|✓|
-|Gird Image Reference|✓|
-|Keyframes|✓|
-|Poly Groups|✓|✓
-|Textures, Displacement and Normal Maps|✓|✓
-|Poly Paint|✓|✓
-|Creasing|✓|✓
-|Export Scale/Offset values|✓|✓
-</details>
-
-### Location
-
-Save ZPR
-```
-File > Save As
-```
-Save ZTL
-```
-Tool > Save As
-```
-You can also increase the Quick Save Time
-```
-Preference > QuickSave > Maximum Duration
-``` 
-Auto saves are saved at
-```
-???
-```
 
 # Document Size
 How to get rid of the terrible document border?
@@ -288,9 +289,6 @@ My configs are [here](https://github.com/Epicrex/3DArtistsHandbook/tree/main/ZBr
 For the interface, if the size of the display you use for ZBrush is 1920 x 1080, you are good to go. If not, then you will need to adjust the document size, so you don't have massive gray borders around the 3D viewport ([video about that here](https://www.youtube.com/watch?v=04wFtkdict0)).
 
 The main thing about this interface is that I made a custom menu with every tool in it that is often used sorted into groups. The menu is at the top and called "MyInterface", I recommend giving it some hotkey you will never press and then in the driver settings for your tablet, mapping that hotkey to the back button of your stylus.
-
-
-
 
 
 # ❌ Errors [^](#Table-Of-Content)
