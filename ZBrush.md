@@ -216,19 +216,14 @@ The paint options are in the `Draw`, `Color` and `Stroke` tab. Almost all sculpt
 
 # 💾 Saving/ Backups/ ZPR vs ZTL [^](#Table-Of-Content)
 
-<details>
-<summary>Strategy</summary>
-
+### Strategy
 - Save as ZTL every once and a while during the day as well as clicking the QuickSave button before doing risky actions
 - At the end of the day save as ZPR and ZTL
 - If during the day ZBrush crashes use auto saves to get back undo history
 
 If you don't care about history only use ZTL and auto saves. And if you do care about history then still occasionally save as ZTL because it's not to uncommon for ZPR's to get corrupted, not work on other systems/ OS's or newer ZBrush versions.
-</details>
 
-<details>
-<summary>ZPR vs ZTL</summary>
-
+### ZPR vs ZTL
 - ZPR = Entire Project
 - ZTL = Selected Tool
 
@@ -248,9 +243,7 @@ If you don't care about history only use ZTL and auto saves. And if you do care 
 |Export Scale/Offset values|✓|✓
 </details>
 
-
-<details>
-<summary>Location</summary>
+### Location
 
 Save ZPR
 ```
@@ -268,8 +261,6 @@ Auto saves are saved at
 ```
 ???
 ```
-
-</details>
 
 # Document Size
 How to get rid of the terrible document border?
