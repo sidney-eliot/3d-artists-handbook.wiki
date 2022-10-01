@@ -21,8 +21,8 @@ Ref
 Renders
 Texturing
    -> MarmosetToolbag
-   ->SubstancePainter
-   ->3DCoat
+   -> SubstancePainter
+   -> 3DCoat
 ```
 
 
