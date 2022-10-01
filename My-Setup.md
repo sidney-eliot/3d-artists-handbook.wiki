@@ -12,6 +12,7 @@
 # Project Folder Structure
 Always keep your project files organized. And use the same folder structure among your different projects.
 
+```
 Modeling,sculpting
    -> Blender
    -> ZBrush
@@ -22,7 +23,7 @@ Texturing
    -> MarmosetToolbag
    ->SubstancePainter
    ->3DCoat
-
+```
 
 
 # My Setup For Sculpting / Texturing
