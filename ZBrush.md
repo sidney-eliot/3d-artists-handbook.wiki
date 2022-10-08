@@ -20,18 +20,18 @@ Alphas can pull out shapes onto the mesh, VMD _(Vector Displacement Mesh)_ Brush
 - All Alphas use .psd file extension per default but .png is also fine. Just don't use .jpg
 
 ## Brush Save Locations
-Here your custom brushes are stored, that load on startup into the Brush Menu (B hotkey). Only put brushes in here you use often
+Here `your custom brushes` are stored, that `load on startup` into the Brush Menu (B hotkey). Only put brushes in here you use often
 
 ```php
-.\Zbrush\ZStartup\BrushPresets
+"your program files"\Zbrush\ZStartup\BrushPresets
 ```
-Here the default ZBrush brushes ZBrush ships with are stored, that load on startup into the Brush Menu (B hotkey). Don't touch this folder
+Here the `default ZBrush brushes` ZBrush ships with are stored, that `load on startup` into the Brush Menu (B hotkey). Don't touch this folder
 ```php
-.\ZBrush"Year"\ZData\BrushPresets
+...\ZBrush"Year"\ZData\BrushPresets
 ```
-Brushes that are put in the Lightbox brush tab are only loaded when selected, thus not bloating the project file. Added to that you can create your own folder hierarchy inside the Lightbox brush tab, to organize your brushes.
+Brushes that are put in the `Lightbox` brush tab are only `loaded when selected,` thus not bloating the project file. Added to that you can create your own folder hierarchy inside the Lightbox brush tab, to organize your brushes.
 ```php
-.\Zbrush\ZBrushes
+...\Zbrush\ZBrushes
 ```
 
 ## Insert Mesh Brush
