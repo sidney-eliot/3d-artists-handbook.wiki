@@ -42,6 +42,8 @@
 - _**Unreal Engine:**_
 - _**Maya:**_
 - _**3D-Coat:**_
+- _**Photoshop:**_ 8bit, 16bit, 32bit
+- _**Clip Studio Paint:**_ only 8bit
 
 # Factors [^](#Table-Of-Content)
 ## Bit Depth
