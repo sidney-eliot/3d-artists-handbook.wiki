@@ -110,6 +110,7 @@ A **Curve Insert Mesh Brush** is a **Insert Mesh Brushes** that is made in such 
 
 <details>
 <summary>Fixing Alphas</summary>
+
 ### Sometimes alphas like folds will not just add folds but also dramatically change the surface curvature. There are `2 fixes` to this issue:
 **Fix 1:**
 Change the `MidValue` to somewhere around 50. Or enable `Surface`. In the `Alpha > Modify` menu.
