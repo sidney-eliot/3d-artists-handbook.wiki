@@ -57,6 +57,8 @@ Maximum amount of unique values per channel:
 
 So 16bit is 250 times bigger than 8bit and 32bit is 15 million times bigger than 16bit. Although this doesn't mean that they are by this much bigger file size wise.
 
+However humans can only distinguish between 2 and 10 million colors, so we can't even see all colors of 8 bit.
+
 [Video explaining bit depth](https://www.youtube.com/watch?v=Y-wSHpNJs-8)
 
 ## Compression/ Encoding
