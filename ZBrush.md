@@ -29,7 +29,7 @@ _ZBrush has so many different types of brushes which are never explained and it 
 Though `Normal Brushes` might seem better than `Alphas`, the big advantage to `Alphas` is that they can be used in any software. So you can use your sculpting alpha collection for texturing in other software as well. Added to that it is allot less effort to simply use alphas instead of creating a brush out of every alpha. There is however one quality of life issue with alphas, and that is that one can't have custom images for how the alpha looks like in action. The way I solve this issue is, when I do have preview images of alphas, I have both alpha and preview file in my collection with the same name but a different suffix. This makes the preview appear and directly before the alpha brush.
 
 - All Brushes use the `.zbp` file extension (which stands for "ZBrush Preference" file)
-- All Alphas use .psd file extension per default but .png is also fine. Just don't use .jpg
+- All Alphas use .psd file extension per default but .png/ .exr/ .tiff is just as good. Just don't use .jpg/ .jpeg or any other lossy compression type
 
 ## Brush Save Locations [^](#Table-Of-Content)
 Here `your custom brushes` are stored, that `load on startup` into the Brush Menu (B hotkey). Only put brushes in here you use often
