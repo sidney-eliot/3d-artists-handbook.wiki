@@ -50,7 +50,7 @@ Determines how much information the image can actually hold, which directly infl
 Try to go for 32bit even if you want the final result to be a lower bit depth, correctly converting to lower bit depth is described above. Weather the texture is only for one object or a texture atlas, should not influence which bit depth to choose. Also note that the bit depth gets exponentially bigger.
 
 Maximum amount of unique values per channel:
-- 1bit integer: 2 Tone Values (Black and White)          
+- 1bit integer: 2 Tone Values (Black/0 and White/1)          
 - 8bit Integer: 256 Tone Values (256 Reds x 256 Greens x 256 Blues)
 - 16bit Integer/Float: 65,536 Tone Values
 - 32bit Integer/Float: 4,294,967,295 Tone Values
