@@ -109,7 +109,20 @@ A **Curve Insert Mesh Brush** is a **Insert Mesh Brushes** that is made in such 
 ```
 
 <details>
-<summary>Creating Custom Alpha Brushes</summary>
+<summary>Fixing Alphas</summary>
+### Sometimes alphas like folds will not just add folds but also dramatically change the surface curvature. There are `2 fixes` to this issue:
+**Fix 1:**
+Change the `MidValue` to somewhere around 50. Or enable `Surface`. In the `Alpha > Modify` menu.
+
+**Fix 2:**
+Mostly Fix one is not enough so fix 2 comes in play.
+
+In Photoshop, go to `Filter > Other > High Pass` and reduce the value. Optionally you can also add a levels layer.
+
+</details>
+
+<details>
+<summary>Creating Custom Alphas</summary>
 
 There are 2 ways of making alphas. The first way is by making them in a 2D software like Photoshop or generating them in software like substance designer. And the second way is by generating them from a 3D mesh.
 
