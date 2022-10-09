@@ -57,7 +57,8 @@ Maximum amount of unique values per channel:
 
 So 16bit is 250 times bigger than 8bit and 32bit is 15 million times bigger than 16bit. Although this doesn't mean that they are by this much bigger file size wise.
 
-However humans can only distinguish between 2 and 10 million colors, so we can't even see all colors of 8 bit.
+### So what to choose?
+Humans can only distinguish between 2 and 10 million colors, so we can't even see all colors of 8 bit. This means that a an image exported in 8 bit or 16 bit will always look identical. The ONLY advantage in using anything above 8 bit is for editing photos and only for the process of editing and not the export.
 
 [Video explaining bit depth](https://www.youtube.com/watch?v=Y-wSHpNJs-8)
 
