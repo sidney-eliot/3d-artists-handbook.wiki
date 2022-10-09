@@ -147,6 +147,8 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 ```gql
 - Clay Strips
 - Dam Standard
+- Inflate
+- Grab
 ```
 
 <details>
