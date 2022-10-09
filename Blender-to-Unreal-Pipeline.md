@@ -13,9 +13,9 @@ If the rest pose of the source and target don't quite match up the animations wo
 Correcting the pose includes things like having the elbows bent at the right angle, or having the hand rotation match up
 
 # 1. Install uefy addon/script
-Download the free [uefy lite version](https://www.rakiz.com/uefy-script-lite/) python script or paid [uefy pro version](http://www.rakiz.com/uefy/) python addon. For the `pro version` simply install the addon (version 2.5 and up needed). This will create a new panel called `Uefy Script Panel` located in the `Object Data Properties` tab. For the `lite version`, open it in the scripting tab and click run. It will create the same panel but with less functionality. It is important to know that the `light version` does not dynamically update, so if after running the script the control rig was renamed, the script has to be run again.
+Download the free [uefy lite version](https://www.rakiz.com/uefy-script-lite/) python script or paid [uefy pro version](http://www.rakiz.com/uefy/) python addon. For the `pro version` simply install the addon (version 2.5 and up needed). This will create a new panel called `Uefy Script Panel` located in the `Object Data Properties` tab. For the `lite version`, open it in the scripting tab and click run. It will create the same panel but with less functionality. It is important to know that the `light version` does not dynamically update, so if after running the script the control rig was renamed, the script has to be run again. This process will be possible with both lite and pro, however at some points some more manual effort will be needed with the lite version, when those spots come I will describe how to do it both with pro and lite.
 
-Rigify addon is also needed.
+Rigify addon is also needed. It's shipped with blender. If it isn't already enabled then enable it.
 
 # 2. TODO fill in the blender part
 
