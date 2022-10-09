@@ -50,12 +50,12 @@ Determines how much information the image can actually hold, which directly infl
 Try to go for 32bit even if you want the final result to be a lower bit depth, correctly converting to lower bit depth is described above. Weather the texture is only for one object or a texture atlas, should not influence which bit depth to choose. Also note that the bit depth gets exponentially bigger.
 
 Maximum amount of unique values per channel:
-- 1bit integer: 2 Tone Values (Black/0 and White/1)          
-- 8bit Integer: 256 Tone Values (256 Reds x 256 Greens x 256 Blues = 16.7 Million RGB Values)
-- 16bit Integer/Float: 65,536 Tone Values (65,536 Reds x 65,536 Greens x 65,536 Blues = 281 Trillion RGB Values)
-- 32bit Integer/Float: 4,294,967,295 Tone Values
+- 1bit Image (Integer): `2 Tone Values` -> `Black/0 and White/1   `       
+- 8bit Image (Integer): `256 Tone Values` -> `256 Reds x 256 Greens x 256 Blues` = **`16.7 Million RGB Values`**
+- 16bit Image (Integer/Float): `65,536 Tone Values` -> `65,536 Reds x 65,536 Greens x 65,536 Blues` = **`281 Trillion RGB Values`**
+- 32bit Image (Integer/Float): `4,294,967,295 Tone Values`
 
-So 16bit is 250 times bigger than 8bit and 32bit is 15 million times bigger than 16bit. Although this doesn't mean that they are by this much bigger file size wise.
+So 16bit is 250 times bigger than 8bit and 32bit is 15 million times bigger than 16bit. Though the file size gets progressively bigger, it does not increase by that margin. 
 
 ### So what to choose?
 Humans can only distinguish between 2 and 10 million colors, so we can't even see all colors of 8 bit. This means that a an image exported in 8 bit or 16 bit will always look identical. The ONLY advantage in using anything above 8 bit is for editing photos and only for the process of editing and not the export.
