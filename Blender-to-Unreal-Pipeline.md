@@ -158,7 +158,7 @@ https://www.youtube.com/watch?v=T5pCaj0trAQ
 <details>
 <summary>Open</summary>
 
-Jiggle physic can either by integrated into the animation, simulated or a combination of both. For physics to work the rig needs bones and weight painting for breasts/ but
+Jiggle physic can either be integrated into the animation, simulated or a combination of both. For physics to work the rig needs bones and weight painting for breasts/ but
 
 Resources:
 
