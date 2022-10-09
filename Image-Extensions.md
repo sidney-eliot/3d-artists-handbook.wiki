@@ -50,12 +50,14 @@ Determines how much information the image can actually hold, which directly infl
 Try to go for 32bit even if you want the final result to be a lower bit depth, correctly converting to lower bit depth is described above. Weather the texture is only for one object or a texture atlas, should not influence which bit depth to choose. Also note that the bit depth gets exponentially bigger.
 
 Maximum amount of unique values per channel:
-- 1bit integer: 2 Values                      
-- 8bit Integer: 256 Values
-- 16bit Integer/Float: 65,536 Values
-- 32bit Integer/Float: 4,294,967,295 Values
+- 1bit integer: 2 Tone Values (Black and White)          
+- 8bit Integer: 256 Tone Values (256 Reds x 256 Greens x 256 Blues)
+- 16bit Integer/Float: 65,536 Tone Values
+- 32bit Integer/Float: 4,294,967,295 Tone Values
 
 So 16bit is 250 times bigger than 8bit and 32bit is 15 million times bigger than 16bit. Although this doesn't mean that they are by this much bigger file size wise.
+
+[Video explaining bit depth](https://www.youtube.com/watch?v=Y-wSHpNJs-8)
 
 ## Compression/ Encoding
 Compression can be lossless or lossy. Lossless allows to reconstruct the original values as is. Lossy compression leverages that the human perception doesn't notice slight quality degradation. It can therefore reach higher compression ratios. Lossless vs lossy does not influence the save speed but compression speeds up save time. 
