@@ -1,6 +1,14 @@
 # Table Of Content
 - [General Things To Be Aware Of](#General-Things-To-Be-Aware-Of-)
 - 🖌 [Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes](#-Brushes-Alphas-Insert-Mesh-Brushes-VDM-Brushes-Nano-Meshes-)
+    - [Overview](#Overview-)
+    - [Brush Save Locations](#Brush-Save-Locations-)
+    - [Insert Mesh Brush](#Insert-Mesh-Brush-)
+    - [Curve Insert Mesh Brush](#Curve-Insert-Mesh-Brush-)
+    - [VDM Brush (Vector Displacement Mesh)](#VDM-Brush-Vector-Displacement-Mesh-)
+    - [Alpha Brush](#Alpha-Brush-)
+    - [Sculpting Brush](#Sculpting-Brush-)
+    - [Nano Mesh](#Nano-Mesh-)
 - 💾 [Saving/ Backups/ ZPR vs ZTL](#-Saving-Backups-ZPR-vs-ZTL-)
 - [Poly Paint](#Poly-Paint-)
 - [Rendering](#Rendering-)
@@ -19,7 +27,7 @@ Alphas can pull out shapes onto the mesh, VMD _(Vector Displacement Mesh)_ Brush
 - All Brushes use the `.zbp` file extension (which stands for "ZBrush Preference" file)
 - All Alphas use .psd file extension per default but .png is also fine. Just don't use .jpg
 
-## Brush Save Locations
+## Brush Save Locations [^](#Table-Of-Content)
 Here `your custom brushes` are stored, that `load on startup` into the Brush Menu (B hotkey). Only put brushes in here you use often
 
 ```php
@@ -34,7 +42,7 @@ Brushes that are put in the `Lightbox` brush tab are only `loaded when selected,
 ...\Zbrush\ZBrushes
 ```
 
-## Insert Mesh Brush
+## Insert Mesh Brush [^](#Table-Of-Content)
 A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to chose from. These meshes can the be placed on the SubTool or used to perform precisely placed boolean operations of custom shapes on the SubTool.
 
 **Insert Mesh Brush** examples:
@@ -54,7 +62,7 @@ A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to c
 
 </details>
 
-## Curve Insert Mesh Brush
+## Curve Insert Mesh Brush [^](#Table-Of-Content)
 A **Curve Insert Mesh Brush** is a **Insert Mesh Brushes** that is made in such a way to seamlessly repeat along a stylus stroke (arraying along a stroke). 
 
 **Curve Insert Mesh Brush** examples:
@@ -73,7 +81,7 @@ A **Curve Insert Mesh Brush** is a **Insert Mesh Brushes** that is made in such 
 
 </details>
 
-## VDM Brush (Vector Displacement Mesh)
+## VDM Brush (Vector Displacement Mesh) [^](#Table-Of-Content)
 
 **VDM Brush** examples:
 ```gql
@@ -99,7 +107,7 @@ A **Curve Insert Mesh Brush** is a **Insert Mesh Brushes** that is made in such 
 </details>
 
 
-## Alpha Brush
+## Alpha Brush [^](#Table-Of-Content)
 
 **Alpha Brush** examples:
 ```gql
@@ -110,12 +118,12 @@ A **Curve Insert Mesh Brush** is a **Insert Mesh Brushes** that is made in such 
 
 <details>
 <summary>Fixing Alphas</summary>
+Sometimes alphas like folds will not just add folds but also dramatically change the surface curvature. There are `2 fixes` to this issue:
 
-### Sometimes alphas like folds will not just add folds but also dramatically change the surface curvature. There are `2 fixes` to this issue:
-**Fix 1:**
+### Fix 1
 Change the `MidValue` to somewhere around 50. Or enable `Surface`. In the `Alpha > Modify` menu.
 
-**Fix 2:**
+### Fix 2
 Mostly Fix one is not enough so fix 2 comes in play.
 
 In Photoshop, go to `Filter > Other > High Pass` and reduce the value. Optionally you can also add a levels layer.
@@ -133,7 +141,7 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 
 </details>
 
-## Sculpting Brush
+## Sculpting Brush [^](#Table-Of-Content)
 
 **Sculpting Brush** examples:
 ```gql
@@ -151,7 +159,7 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 </details>
 
 
-## Nano Mesh
+## Nano Mesh [^](#Table-Of-Content)
 
 **Nano Mesh** examples:
 ```gql
