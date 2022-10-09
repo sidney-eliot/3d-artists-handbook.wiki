@@ -52,7 +52,7 @@ Try to go for 32bit even if you want the final result to be a lower bit depth, c
 Maximum amount of unique values per channel:
 - 1bit Image (Integer): `2 Tone Values` -> `Black/0 and White/1   `       
 - 8bit Image (Integer): `256 Tone Values` -> `256 Reds x 256 Greens x 256 Blues` = **`16.7 Million RGB Values`**
-- 16bit Image (Integer/Float): `65,536 Tone Values` -> `65,536 Reds x 65,536 Greens x 65,536 Blues` = **`281 Trillion RGB Values`**
+- 16bit Image (Integer/Float): `65,536 Tone Values`->`65,536 Reds x 65,536 Greens x 65,536 Blues`=**`281 Trillion RGB Values`**
 - 32bit Image (Integer/Float): `4,294,967,295 Tone Values`
 
 So 16bit is 250 times bigger than 8bit and 32bit is 15 million times bigger than 16bit. Though the file size gets progressively bigger, it does not increase by that margin. 
