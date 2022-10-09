@@ -22,6 +22,8 @@
 
 # 🖌 Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes [^](#Table-Of-Content)
 ## Overview [^](#Table-Of-Content)
+ZBrush has so many different types of brushes which are never explained and it can get quite confusing, so here I went through all the different types.
+
 Alphas can pull out shapes onto the mesh, VMD _(Vector Displacement Mesh)_ Brushes works similarly just that they allow for overhangs, so much more complex shapes are possible. Insert Mesh brushes place objects on other surfaces, but with some tweaking they can also become insert mesh curve brushes for creating chains, ropes and more. Nano Meshes are similar to insert mesh brushes, just that they place the object on every face, great for creating patterns or things like fishnet stockings.
 
 - All Brushes use the `.zbp` file extension (which stands for "ZBrush Preference" file)
