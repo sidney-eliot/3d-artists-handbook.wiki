@@ -346,3 +346,5 @@ It makes ZBrush immediately crash the next time you or ZBrush quick/ manual save
 
 ZZZ files are temporary ZBrush files, it's how ZBrush names ZTLs while it's writing into them (saving). When the file extensions stays .ZZZ after the process has finished it means something went wrong while saving and the file is most likely corrupted. The corrupted file is as far as I know unfixable.
 
+# ⚠ Unsorted tips area
+- us dynamic sub d as long as possible to keep the zbrush file small
