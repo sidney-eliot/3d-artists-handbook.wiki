@@ -11,12 +11,12 @@
 
 # General [^](#Table-Of-Content)
 
-I recommend starting every haircut with a base sculpt. Refine this sculpt until the silhouette is close to what you want. After that create the hair with your desired style, keeping true to your sculpted blockout.
+I recommend starting every haircut with a base sculpt. Refine this sculpt until the silhouette is close to what you want. After that create the hair with your desired style, keeping true to your sculpted block out.
 
 # Software Good for Making Hair [^](#Table-Of-Content)
 - [Hair Strand Designer](https://www.artstation.com/marketplace/p/j7PY/hair-strand-designer-v1-68-2-full-perpetual-license-free-demo-and-sample-set) is a great software for creating high quality realistic hair cards quickly. But less so for stylized anime hair for example.
 
-- Blender is a S-Tier tool for creating hair of any style, sience the 3.3 update
+- Blender is a S-Tier tool for creating hair of any style, since the 3.3 update
 
 
 # HAIR CARDS [^](#Table-Of-Content)
@@ -26,7 +26,7 @@ I recommend starting every haircut with a base sculpt. Refine this sculpt until 
 ### Info
 Hair cards, is a hair method where texture maps of hair strands are mapped to a flat hair mesh(including different passes like normals). These textures are then added to planes per material and the planes are then subdivided.
 
-Hair cards are great for games because of it's low topology count and working well with physics/ animation. Used for both super realistic and stylized hair.
+Hair cards are great for games because of its low topology count and working well with physics/ animation. Used for both super realistic and stylized hair.
 
 ### Poly Count
 Vastly depends on hair style, can range from 1k tris to 10k tris. Alloys hair from horizon has 100k tris.
@@ -47,7 +47,7 @@ For hair strands there should be following:
 - (2) **Big Breakup**
 - (2) **Small Breakup**
 - (2) **Transitional Hair** (At the borders, helps connect hair to head)
-- (1-2) **FLyAways** (Wild hair strands, help break silhouette)
+- (1-2) **Flyaways** (Wild hair strands, help break silhouette)
 - (0-1) **Scalp Card** (This is optional because the scalp can also be baked into the head texture, but if you want areas where one sees no hair and directly the skin or want to be more flexible, go with scalp card instead of texture bake)
 
 [Hair card types/ breakup](https://youtu.be/tiuNm7ZD9qw?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=153)
