@@ -10,6 +10,7 @@
 
 # HAIR CARDS [^](#Table-Of-Content)
 ## About Hair Cards
+### Info
 Hair cards, is a hair method where texture maps of hair strands are mapped to a flat hair mesh(including different passes like normals). These textures are then added to planes per material and the planes are then subdivided.
 
 Hair cards are great for games because of it's low topology count and working well with physics/ animation. Used for both super realistic and stylized hair.
@@ -20,9 +21,6 @@ Vastly depends on hair style, can range from 1k tris to 10k tris. Alloys hair fr
 ### Industry Examples
 
 ## Creating Hair Cards
-
-<details>
-<summary>Creating Hair Cards</summary>
 
 ### Different Ways To Make Hair
 There are a couple of ways of getting hair cards. The easiest is to look for pre made ones. Another good way is to use software like [Hair strand Designer](https://www.artstation.com/marketplace/p/j7PY/hair-strand-designer-v1-67-5-full-perpetual-license-free-demo-and-sample-set). Software like this creates all different maps for you. The last and most time costly way is to use particle systems to create hair and then to render some of the maps and use PS or other software to generate the others.
@@ -101,13 +99,11 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 - Make sure to turn off all form of color correction (Blender: Color Management, Compositor)
 - Place a flat colored neutral gray(#7F7F7F) background behind the hair (this is done to help the anti-aliasing by bouncing softer light and thus producing crisper edges)
 
-<details>
-<summary>Links</summary>
+### Links to Creating Hair Cards
 
 - [Rendering setup procedurally (Daniel Bystedt)](https://youtu.be/oqjKMd9CYI4?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=1297)
 - [Rendering setup](https://youtu.be/db7Xfg_oSYE?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=735)
 - [Rendering setup](https://www.youtube.com/watch?v=_WbNUly6EYM&list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&index=18)
-</details>
 
 
 ### Creating The Different Texture Maps
@@ -115,12 +111,8 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 - [Creating maps Substance Painter](https://youtu.be/6xBMcnx2Kkk?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=120)
 - [Full Process](https://www.youtube.com/watch?v=u6IP74f8pBo&list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&index=32)
 
-</details>
-
 ## Placing Hair Cards
 
-<details>
-<summary>Placing Hair Cards</summary>
 
 <details>
 <summary>Texture map setup in Blender</summary>
@@ -151,8 +143,6 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 - Never extrude the hair card only add new detail in with loop cuts
 - Keep a UV window open and try to make all faces in UV space have equal sizes
 - Try to have hair cards not clip through each other
-
-</details>
 
 
 # STYLIZED HAIR (Curves/ Arrays) [^](#Table-Of-Content)
