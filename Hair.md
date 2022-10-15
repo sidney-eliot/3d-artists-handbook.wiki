@@ -1,4 +1,6 @@
 # Table Of Content
+- [General](#general-)
+- [Software Good for Making Hair](#Software-Good-for-Making-Hair-)
 - [Hair Cards](#HAIR-CARDS-)
 - [Curve Hair](#STYLIZED-HAIR-Curves-Arrays-)
 - [Sculpted Hair](#SCULPTED-HAIR-)
@@ -7,6 +9,14 @@
 
 **My [**Playlist**](https://www.youtube.com/playlist?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu) for all kinds of hair methods**.
 
+# General [^](#Table-Of-Content)
+
+I recommend starting every haircut with a base sculpt. Refine this sculpt until the silhouette is close to what you want. After that create the hair with your desired style, keeping true to your sculpted blockout.
+
+# Software Good for Making Hair [^](#Table-Of-Content)
+- [Hair Strand Designer](https://www.artstation.com/marketplace/p/j7PY/hair-strand-designer-v1-68-2-full-perpetual-license-free-demo-and-sample-set) is a great software for creating high quality realistic hair cards quickly. But less so for stylized anime hair for example.
+
+- Blender is a S-Tier tool for creating hair of any style, sience the 3.3 update
 
 
 # HAIR CARDS [^](#Table-Of-Content)
@@ -152,9 +162,9 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 
 # STYLIZED HAIR (Curves/ Arrays) [^](#Table-Of-Content)
 ## About
-## How to use
-<details>
-<summary>How to use</summary>
+_... empty for now_
+
+## How to Create Stylized Hair _in Blender_
 
 - To control the hair one can use bezier curves or path curves
 - Enable Curve Handles
@@ -165,23 +175,20 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 - Lower Curve and circle curve resolution to around 3 and use sub d mod on the hair curve
 - Make sure to use resolution increase instead of SubDiv on Bevel Profile object for hair curve
 
-</details>
-
 # SCULPTED HAIR [^](#Table-Of-Content)
 ## About sculpted hair
-Fully Sculpted hair is fine as final hair but where it really shines is as as a base/ block out for all other hair types
-## How to use
+Fully Sculpted hair is ok method for final hair but where it really shines is as as a base/ block out for all other hair creations methods. Always first sculpt a blockout of the haircut, until the silhouette is  correct.
 
 # PARTICLE SYSTEM HAIR [^](#Table-Of-Content)
 ## About Particle Hair
-Particle Hair can be very time consuming and frustrating to make, as well as no being the best option for games. However it is useful for making hair cards. Particle hair is great if the hair will be involved in allot of physics actions like wind blowing around the hair.
+Particle Hair can be very time consuming and frustrating to make, as well as no being the best option for games. However it is useful for making hair cards. Particle hair is great if the hair will be involved in allot of physics actions like wind blowing the hair around.
 
-Following software support particle hair: Blender, Marmoset Toolbag (XGen), Maya(XGen), Unreal Engine
+Though partical hair is currently not game friendly, that definitely can chnage in the future, it's the hair method which has the most space to improve and become easier to use.
 
-## Particle hair in blender
+_Following software support particle hair:_ Blender, Marmoset Toolbag (XGen), Maya(XGen), Unreal Engine
 
-<details>
-<summary>Particle hair in blender</summary>
+## Particle Hair in Blender _(pre 3.3)_
+
 
 - Add part of head to vertex group
 - Subdivide particle close to scalp with root select and +
@@ -193,8 +200,6 @@ Following software support particle hair: Blender, Marmoset Toolbag (XGen), Maya
 
 Children:
 - Change Clump and roughness
-
-</details>
 
 # Resources [^](#Table-Of-Content)
 ### Finished hair styles
