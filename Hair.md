@@ -1,5 +1,4 @@
 # Table Of Content
-
 - [Hair Cards](#HAIR-CARDS-)
 - [Curve Hair](#STYLIZED-HAIR-Curves-Arrays-)
 - [Sculpted Hair](#SCULPTED-HAIR-)
@@ -8,7 +7,11 @@
 
 **My Different Hair Creation Methods** [**Playlist**](https://www.youtube.com/playlist?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu)
 
+
+
 # HAIR CARDS [^](#Table-Of-Content)
+
+
 ## About Hair Cards
 ### Info
 Hair cards, is a hair method where texture maps of hair strands are mapped to a flat hair mesh(including different passes like normals). These textures are then added to planes per material and the planes are then subdivided.
@@ -19,13 +22,15 @@ Hair cards are great for games because of it's low topology count and working we
 Vastly depends on hair style, can range from 1k tris to 10k tris. Alloys hair from horizon has 100k tris.
 
 ### Industry Examples
+_... empty for now_
+
+
 
 ## Creating Hair Cards
-
 ### Different Ways To Make Hair
 There are a couple of ways of getting hair cards. The easiest is to look for pre made ones. Another good way is to use software like [Hair strand Designer](https://www.artstation.com/marketplace/p/j7PY/hair-strand-designer-v1-67-5-full-perpetual-license-free-demo-and-sample-set). Software like this creates all different maps for you. The last and most time costly way is to use particle systems to create hair and then to render some of the maps and use PS or other software to generate the others.
 
-### What To Put On The Hair Card
+### What to Put On the Hair Card
 The hair card contains the hair but also eyebrows and eyelashes.
 For hair strands there should be following:
 - (1) **Main Hard**
@@ -86,14 +91,14 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 ### Flow
 2D vector maps similar to normal maps. However, unlike normal maps, the data is not representing a surface normal but instead a general flow from one direction to another. This can create many effects, but for hair it's used for anisotropy highlights.
 
-
 </details>
-
 
 ### Videos on Creating Texture Maps for Hair Cards
 - [Creating maps](https://youtu.be/tiuNm7ZD9qw?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=1015)
 - [Creating maps Substance Painter](https://youtu.be/6xBMcnx2Kkk?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=120)
 - [Full Process](https://www.youtube.com/watch?v=u6IP74f8pBo&list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&index=32)
+
+
 
 ## Placing Hair Cards
 
@@ -130,7 +135,7 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 
 ## Hair Card Hair Rendering
 
-### Things To Check Before Rendering
+### Things to Check Before Rendering
 - Use a clean studio HDRI and no other light sources. Rotate the HDRI so that the main light source is coming from the other side of the camera
 - Make sure the camera resolution is 2048 x 2048 or 4096 x 4096
 - Render with the correct image extension (more about that [here](https://github.com/Epicrex/3DArtistsHandbook/wiki/0.4_Texture-Maps_Theory))
