@@ -5,7 +5,7 @@
 - [Particle System Hair](#PARTICLE-SYSTEM-HAIR-)
 - [Resources](#Resources-)
 
-**My Different Hair Creation Methods** [**Playlist**](https://www.youtube.com/playlist?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu)
+**My [**Playlist**](https://www.youtube.com/playlist?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu) for all kinds of hair methods**.
 
 
 
