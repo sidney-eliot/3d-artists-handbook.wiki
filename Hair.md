@@ -89,18 +89,8 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 
 </details>
 
-### Things To Check Before Rendering
-- Use a clean studio HDRI and no other light sources. Rotate the HDRI so that the main light source is coming from the other side of the camera
-- Make sure the camera resolution is 2048 x 2048 or 4096 x 4096
-- Render with the correct image extension (more about that [here](https://github.com/Epicrex/3DArtistsHandbook/wiki/0.4_Texture-Maps_Theory))
-- Do not render with transparent background (the alpha texture is for that)
-- Try to keep the render settings high
-- In Blender use Cycles. In Maya use Renderman or Arnlod
-- Make sure to turn off all form of color correction (Blender: Color Management, Compositor)
-- Place a flat colored neutral gray(#7F7F7F) background behind the hair (this is done to help the anti-aliasing by bouncing softer light and thus producing crisper edges)
 
-
-### Creating The Different Texture Maps
+### Videos on Creating Texture Maps for Hair Cards
 - [Creating maps](https://youtu.be/tiuNm7ZD9qw?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=1015)
 - [Creating maps Substance Painter](https://youtu.be/6xBMcnx2Kkk?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=120)
 - [Full Process](https://www.youtube.com/watch?v=u6IP74f8pBo&list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&index=32)
@@ -138,7 +128,19 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 - Keep a UV window open and try to make all faces in UV space have equal sizes
 - Try to have hair cards not clip through each other
 
-## Hair Card Related Tutorials
+## Hair Card Hair Rendering
+
+### Things To Check Before Rendering
+- Use a clean studio HDRI and no other light sources. Rotate the HDRI so that the main light source is coming from the other side of the camera
+- Make sure the camera resolution is 2048 x 2048 or 4096 x 4096
+- Render with the correct image extension (more about that [here](https://github.com/Epicrex/3DArtistsHandbook/wiki/0.4_Texture-Maps_Theory))
+- Do not render with transparent background (the alpha texture is for that)
+- Try to keep the render settings high
+- In Blender use Cycles. In Maya use Renderman or Arnlod
+- Make sure to turn off all form of color correction (Blender: Color Management, Compositor)
+- Place a flat colored neutral gray(#7F7F7F) background behind the hair (this is done to help the anti-aliasing by bouncing softer light and thus producing crisper edges)
+
+### Videos on Hair Card Hair Rendering
 - [Rendering setup procedurally (Daniel Bystedt)](https://youtu.be/oqjKMd9CYI4?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=1297)
 - [Rendering setup](https://youtu.be/db7Xfg_oSYE?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=735)
 - [Rendering setup](https://www.youtube.com/watch?v=_WbNUly6EYM&list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&index=18)
