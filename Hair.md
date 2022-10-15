@@ -112,12 +112,12 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 
 <details>
 <summary>Texture map setup in Marmoset</summary>
-
+... empty for now
 </details>
 
 <details>
 <summary>Texture map setup in Unreal</summary>
-
+... empty for now
 </details>
 
 ### Placing Strategies
