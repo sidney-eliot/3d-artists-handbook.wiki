@@ -18,6 +18,7 @@ I recommend starting every haircut with a base sculpt. Refine this sculpt until 
 
 - Blender is a S-Tier tool for creating hair of any style, since the 3.3 update
 
+- XGen is a hair Maya hair engine good for making particle hair
 
 # HAIR CARDS [^](#Table-Of-Content)
 
