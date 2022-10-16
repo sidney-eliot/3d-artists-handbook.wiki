@@ -1,4 +1,8 @@
 # Table Of Content
+
+**My [**Playlist**](https://www.youtube.com/playlist?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu) for all kinds of hair methods**.
+
+
 - [General](#general-)
 - [Software Good for Making Hair](#Software-Good-for-Making-Hair-)
 - [Hair Cards](#HAIR-CARDS-)
@@ -7,7 +11,6 @@
 - [Particle System Hair](#PARTICLE-SYSTEM-HAIR-)
 - [Resources](#Resources-)
 
-**My [**Playlist**](https://www.youtube.com/playlist?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu) for all kinds of hair methods**.
 
 # General [^](#Table-Of-Content)
 
