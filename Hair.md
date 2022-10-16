@@ -1,6 +1,6 @@
 # Table Of Content
 
-**My [**PLAYLIST**](https://www.youtube.com/playlist?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu) for all kinds of hair methods**.
+**My [**YT PLAYLIST**](https://www.youtube.com/playlist?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu) for all kinds of hair methods**.
 
 
 - [General](#general-)
