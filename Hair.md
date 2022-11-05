@@ -27,13 +27,27 @@ I recommend starting every haircut with a base sculpt. Refine this sculpt until 
 
 
 # SCULPTED HAIR [^](#Table-Of-Content)
-## About sculpted hair
+### Sculpted Hair Examples
+<img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_sculpted_004.png" width="250"/>
+<img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_sculpted_001.png" width="350"/>
+<img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_sculpted_002.png" width="350"/>
+<br>
+
+<img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_sculpted_005.1.png" width="300"/>
+<img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_sculpted_005.2.png" width="300"/>
+<img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_sculpted_003.png" width="600"/>
+
+### About sculpted hair
 Fully Sculpted hair is great method for the final hair but where it really shines is as a base/ block out for all other hair creations methods. Always first sculpt a block out of the haircut, until the silhouette is  correct.
 
 **[Sculpting Hair Playlist](https://www.youtube.com/playlist?list=PLveghVPT3X7bAL5O02HQ6Y_ESsW26t1wK)**
 
 
 # HAIR CARDS [^](#Table-Of-Content)
+### Hair Card Hair Examples
+<img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_card_001.png" width="400"/>
+<img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_card_002.png" width="400"/>
+<img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_card_003.png" width="400"/>
 
 
 ## About Hair Cards
