@@ -5,9 +5,9 @@
 
 - [General](#general-)
 - [Software Good for Making Hair](#Software-Good-for-Making-Hair-)
+- [Sculpted Hair](#SCULPTED-HAIR-)
 - [Hair Cards](#HAIR-CARDS-)
 - [Curve Hair](#STYLIZED-HAIR-Curves-Arrays-)
-- [Sculpted Hair](#SCULPTED-HAIR-)
 - [Particle System Hair](#PARTICLE-SYSTEM-HAIR-)
 - [Resources](#Resources-)
 
@@ -22,6 +22,16 @@ I recommend starting every haircut with a base sculpt. Refine this sculpt until 
 - Blender is a S-Tier tool for creating hair of any style, since the 3.3 update
 
 - XGen is a hair Maya hair engine good for making particle hair
+
+
+
+
+# SCULPTED HAIR [^](#Table-Of-Content)
+## About sculpted hair
+Fully Sculpted hair is great method for the final hair but where it really shines is as a base/ block out for all other hair creations methods. Always first sculpt a block out of the haircut, until the silhouette is  correct.
+
+**[Sculpting Hair Playlist](https://www.youtube.com/playlist?list=PLveghVPT3X7bAL5O02HQ6Y_ESsW26t1wK)**
+
 
 # HAIR CARDS [^](#Table-Of-Content)
 
@@ -179,13 +189,9 @@ _... empty for now_
 - Lower Curve and circle curve resolution to around 3 and use sub d mod on the hair curve
 - Make sure to use resolution increase instead of SubDiv on Bevel Profile object for hair curve
 
-# SCULPTED HAIR [^](#Table-Of-Content)
-## About sculpted hair
-Fully Sculpted hair is great method for the final hair but where it really shines is as a base/ block out for all other hair creations methods. Always first sculpt a block out of the haircut, until the silhouette is  correct.
-
 # PARTICLE SYSTEM HAIR [^](#Table-Of-Content)
 ## About Particle Hair
-Particle Hair can be very time consuming and frustrating to make, as well as no being the best option for games. However it is useful for making hair cards. Particle hair is great if the hair will be involved in allot of physics actions like wind blowing the hair around.
+Particle Hair can be very time consuming and frustrating to make, as well as not being the best option for games. However it is useful for making hair cards. Particle hair is great if the hair will be involved in allot of physics actions like wind blowing the hair around.
 
 Though partical hair is currently not game friendly, that definitely can chnage in the future, it's the hair method which has the most space to improve and become easier to use.
 
