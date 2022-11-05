@@ -181,7 +181,7 @@ _... empty for now_
 
 # SCULPTED HAIR [^](#Table-Of-Content)
 ## About sculpted hair
-Fully Sculpted hair is ok method for final hair but where it really shines is as as a base/ block out for all other hair creations methods. Always first sculpt a blockout of the haircut, until the silhouette is  correct.
+Fully Sculpted hair is great method for the final hair but where it really shines is as a base/ block out for all other hair creations methods. Always first sculpt a block out of the haircut, until the silhouette is  correct.
 
 # PARTICLE SYSTEM HAIR [^](#Table-Of-Content)
 ## About Particle Hair
