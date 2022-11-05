@@ -54,7 +54,7 @@ For hair strands there should be following:
 - (1-2) **Flyaways** (Wild hair strands, help break silhouette)
 - (0-1) **Scalp Card** (This is optional because the scalp can also be baked into the head texture, but if you want areas where one sees no hair and directly the skin or want to be more flexible, go with scalp card instead of texture bake)
 
-[Hair card types/ breakup](https://youtu.be/tiuNm7ZD9qw?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=153)
+[Video to Hair Card types/ breakup](https://youtu.be/tiuNm7ZD9qw?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=153)
 
 ### Needed Texture Maps
 The textures that are most essential are: Alpha, Color, Normal, AO, Gradient
