@@ -4,7 +4,7 @@
 
 
 - [General](#general-)
-- [Software Good for Making Hair](#Software-Good-for-Making-Hair-)
+- [Good Software for Making Hair](#Good-Software-for-Making-Hair-)
 - [Sculpted Hair](#SCULPTED-HAIR-)
 - [Hair Cards](#HAIR-CARDS-)
 - [Curve Hair](#STYLIZED-HAIR-Curves-Arrays-)
