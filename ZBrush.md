@@ -252,6 +252,19 @@ or
 - Unlike PolyPaint, Material Paint can either be or not be on a face, which makes material transitions rough. To reduce this issue: Hide transitions, increase mesh detail or turn on Render Materials Blend-Radius
 - ToDo: Figure out how reprojection plays with poly paint
 
+### Working With Color
+Use the pre-installed ZColor plugin `ZPlugin > ZColor`. 
+- To get all settings, expand the window downwards
+- To Create a new palette `File > New`
+- To Save your palette `File > Save`
+- To add to your palette, drag from the lower color field onto any color on your screen. Then right click the lower color field and `Add to Swatches `
+- The position of colors in the swatch is adjustable
+- `Set Color` will set your color in ZBrush
+- `Direct Mode` (triangle button) will automatically set your color in ZBrush when you select a color from the swatch
+- `Fill Object mode` (paint bucket button) fills the selected SubTool with the selected ZColor color
+
+ZColor doc [here](http://docs.pixologic.com/user-guide/zbrush-plugins/zcolor/).
+
 ### PolyPaint Setup Process
 1. Select the `Paint` Brush (Or Select the `Standard` brush, set its channel to `Rgb` and disable `Zadd`/ `Zsub`)
 2. Select the `Smooth` brush, disable `Zadd`/`Zsub`
