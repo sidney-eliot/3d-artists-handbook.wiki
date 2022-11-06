@@ -263,7 +263,7 @@ Use the pre-installed ZColor plugin `ZPlugin > ZColor`.
 - To **delete** colors from the palette, right click delete colors (will only work when Direct mode is off)
 - `Set Color` will set your color in ZBrush
 - `Direct mode` (triangle button) will automatically set your color in ZBrush when you select a color from the swatch
-- `Fill Object mode` (paint bucket button) fills the selected SubTool with the selected ZColor color
+- `Fill Object mode` (paint bucket button) fills the selected SubTool with the selected ZColor color (Fill Object mode synergizes with Direct Mode)
 
 ZColor doc [here](http://docs.pixologic.com/user-guide/zbrush-plugins/zcolor/).
 
