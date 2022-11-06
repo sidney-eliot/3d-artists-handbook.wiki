@@ -260,10 +260,10 @@ Use the pre-installed ZColor plugin `ZPlugin > ZColor`.
 - To **save** your palette `File > Save`
 - To **name** colors within the palette, double click beside the color
 - To **re-position** colors within the palette, drag them up and down
-- To **delete** colors from the palette, right click delete colors (will only work when Direct mode is off)
+- To **delete** colors from the palette, right click delete colors _(will only work when Direct mode is off)_
 - `Set Color` will set your color in ZBrush
 - `Direct mode` (triangle button) will automatically set your color in ZBrush when you select a color from the swatch
-- `Fill Object mode` (paint bucket button) fills the selected SubTool with the selected ZColor color (Fill Object mode synergizes with Direct Mode)
+- `Fill Object mode` (paint bucket button) fills the selected SubTool with the selected ZColor color _(Fill Object mode synergizes with Direct Mode)_
 
 ZColor doc [here](http://docs.pixologic.com/user-guide/zbrush-plugins/zcolor/).
 
