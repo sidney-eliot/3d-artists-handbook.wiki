@@ -247,9 +247,10 @@ or
 - Clicking the brush icon beside the SubTool will toggle the PolyPaint (Colorize) of that SubTool. Shift clicking the icon will do that for all SubTools
 - If the SubTool has no Polypaint on it or PolyPaint is disabled for that SubTool, then the SubTool will adjust to the currently selected color
 - A SubTool can't be PolyPainted on, before it has been filled with a base color
-- DynaMesh will not remove PolyPaint when the paint is visible, it will however remove all materials
+- DynaMesh will not remove PolyPaint **as long as the paint is visible**, it will however remove all materials
 - ZRemesher will completely remove PolyPaint and materials
-- Unlike PolyPaint, Material Paint can either be or not be on a face which makes material transitions rough. Hide transitions, increase mesh detail or turn on Render Materials Blend-Radius
+- Unlike PolyPaint, Material Paint can either be or not be on a face, which makes material transitions rough. To reduce this issue: Hide transitions, increase mesh detail or turn on Render Materials Blend-Radius
+- ToDo: Figure out how reprojection plays with poly paint
 
 ### PolyPaint Setup Process
 1. Select the `Paint` Brush (Or Select the `Standard` brush, set its channel to `Rgb` and disable `Zadd`/ `Zsub`)
