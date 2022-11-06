@@ -10,6 +10,7 @@
     - [Sculpting Brush](#Sculpting-Brush-)
     - [Nano Mesh](#Nano-Mesh-)
 - 💾 [Saving/ Backups/ ZPR vs ZTL](#-Saving-Backups-ZPR-vs-ZTL-)
+- [Check Silhouette](#Check-Silhouette-)
 - [Poly Paint](#Poly-Paint-)
 - [Rendering](#Rendering-)
 - ⚙ [Configuring UI](#-Configuring-UI-)
@@ -231,6 +232,14 @@ Auto saves are saved at
 ```
 ???
 ```
+
+
+# Check Silhouette [^](#Table-Of-Content)
+- Open Thumbnail Window and Turn on Silhouette `Preferences > Thumbnail`
+
+or
+
+- Switch to the `Flat Color` MatCap (SubTools need PolyPaint for this to work properly)
 
 # Poly Paint [^](#Table-Of-Content)
 ### PolyPaint Info
