@@ -258,6 +258,7 @@ Use the pre-installed ZColor plugin `ZPlugin > ZColor`.
 - To **create** a new palette `File > New`
 - To **add** to your palette, drag from the lower color field onto any color on your screen. Then right click the lower color field and `Add to Swatches `
 - To **save** your palette `File > Save`
+- To **name** colors within the palette, double click beside the color
 - The position of colors in the swatch is adjustable
 - `Set Color` will set your color in ZBrush
 - `Direct Mode` (triangle button) will automatically set your color in ZBrush when you select a color from the swatch
