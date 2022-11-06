@@ -267,6 +267,8 @@ Use the pre-installed ZColor plugin `ZPlugin > ZColor`.
 
 ZColor doc [here](http://docs.pixologic.com/user-guide/zbrush-plugins/zcolor/).
 
+- To sample color within ZBrush use C
+
 ### PolyPaint Setup Process
 1. Select the `Paint` Brush (Or Select the `Standard` brush, set its channel to `Rgb` and disable `Zadd`/ `Zsub`)
 2. Select the `Smooth` brush, disable `Zadd`/`Zsub`
