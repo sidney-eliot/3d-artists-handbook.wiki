@@ -192,7 +192,7 @@ Resources:
 
 
 # WHAT'S NEXT?
-The next section (not done yet) will cover how to actually use your animation ready character, either for animations/ still renders or as a player controlled character in Unreal Engine 5. 
+The next section (not done yet) will cover how to actually use the animation ready character, either for animations/ still renders or as a player controlled character in Unreal Engine 5. 
 
 # ⚠ Sort in ⚠
 
