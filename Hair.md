@@ -38,7 +38,7 @@ I recommend starting every haircut with a base sculpt. Refine this sculpt until 
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_sculpted_003.png" width="600"/>
 
 ### About sculpted hair
-Fully Sculpted hair is great method for the final hair but where it really shines is as a base/ block out for all other hair creations methods. Always first sculpt a block out of the haircut, until the silhouette is  correct.
+Sculpting is great method for the final hair but where it really shines is as a base/ block out for all other hair creations methods. Make it a habit to first sculpt a block out of the haircut until the silhouette is correct, and to use that as a shape guide.
 
 **[Sculpting Hair Playlist](https://www.youtube.com/playlist?list=PLveghVPT3X7bAL5O02HQ6Y_ESsW26t1wK)**
 
@@ -161,7 +161,7 @@ Can be used for parallax displacement mapping to give the hair more depth, or ju
 ### Placing Strategies
 - It often helps to sculp a sphere of the rough shape of the hairstyle to be able to place the hair cards easier
 - Start with a base to cover the scalp and then start designing the hair. Another way to do this to bake hair into the head texture map so that the scalp is not bare skin
-- When placing the hair it is fine to move the hair both in object and edit mode
+- When placing the hair it's fine to move the hair both in object and edit mode
 - When placing the hair card slowly start adding loops horizontally and vertical. Curving the mesh around the head is important and makes this method really look good, flat hair card meshes will result in bad looking hair
 
 ### Things to watch out for
@@ -205,9 +205,9 @@ _... empty for now_
 
 # PARTICLE SYSTEM HAIR [^](#Table-Of-Content)
 ## About Particle Hair
-Particle Hair can be very time consuming and frustrating to make, as well as not being the best option for games. However it is useful for making hair cards. Particle hair is great if the hair will be involved in allot of physics actions like wind blowing the hair around.
+Particle Hair can be very time consuming and frustrating to make, as well as not being the best option for Real-Time use. It can however be quite useful for making hair cards. Particle hair especially shines with a Hyper-Realistic art style and when the hair will be involved in allot of physics heavy actions like wind, fighting and other hair interactions.
 
-Though partical hair is currently not game friendly, that definitely can chnage in the future, it's the hair method which has the most space to improve and become easier to use.
+Though particle hair is currently not that Real-Time friendly, that definitely will change soon, it's the hair method which has the most space to improve and become easier to use.
 
 _Following software support particle hair:_ Blender, Marmoset Toolbag (XGen), Maya(XGen), Unreal Engine
 
