@@ -14,7 +14,7 @@ There are different types of topology which depend on use case.
 
 ### For Real Time Use (Games Industry):
 
-First their is the high res mesh. This mesh has to play nice with SubDiv, bevels and other modifiers that the mesh needs to utilize. It's only used for baking and as a base for the retopology of the low res mesh. Then there is the low res mesh, the low res mesh is the game ready topology and needs to be optimized, and doesn't have to work with modifiers (SubDiv, bevels).
+First there's the high res mesh. This mesh has to play nice with SubDiv, bevels and other modifiers that the mesh needs to utilize. It's only used for baking and as a base for the retopology of the low res mesh. Then there's the low res mesh, the low res mesh is the game ready topology and needs to be optimized, and doesn't have to work with modifiers (SubDiv, bevels).
 
 
 ### For Pre Rendered Content (Films Industry):
@@ -76,21 +76,21 @@ topology by [Andrew Hodgson](https://www.artstation.com/andrewhodgson/blog)
 ### What Are Poles
 Poles also called stars consist of two types: `N-Poles (3 edges)` and `E-Poles (5+ edges)`.
 
-A pole is a set of edges that merge into a single vertex. Avoiding poles with six or more edges on a curved surfaces is something that you should incorporate into your modeling workflow. It is best practice to try to avoid poles when modeling.
+A pole is a set of edges that merge into a single vertex. Avoiding poles with six or more edges on a curved surfaces is something that you should incorporate into your modeling workflow. The best practice is to try to avoid poles when modeling.
 
 ### When Do Poles Happen
 - (E) When extruding
-- (E) When using triangles and Ngons (it is possible to integrate them without poles)
+- (E) When using triangles and Ngons (it's possible to integrate them without poles)
 - (N) At edges (a cube for example has 8 N-Poles)
 - (N) Surfaces with greater than 90° angle to connecting
 
 A good way to find poles is to use selection tools or to add a SubDiv which will immediately reveal all poles as super dense topology areas
 
 ### Pole Conclusion
-Poles can create shading issues when animating and and will result in problems when using SubDiv modifiers. Poles also create uneven topology density when subdividing. 3/5 edge poles should appear sparingly. 6 and more should ideally never appear except for on flat surfaces and only when there is no other way. To avoid poles one simply has to redo the topology at that spot. However often the pole is needed and can then be relocated.
+Poles can create shading issues when animating and and will result in problems when using SubDiv modifiers. Poles also create uneven topology density when subdividing. 3/5 edge poles should appear sparingly. 6 and more should ideally never appear except for on flat surfaces and only when there's no other way. To avoid poles one simply has to redo the topology at that spot. However often the pole is needed and can then be relocated.
 
 ### Placing/ Relocating Poles
-Good spots for poles are hidden areas, like under the armpit, between the legs and so on. Other criteria for good poles is how curved the surface is the less curved the better for a pole. It is also important to move poles away from heavy deformation areas. Instead of dealing with poles when they are a problem it is good to anticipate them and plan their locations. It's relatively easy to judge where poles happen by looking at where the mayor topology flows intersect each other. When poles do happen they can also be relocated:
+Good spots for poles are hidden areas, like under the armpit, between the legs and so on. Other criteria for good poles is how curved the surface is the less curved the better for a pole. It's also important to move poles away from heavy deformation areas. Instead of dealing with poles when they're a problem, it's good to anticipate them and plan their locations. It's relatively easy to judge where poles happen by looking at where the mayor topology flows intersect each other. When poles do happen they can also be relocated:
 <details>
 <summary>Example</summary>
 
