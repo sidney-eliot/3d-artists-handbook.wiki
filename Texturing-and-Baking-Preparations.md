@@ -26,7 +26,7 @@
 - Try to strategically use SubDiv modifiers, they will allot of the times be the cause for badly baked edges. For pieces that don't play a big role in the silhouette SubDiv is fine
 - When possible try to have as many mesh pieces that aren't connected as the high, connected as the low. This will reduce poly count, increase texture space and make weight painting/ animating so much easier
 - Delete all polys that aren't seen, sometimes this means adding in a bit of extra cuts to remove more faces. `Some Extra Cuts < More Texture Space`
-- Triangulate the high mesh and make sure the low has no Ngons. Every software triangulates differently so Triangulating in the modeling software instead of auto triangulation in marmoset will avoid issues (If you are using Maya, you may want to lock the mesh normals first, as the mesh normals change upon triangulation). This however comes with the con of not being able to nicely showcase the wireframe. So one should only Triangulate the high. When you notice quads on the low are triangulating badly manually triangulate those quads in the modeling software
+- Triangulate the high mesh and make sure the low has no Ngons. Every software triangulates differently so Triangulating in the modeling software instead of auto triangulation in Marmoset will avoid issues (If you are using Maya, you may want to lock the mesh normals first, as the mesh normals change upon triangulation). This however comes with the con of not being able to nicely showcase the wireframe. So one should only Triangulate the high. When you notice quads on the low are triangulating badly manually triangulate those quads in the modeling software
 
 ### Floaters
 - Floaters create AO map height offset (makes AO map look bad around floater)
@@ -66,9 +66,9 @@ After UV unwrapping, select the seams and mark them as sharp edges. This works f
 #### Organic:
 
 ### -> BAKING CAGE
-The cage helps for ray casting to know from where to cast the rays and when to kill the ray. The cage should extend far enough to cover the highest points of the high poly mesh. The cage is almost always a bigger/ solidified version of the low and should never be done by hand if the baker doesn't generate a cage for you then that baker is not a good baker. Making cages is not hard but when working with many objects it's a complete waste of time. Marmoset and Substance generate cages, bakers like blender and maya currently do not. 
+The cage helps for ray casting to know from where to cast the rays and when to kill the ray. The cage should extend far enough to cover the highest points of the high poly mesh. The cage is almost always a bigger/ solidified version of the low and should never be done by hand if the baker doesn't generate a cage for you then that baker isn't a good baker. Making cages isn't hard but when working with many objects it's a complete waste of time. Marmoset and Substance generate cages, bakers in Blender and Maya currently don't. 
 
-Sometimes however with more complex objects the generated cage will not work, then one can either:
+Sometimes however with more complex objects the generated cage won't work, then one can either:
 - Hand paint the cage distance
 - Import a custom cage
 - Split the object into separate parts
@@ -79,11 +79,11 @@ More in the [UV](UV-Unwrapping) page
 
 
 # Naming Conventions [^](#Table-Of-Content)
-The name indicates the low and high match however it does not indicate what is put on the same atlas, that depends on what was exported together in the same file. Numbers can be added to match more highs with a low. Use batch renamer to rename objects.
+The name indicates the low and high match however it doesn't indicate what is put on the same atlas, that depends on what was exported together in the same file. Numbers can be added to match more highs with a low. Use batch renamer to rename objects.
 - Needs to end with ```..._low``` or can also be ```..._low_...``` (Marmoset)
 - Not case sensitive
-- 1/01/001 all works as long as it is consistent
-- Adding no number is fine if there is only one low/ high
+- 1/01/001 all works as long as it's consistent
+- Adding no number is fine if there's only one low/ high
 
 ```
 Armor_high_001 
@@ -97,7 +97,7 @@ Armor_low_002 (mostly the low will only have one piece)
 # Color ID Mapping [^](#Table-Of-Content)
 This is a convenience step which makes masking easier and more precise. Though this step saves time, it sometimes doesn't because of having to fiddle with masking the colors, for more organic models hand panting masks often is faster an gives the same results. 
 
-Make sure the color Id map only has flat colors, so no anti aliasing. If the baker doesn't support that, substance painter has a tolerance slider for the id map which is ok as a last resort. 
+Make sure the color Id map only has flat colors, so no anti aliasing. If the baker doesn't support that, Substance Painter has a tolerance slider for the id map which is fine as a last resort. 
 
 ### Method 1 (Materials)
 Assign different materials to parts of the topology, color can be blank for all. Then import into baker/ texturing software, make sure to have export materials on. For this method the Object ID map needs to be baked (Marmoset)
@@ -106,7 +106,7 @@ Assign different materials to parts of the topology, color can be blank for all.
 Select faces in edit mode, then switch to vertex paint mode and toggle mask selected faces. Then press Shift + K to fill with selected color. To keep colors consistent, add them to the vertex color palette.
 
 # Materials [^](#Table-Of-Content)
-- The high object needs a blank material, however bakers like marmoset will do this for you
+- The high object needs a blank material, however bakers like Marmoset will do this for you
 - Remove all materials from both low and high before export. Alternatively one can also delete them in the baker or disable material export
 
 # Extra [^](#Table-Of-Content)
