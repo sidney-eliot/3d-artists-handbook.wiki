@@ -156,5 +156,5 @@ Left Bad | Right Good
 
 ### Making Base Color Map
 - Chose a resolution (That has a factor of 2: 1, 2, 4,...)
-- UV wnwrap the object
+- UV unwrap the object
 
