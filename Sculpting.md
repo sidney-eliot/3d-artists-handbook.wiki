@@ -17,7 +17,7 @@ More in other sections about workflow, it doesn't differ that much to that of ZB
 
 # Settings
 ## Focal Length
-(N>View>Focal Length) 
+(N > View > Focal Length) 
 
 A focal length of 35 or 50 is normal, something like 80 or 100 could however be better if you want to be able to see more detail. 
 ```
@@ -36,14 +36,14 @@ Chose a clay like matcap that makes it easy to see things like crevices in the m
 
 ## Brushes Settings
 - Front Faces only
-- Size Pressure>Off
-- Unified Radius>Off
-- Strength Pressure>On
-- Unified Strength>Off
-- Scrape>Tool Settings>Falloff>Constant
+- Size Pressure = Off
+- Unified Radius = Off
+- Strength Pressure = On
+- Unified Strength = Off
+- Scrape > Tool Settings > Falloff = Constant
 
 # Some Great Addons for Sculpting
 - Brush Manager
 - Sculpt Layers (Import ZBrush SubDiv levels)
-- Sculpt/Paint wheel (Easy access to sculpting tools)
+- Sculpt/Paint Wheel (Easy access to sculpting tools through selection wheel)
 
