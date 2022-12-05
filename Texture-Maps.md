@@ -90,7 +90,7 @@ color space:
 ### Mask
 ```
 known as: Mask, Control map, Utility map
-contains: grayscale or only black and white (depending on the purpose)
+contains: grayscale or only black and white (Depending on the purpose)
 controls: It has no set purpose, can control anything
 more info: It can be used for many things like for example and alpha map 
 with only a black and white state that decides if something is rendered, or for tattoos/body paint.
@@ -155,6 +155,6 @@ Left Bad | Right Good
 #### Removal  method 2
 
 ### Making Base Color Map
-- Chose a resolution (that has a factor of 2: 1, 2, 4,...)
+- Chose a resolution (That has a factor of 2: 1, 2, 4,...)
 - UV wnwrap the object
 
