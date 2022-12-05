@@ -17,7 +17,7 @@ The reason why GoZ/[GoB](https://github.com/JoseConseco/GoB/releases) is so good
 ### Things To Be Aware Of
 - SubTool history is kept when re-importing an object into ZBrush
 - If you rename an object sent from ZBrush to Blender, and send it back to ZBrush it will not overwrite the SubTool but create a new one. This can sometimes be desired
-- Currently (as of version 3.5.85) GoB does not use ZBrush's export offset
+- Currently (As of version 3.5.85) GoB does not use ZBrush's export offset
 - Origin does not matter when exporting to ZBrush. The relation from the object volume to the world origin is what matters
 - To get the desired size for exporting instead of changing the unit size, you should change the GoB addon export scale inside of Blender
 
@@ -37,23 +37,23 @@ The reason why GoZ/[GoB](https://github.com/JoseConseco/GoB/releases) is so good
 
 # General Things To Be Aware Of [^](#Table-Of-Content)
 
-- It is impossible to have Ngons in ZBrush. ZBrush only works with tris and quads (ZBrush can convert Ngons at import)
+- It's impossible to have Ngons in ZBrush. ZBrush only works with tris and quads (ZBrush can convert Ngons at import)
 
 # Units/ Size [^](#Table-Of-Content)
 ### About Units
-ZBrush works with a generic/their own unit system which is called units. It is important that the entire model is always around the size of `2 units cubed` (XYZ size). Don't be to specific about this however 5 units is still fine. Staying close to this size helps tools, brushes and DynaMesh to work properly.
+ZBrush works with a generic/their own unit system which is called units. It's important that the entire model is always around the size of `2 units cubed` (XYZ size). Don't be to specific about this however 5 units is still fine. Staying close to this size helps tools, brushes and DynaMesh to work properly.
 
 ### Viewing Units/ Size
-There are 2 ways of viewing the units of SubTools. Either in the Size tab (Tool>Geometry>Size), or by using the legacy transpose tool. The legacy transpose tool will show a different units value than the size tab because it calculates `Units Size * Export Scale` instead of `Units Size`. Use booth depending on what value you want
+There are 2 ways of viewing the units of SubTools. Either in the Size tab (Tool > Geometry > Size), or by using the legacy transpose tool. The legacy transpose tool will show a different units value than the size tab because it calculates `Units Size * Export Scale` instead of `Units Size`. Use booth depending on what value you want
 
 ### Changing Units/ Size
 Units can be changed through a multitude of ways:
 
-- The Gizmo tool has the ability to scale one or every Subtool at once, combining that with changing the location from which the scale is performed makes it a good option
+- The Gizmo Tool has the ability to scale one or every SubTool at once, combining that with changing the location from which the scale is performed makes it a good option
 
-- The `Unify` button (Tool>Deformation) will set the selected SubTool's units as close as possible to 2 units cubed, as well as resetting the location. It is possible to repeat this action to all other SubTool with the `Repeat To Other` button (Tool>Deformation), this will however often result in not desired results
+- The `Unify` button (Tool > Deformation) will set the selected SubTool's units as close as possible to 2 units cubed, as well as resetting the location. It's possible to repeat this action to all other SubTool with the `Repeat To Other` button (Tool > Deformation), this will however often result in not desired results
 
-- Probably the best way is to use the `Size` slider (Tool>Deformation) which will scale the selected SubTool. To nicely scale down all other SubTools use the `Repeat To Other` button (Tool>Deformation)
+- Probably the best way is to use the `Size` slider (Tool > Deformation) which will scale the selected SubTool. To nicely scale down all other SubTools use the `Repeat To Other` button (Tool > Deformation)
 
 Most of these methods will also work for correcting the location. Another great tool for correcting location is the `Set To Ground` in the `Macro` tab. It only works for one SubTool however.
 
@@ -62,7 +62,7 @@ Most of these methods will also work for correcting the location. Another great 
 ### Primary and Secondary center points
 ZBrush has a primary center point and a secondary center point. The primary center point is the World Center, and is locked to the X-0 Y-0 Z-0 point. The secondary center point is the floor, it has the X and Z axis locked to 0, but the Y(up) axis can freely move.
 
-The floor dynamically reposition to always be below to the lowest point of the lowest SubTool when floor `elv` is set to `-1`(Draw>Elv). When Floor `elv` is set to `0`, then the floor has all axis locked to 0 0 0 and stops dynamically adjusting, making the floor always be at the World Center. Dynamic floor is great for quickly doing changes like extending the leg size. Because ZBrush currently has no good way of quickly placing the entire Tool on the floor at World Center, one should use dynamic floor.
+The floor dynamically reposition to always be below to the lowest point of the lowest SubTool when floor `elv` is set to `-1`(Draw > Elv). When Floor `elv` is set to `0`, then the floor has all axis locked to 0 0 0 and stops dynamically adjusting, making the floor always be at the World Center. Dynamic floor is great for quickly doing changes like extending the leg size. Because ZBrush currently has no good way of quickly placing the entire Tool on the floor at World Center, one should use dynamic floor.
 
 ### What's the difference between the two
 - Mirror actions will always look at the World Center
@@ -70,7 +70,7 @@ The floor dynamically reposition to always be below to the lowest point of the l
 
 
 # Export Scale/ Offset [^](#Table-Of-Content)
-Export Scale is a multiplier for the scale the model exports as. Distance offset does the same just for location. Both are located at Tool>Export. If it exports into Blender as
+Export Scale is a multiplier for the scale the model exports as. Distance offset does the same just for location (Both are located at Tool > Export). If it exports into Blender as
 - Export scale of 0 is a unset value and acts the same as export scale of 1
 - Export scales/ offsets are individual for every Tool
 - A SubTool of `2 units` with a `export scale of 0/1` will import into Blender as `2m`
@@ -88,4 +88,4 @@ Videos covering this:
 # Manual Exporting/ Importing [^](#Table-Of-Content)
 ZBrush works best with FBX. OBJ/ Extended OBJ can't export things like polygroups. Also, importing OBJ's will merge all objects into one SubTool, FBX imports every object as a separate SubTool.
 
-Let's say manually we import an object into ZBrush that is 1.8m high. ZBrush will make it's units as close to 2 as possible so one can nicely work with it, the important thing however is that it will change the export scale for that object to for this example 0.8. It will also properly adjust the offset values. This is done so when exported back to the original application the model came from, the scale and location stays preserved.
+Let's say manually we import an object into ZBrush that's 1.8m high. ZBrush will make it's units as close to 2 as possible so one can nicely work with it, the important thing however is that it will change the export scale for that object to for this example 0.8. It will also properly adjust the offset values. This is done so when exported back to the original application the model came from, the scale and location stays preserved.
