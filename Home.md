@@ -9,7 +9,7 @@ I'm a self taught artist. I know just how hard it can be, having to piece togeth
 ~
 </details>
 
-This is probably best suited for intermediate and advanced 3D artist's. If you are a 2D artist look [here](#all-relevant-things-from-this-handbook-for-2d-artists). My 3D workflow mostly consists of following software: [`Blender`](https://www.blender.org/features/), [`ZBrush`](https://pixologic.com/), [`Marmoset`](https://marmoset.co/toolbag/), [`Substance Painter`](https://www.adobe.com/products/substance3d-painter.html), [`Photoshop`](https://www.adobe.com/products/photoshop.html) and [`Unreal`](https://www.unrealengine.com/en-US/features). So this handbook will cover workflows in said software, however a lot is software independent.
+This is probably best suited for intermediate and advanced 3D artist's. If you're a 2D artist look [here](#all-relevant-things-from-this-handbook-for-2d-artists). My 3D workflow mostly consists of following software: [`Blender`](https://www.blender.org/features/), [`ZBrush`](https://pixologic.com/), [`Marmoset`](https://marmoset.co/toolbag/), [`Substance Painter`](https://www.adobe.com/products/substance3d-painter.html), [`Photoshop`](https://www.adobe.com/products/photoshop.html) and [`Unreal`](https://www.unrealengine.com/en-US/features). So this handbook will cover workflows in said software, however a lot is software independent.
 
 If you don't understand a term give the [Glossary](Technical-Terms) a visit.
 
