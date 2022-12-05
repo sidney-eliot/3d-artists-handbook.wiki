@@ -8,7 +8,7 @@ There are three commonly used color models digital artists use: HSV, HSL and RGB
 ### About
 RGB stands for Red, Blue, Green. An example of a RGB value is: 16,139,216. Every number group represents one color channel, 139 being the blue channel. Every color channel can range from 0-255. The amount of RGB colors are capped at 16777216.
 ### When to use
-Use is for quick color picking, colors that won't be final. Using RGB color model should be avoided, because it is very hard to select harmonious colors
+Use is for quick color picking, colors that won't be final. Using RGB color model should be avoided, because it's very hard to select harmonious colors
 
 ## HSV/ HSL
 ### About
@@ -23,11 +23,11 @@ HSV stands for Hue, Saturation, Value where as HSL stands for Hue, Saturation, L
 </details>
 
 ### When to use
-For 2D art and hand painted textures this is pretty much always the best choice, because of being able to easily select different tints/shades of a color. But it is also good for any other color picking. The choice between HSV vs HSL is a thing of preference, though HSV is probably the more popular one.
+For 2D art and hand painted textures this is pretty much always the best choice, because of being able to easily select different tints/shades of a color. But it's also good for any other color picking. The choice between HSV vs HSL is a thing of preference, though HSV is probably the more popular one.
 
 ## Hex
 ### About
-A hex color is is like RGB. The syntax is #RRGGBB, so green would be #00FF00. 00 means none of that channel and FF means 255 of that channel (0,1,...9,A,...F). It is also possible to store alpha in hex with following syntax #RRGGBBAA, so green with alpha would be #00FF0012. The A can only range from 0-100.
+A hex color is like RGB. The syntax is #RRGGBB, so green would be #00FF00. 00 means none of that channel and FF means 255 of that channel (0,1,...9,A,...F). It's also possible to store alpha in hex with following syntax #RRGGBBAA, so green with alpha would be #00FF0012. The A can only range from 0-100.
 ### When to use
 HEX is almost only used for copying a color per values from A to B
 
@@ -67,7 +67,7 @@ HEX is almost only used for copying a color per values from A to B
 
 # Color Synergy
 Colors which, when combined or mixed, cancel each other out or boost a one of the colors.
-One of the things it is used for is to make things stand out.
+One of the things it's used for is to make things stand out.
 
 ## Official Synergy Types
 A great place to create these synergies and understand how they work is [Adobe's color picker](https://color.adobe.com/create/color-wheel).
@@ -117,14 +117,14 @@ COLOR|RGB|HEX
 - Changes the Saturation
 
 #### Tone
-- Or produced by both Tinting and Shading (because white + black is gray)
+- Or produced by both Tinting and Shading (Because white + black is gray)
 
 
 #### terms to cover
 colorfulness, saturation, purity, intensity, luminance
 
 ### Saturation
-Saturation is changed by tint, shade and tone. Saturation is the purity/ intensity/ brilliance of a color. The higher the saturation of a color, the more vivid/ intense it is. The lower a color’s saturation, the closer it is to pure gray on the grayscale. Also chroma
+Saturation is changed by tint, shade and tone. Saturation is the purity/ intensity/ brilliance of a color. The higher the saturation of a color, the more vivid/ intense it's. The lower a color’s saturation, the closer it's to pure gray on the grayscale. Also chroma
 
 ### Brilliance/Brightness
 Brilliance judged relative to the maximum brightness possible, where as brightness is relative to the brightness of a similarly illuminated white object.
