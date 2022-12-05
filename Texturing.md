@@ -6,9 +6,9 @@
 - [Texturing In 3D Coat](#Texturing-In-3D-Coat-)
 
 # Where To Texture [^](#Table-Of-Content)
-[Substance Painter](https://www.adobe.com/products/substance3d-designer.html), [Quixel Mixer](https://quixel.com/mixer) and [Marmoset Toolbag](https://marmoset.co/toolbag/texturing/) are the best layer based texturing software. [3D Coat](https://3dcoat.com/), Photoshop, [ZBrush](https://pixologic.com/features/) and Blender as well as Substance Painter are the best for hand painted textures. There is also [Substance Designer](https://www.adobe.com/products/substance3d-designer.html) but that is allot more complex, it's used to make procedural materials. A good alternative to Substance Designer is [Material Maker](https://www.materialmaker.org/).
+[Substance Painter](https://www.adobe.com/products/substance3d-designer.html), [Quixel Mixer](https://quixel.com/mixer) and [Marmoset Toolbag](https://marmoset.co/toolbag/texturing/) are the best layer based texturing software. [3D Coat](https://3dcoat.com/), Photoshop, [ZBrush](https://pixologic.com/features/) and Blender as well as Substance Painter are the best for hand painted textures. There's also [Substance Designer](https://www.adobe.com/products/substance3d-designer.html) but that is allot more complex, it's used to make procedural materials. A good alternative to Substance Designer is [Material Maker](https://www.materialmaker.org/).
 
-Don't use Blender shaders nodes to texture models if you want texture maps for the model. This is because currently there is no way of exporting Blenders shader nodes to a proper baker, and baking in Blender is a nightmare.
+Don't use Blender shaders nodes to texture models if you want texture maps for the model. This is because currently there's no way of exporting Blenders shader nodes to a proper baker, and baking in Blender is a nightmare.
 
 # Layer Based Texturing Resources [^](#Table-Of-Content)
 - [Introduction to Substance Painter](https://www.youtube.com/watch?v=RQ-hRk0WHJ8) (50min)
@@ -33,7 +33,7 @@ Start by creating a new file.
   - If one uses UDIMs the setting must be toggled here
 
 ## Quick Bake maps
-After importing the model into substance the maps need to be baked so materials can use them. In the baking menu make sure to change the Color ID map to Vertex Colors or Material Color. Also disable all maps that have already been baked in marmoset.
+After importing the model into Substance Painter the maps need to be baked, so materials can use them. In the baking menu make sure to change the Color ID map to Vertex Colors or Material Color. Also disable all maps that have already been baked in Marmoset.
 
 
 ## Masking
@@ -44,7 +44,7 @@ After importing the model into substance the maps need to be baked so materials 
 - Selecting in the viewport is done by clicking LMB or by holding and pulling LMB. This can also be inversed with ctrl. One can also deselect all but the selected by alt clicking in the right sub menu. Other selection options are also located under the three lines at the top of the right sub menu.
 - There are different mask types: By Mesh Names, by UV Tiles/ UDIMs
 - The number in front of the geometry mask icon indicates the amount of objects that are visible in the mask
-- Non destructive, so when one paint on a area and then disables it the painted data is not lost
+- Non destructive, so when one paint on a area and then disables it the painted data isn't lost
 - To exit, click on the layer
 - With the hide/ ignore excluded geometry button in the top bar all other objects will be hidden from viewport and UV space (Alt + h)
 
