@@ -1,9 +1,9 @@
 # Overview
-Here I will cover all possible ways to achieve general and specific tasks. There is no reason to only stick to Blender or ZBrush, thanks to GoB/ GoZ one can send selected parts of the model between them both with one click. Other software to consider using would be Fusion 360 and Maya.
+This section covers all possible ways to achieve general and specific modeling/ sculpting tasks. There's no reason to only stick to Blender or ZBrush, thanks to GoB/ GoZ one can send selected parts of the model between both software with one click. Other software to consider using for the modeling and sculpting stages would be: Fusion 360, Maya and Marvelous Designer (I'll most likely add them into this page at some point, when I get more familiar with them)
 
-I will use 🟠 to indicate that is a Blender action and ⚪ that it's a ZBrush action. (Who knows maybe I'll also add Maya into here at some point)
+**I'll use** 🟠 **to indicate that it's a Blender action and** ⚪ **that it's a ZBrush action.**
 
-Even though allot is possible in both of these software, you should still be using ZBrush for the bulk of the work because it's faster and allows for more creative.
+Even though allot is possible in both of these software, you should still be using ZBrush for the bulk of the work because it's faster and allows for more creativity.
 
 _What isn't covered here is basic polygon modeling, watch videos for that._
 
@@ -103,7 +103,7 @@ Click the gizmo button (Transform > Gizmo Button) to switch between the transpos
 |⚪🟠|**Z:** ZRemesher/ **B:** Quad Remesher Addon|The best auto retopology tool. Quad Remesher is a blender addon made by the maker of ZRemesher
 |⚪🟠|**Z:** DynaMesh/ **B:** Remesh|Great for early stages of sculpting. Blenders Remesh takes very long and yields not the best of results. Both of these remeshers are best for the block out/ silhouette finding stages. They also both only work when the mesh has no holes.
 |⚪🟠|**Z:** Sculptris Pro/ **B:** Dyntopo| Not ever needed, never use as beginner because it develops bad habits
-|🟠⚪|Retopology by hand|Very good in blender, but also quite good in ZBrush with the retopology Brush. There is also a great software dedicated to retopology by hand called [Topo Gun](http://www.topogun.com/)
+|🟠⚪|Retopology by hand|Very good in blender, but also quite good in ZBrush with the retopology Brush. There's also a great software dedicated to retopology by hand called [Topo Gun](http://www.topogun.com/)
 |🟠|Decimate Modifier|Reduces mesh density without losing mesh shape
 
 
@@ -119,7 +119,7 @@ Manually beveling gives the best control of the bevel shape and location, but ne
 ### 🟠 Blender's Bevel
 Bevels in blender have allot of options like custom bevel shapes
 ### ⚪ ZModeler Edge Bevel
-ZModeler Edge Bevel can only do chamfers, with 7 profiles to chose from. (This is meant to be used with Subdiv) (Use `Insert` with `Interactive Elevation` to give bevel an arc)
+ZModeler Edge Bevel can only do chamfers, with 7 profiles to chose from. (This is meant to be used with SubDiv) (Use `Insert` with `Interactive Elevation` to give bevel an arc)
 ### ⚪ Crease Menu Bevel
 (Tool > Geometry > Crease) Similar to the "ZModeler Edge Bevel", just that this places the bevel based on the creases. Remember to remove the crease.
 ### ⚪ Bevel/Chamfer Brush
@@ -134,8 +134,8 @@ Same as the manual bevel just that edges  for beveling are chosen by angle, vert
 (ZPlugin > BevelPro) [Full tutorial on Bevel Pro](https://www.youtube.com/watch?v=6uvPmEqD4nY). Works on terrible topology.
 - Prep: `Fix Mesh`, `Weld Points`
 - Prep: `Polish By Polygroups/ Features` when using DynaMeshed mesh
-### ⚪ Dynamic Subdiv menu
-(Tool > Geometry > Dynamic Subdiv)This menus allows for all kinds of bevel and chamfers
+### ⚪ Dynamic SubDiv menu
+(Tool > Geometry > Dynamic SubDiv)This menus allows for all kinds of bevel and chamfers
 
 ## Creasing
 Creases can transfer between ZBrush and Blender. Note that creases in Blender can go from 0% to 100% but ZBrush can only have or not have a crease.
@@ -183,8 +183,8 @@ ToDo
 # Cutting [^](#Table-Of-Content)
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪|Clip/Trim/Knife/Slice|Use `Knife` to remove parts of the mesh. If knife doesn't work use `trim` instead(Only do straight cuts with trim, because the topo will otherwise collapse!(No Alt)). If you want to remove a part of the mesh but want to keep the topology intact use `clip`. Use `slice` to add in edge cuts.  (Remember that all of these actions can be inverted with alt)
-|⚪|Cuttings With DynaMesh + Polygroups|Slice mesh to get 2 Polygroups, then DynaMesh with Enable Groups, Blur = 0 . If results are not as desired first set DynaMesh to a high value and then go back down
+|⚪|Clip/Trim/Knife/Slice|Use `Knife` to remove parts of the mesh. If knife doesn't work use `trim` instead(Only do straight cuts with trim, because the topo will otherwise collapse!(No Alt)). If you want to remove a part of the mesh but want to keep the topology intact use `clip`. Use `slice` to add in edge cuts. (Remember that all of these actions can be inverted with alt)
+|⚪|Cuttings With DynaMesh + Polygroups|Slice mesh to get 2 Polygroups, then DynaMesh with Enable Groups, Blur = 0 . If the results aren't as desired, then first set DynaMesh to a high value and then go back down to a lower value
 |⚪|Deleting with Selection|Use Selection Tools and then `Del Hidden` (Tool > Geometry > Modify Topology)
 |🟠|Box/Lasso Trim, Line Project|The trim tools are like ZBrush's knife tool but create Ngons. The Line Project works like ZBrush's clip
 |🟠|Edge Split|Mark edge as sharp, add edge split + solidify + bevel modidier
@@ -208,7 +208,7 @@ ToDo
 - (Knife currently is not stable so always quick save before using it)
 - For cutting 45° angles with curve knife in all directions, following degrees are good to remember(**45°, 135°, 225°, 315°**)
 ### Slice 
-- Creates a clean edge loop through the mesh (and creates a new Polygroup)
+- Creates a clean edge loop through the mesh (Also creates a new Polygroup)
 
 # Morphing [^](#Table-Of-Content)
 ### ⚪ Morphs
@@ -252,16 +252,16 @@ Morphs and Layers have great synergy as showcased in this video: https://www.you
 |Ctrl + Alt|Remove parts of last plating (don't move camera)
 |Ctrl + Shift|Add plating to last plating (don't move camera, only click shift when done with shape)
 |Ctrl + Alt (Bool On)|Cut plating into mesh (as new tool)
-|Ctrl + Shift (Bool On)|Add new plating(As new tool, after making a new plating tool, use only ctrl(with bool still on) to add platings while being able to move camerae. Then when done ZRemesh to merge all plating of sub tool)
+|Ctrl + Shift (Bool On)|Add new plating(As new tool, after making a new plating tool, use only ctrl(with bool still on) to add platings while being able to move camera. Then when done, ZRemesh to merge all plating of SubTool)
 
-(Mesh ballon works the same)
+(Mesh balloon works the same)
 
 
 # Reprojection Detail [^](#Table-Of-Content)
 From high to low
 
 ⚪ >
-1. Apply SubDiv levels to subTool
+1. Apply SubDiv levels to SubTool
 2. ZRemesh model
 3. Duplicate SubTool
 4. Go to the original SubTool (the one with history) and go back before the ZRemesh
@@ -405,7 +405,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 2. Extrude outwards at the connection point. And add a 4 segment bevel at the lowest corner
 3. Make a vertex group and assign every edge loop a different weight. Starting a the most outer loop with a weight of 1. Second most outer a weight of 
 0.8 and so on. After assigning weight 0.2 stop.
-4. Set cursor to object origin. Add a grid, and turn on wireframe for that object. Then press F9 and adjust the grid topo density. The more curve the target has the more dense the gird has to be.
+4. Set cursor to object origin. Add a grid, and turn on wireframe for that object. Then press F9 and adjust the grid topology density. The more curve the target has the more dense the gird has to be.
 5. Add a surface deform mod to the object. Target: Grid, Click Bind.
 6. Apply scale and rotation for grid, object and parent object to grid
 7. Add Shrinkwrap mod to gird. Snap Mode: Outside surface, Target: Target Object 
@@ -463,7 +463,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 
 |Software|Method|Notes
 |:-:|:-:|:-:
-|🟠|Edge Split At Perfect Angle|Edge Split mod set to specific angle amount. Other mods to use with this: Solidify, Sub D, Bevel, Shrink Wrap
+|🟠|Edge Split At Perfect Angle|Edge Split mod set to specific angle amount. Other mods to use with this: Solidify, SubDiv, Bevel, Shrink Wrap
 
 
 
