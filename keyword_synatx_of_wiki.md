@@ -13,4 +13,5 @@ Some examples why this is important:
 |SubDiv|There are many names for the Subdivision Surface Algorithm which is used in every 3d modeling software, I'll call it SubDiv no matter how the software calls is. Occasionally I'll also sue the full name
 |Topology|Don't use Topo??? 
 |Settings > Path|Use arrow to show navigation through menus, make sure tho keep one space distance between the arrows
+|Real-Time|
 
