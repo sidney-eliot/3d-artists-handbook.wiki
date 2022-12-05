@@ -16,7 +16,7 @@
 - Premultiplied Alpha
 - All render passes
 - 16bit (acceptable quality) | 32bit (increased render time) 
-- PIZ variant: lossless compression (bigger but better quality) | DWAA variant: lossy compression (smaller but worse quality)
+- PIZ variant: lossless compression (bigger size but better quality) | DWAA variant: lossy compression (smaller size but worse quality)
 
 **TGA:**
 - Small size
@@ -47,7 +47,7 @@
 
 # Factors [^](#Table-Of-Content)
 ## Bit Depth
-Determines how much information the image can actually hold, which directly influences the dynamic range your image can have. Naturally if you render the frames you don't want to discard a majority of the information, therefore a higher bit depth is desirable. Higher bit depths come with increased render time and bigger file size. Often one can tell if there is an alpha channel by looking at the bit depth (8bit RGBA|16bit RGBA|24bit RGB|32bit RGBA). For example a 32bit depth images mostly consist of 8bit Red channel, 8bit Green channel, 8bit Blue channel and 8bit Alpha channel.
+Determines how much information the image can actually hold, which directly influences the dynamic range your image can have. Naturally if you render the frames you don't want to discard a majority of the information, therefore a higher bit depth is desirable. Higher bit depths come with increased render time and bigger file size. Often one can tell if there's an alpha channel by looking at the bit depth (8bit RGBA|16bit RGBA|24bit RGB|32bit RGBA). For example a 32bit depth images mostly consist of 8bit Red channel, 8bit Green channel, 8bit Blue channel and 8bit Alpha channel.
 
 Try to go for 32bit even if you want the final result to be a lower bit depth, correctly converting to lower bit depth is described above. Weather the texture is only for one object or a texture atlas, should not influence which bit depth to choose. Also note that the bit depth gets exponentially bigger.
 
