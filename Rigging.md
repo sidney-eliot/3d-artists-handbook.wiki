@@ -14,7 +14,7 @@ Bone positions:
 - Eye Bone has to be exactly at center of eye
 - Jaw bone position is vital
 
-Asymmetrical rig can have problems, however with rigify's upgraded rig this is not a problem anymore
+Asymmetrical rig can have problems, however with rigify's upgraded rig this isn't a problem anymore
 
 ## Process
 1. Create Human Meta Rig in Add menu
