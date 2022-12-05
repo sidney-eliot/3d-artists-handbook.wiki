@@ -9,7 +9,7 @@
 - [Good UV Unwrap Examples](#Good-UV-Unwrap-Examples-)
 
 # Overview [^](#Table-Of-Content)
-UV Unwrapping is best in blender, by far. When UV unwrapping it is good practice to use UV checker maps to better see distortions (good UV checker map [here](https://polycount.com/discussion/186513/free-checker-pattern-texture)). Make sure that every part of the model that shares the same atlas texture map has the same UV checker map size.
+UV Unwrapping is best in blender, by far. When UV unwrapping it's good practice to use UV checker maps to better see distortions. Make sure that every part of the model that shares the same atlas texture map has the same UV checker map size. (My favorite collection of UV Checker Maps is [here](https://polycount.com/discussion/186513/free-checker-pattern-texture))
 
 # Placing Seams [^](#Table-Of-Content)
 ### Helpful Stuff For Placing Seams
@@ -24,7 +24,7 @@ UV Unwrapping is best in blender, by far. When UV unwrapping it is good practice
 - Make islands as big as possible. This reduces space because every island needs its own padding. For very long islands however, it still makes sense to split them into smaller islands. Another pro of bigger islands is that there are less islands so less seams.
 
 # Paddings/ Margins [^](#Table-Of-Content)
-Padding is important to avoid bleeding which is visible as seems on the model. Correct padding is also important for getting nice bevels when baking. Padding is between every UV island and margin between all islands and the texture borders. The amount of padding depends on the texture resolution. It also depends on how much downresing will happen. If the highest resolution is 4k and there is a low settings which downreses/mips the texture to let's say 256px, then more padding is needed. How the texture will be viewed is also important, if it's a roof tile on an atlas environment sheet, it's viewed at extremely acute angles and will be mipped/filtered to hell then more padding is generally good.
+Padding is important to avoid bleeding which is visible as seems on the model. Correct padding is also important for getting nice bevels when baking. Padding is between every UV island and margin between all islands and the texture borders. The amount of padding depends on the texture resolution. It also depends on how much downresing will happen. If the highest resolution is 4k and there is a low settings which downreses/ mips the texture to let's say 256px, then more padding is needed. How the texture will be viewed is also important, if it's a roof tile on an atlas environment sheet, it's viewed at extremely acute angles and will be mipped/filtered to hell then more padding is generally good.
 
 Recommended paddings/ margins:
 (Padding is per island so a 2px padding is a 4px distance between 2 islands)
@@ -42,7 +42,7 @@ Baking software often adds a margins of it's own, when one lays out the UV's wit
 # Mirroring UVs [^](#Table-Of-Content)
 Before UV unwrapping one has 2 choices, applying the mirror and UV unwrapping or UV unwrapping and applying the mirror at export. 
 
-Applying the mirror at export has the advantage that there is twice as much texture space because the UV's from the left and right are staked on top of each other, thus allowing to use smaller/ less textures or to just have a better resolution. However this has it's issues, generated textures for example don't look natural because everything perfectly mirrors to the other side
+Applying the mirror at export has the advantage that there's twice as much texture space because the UV's from the left and right are staked on top of each other, thus allowing to use smaller/ less textures or to just have a better resolution. However this has it's issues, generated textures for example don't look natural because everything perfectly mirrors to the other side
 
 Applying the mirror before is often needed for specific designs and makes textures look more natural around the midline. For example if one wants some words to be on the back of a jacket the UV's of left and right can not be stacked, because both sides should have different text. So the mirror has to be applied before UV unwrapping.
 
