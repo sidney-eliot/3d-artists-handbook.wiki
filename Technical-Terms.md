@@ -83,7 +83,7 @@ Like bilinear and trilinear filtering, anisotropic filtering eliminates aliasing
 
 - Adds local reflections to the objects
 - Helps Glass, plastic, water, and other transparent/translucent materials.
-- Similar to screen space reflection. Screen Space Reflections and Ambient Occlusion are not compatible with Screen Space Refraction. And are disabled on surfaces that use it.
+- Similar to screen space reflection. Screen Space Reflections and Ambient Occlusion aren't compatible with Screen Space Refraction. And are disabled on surfaces that use it.
 
 ---
 
@@ -663,7 +663,7 @@ https://marmoset.co/posts/toolbag-baking-tutorial/
 
 ---
 
-Floaters are lose detail pieces that float above the surface of a mesh and are baked down into the normal map. This creates the illusion that they are connected with the mesh they hover above. A bool cut floater for example can save allot of time because one does not actually have to do a bool cut and can quickly duplicate the piece along the mesh surface without having to integrate it into the topology.
+Floaters are loose detail pieces that float above the surface of a mesh and are baked down into the normal map. This creates the illusion that they are connected with the mesh they hover above. A boolean cut floater for example can save allot of time because one does not actually have to do a boolean cut and can quickly duplicate the piece along the mesh surface without having to integrate it into the topology.
 
 ---
 
