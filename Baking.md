@@ -12,7 +12,7 @@
 
 
 # Where To Bake [^](#Table-Of-Content)
-Marmoset Toolbag yields the best bakes and has the best baking troubleshooting tools. Followed by Marmoset, Substance Painter is also acceptable. Stay away from most 3d modeling software bakers. Blender for example, can bake with some addons which I won't even mention. Do not bake in Blender if you care about your time and sanity. 
+Marmoset Toolbag yields the best bakes and has the best baking troubleshooting tools. Followed by Marmoset, Substance Painter is also acceptable. Stay away from most 3d modeling software bakers. Blender for example, can bake with some addons which I won't even mention. Don't bake in Blender if you care about your time and sanity. 
 
 # Why My Ambient Occlusion Looks Bad? [^](#Table-Of-Content)
 - High poly mesh not high enough
@@ -58,7 +58,7 @@ This issue doesn't just arise with AO but also other maps, so import all the oth
 - UV Island (optional)
 
 ### Other Passes
-These passes are only needed if one wants to texture in marmoset or is working with a textured high that should be baked down to a low
+These passes are only needed if one wants to texture in Marmoset or is working with a textured high that should be baked down to a low
 - Color (called "Albedo" in Marmoset)
 - Metallic (called "Albedo(Metal)" in Marmoset)
 - Roughness (Use "Roughness" or "Gloss" depending on where you plugged the texture into)
@@ -70,7 +70,7 @@ These passes are only needed if one wants to texture in marmoset or is working w
 
 # A Great Way To Bake Normals For Every Situation [^](#Table-Of-Content)
 
-Use 32bit Open EXR if the software doesn't support that use PSD or 32 bit PNG make sure the image is made of floats and not bytes in blender this is visible behind the channels. Also always go for 32 bit even if you don't want the final normal map to be 32 bit.
+Use 32bit Open EXR if the software doesn't support that use PSD or 32 bit PNG make sure the image is made of floats and not bytes in Blender this is visible behind the channels. Also always go for 32 bit even if you don't want the final normal map to be 32 bit.
 
 If 32 bit channels is the desired depth than you are done if not open it in PS or CSP and change mode from 32bits to desired bit depth make sure to switch the method to Exposure and Gamma. This down-resing will result in terrible dithering, which can be easily be removed. PS: Use the color bucket with the color R:128 G:128 B:255, a tolerance of 10, Anti-alias off and contiguous off. Then color fill the flat space which is blue.
 
@@ -108,7 +108,7 @@ Use low settings for test bakes
 
 
 ## Skews
-Skews is a Marmoset only feature that allows for the normals to be edited real time and immediately shows the re baked result. This however does not replace the initial correction of normals.
+Skews is a Marmoset only feature that allows for the normals to be edited real time and immediately shows the re baked result. This however doesn't replace the initial correction of normals.
 
 Skews can be toggled in the low menu and can be edited there as well. Editing the skew will make it red and make the normal point in a 90° angle form the face. The skew should (if at all) be painted at spots where screws, rivets and other detail is baked.
 
@@ -120,8 +120,8 @@ Marmoset automatically creates skews by looking at the face normals of the low p
 - Sometimes when re-baking or auto importing the modified mesh, the wrong normal map will be displayed. Re-toggle the preview and when that doesn't help delete the preview material
 - Only use smoothed cage (default cage)
 - Use Mikk/ xNormal as the tangent space (default tangent space)
-- When one wants to use 8bit one should turn Dither on which removes banding by adding noise. For 16 bit Dither should not be on and to get 32 bit one needs to use PSD as file extension
-- If marmoset is hard lagging it most likely is because quick bake is on
-- If the origin is not at the center of the object the skews will be way to long (only affects interface)
+- When one wants to use 8bit one should turn Dither on which removes banding by adding noise. For 16 bit, Dither shouldn't be on and to bake as 32 bit, one needs to switch the bake extension to PSD
+- If Marmoset is hard lagging it most likely is because quick bake is on
+- If the origin isn't at the center of the object the skews will be way to long (only affects interface)
 - Marmoset bakes on the right side per default. So one either has to work on the right side (which is good habit) or have everything mirrored
-- Be aware of hidden the meshes option. When toggled everything that is hidden will not be used for the bake
+- Be aware of the hidden the meshes option. When toggled everything that's hidden won't be used for the bake
