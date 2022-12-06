@@ -1,7 +1,7 @@
 # Overview
 This section covers all possible ways to achieve general and specific modeling/ sculpting tasks. There's no reason to only stick to Blender or ZBrush, thanks to GoB/ GoZ one can send selected parts of the model between both software with one click. Other software to consider using for the modeling and sculpting stages would be: Fusion 360, Maya and Marvelous Designer (I'll most likely add them into this page at some point, when I get more familiar with them)
 
-**I'll use** 🟠 **to indicate that it's a Blender action and** ⚪ **that it's a ZBrush action.**
+
 
 Even though allot is possible in both of these software, you should still be using ZBrush for the bulk of the work because it's faster and allows for more creativity.
 
@@ -10,6 +10,11 @@ _What isn't covered here is basic polygon modeling, watch videos for that._
 
 - The workflow between ZBrush and Blender is [here](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
 - And here are the [Blender](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/Blender-Hotkeys) and [ZBrush](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/ZBrush-Hotkeys) hotkeys I use regularly
+
+### I'll use
+- 🟠 to indicate that it's a **Blender** action
+- ⚪ to indicate that it's a **ZBrush** action
+- 🔵 to indicate that it's a **Maya** action
 
 # Table Of Content
 
