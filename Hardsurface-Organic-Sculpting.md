@@ -24,7 +24,7 @@ Even though allot is possible in both of these software, you should still be usi
 
 - [Best Channels For ZBrush](#Best-Channels-For-ZBrush-)
 ### Basic Actions
-- [Adding Basic Shapes](#Adding-Basic-Shapes-)
+- [Adding/ Editing Primitive Shapes](#Adding-Editing-Primitive-Shapes-)
 - [Transformations](#Transformations-)
 - [Deformations](#Deformations-)
 - [Remeshing](#Remeshing-)
@@ -32,7 +32,7 @@ Even though allot is possible in both of these software, you should still be usi
 - [Mirroring](#Mirroring-)
 - [Booleans](#Booleans-)
 - [Duplicate/ Repeat](#Duplicate-Repeat-)
-- [Split/ Merge](#Split-Merge-)
+- [Splitting/ Merging](#Splitting-Merging-)
 - [Cutting](#Cutting-)
 - [Morphing](#Morphing-)
 - [Thickness](#Thickness-)
@@ -73,11 +73,19 @@ Even though allot is possible in both of these software, you should still be usi
 
 # ------ BASIC ACTIONS ------ [^](#Table-Of-Content)
 
-# Adding Basic Shapes [^](#Table-Of-Content)
+# Adding/ Editing Primitive Shapes [^](#Table-Of-Content)
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪|Insert Brushes|Quick, directly into SubTool, works great with mesh fusion and snaps to mesh
-|⚪🟠|Add Basic Shape|**Z:** Append shape, **B:** Ctrl + A
+|⚪🟠🔵|Add Primitive Shape|⚪ Tool > SubTool > Append or Insert 🟠 Ctrl + A 🔵 Poly Modeling Shelf 🔵 Create > Polygon Primitives
+|🔵⚪|Edit Primitive Shape|🔵T⚪
+
+### 🔵 Adding/ Editing Primitives
+- Interactive Creation can be toggled in the `Create > Polygon Primitives` menu ![image](https://user-images.githubusercontent.com/85735034/206026463-e3d79fba-7d5c-4011-9180-2f8a3413cf3b.png)
+
+- In the `Create > Polygon Primitives` menu one can also directly edit the primitive settings ![image](https://user-images.githubusercontent.com/85735034/206026314-7dfe07e2-c83d-469a-b317-cfccf795b7e6.png)
+
+
 
 # Transformations [^](#Table-Of-Content)
 |Software|Method|Notes
@@ -176,7 +184,7 @@ ToDo
 |🟠|Live Duplicate|Alt + D
 |⚪🟠|Arrays
 
-# Split/ Merge [^](#Table-Of-Content)
+# Splitting/ Merging [^](#Table-Of-Content)
 - Split = Separate
 - Merge = Join
 
