@@ -14,4 +14,6 @@ Some examples why this is important:
 |Topology|Don't use Topo??? 
 |Settings > Path|Use arrow to show navigation through menus, make sure tho keep one space distance between the arrows
 |Real-Time|
+|Hyper-Realistic|
+|capitalize software names|
 
