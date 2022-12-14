@@ -24,12 +24,10 @@ Marmoset Toolbag yields the best bakes and has the best baking troubleshooting t
 
 If your AO has the issue of having grid pattern's because the low isn't high enough, then one could make the low higher res mesh, but that creates new problems like terrible looking edge bevels. This indeed is such a big problem, that not even riot games has clean AO maps for their league of legends champions. This is the AO form Pyke's mount with a slight brightness adjustment for better visualization.
 
-<details>
-<summary>Pyke's mount Nensi AO</summary>
+### Example of Riot Games messing up their AO Maps
+This is the AO map of Pyke's mount Nensi. If you want to look at the entire model yourself you can officially download it on [Riots page](https://www.riotgames.com/en/artedu/character-art).
 
-The Pyke model is officially downloadable on [Riots page](https://www.riotgames.com/en/artedu/character-art)
-
-![image](https://user-images.githubusercontent.com/85735034/179347009-71ca1291-1e1c-493c-923c-9252042d4e32.png)
+<img src="https://user-images.githubusercontent.com/85735034/179347009-71ca1291-1e1c-493c-923c-9252042d4e32.png" width = 600>
 
 </details>
 
