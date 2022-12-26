@@ -24,7 +24,7 @@ These points are roughly all the things one needs to take into consideration whe
 - [Games polycount list 2](https://polycount.com/discussion/141061/polycounts-in-next-gen-games-thread)
 
 
-I didn't add platform because basically all are both PC and Console.
+I didn't add platform because basically all are both PC and Console. The focus here is mainly the characters of games except for if explicitly stated differently.
 
 |Example|Polycount(tris)/ LOD's|Texture Maps|Map Channels/ Bit Depths|Links
 |:-:|:-:|:-:|:-:|:-:
