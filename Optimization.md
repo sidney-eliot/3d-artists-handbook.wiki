@@ -6,6 +6,8 @@
 # Performance (Frame Rate) [^](#Table-Of-Content)
 Following things will increase performance for real time use.
 
+These points are roughly all the things one needs to take into consideration when working with the model in a game engine like Unreal or Unity. These tips can however also help for things like Marmoset Toolbag Real-Time view files as well as making the 3d software viewport smoother.
+
 - Use as few materials as possible
 - Use as few texture maps as possible. By using atlas maps to get many small items together in one texture/ material/ shader
 - Batch a lot of small objects together on run time to reduce drawcall amount. (This has nothing to do with merging objects in the modeling software)
@@ -49,6 +51,6 @@ I didn't add platform because basically all are both PC and Console.
 - [Beautiful, Yet Friendly Part 2](http://www.ericchadwick.com/examples/provost/byf2.html)
 
 
-#### A Very Technical Side of Mesh Rendering
+#### A Deep Dive in to the Technical Side of Mesh Rendering
 
 - [GPU Performance for Game Artists](http://www.fragmentbuffer.com/gpu-performance-for-game-artists/)
