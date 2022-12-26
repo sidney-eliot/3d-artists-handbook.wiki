@@ -51,6 +51,6 @@ I didn't add platform because basically all are both PC and Console.
 - [Beautiful, Yet Friendly Part 2](http://www.ericchadwick.com/examples/provost/byf2.html)
 
 
-#### A Deep Dive in to the Technical Side of Mesh Rendering
+#### A Deep Dive into the Technical Side of Mesh Rendering
 
 - [GPU Performance for Game Artists](http://www.fragmentbuffer.com/gpu-performance-for-game-artists/)
