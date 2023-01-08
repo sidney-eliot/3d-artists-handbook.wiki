@@ -11,7 +11,7 @@ Even though allot is possible in both of these software, you should still be usi
 
 
 - The workflow between ZBrush and Blender is [here](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
-- And here are the [Blender](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/Blender-Hotkeys) and [ZBrush](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/ZBrush-Hotkeys) hotkeys I use regularly
+- And here are the [Blender](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/Blender-Hotkeys) and [ZBrush](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/ZBrush-Hotkeys) hotkeys I regularly use
 
 
 
@@ -28,7 +28,7 @@ Even though allot is possible in both of these software, you should still be usi
 - [Transformations](#Transformations-)
 - [Deformations](#Deformations-)
 - [Remeshing](#Remeshing-)
-- [Edge Control](#Edge-Control-)
+- [Edge Control (Bevels/ Creases/ Edge Loops)](#Edge-Control-)
 - [Mirroring](#Mirroring-)
 - [Booleans](#Booleans-)
 - [Duplicate/ Repeat](#Duplicate-Repeat-)
@@ -92,7 +92,7 @@ Even though allot is possible in both of these software, you should still be usi
 |Software|Method|Notes
 |:-:|:-:|:-:
 |🟠|G/S/R|The fastest
-|⚪|Transpose Gizmo| (If the gizmo is acting strangely it may be because of focal shift)
+|⚪|Transpose Gizmo|If the gizmo is acting strangely it may be because of focal shift
 |⚪|Transpose Line|Advanced Tranpose Tool
 |⚪|Snap to Ground (macro)|(Macro > Macros > Snap to Ground)
 |⚪|Unify|Resets location and sets scale as close as possible to 2 units qubed
@@ -135,9 +135,24 @@ Edge control can be achieved through adding:
 Manually beveling gives the best control of the bevel shape and location, but needs good topology as a base.
 
 ### 🟠 Blender's Bevel
-Bevels in blender have allot of options like custom bevel shapes
+Manual bevels in blender are done via `Ctrl + B` for edges or `Ctrl + Shift + B` for vertices and scrolling to adjust segment count, and is very customizable.
+
+<img src="https://user-images.githubusercontent.com/85735034/211197348-d7f1a864-f07b-435a-a203-f4fe6e43b234.png" width="250">
+
+<img src="https://user-images.githubusercontent.com/85735034/211197934-3674b766-a9a5-4e50-9d6f-7b6550199934.png" width="250">
+
+
 ### ⚪ ZModeler Edge Bevel
-ZModeler Edge Bevel can only do chamfers, with 7 profiles to chose from. (This is meant to be used with SubDiv) (Use `Insert` with `Interactive Elevation` to give bevel an arc)
+Manual bevels in ZBrush are done via the ZModeler Brush. `Bevel`(Edge Mode) can only do chamfers, with 7 profiles to chose from. It's only capable of making chamfers because it's not meant to be used like a conventional bevel, but together with subdivisions. 
+
+Some tips for beveling with the ZModeler Brush:
+
+- Use `Insert`(Edge Mode) with `Interactive Elevation` to create make shift bevels with arcs
+- Alternatively use `Swivel`(Edge Mode) or `Delete`(Edge Mode) to create chamfers
+
+<img src="https://user-images.githubusercontent.com/85735034/211197518-6241ddaf-9111-4867-a90e-5f1aac58c4ab.png" width="400">
+
+
 ### ⚪ Crease Menu Bevel
 (Tool > Geometry > Crease) Similar to the "ZModeler Edge Bevel", just that this places the bevel based on the creases. Remember to remove the crease.
 ### ⚪ Bevel/Chamfer Brush
