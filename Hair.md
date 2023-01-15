@@ -27,7 +27,7 @@ I recommend starting every haircut with a base sculpt. Refine this sculpt until 
 
 
 # SCULPTED HAIR [^](#Table-Of-Content)
-### Sculpted Hair Examples
+## Sculpted Hair Examples
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_sculpted_004.png" width="250"/>
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_sculpted_001.png" width="350"/>
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_sculpted_002.png" width="350"/>
@@ -44,7 +44,7 @@ Sculpting is great method for the final hair but where it really shines is as a 
 
 
 # HAIR CARDS [^](#Table-Of-Content)
-### Hair Card Hair Examples
+## Hair Card Hair Examples
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_card_001.png" width="400"/>
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_card_002.png" width="400"/>
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_card_003.png" width="400"/>
@@ -52,7 +52,9 @@ Sculpting is great method for the final hair but where it really shines is as a 
 
 ## About Hair Cards
 ### Info
-Hair cards, is a hair method where texture maps of hair strands are mapped to a flat hair mesh(including different passes like normals). These textures are then added to planes per material and the planes are then subdivided.
+Hair cards are a hair method where a variety of strand texture maps are mapped to a flat mesh plane. These hair planes are then subdivided and placed around the head while moving vertices to fit the shape of the head and haircut. 
+
+To avoid repetition in textures used for strands, a couple of materials are created each using different hair stands that can then be easily chosen from. This allows one to be very flexible as one can at any point decide that one wants to replace all the hair stand types with other or even more types.
 
 Hair cards are great for games because of its low topology count and working well with physics/ animation. Used for both super realistic and stylized hair.
 
@@ -71,12 +73,16 @@ There are a couple of ways of getting hair cards. The easiest is to look for pre
 ### What to Put On the Hair Card
 The hair card contains the hair but also eyebrows and eyelashes.
 For hair strands there should be following:
+
+||||
+||||
+||||
 - (1) **Main Hard**
 - (2) **Big Breakup**
 - (2) **Small Breakup**
-- (2) **Transitional Hair** (At the borders, helps connect hair to head)
-- (1-2) **Flyaways** (Wild hair strands, help break silhouette)
-- (0-1) **Scalp Card** (This is optional because the scalp can also be baked into the head texture, but if you want areas where one sees no hair and directly the skin or want to be more flexible, go with scalp card instead of texture bake)
+- (2) **Transitional Hair** (Helps connect hair to head by placing them at borders)
+- (1-2) **Flyaways** (These wild hair strands help break the silhouette)
+- (0-1) **Scalp Card** (Scalp Cards are optional because the scalp hair can also be baked into the head texture. But if there should be areas where one see a bit of the skin below the hair then scalp cards are the way to go. Scalp Cards are also more flexible because the characters hair style can be changed dramatically without having to re-bake scalp hair into the body texture map)
 
 [Video to Hair Card types/ breakup](https://youtu.be/tiuNm7ZD9qw?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=153)
 
