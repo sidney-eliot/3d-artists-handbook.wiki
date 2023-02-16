@@ -149,6 +149,7 @@ Some tips for beveling with the ZModeler Brush:
 
 - Use `Insert`(Edge Mode) with `Interactive Elevation` to create make shift bevels with arcs
 - Alternatively use `Swivel`(Edge Mode) or `Delete`(Edge Mode) to create chamfers
+- Masking and Selections can also
 
 <img src="https://user-images.githubusercontent.com/85735034/211197518-6241ddaf-9111-4867-a90e-5f1aac58c4ab.png" width="400">
 
