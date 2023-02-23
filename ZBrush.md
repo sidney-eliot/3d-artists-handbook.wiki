@@ -20,7 +20,9 @@
 # General Things To Be Aware Of [^](#Table-Of-Content)
 - My workflow between ZBrush and Blender is [here](ZBrush-To-Blender-Workflow)
 - It's good to stay on the left side of the model (right side from the characters perspective). _Reason: Mirror and Weld_
-- Unlike in other software, subdivision in ZBrush are destructive. Even if one goes back to SubDiv level 1 and deletes all higher levels, the SubDiv will have dulled the edges in an irreversible way. This doesn't matter if you'll be adding a SubDiv at some point again to the object, because this edge dulling effect does not stack. This can make the mesh unusable as a base for the baking cage and makes changing things later on quite hard. To avoid this issue either use Dynamic SubDiv or create backups of the object before adding SubDiv levels. So in other words always use Dynamic SubDivs as long as possible and only switch to the destructive SubDiv when adding detail, this will also help with performance.
+- Unlike in other software, subdivision in ZBrush are destructive. Even if one goes back to SubDiv level 1 and deletes all higher levels, the SubDiv will have dulled the edges in an irreversible way. This doesn't matter if you'll be adding a SubDiv at some point again to the object, because this edge dulling effect does not stack. This can make the mesh unusable as a base for the baking cage and makes changing things later on quite hard. To avoid this issue either use Dynamic SubDiv or create backups of the object before adding SubDiv levels. 
+
+So in other words always use Dynamic SubDivs as long as possible and only switch to the destructive SubDiv when adding detail, this will also help with performance.
 
 # 🖌 Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes [^](#Table-Of-Content)
 ## Overview [^](#Table-Of-Content)
