@@ -197,7 +197,7 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 - At the end of the day save as ZPR and ZTL
 - If during the day ZBrush crashes use auto saves to get back undo history
 
-If you don't care about history only use ZTL and auto saves. And if you do care about history then still occasionally save as ZTL because it's not to uncommon for ZPR's to get corrupted, not work on other systems/ OS's or newer ZBrush versions.
+If you don't care about history, then only use ZTL and auto saves. And if you do care about history then still occasionally save as ZTL because it's not to uncommon for ZPR files to get corrupted, not work on other systems/ OS's or newer ZBrush versions.
 
 ### ZPR vs ZTL
 - ZPR = Entire Project
