@@ -471,7 +471,7 @@ A pole is a set of edges that merge into a single vertex. Avoiding poles with si
 
 
 <details>
-<summary>Backface Culling</summary>
+<summary>Backface Culling (empty)</summary>
 
 
 ---
@@ -507,7 +507,7 @@ A corner with one edge is a hard edge, with 2 edges a chamfer and anything more 
 
 
 <details>
-<summary>LOD's (Level of detail)</summary>
+<summary>LOD's (Level of detail) (empty)</summary>
 
 ---
 
@@ -546,7 +546,7 @@ Banding artifacts are caused by a lack of precision with 8-bit normal maps. Ther
 
 
 <details>
-<summary>Atlas/ Trim Sheet</summary>
+<summary>Atlas/ Trim Sheet (empty)</summary>
 
 ---
 
@@ -613,7 +613,7 @@ It's important to use the same space for an assets and it's textures. When worki
 
 
 <details>
-<summary>Mipmaps</summary>
+<summary>Mipmaps (empty)</summary>
 
 ---
 
@@ -637,7 +637,7 @@ https://marmoset.co/posts/toolbag-baking-tutorial/
 
 
 <details>
-<summary>Apex/ Peak</summary>
+<summary>Apex/ Peak (empty)</summary>
 
 ---
 
@@ -646,7 +646,7 @@ https://marmoset.co/posts/toolbag-baking-tutorial/
 </details>
 
 <details>
-<summary>Bone Head/ Tail/ Body</summary>
+<summary>Bone Head/ Tail/ Body (empty)</summary>
 
 ---
 
@@ -670,7 +670,7 @@ Floaters are loose detail pieces that float above the surface of a mesh and are 
 </details>
 
 <details>
-<summary>Skews</summary>
+<summary>Skews (empty)</summary>
 
 ---
 
