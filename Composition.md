@@ -87,6 +87,7 @@ Good for characters.
 <img src="https://user-images.githubusercontent.com/85735034/182140015-b623f318-a044-4f86-94e1-cd0282d91ed1.png" width="300">
 <img src="https://user-images.githubusercontent.com/85735034/182140577-bbc60a03-4abb-4735-b2b7-d7298f940e06.png" width="400">
 <img src="https://user-images.githubusercontent.com/85735034/182140104-30b37bce-1afe-44d3-b288-109e1b27019d.png" width="500">
+<img src="https://user-images.githubusercontent.com/85735034/222270391-96781cd8-d4c0-473f-af69-9b43d816155b.png" width="500">
 <img src="https://i.imgur.com/4jXTWym.png" width="400">
 </details>
 
