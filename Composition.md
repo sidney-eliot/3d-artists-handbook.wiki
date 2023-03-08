@@ -5,7 +5,7 @@
 - [Tilt Shift Camera](#Tilt-Shift-Camera-)
 
 # Focal Elements/ Emphasis [^](#Table-Of-Content)
-Focal Elements/ Emphasis dictates the rough order at which the eye looks at the different elements of the artwork. This doesn't just apply to static renders but composition can also be achieved in games and even outside of cut senses. 
+Focal Elements/ Emphasis dictates the rough order at which the eye looks at the different elements of the artwork. This doesn't just apply to static renders but composition can also be achieved in games and even outside of cutscenes. 
 
 Great composition is achieved through:
 
@@ -58,7 +58,7 @@ And one more for laughs
 Rule of thirds is not just used to place important points, but also to determine other things like for example:
 - Surfaces where light hits vs shadows
 - How much skin of the character should be revealed
-- Ratio between shiny and non reflective materials
+- Ratio between shiny and matte materials
 - Ratio of one color vs another color
 
 1/3 stands out more than the 2/3.
