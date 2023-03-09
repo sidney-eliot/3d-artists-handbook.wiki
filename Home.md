@@ -28,7 +28,7 @@ _Note that things/ entire pages are unfinished. (The symbol ⚠ denotes that tho
 ## Hotkeys
 - [3DArtistsHandbookHotkeyEdition](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki)
 
-## Addons/Plugins/Extensions
+## Addons/ Plugins/ Extensions
 - [3DArtistsHandbookAddonEdition](https://github.com/Epicrex/3DArtistsHandbookAddonEdition/wiki)
 
 ## Extra stuff
