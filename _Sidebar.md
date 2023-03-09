@@ -3,10 +3,10 @@
 ### Theory
 - [**Glossary**](Technical-Terms) 📄
 - [**Composition**](Composition) 🌆
-- [**Technical Side of Character Design**](Technical-Side-of-Character-Design) 📊
+- [**Technical Side of Character Design**](Technical-Side-of-Character-Design) 👩🏽‍💻
 - ⚠ [**Artistic Side of Character Design**](Artistic-Side-of-Character-Design)
 - [**Topology/ Retopology**](Topology)
-- [**Optimization**](Optimization) 👩🏽‍💻
+- [**Optimization**](Optimization) 📊
 - [**Color**](Color) 🎨🏳️‍🌈
 - [**Texture Maps**](Texture-Maps) 🗺️
 - [**Image Extension**](Image-Extensions) 
