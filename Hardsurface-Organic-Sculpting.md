@@ -36,7 +36,7 @@ Even though allot is possible in both of these software, you should still be usi
 - [Cutting](#Cutting-)
 - [Morphing](#Morphing-)
 - [Thickening](#Thickening-)
-- [Reprojection Detail](#Reprojection-Detail-)
+- [Reprojecting Detail](#Reprojecting-Detail-)
 - [Recreating Subdivision Levels](#Recreating-Subdivision-Levels-)
 - [Fusing Meshes](#Fusing-Meshes-)
 - [ZModeler (ZBrush's Modeling Brush)](#zmodeler-zbrushs-modeling-brush-)
@@ -291,7 +291,7 @@ Morphs and Layers have great synergy as showcased in this video: https://www.you
 (Mesh balloon works the same)
 
 
-# Reprojection Detail [^](#Table-Of-Content)
+# Reprojecting Detail [^](#Table-Of-Content)
 From high to low
 
 ⚪ >
