@@ -35,7 +35,7 @@ Even though allot is possible in both of these software, you should still be usi
 - [Splitting/ Merging](#Splitting-Merging-)
 - [Cutting](#Cutting-)
 - [Morphing](#Morphing-)
-- [Thickening](#Thickening-)
+- [Extruding/ Thickening](#Extruding-Thickening-)
 - [Reprojecting Detail](#Reprojecting-Detail-)
 - [Recreating Subdivision Levels](#Recreating-Subdivision-Levels-)
 - [Fusing Meshes](#Fusing-Meshes-)
@@ -267,7 +267,7 @@ Morphs and Layers have great synergy as showcased in this video: https://www.you
 
 ### ⚪ Layers
 
-# Thickening [^](#Table-Of-Content)
+# Extruding/ Thickening [^](#Table-Of-Content)
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪🟠|Extrude|**ZBrush:** ZModeler QMesh/ Extrude. **Blender:** Extrude or extrude menu for more options (Alt + E)
