@@ -7,7 +7,7 @@ _(What isn't covered here is basic polygon modeling, watch videos for that)_
 
 ---
 
-Even though allot is possible in both of these software, you should still be using ZBrush for the bulk of the work because it's faster and allows for more creativity.
+Even though allot is possible in both of these software, you should still be using ZBrush for the bulk of the work because it's faster and allows for more creativity. But it really depends on what one is doing.
 
 
 - The workflow between ZBrush and Blender is [here](https://github.com/Epicrex/3DArtistsHandbook/wiki/ZBrush-To-Blender-Workflow)
