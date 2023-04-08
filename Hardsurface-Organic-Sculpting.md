@@ -31,7 +31,7 @@ Even though allot is possible in both of these software, you should still be usi
 - [Edge Control (Bevels/ Creases/ Edge Loops)](#Edge-Control-)
 - [Mirroring](#Mirroring-)
 - [Booleans](#Booleans-)
-- [Duplicate/ Repeat](#Duplicate-Repeat-)
+- [Duplicating/ Repeating](#Duplicating-Repeating-)
 - [Splitting/ Merging](#Splitting-Merging-)
 - [Cutting](#Cutting-)
 - [Morphing](#Morphing-)
@@ -193,7 +193,7 @@ Creases can transfer between ZBrush and Blender. Note that creases in Blender ca
 ToDo
 
 
-# Duplicate or Repeat [^](#Table-Of-Content)
+# Duplicating/ Repeating [^](#Table-Of-Content)
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪|Repeat Last Brush Stroke|1 key. Works for insert brushes as well: Click sticky button above transpose gizmo, then drag out new boolean(Ctrl + Drag) and press 1
