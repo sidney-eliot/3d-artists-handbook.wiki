@@ -286,7 +286,7 @@ Morphs and Layers have great synergy as showcased in this video: https://www.you
 |Ctrl + Alt|Remove parts of last plating (don't move camera)
 |Ctrl + Shift|Add plating to last plating (don't move camera, only click shift when done with shape)
 |Ctrl + Alt (Bool On)|Cut plating into mesh (as new tool)
-|Ctrl + Shift (Bool On)|Add new plating(As new tool, after making a new plating tool, use only ctrl(with bool still on) to add platings while being able to move camera. Then when done, ZRemesh to merge all plating of SubTool)
+|Ctrl + Shift (Bool On)|Add new plating (as new tool, after making a new plating tool, use only ctrl (with bool still on) to add platings while being able to move camera. Then when done, ZRemesh to merge all plating of SubTool) (!rephrase this gibberish)
 
 (Mesh balloon works the same)
 
