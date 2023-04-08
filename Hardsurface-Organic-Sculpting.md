@@ -270,11 +270,11 @@ Morphs and Layers have great synergy as showcased in this video: https://www.you
 # Extruding/ Thickening [^](#Table-Of-Content)
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪🟠|Extrude|**ZBrush:** ZModeler QMesh/ Extrude. **Blender:** Extrude or extrude menu for more options (Alt + E)
-|⚪🟠|Push Along Surface Normals or Shrink/Flatten|**Blender:**(Alt+ S) Enabling `Offset Even` in the pop up window can often yield better results. **ZBrush:** While using QMesh or Extrude hold Shift
+|⚪🟠|Extrude|**ZBrush:** ZModeler QMesh/ Extrude. **Blender:** Extrude or extrude menu for more options _(Alt + E)_
+|⚪🟠|Push Along Surface Normals or Shrink/Flatten|**Blender:** _(Alt+ S)_ Enabling `Offset Even` in the pop up window can often yield better results. **ZBrush:** While using QMesh or Extrude hold Shift
 |⚪🟠|Mask + Transpose/ Move
-|⚪|Thick Skin|Caps the distance a mesh can go out or in, use this with other tools
-|⚪|Extract|(Tool > SubTool > Extract)
+|⚪|Thick Skin|Caps the distance a mesh can go in or out, use this in combination with other tools _(Tool > Thick Skin)_
+|⚪|Extract|_(Tool > SubTool > Extract)_
 |⚪|Mesh Project|A mask brush. [Mesh Project video here](https://www.youtube.com/watch?v=CTnYP4vXFsU) 1:49 min
 |⚪|Topology Brush
 |⚪|Slice + QMesh new Polygroup
