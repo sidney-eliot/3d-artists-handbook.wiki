@@ -52,6 +52,7 @@ Even though allot is possible in both of these software, you should still be usi
 - [Wireframe](#Wireframe-)
 - [Clothing, Armor or Retopology](#clothing-armor-or-retopology-)
 - [Interesting Skin Clothing Effect](#Interesting-Skin-Clothing-Effect-)
+- [Smoothing PolyGroup borders](#Smoothing-PolyGroup-borders-)
 
 ### Sculpting
 - [Sculpting Tips](#Sculpting-Tips)
@@ -500,6 +501,16 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 |🟠|Edge Split At Perfect Angle|Edge Split mod set to specific angle amount. Other mods to use with this: Solidify, SubDiv, Bevel, Shrink Wrap
 
 
+
+# Smoothing PolyGroup borders [^](#Table-Of-Content)
+
+<img src="https://github.com/Epicrex/3DArtistsHandbook/blob/14f73be42900535619a13e28bb08b121a6a601fe/wiki_image_storage/group_smoothing_1.png" width="215">
+
+<img src="https://github.com/Epicrex/3DArtistsHandbook/blob/14f73be42900535619a13e28bb08b121a6a601fe/wiki_image_storage/group_smoothing_2.png" width="200">
+
+|Software|Method|Notes
+|:-:|:-:|:-:
+|⚪|Smooth Groups Brush|_(LightBox > Brush Tab > Smooth Folder > Smooth Groups.ZBP)_
 
 # ------ SCULPTING ------ [^](#Table-Of-Content)
 Organic sculpting is something best learned by simply sculpting and watching others sculpt
