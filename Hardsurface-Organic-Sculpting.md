@@ -510,7 +510,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 
 |Software|Method|Notes
 |:-:|:-:|:-:
-|⚪|Smooth Groups Brush|_(LightBox > Brush Tab > Smooth Folder > Smooth Groups.ZBP)_
+|⚪|Smooth Groups Brush|_(LightBox > Brush Tab > Smooth Folder > Smooth Groups.ZBP)_ Be careful to not smooth the mesh by accident, use masking
 
 # ------ SCULPTING ------ [^](#Table-Of-Content)
 Organic sculpting is something best learned by simply sculpting and watching others sculpt
