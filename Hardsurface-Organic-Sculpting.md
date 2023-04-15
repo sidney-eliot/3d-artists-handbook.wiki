@@ -485,8 +485,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 
 |Software|Method|Notes
 |:-:|:-:|:-:
-|🟠|Shrinkwrap + SubDiv|Use Shrinkwrap and SubDiv with others mods like bevel and face snapping (set to closest). Be aware that results can be better when doing SubDiv (1 level), Shrinkwrap and then SubDiv (many levels) again
-
+|🟠|Shrinkwrap + SubDiv|Use Shrinkwrap and SubDiv with others mods like bevel. In the `Snap To` menu switch to the `Snap With` `Closet` mode. When retopologizing results may often be better on lower SubDiv levels because the Shrinkwrap won't have the chance to imprint every sculpted imperfection.
 
 # Interesting Skin Clothing Effect [^](#Table-Of-Content)
 
