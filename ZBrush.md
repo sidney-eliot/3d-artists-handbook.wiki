@@ -1,5 +1,5 @@
-# Table Of Content
-- [General Things To Be Aware Of](#General-Things-To-Be-Aware-Of-)
+# Table of Contents
+- [General Things to Be Aware Of](#General-Things-To-Be-Aware-Of-)
 - 🖌 [Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes](#-Brushes-Alphas-Insert-Mesh-Brushes-VDM-Brushes-Nano-Meshes-)
     - [Overview](#Overview-)
     - [Brush Save Locations](#Brush-Save-Locations-)
@@ -17,17 +17,17 @@
 - [Using My Interface](#Using-My-Interface-)
 - ❌ [Errors](#-Errors-)
 
-# General Things To Be Aware Of [^](#Table-Of-Content)
+# General Things to Be Aware Of [^](#table-of-contents)
 - My workflow between ZBrush and Blender is [here](ZBrush-To-Blender-Workflow)
 - It's good to stay on the left side of the model (right side from the characters perspective). _This is because of Mirror and Weld_
-- Unlike in other software, subdivision in ZBrush are destructive. Even if one goes back to SubDiv level 1 and deletes all higher levels, the SubDiv will have dulled the edges in an irreversible way. This doesn't matter if you'll be adding a SubDiv at some point again to the object, because this edge dulling effect does not stack. 
+- Unlike in other software, subdivision in ZBrush are destructive. Even if one goes back to SubDiv level 1 and deletes all higher levels, the SubDiv will have dulled the edges in an irreversible way. This doesn't matter if you'll be adding a SubDiv at some point again to the object, because this edge dulling effect does not stack.
 
-   This can make the mesh unusable as a base for the retopo mesh and makes changing things later on quite hard. To avoid this issue either use Dynamic SubDiv or create backups of the object before adding SubDiv levels. 
+   This can make the mesh unusable as a base for the retopo mesh and makes changing things later on quite hard. To avoid this issue either use Dynamic SubDiv or create backups of the object before adding SubDiv levels.
 
    So in other words always use Dynamic SubDivs as long as possible and only switch to the destructive SubDiv when adding detail, this will also help with performance.
 
-# 🖌 Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes [^](#Table-Of-Content)
-## Overview [^](#Table-Of-Content)
+# 🖌 Brushes/ Alphas/ Insert Mesh Brushes/ VDM Brushes/ Nano Meshes [^](#table-of-contents)
+## Overview [^](#table-of-contents)
 _ZBrush has so many different types of brushes which are never explained and it can get quite confusing, so here I went through all the different types._
 
 `Alphas` can pull out shapes onto the mesh, `VMD` _(Vector Displacement Mesh)_ Brushes works similarly just that they allow for overhangs, so much more complex shapes are possible. `Insert Mesh Brushes` place objects on other surfaces, but with some tweaking they can also become `Insert Mesh Curve Brushes` for creating chains, ropes and more. `Nano Meshes` are similar to Insert Mesh Brushes, just that they place the object on every face, great for creating patterns or things like fishnet stockings. And last but not least there are the `Normal Brushes` for example clay strips or dam standard. They store alphas, drag mode, settings and can even have custom preview icons. 
@@ -37,7 +37,7 @@ Though `Normal Brushes` might seem better than `Alphas`, the big advantage to `A
 - All Brushes use the `.zbp` file extension (which stands for "ZBrush Preference" file)
 - All Alphas use .psd file extension per default but .png/ .exr/ .tiff is just as good. Just don't use .jpg/ .jpeg or any other lossy compression type
 
-## Brush Save Locations [^](#Table-Of-Content)
+## Brush Save Locations [^](#table-of-contents)
 Here `your custom brushes` are stored, that `load on startup` into the Brush Menu (B hotkey). Only put brushes in here you use often
 
 ```php
@@ -52,7 +52,7 @@ Brushes that are put in the `Lightbox` brush tab are only `loaded when selected,
 ...\Zbrush\ZBrushes
 ```
 
-## Insert Mesh Brush [^](#Table-Of-Content)
+## Insert Mesh Brush [^](#table-of-contents)
 A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to chose from. These meshes can the be placed on the SubTool or used to perform precisely placed boolean operations of custom shapes on the SubTool.
 
 **Insert Mesh Brush** examples:
@@ -72,7 +72,7 @@ A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to c
 
 </details>
 
-## Curve Insert Mesh Brush [^](#Table-Of-Content)
+## Curve Insert Mesh Brush [^](#table-of-contents)
 A **Curve Insert Mesh Brush** is a **Insert Mesh Brushes** that is made in such a way to seamlessly repeat along a stylus stroke (arraying along a stroke). 
 
 **Curve Insert Mesh Brush** examples:
@@ -91,7 +91,7 @@ A **Curve Insert Mesh Brush** is a **Insert Mesh Brushes** that is made in such 
 
 </details>
 
-## VDM Brush (Vector Displacement Mesh) [^](#Table-Of-Content)
+## VDM Brush (Vector Displacement Mesh) [^](#table-of-contents)
 
 **VDM Brush** examples:
 ```gql
@@ -117,7 +117,7 @@ A **Curve Insert Mesh Brush** is a **Insert Mesh Brushes** that is made in such 
 </details>
 
 
-## Alpha Brush [^](#Table-Of-Content)
+## Alpha Brush [^](#table-of-contents)
 
 **Alpha Brush** examples:
 ```gql
@@ -151,7 +151,7 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 
 </details>
 
-## Sculpting Brush [^](#Table-Of-Content)
+## Sculpting Brush [^](#table-of-contents)
 
 **Sculpting Brush** examples:
 ```gql
@@ -171,7 +171,7 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 </details>
 
 
-## Nano Mesh [^](#Table-Of-Content)
+## Nano Mesh [^](#table-of-contents)
 
 **Nano Mesh** examples:
 ```gql
@@ -191,7 +191,7 @@ There are 2 ways of making alphas. The first way is by making them in a 2D softw
 </details>
 
 
-# 💾 Saving/ Backups/ ZPR vs ZTL [^](#Table-Of-Content)
+# 💾 Saving/ Backups/ ZPR vs ZTL [^](#table-of-contents)
 ### Strategy
 - Save as ZTL every once and a while during the day as well as clicking the QuickSave button before doing risky actions
 - At the end of the day save as ZPR and ZTL
@@ -239,14 +239,14 @@ Auto saves are saved at
 ```
 
 
-# Check Silhouette [^](#Table-Of-Content)
+# Check Silhouette [^](#table-of-contents)
 - Open Thumbnail Window and Turn on Silhouette `Preferences > Thumbnail`
 
 or
 
 - Switch to the `Flat Color` MatCap (SubTools need PolyPaint for this to work properly)
 
-# Poly Paint [^](#Table-Of-Content)
+# Poly Paint [^](#table-of-contents)
 ### PolyPaint Info
 - Resolution of mesh affects resolution of PolyPaint
 - Clicking the brush icon beside the SubTool will toggle the PolyPaint (Colorize) of that SubTool. Shift clicking the icon will do that for all SubTools
@@ -299,7 +299,7 @@ The paint options are in the `Draw`, `Color` and `Stroke` tab. Almost all sculpt
 - [Polypainting/ Material Painting](https://www.youtube.com/watch?v=eQ7B3Y4aGZY) (Michael Pavlovich - 25min)
 
 
-# Rendering [^](#Table-Of-Content)
+# Rendering [^](#table-of-contents)
 ### Rendering Info
 - Render is the size of the document
 
@@ -333,7 +333,7 @@ When ever ZBrush is on a different monitor resolution or you change that monitor
 3. So ZBrush always opens at this resolution, click `Save As Startup Doc` in the Document menu
 
 
-# ⚙ Configuring UI [^](#Table-Of-Content)
+# ⚙ Configuring UI [^](#table-of-contents)
 1. Enable `Configure UI` and do changes
 2. Then store the UI for yourself somewhere
 3. Finally click `Store Config` so ZBrush starts with that UI
@@ -343,7 +343,7 @@ The process is the same for Hotkeys and Color Themes.
 
 
 
-# Using My Interface [^](#Table-Of-Content)
+# Using My Interface [^](#table-of-contents)
 My configs are [here](https://github.com/Epicrex/3DArtistsHandbook/tree/main/ZBrush%20Configs), you only need the interface file.
 
 For the interface, if the size of the display you use for ZBrush is 1920 x 1080, you are good to go. If not, then you will need to adjust the document size, so you don't have massive gray borders around the 3D viewport ([video about that here](https://www.youtube.com/watch?v=04wFtkdict0)).
@@ -351,28 +351,17 @@ For the interface, if the size of the display you use for ZBrush is 1920 x 1080,
 The main thing about this interface is that I made a custom menu with every tool in it that is often used sorted into groups. The menu is at the top and called "MyInterface", I recommend giving it some hotkey you will never press and then in the driver settings for your tablet, mapping that hotkey to the back button of your stylus.
 
 
-# ❌ Errors [^](#Table-Of-Content)
+# ❌ Errors [^](#table-of-contents)
 
 ## "To many items in AllList" error
-
-### Info
-Latest recorded version: ZBrush 2022.0.1
-- Happens when saving .zpr (entire project)
-
-### Fix
-Save file without history, or delete Tools and SubTools you don't need anymore (Isn't a good fix)
-
-### Cause
-Unknown
-
-### Possible Cause
-File size to big (started happening around the 2.3 - 2.5GB mark for me)
-
-### What's Not The Cause
-Amount of SubTools(tested 400), amount of Tools(tested 40), amount of polygons in SubTools(tested 150 mil)
-
-### What Does It Do
-It makes ZBrush immediately crash the next time you or ZBrush quick/ manual saves
+|Q|A
+|:-:|:--
+|**Info**|- Latest recorded version: ZBrush 2022.0.1<br>- Happens when saving .zpr (entire project)
+|**Fix**|Save file without history, or delete Tools and SubTools you don't need anymore (Isn't a good fix)
+|**Cause**|_Unknown_
+|**Possible cause**|File size to big (started happening around the 2.3 - 2.5GB mark for me)
+|**What isn't the cause**|Amount of SubTools(tested 400), amount of Tools(tested 40), amount of polygons in SubTools(tested 150 mil)
+|**What does it do**|It makes ZBrush immediately crash the next time you or ZBrush quick/ manual saves
 
 ## ZBrush file extension .ZZZ instead of .ZTL
 
