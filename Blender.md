@@ -14,15 +14,13 @@
 - Right click on the header to disable parts at the top
 
 
-
-
 # Blender Texture Map Node Setup
 Mostly you will want flat materials (textures that don't manipulate the mesh), however sometimes one wants the textures to manipulate the mesh. The following 3 textures node setups are in blender.
 
 ### PBR Material
 <img src="https://i.imgur.com/WYEEBeo.png" height="600">
 
-### Geometry displacement material
+### Geometry Displacement Material
 ```
 Base Color map -> Principled BSDF
 Metallic map -> “
@@ -34,7 +32,7 @@ Add displace modifier (select the height map and change strength)
 Extra Cycles setting: Materials Properties>Settings>Displacement
 
 
-### Geometry displacement material with a height map
+### Geometry Displacement Material with a Height Map
 ```
 Base Color map -> Principled BSDF
 Metallic map -> “
@@ -93,9 +91,7 @@ Filmic Log
 - Use Hard Ops Sharpen
 
 
-
-
-# Principled nodes(Standalone)
+# Principled Nodes(Standalone)
 ### Principled BSDF
 <details>
 <summary>Expand</summary>
@@ -166,7 +162,7 @@ Used for metals, mirrors and plastic
 ### Math
 - Used for conversion of values
 
-# Other interesting nodes
+# Other Interesting Nodes
 
 ### Noise Maps
 ### Texture Maps
