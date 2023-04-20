@@ -1,11 +1,11 @@
-# Table Of Content
+# Table of Contents
 - [Rendering](#rendering-)
 - [Compositing](#compositing-)
-- [Export/ Upload](#final-export-)
-- [Great Showcase Examples](#example-of-great-model-showcases-)
+- [Export/ Upload](#export-upload-)
+- [Great Showcase Examples](#great-showcase-examples-)
 
-# Rendering [^](#Table-Of-Content)
-## Where to render
+# Rendering [^](#table-of-contents)
+## Where to Render
 |Renderer|Rendering|Real-Time Rendering|Showcase|Notes
 |:-:|:-:|:-:|:-:|:-:
 |Marmoset Toolbag|Very Good|Very Good|Very Good|Best for single models/ characters, not that good for environments. Also not good for complex lighting. Amazing showcase because of Marmoset Viewer
@@ -38,7 +38,7 @@
 
 Try to not go above 3840 × 2160 res for final art pieces, for showcases higher is fine.
 
-### Triple image
+### Triple Image
 This is a workaround for getting better res if you just want bigger images look [here](https://magazine.artstation.com/2017/01/maximizing-images-artstation/).
 
 Split render into 3 separate images to see more detail without having to zoom, and bypass file size/res limits.
@@ -117,7 +117,7 @@ Best with marmoset viewer. Marmoset can also render wireframe as texture maps. B
 |Bloom|no|Good for underwater scenes
 |Cryptomatte|no|
 
-### Rendering output
+### Rendering Output
 |Setting|Value
 |:-:|:-:
 |Output path|Keep empty
@@ -127,10 +127,10 @@ Best with marmoset viewer. Marmoset can also render wireframe as texture maps. B
 |Codec|PIZ/ ZIP(lossless) or DWAA (lossy), DWAA is one of the smallest image formats and looks almost identical to the lossless EXR codecs
 
 
-### Rendering (Bloom in compositing software)
+### Rendering (Bloom in Compositing Software)
 
 
-### Rendering (Bloom in blender)
+### Rendering (Bloom in Blender)
 
 This is a viable way but I don't use it anymore and use the one above instead. This way adds the bloom in blender instead doing it in the compositing software.
 
@@ -168,7 +168,7 @@ Extra Info:
 - Adjust render settings. They are available in the camera tab, Lens and Post Effects but also in export tab. Note that some settings won't carry over into the viewer file like chromatic aberration
 
 
-# Compositing [^](#Table-Of-Content)
+# Compositing [^](#table-of-contents)
 ## Where to Composite
 - Photoshop (the best)
 - Clip Studio Paint
@@ -181,7 +181,7 @@ Photoshop is by far the best, however one needs the [EXR IO](https://www.exr-io.
 
 ## Adjustment Layers
 
-# Final Export [^](#Table-Of-Content)
+# Export/ Upload [^](#table-of-contents)
 - Make sure image is a JPG
 - Make sure video is a MP4/ MOV/ GIF
 (GIF being quite big but providing a loop functionality, however many sites also allow for MP4's to loop)
@@ -191,8 +191,7 @@ Photoshop is by far the best, however one needs the [EXR IO](https://www.exr-io.
 
 
 
-# Example of great model showcases [^](#Table-Of-Content)
-
+# Great Showcase Examples [^](#table-of-contents)
 [Showcase playlist](https://www.youtube.com/playlist?list=PLveghVPT3X7bzbViFXOMNKP5IQqLDzr1f)
 
 ### Turn Table Animation
