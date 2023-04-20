@@ -1,4 +1,4 @@
-# Table Of Content
+# Table of Contents
 - [Performance](#Performance-Frame-Rate-)
 - [Industry Examples](#Industry-Examples-Characters-)
 - [Links](#Links-)
