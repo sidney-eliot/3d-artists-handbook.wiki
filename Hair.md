@@ -17,11 +17,11 @@
 I recommend starting every haircut with a base sculpt. Refine this sculpt until the silhouette is close to what you want. After that create the hair with your desired style, keeping true to your sculpted block out.
 
 # Good Software for Making Hair [^](#Table-Of-Content)
-- [Hair Strand Designer](https://www.artstation.com/marketplace/p/j7PY/hair-strand-designer-v1-68-2-full-perpetual-license-free-demo-and-sample-set) is a great software for creating high quality realistic hair cards quickly. But less so for stylized anime hair for example.
+- [Hair Strand Designer](https://www.artstation.com/marketplace/p/j7PY/hair-strand-designer-v1-68-2-full-perpetual-license-free-demo-and-sample-set) is a great software for creating high quality realistic hair cards quickly. But less useful for stylized anime hair for example.
 
 - Blender is a S-Tier tool for creating hair of any style, since the 3.3 update
 
-- XGen is a Maya hair engine good for making particle hair
+- XGen is a Maya hair engine, good for making particle hair
 
 - Both Blender and ZBrush are the best when it comes to placing hair strand curves by hand.
 
