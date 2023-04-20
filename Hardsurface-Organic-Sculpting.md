@@ -59,8 +59,7 @@ Even though allot is possible in both of these software, you should still be usi
 - [Brushes](#Brushes)
 - [Sculpting Videos](#Sculpting-Videos)
 
-
-# Best Channels For ZBrush [^](#Table-Of-Content)
+# Best Channels For ZBrush [^](#table-of-contents)
 - <img src="https://yt3.ggpht.com/ytc/AMLnZu83MuHLljeij-3leh4AAfCdhEzpYkhMg1SdEKhGaw=s176-c-k-c0x00ffffff-no-rj" width ="35"> [Keos Masons](https://www.youtube.com/@KeosMasons/featured)
 - <img src="https://yt3.ggpht.com/ytc/AMLnZu-19uSR48ET4I1mEbJ7h1zdcVQdiYkVeaky7eXvfA=s176-c-k-c0x00ffffff-no-rj" width ="35"> [Michael Pavlovich](https://www.youtube.com/c/MichaelPavlovich)
 - <img src="https://yt3.ggpht.com/7_urt0o6U2ojEgwZkH0zUHWqXV303JAbQWj4Ia6OaBH5M9sWZnDEAzIOjD7AAj_J7VXe2695_w=s176-c-k-c0x00ffffff-no-rj" width ="35"> [Flipped Normals](https://www.youtube.com/c/FlippedNormals)
@@ -73,9 +72,9 @@ Even though allot is possible in both of these software, you should still be usi
 - <img src="https://yt3.ggpht.com/ytc/AMLnZu-qYCfZHjCIFUWmYB5bRQE-YZdl5jWiujVsscNd=s176-c-k-c0x00ffffff-no-rj" width ="35"> [Ryan Kingslien](https://www.youtube.com/c/RyanKingslienVertexSchool/videos)
 - <img src="https://yt3.googleusercontent.com/ytc/AMLnZu_eYmDxieJp3bFdoBflM0AFwizNKJ_OMYQ-u0TOoA=s176-c-k-c0x00ffffff-no-rj" width ="35"> [Pixologic ZBrush](https://www.youtube.com/c/PixologicZBrush) 
 
-# ------ BASIC ACTIONS ------ [^](#Table-Of-Content)
+# ------ BASIC ACTIONS ------ [^](#table-of-contents)
 
-# Adding/ Editing Primitive Shapes [^](#Table-Of-Content)
+# Adding/ Editing Primitive Shapes [^](#table-of-contents)
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪|Insert Brushes|Quick, directly into SubTool, works great with mesh fusion and snaps to mesh
@@ -89,7 +88,7 @@ Even though allot is possible in both of these software, you should still be usi
 
 
 
-# Transformations [^](#Table-Of-Content)
+# Transformations [^](#table-of-contents)
 |Software|Method|Notes
 |:-:|:-:|:-:
 |🟠|G/S/R|The fastest
@@ -109,14 +108,14 @@ Click the gizmo button (Transform > Gizmo Button) to switch between the transpos
 - Inner circles to modify object (shift works)
 - Ctrl + Click on white circle, makes view align to line
 
-# Deformations [^](#Table-Of-Content)
+# Deformations [^](#table-of-contents)
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪|Transpose Gizmo Cog Wheel|Amazing suite of deformations/transformations
 |🟠|Bend/ other Deform Modifiers|
 
 
-# Remeshing [^](#Table-Of-Content)
+# Remeshing [^](#table-of-contents)
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪🟠|**Z:** ZRemesher/ **B:** Quad Remesher Addon|The best auto retopology tool. Quad Remesher is a blender addon made by the maker of ZRemesher
@@ -126,7 +125,7 @@ Click the gizmo button (Transform > Gizmo Button) to switch between the transpos
 |🟠|Decimate Modifier|Reduces mesh density without losing mesh shape
 
 
-# Edge Control [^](#Table-Of-Content)
+# Edge Control [^](#table-of-contents)
 Edge control can be achieved through adding:
 - Bevels/ Chamfers
 - Creases
@@ -181,7 +180,7 @@ Creases can transfer between ZBrush and Blender. Note that creases in Blender ca
 |⚪|Crease by Polygroups/???|
 |🟠|Crease With Selection Menu|
 
-# Mirroring [^](#Table-Of-Content)
+# Mirroring [^](#table-of-contents)
 |Software|Method|Notes
 |:-:|:-:|:-:
 |🟠|Mirror Modifier|Allows for mirroring of mirrors and other complex mirror operations. Can also use empty's as mirror point
@@ -190,11 +189,11 @@ Creases can transfer between ZBrush and Blender. Note that creases in Blender ca
 
 **Tip:** To circumvent the issue of not being able to set ones own mirror axis in ZBrush, use S.Pivot/C.Pivot
 
-# Booleans [^](#Table-Of-Content)
+# Booleans [^](#table-of-contents)
 ToDo
 
 
-# Duplicating/ Repeating [^](#Table-Of-Content)
+# Duplicating/ Repeating [^](#table-of-contents)
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪|Repeat Last Brush Stroke|1 key. Works for insert brushes as well: Click sticky button above transpose gizmo, then drag out new boolean(Ctrl + Drag) and press 1
@@ -202,7 +201,7 @@ ToDo
 |🟠|Live Duplicate|Alt + D
 |⚪🟠|Arrays
 
-# Splitting/ Merging [^](#Table-Of-Content)
+# Splitting/ Merging [^](#table-of-contents)
 - Split = Separate
 - Merge = Join
 
@@ -215,7 +214,7 @@ ToDo
 |⚪|Merge Down (In Hierarchy)|Watch out, the history of the lower/ not selected object is lost
 |⚪|Merge Visible (In Viewport)|Watch out, the history of all but the selected object is lost
 
-# Cutting [^](#Table-Of-Content)
+# Cutting [^](#table-of-contents)
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪|Clip/Trim/Knife/Slice|Use `Knife` to remove parts of the mesh. If knife doesn't work use `trim` instead(Only do straight cuts with trim, because the topo will otherwise collapse!(No Alt)). If you want to remove a part of the mesh but want to keep the topology intact use `clip`. Use `slice` to add in edge cuts. (Remember that all of these actions can be inverted with alt)
@@ -245,7 +244,7 @@ ToDo
 ### Slice 
 - Creates a clean edge loop through the mesh (Also creates a new Polygroup)
 
-# Morphing [^](#Table-Of-Content)
+# Morphing [^](#table-of-contents)
 ### ⚪ Morphs
 _(Morph menu is at `Tool > Morph Target`)_
 
@@ -268,7 +267,7 @@ Morphs and Layers have great synergy as showcased in this video: https://www.you
 
 ### ⚪ Layers
 
-# Extruding/ Thickening [^](#Table-Of-Content)
+# Extruding/ Thickening [^](#table-of-contents)
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪🟠|Extrude|**ZBrush:** ZModeler QMesh/ Extrude. **Blender:** Extrude or extrude menu for more options _(Alt + E)_
@@ -292,7 +291,7 @@ Morphs and Layers have great synergy as showcased in this video: https://www.you
 (Mesh balloon works the same)
 
 
-# Reprojecting Detail [^](#Table-Of-Content)
+# Reprojecting Detail [^](#table-of-contents)
 From high to low
 
 ⚪ >
@@ -307,7 +306,7 @@ From high to low
 🟠 >
 
 
-# Recreating Subdivision Levels [^](#Table-Of-Content)
+# Recreating Subdivision Levels [^](#table-of-contents)
 ⚪ >
 
 🟠 >
@@ -319,7 +318,7 @@ From high to low
 
 Or use the [Sculpt Layers](https://blendermarket.com/products/sculpt-layers)
 
-# Fusing Meshes [^](#Table-Of-Content)
+# Fusing Meshes [^](#table-of-contents)
 |Software|Method|Notes
 |:-:|:-:|:-:
 |⚪|Mesh Fusion|Only works with 2 meshes at once. [Mesh Fusion Tutorial](https://www.youtube.com/watch?v=frxGss8_XBY&). [Video of nicely using it here](https://youtu.be/sp0pwSGoaRM?t=155)
@@ -332,7 +331,7 @@ Or use the [Sculpt Layers](https://blendermarket.com/products/sculpt-layers)
 3. Clear mask, then clear mask again for fusion
 
 
-# ZModeler (ZBrush's Modeling Brush) [^](#Table-Of-Content)
+# ZModeler (ZBrush's Modeling Brush) [^](#table-of-contents)
 ## Introduction To ZModeler
 **Royal Skies has a great [`playlist`](https://www.youtube.com/playlist?list=PLZpDYt0cyiuvWir5Lmzf7NM7j27FOn2fp) covering everything about the ZModeler as quickly as possible.**
 
@@ -370,9 +369,9 @@ Or use the [Sculpt Layers](https://blendermarket.com/products/sculpt-layers)
 </details>
 
 
-# ------ SPECIFIC ACTIONS ------ [^](#Table-Of-Content)
+# ------ SPECIFIC ACTIONS ------ [^](#table-of-contents)
 
-# Diamond Grid [^](#Table-Of-Content)
+# Diamond Grid [^](#table-of-contents)
 Used for fishnet stockings, fences and nets.
 
 🟠 >
@@ -387,7 +386,7 @@ Used for fishnet stockings, fences and nets.
 
 - https://www.youtube.com/watch?v=wv3uNqr1Rf4
 
-# Cushion [^](#Table-Of-Content)
+# Cushion [^](#table-of-contents)
 
 <details>
 <summary>Example</summary>
@@ -401,7 +400,7 @@ Used for fishnet stockings, fences and nets.
 - Or use Cloth Pro addon
 
 
-# Bevel Transitions [^](#Table-Of-Content)
+# Bevel Transitions [^](#table-of-contents)
 🟠 > 
 
 <details>
@@ -411,7 +410,7 @@ Used for fishnet stockings, fences and nets.
 ![grafik](https://user-images.githubusercontent.com/85735034/166426001-ab74c073-a8f2-4773-b9fa-607250fc8e2e.png)
 </details>
 
-# Connecting Circle with Square or Low Detail Circle [^](#Table-Of-Content)
+# Connecting Circle with Square or Low Detail Circle [^](#table-of-contents)
 🟠 > 
 <details>
 <summary>Example</summary>
@@ -419,7 +418,7 @@ Used for fishnet stockings, fences and nets.
 ![grafik](https://user-images.githubusercontent.com/85735034/166427410-f894450b-d03e-417c-83d7-02fe0820e583.png)
 </details>
 
-# Rotation Reset Trick [^](#Table-Of-Content)
+# Rotation Reset Trick [^](#table-of-contents)
 🟠 >
 
 Rotation Reset Trick or "box trick" is a method for removing extra data from a model: unwanted transforms, corrupted internal data, etc.
@@ -427,7 +426,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 2. Merge object with issues into cube and delete cube mesh
 
 
-# Bend Object along the Surface of Another [^](#Table-Of-Content)
+# Bend Object along the Surface of Another [^](#table-of-contents)
 <details>
 <summary>Example</summary>
 
@@ -449,7 +448,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 
 ⚪ > 
 
-# Clean Surface Transition Between 2 Objects [^](#Table-Of-Content)
+# Clean Surface Transition Between 2 Objects [^](#table-of-contents)
 <details>
 <summary>Example</summary>
 
@@ -466,7 +465,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 5. Turn on face snap. Snap With: Median, Align Rotation to Target. And place object on the target surface
 6. Add DataTransfer mod. Source: Target Object, Vertex Group: vertex group from 4., Face Corner Data: Custom Normals
 
-# Wireframe [^](#Table-Of-Content)
+# Wireframe [^](#table-of-contents)
 
 <details>
 <summary>Example</summary>
@@ -481,13 +480,13 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 |⚪|
 
 
-# Clothing, Armor or Retopology [^](#Table-Of-Content)
+# Clothing, Armor or Retopology [^](#table-of-contents)
 
 |Software|Method|Notes
 |:-:|:-:|:-:
 |🟠|Shrinkwrap + SubDiv|Use Shrinkwrap and SubDiv with others mods like bevel. In the `Snap To` menu switch to the `Snap With` `Closet` mode. When retopologizing results may often be better on lower SubDiv levels because the Shrinkwrap won't have the chance to imprint every sculpted imperfection.
 
-# Interesting Skin Clothing Effect [^](#Table-Of-Content)
+# Interesting Skin Clothing Effect [^](#table-of-contents)
 
 <details>
 <summary>Example</summary>
@@ -501,7 +500,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 
 
 
-# Smoothing PolyGroup Borders [^](#Table-Of-Content)
+# Smoothing PolyGroup Borders [^](#table-of-contents)
 
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/14f73be42900535619a13e28bb08b121a6a601fe/wiki_image_storage/group_smoothing_1.png" width="215">
 
@@ -511,7 +510,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 |:-:|:-:|:-:
 |⚪|Smooth Groups Brush|_(LightBox > Brush Tab > Smooth Folder > Smooth Groups.ZBP)_ Be careful to not smooth the mesh by accident, use masking
 
-# ------ SCULPTING ------ [^](#Table-Of-Content)
+# ------ SCULPTING ------ [^](#table-of-contents)
 Organic sculpting is something best learned by simply sculpting and watching others sculpt
 
 ## Sculpting Tips
