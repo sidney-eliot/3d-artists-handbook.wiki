@@ -54,28 +54,21 @@ Brushes that are put in the `Lightbox` brush tab are only `loaded when selected,
 
 ## Insert Mesh Brush [^](#table-of-contents)
 A **Insert Mesh Brush** is a **Brush** that contains one or multiple meshes to chose from. These meshes can the be placed on the SubTool or used to perform precisely placed boolean operations of custom shapes on the SubTool.
-
-**Insert Mesh Brush** examples:
+### Insert Mesh Brush Examples
 ```gql
 - Hardsurface Booleans
 ```
-
-<details>
-<summary>Creating Custom Insert Mesh Brushes</summary>
-
+### Creating Custom Insert Mesh Brushes
 1. Make the mesh that should become a insert brush
 2. Make sure it's orientation and scale is correct
-3. Save the insert mesh(Brush > Create InsertMesh)
-
+3. Save the insert mesh (Brush > Create InsertMesh)
 - [All about Insert Mesh Brushes](https://www.youtube.com/watch?v=qwchznvX-jQ)
 - [All about Insert Mesh Curve Brushes](https://www.youtube.com/watch?v=BL46Qnef6N0)
 
-</details>
 
 ## Curve Insert Mesh Brush [^](#table-of-contents)
 A **Curve Insert Mesh Brush** is a **Insert Mesh Brushes** that is made in such a way to seamlessly repeat along a stylus stroke (arraying along a stroke). 
-
-**Curve Insert Mesh Brush** examples:
+### Curve Insert Mesh Brush Examples
 ```gql
 - Chains
 - Ropes
@@ -83,26 +76,18 @@ A **Curve Insert Mesh Brush** is a **Insert Mesh Brushes** that is made in such 
 - Bandages
 - Scribe Chisel
 ```
-
-<details>
-<summary>Creating Custom Curve Insert Mesh Brushes</summary>
-
+### Creating Custom Curve Insert Mesh Brushes
 - Delete top and bottom faces so there are no internal faces when it repeats
 
-</details>
 
 ## VDM Brush (Vector Displacement Mesh) [^](#table-of-contents)
-
-**VDM Brush** examples:
+### VDM Brush Examples
 ```gql
 - Dragon Scales
 - Sharp Teeth/ Spikes
 - Insert Ears/ Nose/ Horns
 ```
-
-<details>
-<summary>Creating Custom VDM Brushes</summary>
-
+### Creating Custom VDM Brushes
 1. Switch to a Plane3D Tool (Make PolyMesh3D)
 2. Sculpt desired detail onto plane. Make sure to not touch the borders of the plane, masking them can help. Alternatively one can mask everything except for the borders and use `Morph to Grid` (Tool > Deformation). `Relax Plane Grid` can also help. Also make sure to sculpt onto the plane from the correct direction. Keep on adding in more planes as SubTools with different detail if you want
 3. Select a chisel brush
@@ -110,85 +95,53 @@ A **Curve Insert Mesh Brush** is a **Insert Mesh Brushes** that is made in such 
 5. Create the VDM brush with `Create MultiAlpha Brush` (Brush > Create)
 6. Optional: Give the Brush an icon of the current view (Brush > Alt click on SetIcon)
 7. Save the VDM brush (Brush > Save As) and give it a fitting name
-
 - [Making Custom Vector Brushes (Flipped Normals)](https://www.youtube.com/watch?v=jBXs8cUm0CI) 17min
 - [Making Custom Vector Brushes (Pixologic)](https://www.youtube.com/watch?v=FB07uGbFje8) 12min
 
-</details>
-
 
 ## Alpha Brush [^](#table-of-contents)
-
-**Alpha Brush** examples:
+### Alpha Brush Examples
 ```gql
 - Hardsurface Detail
 - Skin Detail
 - Scratch Marks
 ```
-
-<details>
-<summary>Fixing Alphas</summary>
+### Fixing Alphas
 Sometimes alphas like folds will not just add folds but also dramatically change the surface curvature. There are `2 fixes` to this issue:
-
-### Fix 1
-Change the `MidValue` to somewhere around 50. Or enable `Surface`. In the `Alpha > Modify` menu.
-
-### Fix 2
-Mostly Fix one is not enough so fix 2 comes in play.
-
-In Photoshop, go to `Filter > Other > High Pass` and reduce the value. Optionally you can also add a levels layer.
-
-</details>
-
-<details>
-<summary>Creating Custom Alphas</summary>
-
+- Fix 1 is to change the `MidValue` to somewhere around 50. Or enable `Surface`. In the `Alpha > Modify` menu. 
+- Mostly Fix 1 isn't enough, so fix 2 comes into play. In Photoshop, go to `Filter > Other > High Pass` and reduce the value. Optionally you can also add a levels layer.
+### Creating Custom Alphas
 There are 2 ways of making alphas. The first way is by making them in a 2D software like Photoshop or generating them in software like substance designer. And the second way is by generating them from a 3D mesh.
-
 - [Making Of Alphas in PS for ZBrush](https://www.youtube.com/watch?v=a7CT8MruMcI)
 - [Making Of Alphas in ZBrush](https://www.youtube.com/watch?v=QyMmeoHrWjk)
 
 
-</details>
-
 ## Sculpting Brush [^](#table-of-contents)
-
-**Sculpting Brush** examples:
+### Sculpting Brush Examples
 ```gql
 - Clay Strips
 - Dam Standard
 - Inflate
 - Grab
 ```
-
-<details>
-<summary>Creating Custom Sculpting Brushes</summary>
-
+### Creating Custom Sculpting Brushes
 1. Clone a brush
 2. Change it's settings
 3. Save Brush (Brush>Save As) and give it a fitting name
 
-</details>
-
 
 ## Nano Mesh [^](#table-of-contents)
-
-**Nano Mesh** examples:
+### Nano Mesh Examples
 ```gql
 - Patterns
 - Fishnet Stockings
 - Nets
 - Clothing Spikes
 ```
-
-<details>
-<summary>Creating Custom Nano Meshes</summary>
-
+### Creating Custom Nano Meshes</summary>
 - [Nano Meshes short](https://www.youtube.com/watch?v=HPmlMD3f4xs) (Michael Pavlovich) 3min
 - [Nano Meshes](https://www.youtube.com/watch?v=wv3uNqr1Rf4) (Michael Pavlovich) 10min
 - [All Michael Pavlovich videos to Nano Meshes](https://www.youtube.com/c/MichaelPavlovich/search?query=Nano%20Mesh)
-
-</details>
 
 
 # 💾 Saving/ Backups/ ZPR vs ZTL [^](#table-of-contents)
@@ -216,7 +169,7 @@ If you don't care about history, then only use ZTL and auto saves. And if you do
 |Textures, Displacement and Normal Maps|✓|✓
 |Poly Paint|✓|✓
 |Creasing|✓|✓
-|Export Scale/Offset values|✓|✓
+|Export Scale/ Offset values|✓|✓
 </details>
 
 ### Location
