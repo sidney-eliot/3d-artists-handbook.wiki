@@ -126,7 +126,7 @@ colorfulness, saturation, purity, intensity, luminance
 ### Saturation
 Saturation is changed by tint, shade and tone. Saturation is the purity/ intensity/ brilliance of a color. The higher the saturation of a color, the more vivid/ intense it's. The lower a color’s saturation, the closer it's to pure gray on the grayscale. Also chroma
 
-### Brilliance/Brightness
+### Brilliance/ Brightness
 Brilliance judged relative to the maximum brightness possible, where as brightness is relative to the brightness of a similarly illuminated white object.
 
 
