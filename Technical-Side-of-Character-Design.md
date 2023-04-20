@@ -1,8 +1,8 @@
 # Table of Contents
-- [Important Conventions To Follow](#Important-Conventions-To-Follow-)
-- [Pitfalls To Watch Out For](#Pitfalls-To-Watch-Out-For-)
-- [Questions To Ask When Doing Models For Others](#Questions-To-Ask-When-Doing-Models-For-Others-)
-- [Rundown Of The Optimal Workflow](#Rundown-Of-The-Optimal-Workflow-)
+- [Important Conventions to Follow](#Important-Conventions-To-Follow-)
+- [Pitfalls to Watch Out For](#Pitfalls-To-Watch-Out-For-)
+- [Questions to Ask When Doing Models for Others](#Questions-To-Ask-When-Doing-Models-For-Others-)
+- [Rundown of the Optimal Workflow](#Rundown-Of-The-Optimal-Workflow-)
 - [Character Creation Process Resources](#Character-Creation-Process-Resources-)
 
 
