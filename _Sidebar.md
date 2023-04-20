@@ -1,5 +1,6 @@
 ### Home
 - [**Home**](https://github.com/Epicrex/3DArtistsHandbook/wiki#main)
+
 ### Theory
 - [**Glossary**](Technical-Terms) 📄
 - [**Composition**](Composition) 🌆
@@ -11,8 +12,6 @@
 - [**Texture Maps**](Texture-Maps) 🗺️
 - [**Image Extension**](Image-Extensions) 
 
-
-
 ### Process
 - [**Organic/ Hardsurface/ Sculpting**](Hardsurface-Organic-Sculpting) 🧊🗿
 - [**Blender <--> ZBrush Workflow**](ZBrush-To-Blender-Workflow) 🌀
@@ -20,7 +19,6 @@
 - [**Hair**](Hair) 💇
 - ⚠ [**Skin**](Skin)
 - [**Anime Style Characters**](Anime-Style-Characters)
-
 
 ### Texture
 - [**UV Unwrapping**](UV-Unwrapping)
@@ -41,7 +39,7 @@
 - [**ZBrush**](ZBrush) ⚪
 - [**Blender**](Blender) 🟠
 
-### Other relevant wikis
+### Other Relevant Wikis
 - [**Anatomy**](https://github.com/Epicrex/AnatomyForArtists/wiki) 💪
 - [**Hotkeys**](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki) ⌨️
 - [**Addons**](https://github.com/Epicrex/3DArtistsHandbookAddonEdition/wiki) 🔮
