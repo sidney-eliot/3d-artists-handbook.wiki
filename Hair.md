@@ -1,23 +1,29 @@
-# Table Of Content
+# Table of Contents
 
 **A [**YT PLAYLIST**](https://www.youtube.com/playlist?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu) I made, for all kinds of hair methods**.
 
 
 - [General](#general-)
-- [Good Software for Making Hair](#Good-Software-for-Making-Hair-)
-- [Sculpted Hair](#SCULPTED-HAIR-)
-- [Hair Cards](#HAIR-CARDS-)
-   - [Hair Card Hair Examples](#Hair-Card-Hair-Examples)
-- [Curve Hair](#STYLIZED-HAIR-Curves-Arrays-)
-- [Particle System Hair](#PARTICLE-SYSTEM-HAIR-)
-- [Resources](#Resources-)
+- [Good Software for Making Hair](#good-software-for-making-hair-)
+- [Sculpted Hair](#sculpted-hair-)
+   - [Sculpted Hair Examples](#sculpted-hair-examples-)
+   - [About Sculpted Hair](#about-sculpted-hair-)
+- [Hair Cards](#hair-cards-)
+   - [Hair Card Hair Examples](#hair-card-hair-examples-)
+   - [About Hair Cards](#about-hair-cards-)
+   - [Creating Hair Cards](#creating-hair-cards-)
+   - [Placing Hair Cards](#placing-hair-cards-)
+   - [Rendering Hair Cards](#rendering-hair-cards-)
+- [Stylized Hair (Curves/ Arrays)](#Stylized-hair-curves-arrays-)
+- [Particle System Hair](#particle-system-hair-)
+- [Resources](#resources-)
 
 
-# General [^](#Table-Of-Content)
+# General [^](#table-of-contents)
 
 I recommend starting every haircut with a base sculpt. Refine this sculpt until the silhouette is close to what you want. After that create the hair with your desired style, keeping true to your sculpted block out.
 
-# Good Software for Making Hair [^](#Table-Of-Content)
+# Good Software for Making Hair [^](#table-of-contents)
 - **[Hair Strand Designer](https://www.artstation.com/marketplace/p/j7PY/hair-strand-designer-v1-68-2-full-perpetual-license-free-demo-and-sample-set)** is a great software for creating high quality realistic hair cards quickly. But less useful for stylized anime hair for example.
 
 - **Blender** is a S-Tier tool for creating hair of any style, since the 3.3 update
@@ -27,8 +33,8 @@ I recommend starting every haircut with a base sculpt. Refine this sculpt until 
 - Both **Blender** and **ZBrush** are the best when it comes to placing hair strand curves by hand
 
 
-# Sculpted Hair [^](#Table-Of-Content)
-## Sculpted Hair Examples
+# Sculpted Hair [^](#table-of-contents)
+## Sculpted Hair Examples [^](#table-of-contents)
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_sculpted_004.png" width="250"/>
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_sculpted_001.png" width="350"/>
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_sculpted_002.png" width="350"/>
@@ -38,20 +44,20 @@ I recommend starting every haircut with a base sculpt. Refine this sculpt until 
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_sculpted_005.2.png" width="300"/>
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_sculpted_003.png" width="600"/>
 
-### About sculpted hair
+## About Sculpted Hair [^](#table-of-contents)
 Sculpting is great method for the final hair but where it really shines is as a base/ block out for all other hair creations methods. Make it a habit to first sculpt a block out of the haircut until the silhouette is correct, and to use that as a shape guide.
 
 **[Sculpting Hair Playlist](https://www.youtube.com/playlist?list=PLveghVPT3X7bAL5O02HQ6Y_ESsW26t1wK)**
 
 
-# Hair Cards [^](#Table-Of-Content)
-## Hair Card Hair Examples
+# Hair Cards [^](#table-of-contents)
+## Hair Card Hair Examples [^](#table-of-contents)
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_card_001.png" width="400"/>
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_card_002.png" width="400"/>
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_card_003.png" width="400"/>
 
 
-## About Hair Cards
+## About Hair Cards [^](#table-of-contents)
 ### Info
 Hair cards are a hair method where a variety of strand texture maps are mapped to a flat mesh plane. These hair planes are then subdivided and placed around the head while moving vertices to fit the shape of the head and haircut. 
 
@@ -67,11 +73,11 @@ _... empty for now_
 
 
 
-## Creating Hair Cards
+## Creating Hair Cards [^](#table-of-contents)
 ### Different Ways To Make Hair
 There are a couple of ways of getting hair cards. The easiest is to look for pre made ones. Another good way is to use software like [Hair strand Designer](https://www.artstation.com/marketplace/p/j7PY/hair-strand-designer-v1-67-5-full-perpetual-license-free-demo-and-sample-set). Software like this creates all different maps for you. The last and most time costly way is to use particle systems to create hair and then to render some of the maps and use PS or other software to generate the others.
 
-### What to Put On the Hair Card
+### What to Put on the Hair Card
 The hair card contains the **hair**, but also **eyebrows** and **eyelashes**.
 For hair strands there should be following:
 
@@ -110,15 +116,14 @@ But to get the desired hair look there are many others that are often used.
 |**Flow**|2D vector maps similar to normal maps. However, unlike normal maps, the data is not representing a surface normal but instead a general flow from one direction to another. This can create many effects, but for hair it's used for anisotropy highlights.
 
 
-### Videos on Creating Texture Maps for Hair Cards
+### Videos about Creating Texture Maps for Hair Cards
 - [Creating maps](https://youtu.be/tiuNm7ZD9qw?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=1015)
 - [Creating maps Substance Painter](https://youtu.be/6xBMcnx2Kkk?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=120)
 - [Full Process](https://www.youtube.com/watch?v=u6IP74f8pBo&list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&index=32)
 
 
 
-## Placing Hair Cards
-
+## Placing Hair Cards [^](#table-of-contents)
 
 <details>
 <summary>Texture map setup in Blender</summary>
@@ -143,15 +148,14 @@ But to get the desired hair look there are many others that are often used.
 - When placing the hair it's fine to move the hair both in object and edit mode
 - When placing the hair card slowly start adding loops horizontally and vertical. Curving the mesh around the head is important and makes this method really look good, flat hair card meshes will result in bad looking hair
 
-### Things to watch out for
+### Things to Watch Out For
 - Use as much of the hair strand as possible
 - Watch out that when moving the vertices you don't move them in UV space, in blender sliding verts would do this and should thus be avoided
 - Never extrude the hair card only add new detail in with loop cuts
 - Keep a UV window open and try to make all faces in UV space have equal sizes
 - Try to have hair cards not clip through each other
 
-## Hair Card Hair Rendering
-
+## Rendering Hair Cards [^](#table-of-contents)
 ### Things to Check Before Rendering
 - Use a clean studio HDRI and no other light sources. Rotate the HDRI so that the main light source is coming from the other side of the camera
 - Make sure the camera resolution is 2048 x 2048 or 4096 x 4096
@@ -162,17 +166,16 @@ But to get the desired hair look there are many others that are often used.
 - Make sure to turn off all form of color correction (Blender: Color Management, Compositor)
 - Place a flat colored neutral gray(#7F7F7F) background behind the hair (this is done to help the anti-aliasing by bouncing softer light and thus producing crisper edges)
 
-### Videos on Hair Card Hair Rendering
+### Videos on Rendering Hair Cards
 - [Rendering setup procedurally (Daniel Bystedt)](https://youtu.be/oqjKMd9CYI4?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=1297)
 - [Rendering setup](https://youtu.be/db7Xfg_oSYE?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=735)
 - [Rendering setup](https://www.youtube.com/watch?v=_WbNUly6EYM&list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&index=18)
 
-# STYLIZED HAIR (Curves/ Arrays) [^](#Table-Of-Content)
-## About
+# Stylized Hair (Curves/ Arrays) [^](#table-of-contents)
+## About Stylized Hair
 _... empty for now_
 
-## How to Create Stylized Hair _in Blender_
-
+## Creating Stylized Hair in Blender
 - To control the hair one can use bezier curves or path curves
 - Enable Curve Handles
 - Add Circle Curve rotate on x by 90° (When scaling apply scale, but do not apply rotation or location)
@@ -182,7 +185,7 @@ _... empty for now_
 - Lower Curve and circle curve resolution to around 3 and use sub d mod on the hair curve
 - Make sure to use resolution increase instead of SubDiv on Bevel Profile object for hair curve
 
-# PARTICLE SYSTEM HAIR [^](#Table-Of-Content)
+# Particle System Hair [^](#table-of-contents)
 ## About Particle Hair
 Particle Hair can be very time consuming and frustrating to make, as well as not being the best option for Real-Time use. It can however be quite useful for making hair cards. Particle hair especially shines with a Hyper-Realistic art style and when the hair will be involved in allot of physics heavy actions like wind, fighting and other hair interactions.
 
@@ -204,7 +207,7 @@ _Following software support particle hair:_ Blender, Marmoset Toolbag (XGen), Ma
 Children:
 - Change Clump and roughness
 
-# Resources [^](#Table-Of-Content)
-### Finished hair styles
+# Resources [^](#table-of-contents)
+### Finished Hair Styles
 
 - https://blendermarket.com/products/35-hair-cards-for-blender-blend-files-
