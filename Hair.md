@@ -7,6 +7,7 @@
 - [Good Software for Making Hair](#Good-Software-for-Making-Hair-)
 - [Sculpted Hair](#SCULPTED-HAIR-)
 - [Hair Cards](#HAIR-CARDS-)
+   - [Hair Card Hair Examples](#Hair-Card-Hair-Examples)
 - [Curve Hair](#STYLIZED-HAIR-Curves-Arrays-)
 - [Particle System Hair](#PARTICLE-SYSTEM-HAIR-)
 - [Resources](#Resources-)
