@@ -4,7 +4,7 @@
 - [Utility Maps](#Utility-Maps-)
 - [Unused Maps](#Unused-Maps-)
 
-# Overview [^](#Table-Of-Content)
+# Overview [^](#table-of-contents)
 Texture maps are commonly referred to as "map", "skin", "atlas" or "trim sheet".
 
 These textures are for the PBR metallic workflow. This texture workflow has replaced the outdated specular workflow. The specular workflow should not be used however when using materials one can still come across this outdated workflow so it isn't bad to know how it works, it also is quite easy to convert a specular workflow material to a metallic workflow material.
@@ -12,7 +12,7 @@ These textures are for the PBR metallic workflow. This texture workflow has repl
 - Amazing breakdown of all the map types by Marmoset [here](https://marmoset.co/posts/toolbag-baking-tutorial/#maptypes)
 - Polycount also covers map types [here](http://wiki.polycount.com/wiki/Texture_types)
 
-# Maps [^](#Table-Of-Content)
+# Maps [^](#table-of-contents)
 ### Base Color Map
 ```
 known as: Color, Base Color, Albedo, Diffuse
@@ -86,7 +86,7 @@ more info: Subdermal maps are used in skin shaders, representing the layer under
 color space:
 ```
 
-# Utility Maps [^](#Table-Of-Content)
+# Utility Maps [^](#table-of-contents)
 ### Mask
 ```
 known as: Mask, Control map, Utility map
@@ -103,7 +103,7 @@ known as: Color ID, Object ID, Material ID, ID
 ### Position
 
 
-# Unused Maps [^](#Table-Of-Content)
+# Unused Maps [^](#table-of-contents)
 
 ### Diffuse Map
 ```
