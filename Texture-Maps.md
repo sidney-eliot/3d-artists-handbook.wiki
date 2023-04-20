@@ -1,4 +1,4 @@
-# Table  Of Content
+# Table of Contents
 - [Overview](#Overview-)
 - [Maps](#Maps-)
 - [Utility Maps](#Utility-Maps-)
