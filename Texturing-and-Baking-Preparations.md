@@ -32,7 +32,7 @@
 - Floaters create AO map height offset (makes AO map look bad around floater)
 - Make sure floater has the exact angle of the the face below
 
-# Normals [^](#table-of-contentst)
+# Normals [^](#table-of-contents)
 Normals or shading is very important and can dramatically alter the bake. Bad normals will result in a multitude of issues, some of them being grid patterns, black spots, bad angles of baked detail.
 
 The ultimate rule of thumb:
