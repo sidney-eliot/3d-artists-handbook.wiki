@@ -17,13 +17,13 @@
 I recommend starting every haircut with a base sculpt. Refine this sculpt until the silhouette is close to what you want. After that create the hair with your desired style, keeping true to your sculpted block out.
 
 # Good Software for Making Hair [^](#Table-Of-Content)
-- [Hair Strand Designer](https://www.artstation.com/marketplace/p/j7PY/hair-strand-designer-v1-68-2-full-perpetual-license-free-demo-and-sample-set) is a great software for creating high quality realistic hair cards quickly. But less useful for stylized anime hair for example.
+- **[Hair Strand Designer](https://www.artstation.com/marketplace/p/j7PY/hair-strand-designer-v1-68-2-full-perpetual-license-free-demo-and-sample-set)** is a great software for creating high quality realistic hair cards quickly. But less useful for stylized anime hair for example.
 
-- Blender is a S-Tier tool for creating hair of any style, since the 3.3 update
+- **Blender** is a S-Tier tool for creating hair of any style, since the 3.3 update
 
-- XGen is a Maya hair engine, good for making particle hair
+- **XGen** is a **Maya** hair engine, good for making particle hair
 
-- Both Blender and ZBrush are the best when it comes to placing hair strand curves by hand
+- Both **Blender** and **ZBrush** are the best when it comes to placing hair strand curves by hand
 
 
 # SCULPTED HAIR [^](#Table-Of-Content)
@@ -71,7 +71,7 @@ _... empty for now_
 There are a couple of ways of getting hair cards. The easiest is to look for pre made ones. Another good way is to use software like [Hair strand Designer](https://www.artstation.com/marketplace/p/j7PY/hair-strand-designer-v1-67-5-full-perpetual-license-free-demo-and-sample-set). Software like this creates all different maps for you. The last and most time costly way is to use particle systems to create hair and then to render some of the maps and use PS or other software to generate the others.
 
 ### What to Put On the Hair Card
-The hair card contains the hair but also eyebrows and eyelashes.
+The hair card contains the **hair**, but also **eyebrows** and **eyelashes**.
 For hair strands there should be following:
 
 - (1) **Main Hard**
@@ -86,53 +86,28 @@ For hair strands there should be following:
 ### Needed Texture Maps
 The textures that are most essential are: Alpha, Color, Normal, AO, Gradient
 
-<details>
-<summary>All hair textures maps explained</summary>
+But to get the desired hair look there are many others that are often used.
 
 <img src="https://i.imgur.com/lSjmzl3.png">
 
-### Mask
-Decides which parts of the hair are rendered and which not(so only black and white texture map). In blender this would be alpha clip and in unreal masked blend. This is the best alpha mode performance wise.
 
-### Alpha
-Decides which parts of the hair are rendered and which not however the difference to the mask being that here values between black and white accepted. In blender this would be alpha hashed and in unreal translucent blend.
+|Map|Explained
+|:-:|:--
+|**Mask**|Decides which parts of the hair are rendered and which not(so only black and white texture map). In blender this would be alpha clip and in unreal masked blend. This is the best alpha mode performance wise.
+|**Alpha**|Decides which parts of the hair are rendered and which not however the difference to the mask being that here values between black and white accepted. In blender this would be alpha hashed and in unreal translucent blend.
+|**Mask and Alpha synergy**|There is no way of getting around using an alpha texture however one can make the performance better by also making a mask texture. The mask texture then exclude a good amount of the texture from being rendered which would have used extra performance. 
+|-|-
+|**Color (length)**|For albedo color
+|**Color (group)**|
+|**ID grayscale**|
+|**ID color**|
+|**Gradient**|Also often referred to as root and is responsible for giving the hair gradients that run from the root to the tip
+|-|-
+|**Normal**|Explained in texture page.
+|**AO**|Adds shadows into crevices and to those spots where shadows should be
+|**Depth**|Can be used for parallax displacement mapping to give the hair more depth, or just like AO add a tint for some general depth for better performance than AO but not looking as good.
+|**Flow**|2D vector maps similar to normal maps. However, unlike normal maps, the data is not representing a surface normal but instead a general flow from one direction to another. This can create many effects, but for hair it's used for anisotropy highlights.
 
-### Mask and Alpha synergy
-There is no way of getting around using an alpha texture however one can make the performance better by also making a mask texture. The mask texture then exclude a good amount of the texture from being rendered which would have used extra performance. 
-
---- 
-
-### Color (length)
-For albedo color
-
-### Color (group)
-
-
-### ID grayscale
-
-
-### ID color
-
-
-### Gradient
-Also often referred to as root and is responsible for giving the hair gradients that run from the root to the tip
-
----
-
-### Normal
-Explained in texture page.
-
-### AO
-Adds shadows into crevices and to those spots where shadows should be
-
-### Depth
-Can be used for parallax displacement mapping to give the hair more depth, or just like AO add a tint for some general depth for better performance than AO but not looking as good.
-
-
-### Flow
-2D vector maps similar to normal maps. However, unlike normal maps, the data is not representing a surface normal but instead a general flow from one direction to another. This can create many effects, but for hair it's used for anisotropy highlights.
-
-</details>
 
 ### Videos on Creating Texture Maps for Hair Cards
 - [Creating maps](https://youtu.be/tiuNm7ZD9qw?list=PLveghVPT3X7Yh8DqV-OySOLxzwQC_fQAu&t=1015)
