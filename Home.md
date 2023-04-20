@@ -21,19 +21,19 @@ _Note that things/ entire pages are unfinished. (The symbol ⚠ denotes that tho
   _(Or bottom on mobile)_
 
 ## Anatomy
-- [AnatomyForArtists](https://github.com/Epicrex/AnatomyForArtists/wiki)
+- [Anatomy For Artists](https://github.com/Epicrex/AnatomyForArtists/wiki)
 
 ## Hotkeys
-- [3DArtistsHandbookHotkeyEdition](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki)
+- [3D Artist's Handbook Hotkey Edition](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki)
 
 ## Addons/ Plugins/ Extensions
-- [3DArtistsHandbookAddonEdition](https://github.com/Epicrex/3DArtistsHandbookAddonEdition/wiki)
+- [3D Artist's Handbook Addon Edition](https://github.com/Epicrex/3DArtistsHandbookAddonEdition/wiki)
 
 ## Extra Stuff
-- [3DArtistsHandbookExtraEdition](https://github.com/Epicrex/3DArtistsHandbookExtraEdition/wiki)
+- [3D Artist's Handbook Extra Edition](https://github.com/Epicrex/3DArtistsHandbookExtraEdition/wiki)
 
 ## Unreal Engine
-- [UnrealEngine](https://github.com/Epicrex/UnrealEngine/wiki)
+- [Unreal Engine](https://github.com/Epicrex/UnrealEngine/wiki)
 
 ## All Relevant Things from This Handbook for 2D Artists
 - [Composition](https://github.com/Epicrex/3DArtistsHandbook/wiki/Composition)
