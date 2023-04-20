@@ -20,39 +20,39 @@ Even though allot is possible in both of these software, you should still be usi
 - ⚪ to indicate that it's a **ZBrush** action
 - 🔵 to indicate that it's a **Maya** action
 
-# Table Of Content
+# Table of Contents
 
 - [Best Channels For ZBrush](#Best-Channels-For-ZBrush-)
 ### Basic Actions
-- [Adding/ Editing Primitive Shapes](#Adding-Editing-Primitive-Shapes-)
-- [Transformations](#Transformations-)
-- [Deformations](#Deformations-)
-- [Remeshing](#Remeshing-)
-- [Edge Control (Bevels/ Creases/ Edge Loops)](#Edge-Control-)
+- [Adding/ Editing Primitive Shapes](#adding-editing-primitive-shapes-)
+- [Transformations](#transformations-)
+- [Deformations](#deformations-)
+- [Remeshing](#remeshing-)
+- [Edge Control (Bevels/ Creases/ Edge Loops)](#edge-control-)
 - [Mirroring](#Mirroring-)
 - [Booleans](#Booleans-)
-- [Duplicating/ Repeating](#Duplicating-Repeating-)
-- [Splitting/ Merging](#Splitting-Merging-)
-- [Cutting](#Cutting-)
-- [Morphing](#Morphing-)
-- [Extruding/ Thickening](#Extruding-Thickening-)
-- [Reprojecting Detail](#Reprojecting-Detail-)
-- [Recreating Subdivision Levels](#Recreating-Subdivision-Levels-)
-- [Fusing Meshes](#Fusing-Meshes-)
+- [Duplicating/ Repeating](#duplicating-repeating-)
+- [Splitting/ Merging](#splitting-merging-)
+- [Cutting](#cutting-)
+- [Morphing](#morphing-)
+- [Extruding/ Thickening](#extruding-thickening-)
+- [Reprojecting Detail](#reprojecting-detail-)
+- [Recreating Subdivision Levels](#recreating-subdivision-levels-)
+- [Fusing Meshes](#fusing-meshes-)
 - [ZModeler (ZBrush's Modeling Brush)](#zmodeler-zbrushs-modeling-brush-)
 
 ### Specific Actions
 - [Diamond Grid](#Diamond-Grid-)
 - [Cushion](#Cushion-)
 - [Bevel Transitions](#Bevel-Transitions-)
-- [Connecting circle with square or low detail circle](#Connecting-circle-with-square-or-low-detail-circle-)
+- [Connecting Circle with Square or Low Detail Circle](#Connecting-circle-with-square-or-low-detail-circle-)
 - [Rotation Reset Trick](#Rotation-Reset-Trick-)
-- [Bend Object Along The Surface Of Another](#Bend-Object-Along-The-Surface-Of-Another-)
+- [Bend Object along the Surface of Another](#Bend-Object-Along-The-Surface-Of-Another-)
 - [Clean Surface Transition Between 2 Objects](#Clean-Surface-Transition-Between-2-Objects-)
 - [Wireframe](#Wireframe-)
 - [Clothing, Armor or Retopology](#clothing-armor-or-retopology-)
 - [Interesting Skin Clothing Effect](#Interesting-Skin-Clothing-Effect-)
-- [Smoothing PolyGroup borders](#Smoothing-PolyGroup-borders-)
+- [Smoothing PolyGroup Borders](#Smoothing-PolyGroup-borders-)
 
 ### Sculpting
 - [Sculpting Tips](#Sculpting-Tips)
@@ -411,7 +411,7 @@ Used for fishnet stockings, fences and nets.
 ![grafik](https://user-images.githubusercontent.com/85735034/166426001-ab74c073-a8f2-4773-b9fa-607250fc8e2e.png)
 </details>
 
-# Connecting circle with square or low detail circle [^](#Table-Of-Content)
+# Connecting Circle with Square or Low Detail Circle [^](#Table-Of-Content)
 🟠 > 
 <details>
 <summary>Example</summary>
@@ -427,7 +427,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 2. Merge object with issues into cube and delete cube mesh
 
 
-# Bend Object Along The Surface Of Another [^](#Table-Of-Content)
+# Bend Object along the Surface of Another [^](#Table-Of-Content)
 <details>
 <summary>Example</summary>
 
@@ -501,7 +501,7 @@ Rotation Reset Trick or "box trick" is a method for removing extra data from a m
 
 
 
-# Smoothing PolyGroup borders [^](#Table-Of-Content)
+# Smoothing PolyGroup Borders [^](#Table-Of-Content)
 
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/14f73be42900535619a13e28bb08b121a6a601fe/wiki_image_storage/group_smoothing_1.png" width="215">
 
