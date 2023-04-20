@@ -1,8 +1,8 @@
 # Table of Contents
-- [Focal Elements, Emphasis](#Focal-Elements-Emphasis-)
+- [Focal Elements, Emphasis](#focal-elements-emphasis-)
 - [Balance](#Balance-)
-- [Positioning And Movement Direction](#Positioning-And-Movement-Direction-)
-- [Tilt Shift Camera](#Tilt-Shift-Camera-)
+- [Positioning and Movement Direction](#positioning-and-movement-direction-)
+- [Tilt Shift Camera](#tilt-shift-camera-)
 
 # Focal Elements/ Emphasis [^](#table-of-contents)
 Focal Elements/ Emphasis dictates the rough order at which the eye looks at the different elements of the artwork. This doesn't just apply to static renders but composition can also be achieved in games and even outside of cutscenes. 
@@ -10,7 +10,7 @@ Focal Elements/ Emphasis dictates the rough order at which the eye looks at the 
 Great composition is achieved through:
 
 - [Colors/ Saturation/ Contrasts](#Color-Saturation-Contrast-)
-- [Placement Of Key Elements](#Placement-Of-Key-Elements-)
+- [Placement of Key Elements](#Placement-Of-Key-Elements-)
 - [Negative Space](#Negative-Space-)
 - [Energy Lines](#Energy-Lines-)
 - [Guiding Lines](#Guiding-Lines-)
