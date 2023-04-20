@@ -23,7 +23,7 @@ I recommend starting every haircut with a base sculpt. Refine this sculpt until 
 
 - XGen is a Maya hair engine, good for making particle hair
 
-- Both Blender and ZBrush are the best when it comes to placing hair strand curves by hand.
+- Both Blender and ZBrush are the best when it comes to placing hair strand curves by hand
 
 
 # SCULPTED HAIR [^](#Table-Of-Content)
