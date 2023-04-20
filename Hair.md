@@ -27,7 +27,7 @@ I recommend starting every haircut with a base sculpt. Refine this sculpt until 
 - Both **Blender** and **ZBrush** are the best when it comes to placing hair strand curves by hand
 
 
-# SCULPTED HAIR [^](#Table-Of-Content)
+# Sculpted Hair [^](#Table-Of-Content)
 ## Sculpted Hair Examples
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_sculpted_004.png" width="250"/>
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_sculpted_001.png" width="350"/>
@@ -44,7 +44,7 @@ Sculpting is great method for the final hair but where it really shines is as a 
 **[Sculpting Hair Playlist](https://www.youtube.com/playlist?list=PLveghVPT3X7bAL5O02HQ6Y_ESsW26t1wK)**
 
 
-# HAIR CARDS [^](#Table-Of-Content)
+# Hair Cards [^](#Table-Of-Content)
 ## Hair Card Hair Examples
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_card_001.png" width="400"/>
 <img src="https://github.com/Epicrex/3DArtistsHandbook/blob/main/wiki_image_storage/hair_card_002.png" width="400"/>
