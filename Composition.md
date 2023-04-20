@@ -1,4 +1,4 @@
-# Table Of Content
+# Table of Contents
 - [Focal Elements, Emphasis](#Focal-Elements-Emphasis-)
 - [Balance](#Balance-)
 - [Positioning And Movement Direction](#Positioning-And-Movement-Direction-)
@@ -37,7 +37,7 @@ Great composition is achieved through:
 ## Color/ Saturation/ Contrast [^](#Focal-Elements-Emphasis-)
 Bolder colors for more important things and duller/ muted color for unimportant things. If the entire piece is very dark then lighter colors will draw attention and when it is very light darker colors will draw attention
 
-## Placement Of Key Elements [^](#Focal-Elements-Emphasis-)
+## Placement of Key Elements [^](#Focal-Elements-Emphasis-)
 ### (Fibonacci) Golden Ratio/ Golden Mean
 Having important points at the ratio of 1 to one edge and 1.68 to the opposite edge
 
@@ -223,7 +223,7 @@ As we can see in the example below the presence of only one big light on the lef
 </details>
 
 
-# Positioning And Movement Direction [^](#Table-Of-Content)
+# Positioning and Movement Direction [^](#Table-Of-Content)
 Moving to the left/ right, forward/ backward and so on, can portray different things in an image/ animation. Things like emotion, intent, power. (This can also apply to the direction in which the character is facing).
 
 ### Left/ Right
