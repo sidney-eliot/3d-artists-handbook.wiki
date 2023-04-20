@@ -1,20 +1,18 @@
+# Table of Contents
+ℹ **Make sure to have red the [baking prep page](Texturing-and-Baking-Preparations) before baking for the best result.** ℹ
+
+- [Where to Bake](#where-to-bake-)
+- [Reasons for Ambient Occlusion Maps Looking Bad](#reasons-for-ambient-occlusion-maps-looking-bad-)
+- [Reasons for Normal Maps Looking Bad](#reasons-for-normal-maps-looking-bad-)
+- [What Passes to Use](#what-passes-to-use-)
+- [A Great Way to Bake Normals for Every Situation](#a-great-way-to-bake-normals-for-every-situation-)
+- [Marmoset Specific](#marmoset-specific-)
 
 
-# Table Of Content
-ℹ **Make sure to have red the [Baking prep page](Texturing-and-Baking-Preparations) before baking for the best result.** ℹ
-
-- [Where To Bake](#Where-To-Bake-)
-- [Why My Ambient Occlusion Looks Bad?](#Why-My-Ambient-Occlusion-Looks-Bad-)
-- [Why My Normal Map Looks Bad?](#Why-My-Normal-Map-Looks-Bad-)
-- [What Passes To Use](#what-passes-to-use-)
-- [A Great Way To Bake Normals For Every Situation](#A-Great-Way-To-Bake-Normals-For-Every-Situation-)
-- [Marmoset Specific](#Marmoset-Specific-)
-
-
-# Where To Bake [^](#Table-Of-Content)
+# Where to Bake [^](#table-of-contents)
 Marmoset Toolbag yields the best bakes and has the best baking troubleshooting tools. Followed by Marmoset, Substance Painter is also acceptable. Stay away from most 3d modeling software bakers. Blender for example, can bake with some addons which I won't even mention. Don't bake in Blender if you care about your time and sanity. 
 
-# Why My Ambient Occlusion Looks Bad? [^](#Table-Of-Content)
+# Reasons for Ambient Occlusion Maps Looking Bad [^](#table-of-contents)
 - High poly mesh not high enough
 - Not enough samples
 - Play with ignore groups (located under every high object)
@@ -24,7 +22,7 @@ Marmoset Toolbag yields the best bakes and has the best baking troubleshooting t
 
 If your AO has the issue of having grid pattern's because the low isn't high enough, then one could make the low higher res mesh, but that creates new problems like terrible looking edge bevels. This indeed is such a big problem, that not even riot games has clean AO maps for their league of legends champions. This is the AO form Pyke's mount with a slight brightness adjustment for better visualization.
 
-### Example of Riot Games messing up their AO Maps
+### Example of Riot Games Messing Up Their AO Maps
 This is the AO map of Pyke's mount Nensi. If you want to look at the entire model yourself you can officially download it on [Riots page](https://www.riotgames.com/en/artedu/character-art).
 
 <img src="https://user-images.githubusercontent.com/85735034/179347009-71ca1291-1e1c-493c-923c-9252042d4e32.png" width = 600>
@@ -37,12 +35,12 @@ I have come up with a fix however. The trick is to do 2 bakes of the AO map, one
 
 This issue doesn't just arise with AO but also other maps, so import all the other affected maps with their high subdivisions pair and use the same mask used for the AO instead of repainting the mask for all maps.
 
-# Why My Normal Map Looks Bad? [^](#Table-Of-Content)
+# Reasons for Normal Maps Looking Bad [^](#table-of-contents)
 - Bad baked corners can be a result of not enough texture resolution
 - Usage of SubDiv
 - Bad preparation. [Texturing/ Baking Preparations](Texturing-and-Baking-Preparations)
 
-# What Passes To Use [^](#Table-Of-Content)
+# What Passes to Use [^](#table-of-contents)
 <details>
 <summary>Bake Passes</summary>
 
@@ -66,13 +64,13 @@ These passes are only needed if one wants to texture in Marmoset or is working w
 
 </details>
 
-# A Great Way To Bake Normals For Every Situation [^](#Table-Of-Content)
+# A Great Way to Bake Normals for Every Situation [^](#table-of-contents)
 
 Use 32bit Open EXR if the software doesn't support that use PSD or 32 bit PNG make sure the image is made of floats and not bytes in Blender this is visible behind the channels. Also always go for 32 bit even if you don't want the final normal map to be 32 bit.
 
 If 32 bit channels is the desired depth than you are done if not open it in PS or CSP and change mode from 32bits to desired bit depth make sure to switch the method to Exposure and Gamma. This down-resing will result in terrible dithering, which can be easily be removed. PS: Use the color bucket with the color R:128 G:128 B:255, a tolerance of 10, Anti-alias off and contiguous off. Then color fill the flat space which is blue.
 
-# Marmoset Specific [^](#Table-Of-Content)
+# Marmoset Specific [^](#table-of-contents)
 [Official Marmoset baking guide](https://marmoset.co/posts/toolbag-baking-tutorial/)
 
 ## Texture Map Setup
@@ -85,7 +83,7 @@ This is not needed for most normal map baking workflows
 
 </details>
 
-## What Settings to use?
+## What Settings to Use?
 <details>
 <summary>Bake Settings</summary>
 
@@ -114,7 +112,7 @@ Marmoset automatically creates skews by looking at the face normals of the low p
 
 - When painting skews often white spots that don't need it need to be painted so the AO looks correct
 
-## Things to be aware of in Marmoset
+## Things to Be Aware of in Marmoset
 - Sometimes when re-baking or auto importing the modified mesh, the wrong normal map will be displayed. Re-toggle the preview and when that doesn't help delete the preview material
 - Only use smoothed cage (default cage)
 - Use Mikk/ xNormal as the tangent space (default tangent space)
