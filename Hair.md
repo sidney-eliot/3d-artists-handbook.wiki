@@ -74,9 +74,6 @@ There are a couple of ways of getting hair cards. The easiest is to look for pre
 The hair card contains the hair but also eyebrows and eyelashes.
 For hair strands there should be following:
 
-||||
-||||
-||||
 - (1) **Main Hard**
 - (2) **Big Breakup**
 - (2) **Small Breakup**
