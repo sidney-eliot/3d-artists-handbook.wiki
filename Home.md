@@ -29,13 +29,13 @@ _Note that things/ entire pages are unfinished. (The symbol ⚠ denotes that tho
 ## Addons/ Plugins/ Extensions
 - [3DArtistsHandbookAddonEdition](https://github.com/Epicrex/3DArtistsHandbookAddonEdition/wiki)
 
-## Extra stuff
+## Extra Stuff
 - [3DArtistsHandbookExtraEdition](https://github.com/Epicrex/3DArtistsHandbookExtraEdition/wiki)
 
 ## Unreal Engine
 - [UnrealEngine](https://github.com/Epicrex/UnrealEngine/wiki)
 
-## All relevant things from this handbook for 2D Artists
+## All Relevant Things from This Handbook for 2D Artists
 - [Composition](https://github.com/Epicrex/3DArtistsHandbook/wiki/Composition)
 - [Anatomy](https://github.com/Epicrex/AnatomyForArtists/wiki)
 - [Color](https://github.com/Epicrex/3DArtistsHandbook/wiki/Color)
@@ -44,6 +44,6 @@ _Note that things/ entire pages are unfinished. (The symbol ⚠ denotes that tho
 - [Clip Studio Paint Hotkeys](https://github.com/Epicrex/3DArtistsHandbookHotkeyEdition/wiki/Clip-Studio-Paint-Hotekys)
 - [Art Courses](https://github.com/Epicrex/3DArtistsHandbookExtraEdition/wiki/Art-Courses)
 
-## Awesome Blender Github By mdsanima
+## Awesome Blender Github by Mdsanima
 A treasure trove of links to all kinds of places.
 - [Awesome Blender](https://github.com/agmmnn/awesome-blender)
