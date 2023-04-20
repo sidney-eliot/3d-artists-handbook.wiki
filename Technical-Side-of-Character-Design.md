@@ -1,4 +1,4 @@
-# Table Of Content
+# Table of Contents
 - [Important Conventions To Follow](#Important-Conventions-To-Follow-)
 - [Pitfalls To Watch Out For](#Pitfalls-To-Watch-Out-For-)
 - [Questions To Ask When Doing Models For Others](#Questions-To-Ask-When-Doing-Models-For-Others-)
@@ -6,7 +6,7 @@
 - [Character Creation Process Resources](#Character-Creation-Process-Resources-)
 
 
-# Important Conventions To Follow [^](#Table-Of-Content)
+# Important Conventions to Follow [^](#Table-Of-Content)
 - Use `A pose`, it's the most neutral pose and the closet pose to industry standard rigs, like the UE rig. The `T pose` is the second best but also not very good because it makes sculpting the shoulders quite hard and does not match industry standards
 - Make sure measurements are correct, `around 1.7m` for an average character (This will make shadows, physics and more, more accurate. And has many other benefits)
 - Make sure the character is `pointing to the front`
@@ -18,12 +18,12 @@
 
 
 
-# Pitfalls To Watch Out For [^](#Table-Of-Content)
+# Pitfalls to Watch Out For [^](#Table-Of-Content)
 - Always apply transforms in 3D modeling software when it makes sense (For example it is good practice apply scale before beveling if possible). However often it makes sense to not apply rotation, so one an quickly go back to a neutral orientation for modeling
 - Apply all mirrors before rigging
 - Always make sure to remove shrinkwrap offset before applying the modifier
 
-# Questions To Ask When Doing Models For Others [^](#Table-Of-Content)
+# Questions to Ask When Doing Models for Others [^](#Table-Of-Content)
 - What texture resolution to use
 - The Polycount budget
 - Desired map types
@@ -31,7 +31,7 @@
 - If a base body below the armor is important (for switching outfits and/or nude senses)
 
 
-# Rundown Of The Optimal Workflow [^](#Table-Of-Content)
+# Rundown of the Optimal Workflow [^](#Table-Of-Content)
 Depending on if the model is hardsurface or organic the workflow will look a bit different. However it is totally possible to do everything with the organic workflow. The organic workflow is mainly in ZBrush or if you don't have ZBrush, blenders sculptor.
 
 1. Use a combination of ZBrush and your favourite modeling application to finish the high model
