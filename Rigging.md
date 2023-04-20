@@ -49,7 +49,7 @@ Asymmetrical rig can have problems, however with rigify's upgraded rig this isn'
       7.2. Or one can manually parent object to the rig and weight paint them, which is often a must with some models
 8. For cleanup disable the WGTS_rig collection and the metarig and put them in a collection as a backup.
 
-### Manually painting
+### Manually Painting
 - Make sure to paint with the correct bones, disable all other bone layers (layer 29)
 - Be aware of following settings: Mirror X, Front Faces Only, Toggle Mesh Wireframe
 - If some parts of the model aren't using a mirror, the X mirror will sometimes not work. A fix is to make both sides the same
