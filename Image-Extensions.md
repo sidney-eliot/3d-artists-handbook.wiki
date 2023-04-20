@@ -7,7 +7,7 @@
 - [Links](#Links-)
 
 
-# Best Formats [^](#Table-Of-Content)
+# Best Formats [^](#table-of-contents)
 
 **Open EXR:**
 - HDR and linear
@@ -45,7 +45,7 @@
 - _**Photoshop:**_ 8bit, 16bit, 32bit
 - _**Clip Studio Paint:**_ only 8bit
 
-# Factors [^](#Table-Of-Content)
+# Factors [^](#table-of-contents)
 ## Bit Depth
 Determines how much information the image can actually hold, which directly influences the dynamic range your image can have. Naturally if you render the frames you don't want to discard a majority of the information, therefore a higher bit depth is desirable. Higher bit depths come with increased render time and bigger file size. Often one can tell if there's an alpha channel by looking at the bit depth (8bit RGBA|16bit RGBA|24bit RGB|32bit RGBA). For example a 32bit depth images mostly consist of 8bit Red channel, 8bit Green channel, 8bit Blue channel and 8bit Alpha channel.
 
@@ -81,7 +81,7 @@ Compression can be lossless or lossy. Lossless allows to reconstruct the origina
 <img src="https://i.imgur.com/9KgTJ1c.png">
 
 
-# Links [^](#Table-Of-Content)
+# Links [^](#table-of-contents)
 - https://blender.stackexchange.com/questions/148231/what-image-format-encodes-the-fastest-or-at-least-faster-png-is-too-slow
 - https://devtalk.blender.org/t/why-are-there-options-for-non-color-and-raw-color-spaces-for-image-textures-arent-they-the-same/9991/8
 - https://www.exr-io.com/features/
