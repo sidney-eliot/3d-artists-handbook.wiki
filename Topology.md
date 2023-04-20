@@ -8,7 +8,7 @@
 
 [**Glossary Topology Terms**](https://github.com/Epicrex/3DArtistsHandbook/wiki/Technical-Terms#topology)
 
-# Topology Types [^](#Table-Of-Content)
+# Topology Types [^](#table-of-contents)
 
 There are different types of topology which depend on use case. 
 
@@ -72,7 +72,7 @@ All by the artist [Andrew Hodgson](https://www.artstation.com/andrewhodgson/blog
 topology by [Andrew Hodgson](https://www.artstation.com/andrewhodgson/blog)
 
 
-# Poles [^](#Table-Of-Content)
+# Poles [^](#table-of-contents)
 ### What Are Poles
 Poles also called stars consist of two types: `N-Poles (3 edges)` and `E-Poles (5+ edges)`.
 
@@ -100,7 +100,7 @@ Good spots for poles are hidden areas, like under the armpit, between the legs a
 </details>
 
 
-# Terminating/ Rerouting Edge Loops [^](#Table-Of-Content)
+# Terminating/ Rerouting Edge Loops [^](#table-of-contents)
 Terminating edge loops is important when doing the final retopologized version of a mesh. There are 2 patterns to achieve this, these patterns can also be used to increase loops instead of decreasing as well as for rerouting loops.
 
 The first pattern is:
@@ -113,7 +113,7 @@ And the second pattern (diamond reroute):
 
 Edge rerouting is best avoided on curved surfaces and best done on flat surfaces. Edge rerouting is unnecessary for the high and added to that it will often make modifiers like SubDiv look bad (There are however exceptions, if one is using a SubDiv control workflow, rerouting is quite useful).
 
-# The Optimal Triangle/ Quad Shape [^](#Table-Of-Content)
+# The Optimal Triangle/ Quad Shape [^](#table-of-contents)
 - The most optimal triangle shape is a triangle with all of it's sides having the same edge length. (Also called equilateral triangle) 
 - The most optimal quad shape is a quad with all of it's sides having the same edge length. (Also called square quad)
 
