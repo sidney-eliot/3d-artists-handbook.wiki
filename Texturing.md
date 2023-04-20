@@ -1,21 +1,21 @@
-# Table Of Content
-- [Where To Texture](#Where-To-Texture-)
-- [Layer Based Texturing Resources](#Layer-Based-Texturing-Resources-)
-- [Hand Painted Texturing Resources](#Hand-Painted-Texturing-Resources-)
-- [Texturing In Substance Painter](#Texturing-In-Substance-Painter-)
-- [Texturing In 3D Coat](#Texturing-In-3D-Coat-)
+# Table of Contents
+- [Best Texturing Software](#best-texturing-software-)
+- [Layer Based Texturing Resources](#layer-based-texturing-resources-)
+- [Hand Painted Texturing Resources](#hand-painted-texturing-resources-)
+- [Texturing in Substance Painter](#texturing-in-substance-painter-)
+- [Texturing in 3D Coat](#texturing-in-3d-coat-)
 
-# Where To Texture [^](#Table-Of-Content)
-[Substance Painter](https://www.adobe.com/products/substance3d-designer.html), [Quixel Mixer](https://quixel.com/mixer) and [Marmoset Toolbag](https://marmoset.co/toolbag/texturing/) are the best layer based texturing software. [3D Coat](https://3dcoat.com/), Photoshop, [ZBrush](https://pixologic.com/features/) and Blender as well as Substance Painter are the best for hand painted textures. There's also [Substance Designer](https://www.adobe.com/products/substance3d-designer.html) but that is allot more complex, it's used to make procedural materials. A good alternative to Substance Designer is [Material Maker](https://www.materialmaker.org/).
+# Best Texturing Software [^](#table-of-contents)
+[Substance Painter](https://www.adobe.com/products/substance3d-designer.html), [Quixel Mixer](https://quixel.com/mixer) and [Marmoset Toolbag](https://marmoset.co/toolbag/texturing/) are the best **layer based texturing software** (these are regarded as the power tool software for texturing). [3D Coat](https://3dcoat.com/), [Photoshop](https://www.adobe.com/products/photoshop.html), [ZBrush](https://pixologic.com/features/) as well as [Substance Painter](https://www.adobe.com/products/substance3d-painter.html) are the best for **hand painted texturing** (Blender can also work for hand painted texturing, but the it's texturing toolkit currently quite primitive). There's also [Substance Designer](https://www.adobe.com/products/substance3d-designer.html) but that is allot more complex, it's used to make **procedural materials**. A good alternative to Substance Designer is [Material Maker](https://www.materialmaker.org/).
 
-Don't use Blender shaders nodes to texture models if you want texture maps for the model. This is because currently there's no way of exporting Blenders shader nodes to a proper baker, and baking in Blender is a nightmare.
+Don't use Blender's shader nodes to texture models if you want texture maps for the model. This is because currently there's no way of exporting Blenders shader nodes to a proper baker, and baking in Blender is a nightmare (So only consider using Blender's shader nodes for when rendering in Blender).
 
-# Layer Based Texturing Resources [^](#Table-Of-Content)
+# Layer Based Texturing Resources [^](#table-of-contents)
 - [Introduction to Substance Painter](https://www.youtube.com/watch?v=RQ-hRk0WHJ8) (50min)
 - [Substance Painter Playlist - Flipped Normals](https://www.youtube.com/playlist?list=PLBX-X8mPyxIpM3dszDoS2V5KQ_cdqGsGa)
 - [Quixel Mixer Introduction](https://www.youtube.com/watch?v=azPwrgrStS0) (20min)
 
-# Hand Painted Texturing Resources [^](#Table-Of-Content)
+# Hand Painted Texturing Resources [^](#table-of-contents)
 - [hand Painting Dragon, Entire Process](https://www.youtube.com/watch?v=nnfkkvCvijc) (4h 30min)
 - [Blizzard-Style Characters Process](https://www.youtube.com/watch?v=HwZ9Sj03cBQ) (28min)
 - [Riot Artist Hand Painting Environment](https://youtu.be/5aueBosHDAM?t=135) (55min)
@@ -23,7 +23,7 @@ Don't use Blender shaders nodes to texture models if you want texture maps for t
 - [Hand Painting in Substance](https://www.youtube.com/watch?v=hLfKU4yrlFM) (10min)
 - [Hand Painting Tifa in Blender](https://www.youtube.com/watch?v=PyNyFhx-f-8) (13min)
 
-# Texturing In Substance Painter [^](#Table-Of-Content)
+# Texturing in Substance Painter [^](#table-of-contents)
 ## Importing
 Start by creating a new file.
   - Select model to use for texturing
@@ -53,4 +53,4 @@ After importing the model into Substance Painter the maps need to be baked, so m
 ### Black and white mask
 
 ## Layer Stack Order
-# Texturing In 3D Coat [^](#Table-Of-Content)
+# Texturing in 3D Coat [^](#table-of-contents)
