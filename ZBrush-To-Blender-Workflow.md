@@ -4,7 +4,7 @@
 - [GoB, An Example Of A Great Workflow](#gob-an-example-of-a-great-workflow-)
 
 #### Important Things to Understand about Zbrush for Proper Use of GoB
-- [General Things To Be Aware Of](#general-things-to-be-aware-of-)
+- [General Things to Be Aware Of](#general-things-to-be-aware-of-)
 - [Units/ Size](#units-size-)
 - [World Center](#world-center-)
 - [Export Scale/ Offset](#export-scale-offset-)
