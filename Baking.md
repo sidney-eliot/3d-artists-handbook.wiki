@@ -10,7 +10,7 @@
 
 
 # Where to Bake [^](#table-of-contents)
-Marmoset Toolbag yields the best bakes and has the best tools for troubleshooting bakes. Followed by Marmoset, Substance Painter is also acceptable. Stay away from most 3d modeling software bakers. Blender for example, can bake with some addons which I won't even mention. Don't bake in Blender if you care about your time and sanity. 
+Marmoset Toolbag yields the best bakes and has the best tools for troubleshooting bakes. Followed by Marmoset, Substance Painter also gives acceptable results. Stay away from most 3d modeling software bakers. Blender for example, can bake with some addons which I won't even mention. Don't bake in Blender if you care about your time and sanity. 
 
 # Reasons for Ambient Occlusion Maps Looking Bad [^](#table-of-contents)
 - High poly mesh not high enough
