@@ -1,4 +1,4 @@
-_Sculpting is better in ZBrush and ZBrush is the industry standard. If you don't have ZBrush however then here's a quick section about Blender sculpting._
+_Sculpting is better in ZBrush and ZBrush is the industry standard (which means that for most jobs you'll have to use it). If you don't have ZBrush however then here's a quick section about Blender sculpting._
 
 
 # General
