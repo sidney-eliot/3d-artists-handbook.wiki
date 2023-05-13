@@ -6,7 +6,7 @@ Blender to ZBrush equivalent
 |Blender|ZBrush
 |:-:|:-:
 |Remesh|DynaMesh
-|ZRemesher|Default Blender doesn't have this.<br>The [Quad Remesher](https://exoside.com/quadremesher/) addon adds a similar functioning algorithm to Blender.
+|Default Blender doesn't have this.<br>The [Quad Remesher](https://exoside.com/quadremesher/) addon adds a similar functioning algorithm to Blender.|ZRemesher
 |Dyntopo|Sculptris Pro
 
 # Blender Sculpting Workflow
