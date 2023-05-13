@@ -3,11 +3,11 @@ _Sculpting is better in ZBrush and ZBrush is the industry standard (which means 
 
 # General
 Blender to ZBrush equivalent
-|Blender|ZBrush
+|ZBrush|Blender
 |:-:|:-:
-|Remesh|DynaMesh
-|Default Blender doesn't have this.<br>The [Quad Remesher](https://exoside.com/quadremesher/) addon adds a similar functioning algorithm to Blender.|ZRemesher
-|Dyntopo|Sculptris Pro
+|DynaMesh|Remesh
+|ZRemesher|Default Blender doesn't have this.<br>The [Quad Remesher](https://exoside.com/quadremesher/) addon adds a similar functioning algorithm to Blender.
+|Sculptris Pro|Dyntopo
 
 # Blender Sculpting Workflow
 Do the blockout with remesher, then either hand retopo, use a clean remesh addon or skip it for now. Then to add detail use the multires modifier
