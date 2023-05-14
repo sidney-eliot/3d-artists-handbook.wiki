@@ -3,7 +3,7 @@
 - Reference Board: [PureRef](https://www.pureref.com/), [MultiViewer](https://github.com/rgrams/multiviewer) (minimalistic alternative)
 - Reference Manager (through tags): [Eagle](https://en.eagle.cool/) (far better than Adobe Bridge in every way), [Adobe Bridge](https://www.adobe.com/products/bridge.html). I highly recommend managing your reference art with tags, allot of issues arise with folders
 - Screenshots: [LightShot](https://app.prntscr.com/en/index.html), [GreenShot](https://getgreenshot.org/), `Win + Shift + S`, `Print key`
-- Getting Screen Pixel Color (from ref): [Windows Power Toys Color Picker](https://learn.microsoft.com/en-us/windows/powertoys/color-picker), [JCPicker](https://annystudio.com/software/colorpicker/). Art software often has a built-in color picker
+- Color Picker (from ref): [Windows Power Toys Color Picker](https://learn.microsoft.com/en-us/windows/powertoys/color-picker), [JCPicker](https://annystudio.com/software/colorpicker/). Art software often has a built-in color picker
 - Color Palette Picker: [Coolors](https://coolors.co/), [Adobe Colors](https://color.adobe.com/create/color-wheel)
 - EXR Image Reader: [DJV](https://darbyjohnston.github.io/DJV/)
 - Preview all kinds of Image Extensions in File Explorer: SageThumbs (supports: .psd/.tga/.tiff/.bmp/+defaults+more)
