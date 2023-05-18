@@ -66,7 +66,7 @@ Even though allot is possible in both of these software, you should still be usi
 - <img src="https://yt3.ggpht.com/ytc/AMLnZu9aI4p24Wd70m1qlQKBE9S8kW6CB2lFpV3WVsPq=s176-c-k-c0x00ffffff-no-rj" width ="35"> [Royal Skies](https://www.youtube.com/c/RoyalSkiesLLC)
 - <img src="https://yt3.ggpht.com/ytc/AMLnZu9ZtAtv4ZFqLQvxgtSLg8YA7FIO1R6T_SFK30ruyw=s176-c-k-c0x00ffffff-no-rj" width ="35"> [Speed Char](https://www.youtube.com/c/SpeedChar)
 - <img src="https://yt3.ggpht.com/ytc/AMLnZu8N2vGqVcndjQ_Y7uVnlZkpRaOCziuMLGA-UGLL=s176-c-k-c0x00ffffff-no-rj" width ="35"> [Outgang](https://www.youtube.com/c/Outgang)
-- <img src="https://yt3.ggpht.com/RkvFMw-r3pxOVC2VE-vF3qNXd9eT8ac76nW3U6lL4V8Js97CLApR2ua-B1MvRAapFB4RRGtJmg=s176-c-k-c0x00ffffff-no-rj" width ="35"> [J Hill](https://www.youtube.com/c/artofjhill/videos)
+- <img src="https://yt3.googleusercontent.com/C5KNYUXf7pNS0FJM6kQKDURmIRZGxvE5ESALT_pQAG6WMaNBe0huqlosy-k_6-phKbBD0-27LhI=s176-c-k-c0x00ffffff-no-rj" width ="35"> [J Hill](https://www.youtube.com/c/artofjhill/videos)
 - <img src="https://yt3.googleusercontent.com/ytc/AMLnZu-ADWZLhnTFFRmEX_Xt6bRABBqk09RX9sv0eLag-w=s176-c-k-c0x00ffffff-no-rj" width ="35"> [Danny Mac](https://www.youtube.com/c/DannyMac3d)
 - <img src="https://yt3.ggpht.com/ytc/AMLnZu8hcWtNG6BSaKqDEF52JHFpd5e_30gAz5MTNWIxBw=s176-c-k-c0x00ffffff-no-rj" width ="35"> [Folgore CGI](https://www.youtube.com/c/TheFolgore94)
 - <img src="https://yt3.ggpht.com/ytc/AMLnZu-qYCfZHjCIFUWmYB5bRQE-YZdl5jWiujVsscNd=s176-c-k-c0x00ffffff-no-rj" width ="35"> [Ryan Kingslien](https://www.youtube.com/c/RyanKingslienVertexSchool/videos)
