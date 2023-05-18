@@ -555,7 +555,7 @@ Search for Brushes/ Insert Brushes on Artstation and Gumroad
 - [Flipped Normal Shop Sin Brushes (free + paid)](https://flippednormals.com/downloads/tag/skin/)
 
 ## Sculpting Videos
-For good youtube channels look [here](#Best-Channels-For-ZBrush-)
+For good YouTube channels look [here](#Best-Channels-For-ZBrush-)
 
 
 - [Principles of Sculpting | Complete Guide to Zbrush 2022](https://www.youtube.com/watch?v=rkiNs3AQg_o&list=PLveghVPT3X7ZT_SheZDFm4P7FoCRkuj3M) _(1h 26min)_
