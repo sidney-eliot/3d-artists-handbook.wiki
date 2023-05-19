@@ -20,20 +20,20 @@ Marmoset Toolbag yields the best bakes and has the best tools for troubleshootin
 - Not enough texture resolution
 - Bad preparation. [Texturing/ Baking Preparations](Texturing-and-Baking-Preparations)
 
-If your AO has the issue of having grid pattern's because the low isn't high enough, then one could make the low higher res mesh, but that creates new problems like terrible looking edge bevels. This indeed is such a big problem, that not even riot games has clean AO maps for their league of legends champions. This is the AO form Pyke's mount with a slight brightness adjustment for better visualization.
+If your AO map has grid like lines, it's because the low mesh isn't high enough. If one then however increases the topology resolution of the low mesh, it fixes the grid line issue, but creates new problems, like terrible looking edge bevels in the AO map. This indeed is such a big problem, that not even Riot Games has clean AO maps for their League of Legends champions. This is the AO map form Pyke's mount Nensi. I did a slight brightness adjustment for better visualization.
 
 ### Example of Riot Games Messing Up Their AO Maps
-This is the AO map of Pyke's mount Nensi. If you want to look at it yourself, you can officially download it on [Riots page](https://www.riotgames.com/en/artedu/character-art).
+If you want to look at it yourself, you can officially download it from Riot's [page](https://www.riotgames.com/en/artedu/character-art).
 
 <img src="https://user-images.githubusercontent.com/85735034/179347009-71ca1291-1e1c-493c-923c-9252042d4e32.png" width = 500>
 
 </details>
 
-As you can see, the low mesh face polygons are visible in the AO map.
+As you can see, the low mesh face polygons are visible in the AO map. Resulting in nasty grid like lines all across the texture.
 
-I have come up with a fix however. The trick is to do 2 bakes of the AO map, one with everything as it should be and the another bake with every high object having extra subdivisions. This will most likely make the high look bad at some spot, but that doesn't matter. Then when we have the 2 AO maps, we open them in Photoshop as 2 layers. The desired AO map at the top and the AO map with subdivisions below. Then add a black mask to the top layer and paint flat surfaces that have the grid problem white. This will make the smooth surface of the subdivisions AO map shine through. Use gray tones and switch between hard/ soft brushes when painting.
+I have come up with a fix however. The trick is to do 2 bakes of the AO map, one with everything as it should be and then another bake with every high object having extra subdivisions. This will most likely make the high look bad at some spots, but that doesn't matter. Then when we have the 2 AO maps, we open them in Photoshop or any alternative as 2 layers. The desired AO map at the top and the AO map with subdivisions below. Then add a black mask to the top layer and paint flat surfaces that have the grid problem with white. This will make the smooth surface of the subdivisions AO map shine through. Use gray tones as well as a mix of harder/ softer brushes when painting to get nice transitions between the 2 AO maps.
 
-This issue doesn't just arise with AO but also other maps, so import all the other affected maps with their high subdivisions pair and use the same mask used for the AO instead of repainting the mask for all maps.
+This issue doesn't just arise with AO maps, but other maps as well. So import all the other affected maps with their high subdivision pair and reuse the same mask used for the AO map before, instead of repainting the mask for all maps.
 
 # Reasons for Normal Maps Looking Bad [^](#table-of-contents)
 - Bad baked corners can be a result of not enough texture resolution
