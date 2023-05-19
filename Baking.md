@@ -66,9 +66,9 @@ These passes are only needed if one wants to texture in Marmoset or is working w
 
 # A Great Way to Bake Normals for Every Situation [^](#table-of-contents)
 
-Use 32bit Open EXR if the software doesn't support that use PSD or 32 bit PNG make sure the image is made of floats and not bytes in Blender this is visible behind the channels. Also always go for 32 bit even if you don't want the final normal map to be 32 bit.
+Use 32bit Open EXR, if the software doesn't support that use PSD or 32 bit PNG. Make sure the image is made of floats and not bytes in Blender this is visible behind the channels. Also always go for 32 bit even if you don't want the final normal map to be 32 bit.
 
-If 32 bit channels is the desired depth than you are done if not open it in PS or CSP and change mode from 32bits to desired bit depth make sure to switch the method to Exposure and Gamma. This down-resing will result in terrible dithering, which can be easily be removed. PS: Use the color bucket with the color R:128 G:128 B:255, a tolerance of 10, Anti-alias off and contiguous off. Then color fill the flat space which is blue.
+If a 32 bit channel is the desired bit depth for the texture map, than you're done. If not, open it in PS or CSP and change the bit depth mode from 32bits to desired bit depth make sure to switch the method to Exposure and Gamma. This down-resing will result in terrible dithering, which can easily be removed. In Photoshop select the color bucket and set the color to R:128 G:128 B:255 (gray), then set the tolerance to 10 and turn off both Anti-alias and Contiguous. Then color fill the flat space which is blue.
 
 # Marmoset Specific [^](#table-of-contents)
 [Official Marmoset baking guide](https://marmoset.co/posts/toolbag-baking-tutorial/)
