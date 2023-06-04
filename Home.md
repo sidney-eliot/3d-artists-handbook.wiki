@@ -1,5 +1,7 @@
 **!!!<br>
 Imgur has recently changed it's policies and images I had hosted there have been taken down, not to worry though, I still have them locally. Because I have to go through the entire wiki and fix the images, I though I might as well upgrade this handbook, something I wanted to do at some point anyway. I'll be switching to GitHub pages in combination with Hugo and Quartz. The only changes for you is the URL and a better reading experience as I have far more control of how everything is rendered to the webpage. For those that want to read this handbook locally, that'll still be possible and I'll describe how to do that. If you want to check out the in development GitHub handbook, the link is here. But it's not ready for use yet: https://epicrex.github.io/3DArtistsHandbook/
+<br>
+This applies to all my handbooks, over time all of them will be moving to GitHub Pages
 <br>!!!**
 
 ## Hi
