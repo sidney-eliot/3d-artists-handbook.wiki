@@ -3,7 +3,7 @@
 I've migrated this handbook to to [GitHub Pages](https://epicrex.github.io/3DArtistsHandbook), and will be discontinuing this wiki here in the GitHub UI. I did this for a couple of reasons, one was to make the process of writing this doc easier, which it now definitely is as I can write the pages from within Obsidian.
 
 
->Q: What does this mean for everyone viewing it.
+>Q: What does this mean for everyone viewing it?
 
 >A: Not much will change for you, the overall quality of the content will go up, the structure will be allot better, images will be much more common and the reading experience will be allot more enjoyable. Added to that you'll now be able to see YouTube video previews and can even watch the embedded YouTube videos from directly within the handbook. 
 
@@ -13,7 +13,7 @@ Something else that has also gotten better is offline availability of this handb
 Over the next weeks the 3D Artist handbook wiki will be deleted, so update any links to the new one: https://epicrex.github.io/3DArtistsHandbook
 
 
->Q: How do I view the handbook offline.
+>Q: How do I view the handbook offline?
 
 >A: You will need [Obsidian](https://obsidian.md/), which is a completely free note taking software available on Windows, Mac, Linux, IOS and Android. 
 >1. Download the zip (and un-zip) or clone the repository from the [hugo branch](https://github.com/Epicrex/3DArtistsHandbook/tree/hugo) (Click `<> Code` then click `Download ZIP`)
@@ -22,7 +22,7 @@ Over the next weeks the 3D Artist handbook wiki will be deleted, so update any l
 
 <br>
 
->Q: What kind of new features can I use
+>Q: What kind of new features can I use?
 
 >A: - Double tapping tap will give you a universal handbook search, very helpful for finding things quickly. Alternatively you can click into the search field at the top right
 > - Clicking "3D Artist's Handbook" at the top of the page will send you back to the home page
