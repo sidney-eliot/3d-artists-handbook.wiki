@@ -20,6 +20,16 @@ Over the next weeks the 3D Artist handbook wiki will be deleted, so update any l
 >2. Open Obsidian, click `Open folder as vault` and select the 3D Artist Handbook folder you just downloaded. Then open the "content" folder in obsidian and all the pages will be there for you to read.
 >3. (optional) If you want to do this in a more clean way, then create a folder called "offline_3DArtisthandbook". Inside of that folder create another folder called "images". Then open the 3D Artist Handbook you just downloaded from GitHub, go to the "content" folder and copy paste those files into "offline_3DArtisthandbook". Lastly copy all the files (images) from the folder called "static" into your "images" folder in the "offline_3DArtisthandbook".
 
+>Q: What kind of new features can I use
+
+>A: - Double tapping tap will give you a universal handbook search, very helpful for finding things quickly. Alternatively you can click into the search field at the top right
+> - Clicking "3D Artist's Handbook" at the top of the page will send you back to the home page
+> - Clicking the moon or sun at the top right will let you switch between the dark and light mode theme
+> - At the bottom you can view back links, this is a feature that show you what pages in the handbook link to the current page your on
+> - Beside the backlink section at the bottom of the page there's a graph view. This will visualize the structure of the handbook and show which pages link to which other pages
+> - There are collapsible sections all over the handbook, which have a + or arrow down symbol. Click it to expand the section
+> - You will now find YouTube video previews, these can be clicked to watch the video in the handbook. All default YouTube hotkeys and controls apply here, meaning you can full screen it. If it makes sense I will also set some of the videos to start at a specific time.
+
 
 I'm happy to hear any feedback and requests related to this change, just message me on discord: Epicrex#6711
 
