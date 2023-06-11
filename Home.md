@@ -20,6 +20,8 @@ Over the next weeks the 3D Artist handbook wiki will be deleted, so update any l
 >2. Open Obsidian, click `Open folder as vault` and select the 3D Artist Handbook folder you just downloaded. Then open the "content" folder in obsidian and all the pages will be there for you to read.
 >3. (optional) If you want to do this in a more clean way, then create a folder called "offline_3DArtisthandbook". Inside of that folder create another folder called "images". Then open the 3D Artist Handbook you just downloaded from GitHub, go to the "content" folder and copy paste those files into "offline_3DArtisthandbook". Lastly copy all the files (images) from the folder called "static" into your "images" folder in the "offline_3DArtisthandbook".
 
+<br>
+
 >Q: What kind of new features can I use
 
 >A: - Double tapping tap will give you a universal handbook search, very helpful for finding things quickly. Alternatively you can click into the search field at the top right
