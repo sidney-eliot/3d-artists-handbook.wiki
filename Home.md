@@ -1,8 +1,33 @@
-**!!!<br>
-Imgur has recently changed it's policies and images I had hosted there have been taken down, not to worry though, I still have them locally. Because I have to go through the entire wiki and fix the images, I though I might as well upgrade this handbook, something I wanted to do at some point anyway. I'll be switching to GitHub pages in combination with Hugo and Quartz. The only changes for you is the URL and a better reading experience as I have far more control of how everything is rendered to the webpage. For those that want to read this handbook locally, that'll still be possible and I'll describe how to do that. If you want to check out the in development GitHub handbook, the link is here. But it's not ready for use yet: https://epicrex.github.io/3DArtistsHandbook/
+->->-> Moved to new URL: https://epicrex.github.io/3DArtistsHandbook <-<-<-
+
+I've migrated this handbook to to [GitHub Pages](https://epicrex.github.io/3DArtistsHandbook), and will be discontinuing this wiki here in the GitHub UI. I did this for a couple of reasons, one was to make the process of writing this doc easier, which it now definitely is as I can write the pages from within Obsidian.
+
+
+>Q: What does this mean for everyone viewing it.
+
+>A: Not much will change for you, the overall quality of the content will go up, the structure will be allot better, images will be much more common and the reading experience will be allot more enjoyable. Added to that you'll now be able to see YouTube video previews and can even watch the embedded YouTube videos from directly within the handbook. 
+
+
+Something else that has also gotten better is offline availability of this handbook. If you want to read the handbook offline this is now fully possible. Every single image is now stored inside of the handbook, this means that everything except for YouTube videos will work entirely offline.
+
+Over the next weeks the 3D Artist handbook wiki will be deleted, so update any links to the new one: https://epicrex.github.io/3DArtistsHandbook
+
+
+>Q: How do I view the handbook offline.
+
+>A: You will need [Obsidian](https://obsidian.md/), which is a completely free note taking software available on Windows, Mac, Linux, IOS and Android. 
+>1. Download the zip (and un-zip) or clone the repository from the [hugo branch](https://github.com/Epicrex/3DArtistsHandbook/tree/hugo) (Click `<> Code` then click `Download ZIP`)
+>2. Open Obsidian, click `Open folder as vault` and select the 3D Artist Handbook folder you just downloaded. Then open the "content" folder in obsidian and all the pages will be there for you to read.
+>3. (optional) If you want to do this in a more clean way, then create a folder called "offline_3DArtisthandbook". Inside of that folder create another folder called "images". Then open the 3D Artist Handbook you just downloaded from GitHub, go to the "content" folder and copy paste those files into "offline_3DArtisthandbook". Lastly copy all the files (images) from the folder called "static" into your "images" folder in the "offline_3DArtisthandbook".
+
+
+I'm happy to hear any feedback and requests related to this change, just message me on discord: Epicrex#6711
+
 <br>
-This applies to all my handbooks, over time all of them will be moving to GitHub Pages
-<br>!!!**
+######################################################################################################################
+######################################################################################################################
+######################################################################################################################
+
 
 ## Hi
 I'm **Sidney** (Epicrex), a Character Artist, and this knowledge pool is for me, you, and everyone else.
