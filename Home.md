@@ -27,7 +27,7 @@ Over the next weeks the 3D Artist handbook wiki will be deleted, so update any l
 >A:
 >- Double tapping tab will give you a universal handbook search, very helpful for finding things quickly. Alternatively you can click into the search field at the top right
 > - Clicking "3D Artist's Handbook" at the top of the page will send you back to the home page
-> - Clicking the moon or sun at the top right will let you switch between the dark and light mode theme
+> - Clicking the moon or sun at the top right will let you switch between the dark and light mode
 > - At the bottom you can view back links, this is a feature that show you what pages in the handbook link to the current page your on
 > - Beside the backlink section at the bottom of the page there's a graph view. This will visualize the structure of the handbook and show which pages link to which other pages
 > - There are collapsible sections all over the handbook, which have a + or arrow down symbol. Click it to expand the section
