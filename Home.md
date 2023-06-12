@@ -24,7 +24,8 @@ Over the next weeks the 3D Artist handbook wiki will be deleted, so update any l
 
 >Q: What kind of new features can I use?
 
->A: - Double tapping tap will give you a universal handbook search, very helpful for finding things quickly. Alternatively you can click into the search field at the top right
+>A:
+>- Double tapping tap will give you a universal handbook search, very helpful for finding things quickly. Alternatively you can click into the search field at the top right
 > - Clicking "3D Artist's Handbook" at the top of the page will send you back to the home page
 > - Clicking the moon or sun at the top right will let you switch between the dark and light mode theme
 > - At the bottom you can view back links, this is a feature that show you what pages in the handbook link to the current page your on
