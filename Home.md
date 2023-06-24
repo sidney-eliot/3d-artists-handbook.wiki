@@ -34,7 +34,7 @@ Over the next weeks the 3D Artist handbook wiki will be deleted, so update any l
 > - You will now find YouTube video previews, these can be clicked to watch the video in the handbook. All default YouTube hotkeys and controls apply here, meaning you can full screen it. If it makes sense I will also set some of the videos to start at a specific time.
 
 
-I'm happy to hear any feedback and requests related to this change, just message me on discord: Epicrex#6711
+I'm happy to hear any feedback and requests related to this change, just message me on discord, username: epicrex
 
 <br>
 ######################################################################################################################
