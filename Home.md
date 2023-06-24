@@ -8,7 +8,7 @@ I've migrated this handbook to to [GitHub Pages](https://epicrex.github.io/3DArt
 >A: Not much will change for you, the overall quality of the content will go up, the structure will be allot better, images will be much more common and the reading experience will be allot more enjoyable. Added to that you'll now be able to see YouTube video previews and can even watch the embedded YouTube videos from directly within the handbook. The load time between pages will now also be instantaneous instead of the 1.5 sec load time on GitHub wiki.
 
 
-Something else that has also gotten better is offline availability of this handbook. If you want to read the handbook offline this is now fully possible. Every single image is now stored inside of the handbook, this means that everything except for YouTube videos will work entirely offline.
+Something else that has also gotten better is offline availability of this handbook. If you want to read the handbook offline this is now fully possible. Every single image is now stored inside of the handbook, this means that everything except for YouTube videos and links to other articles will work entirely offline.
 
 Over the next weeks the 3D Artist handbook wiki will be deleted, so update any links to the new one: https://epicrex.github.io/3DArtistsHandbook
 
