@@ -1,6 +1,6 @@
-->->-> Moved to new URL: https://epicrex.github.io/3DArtistsHandbook <-<-<-
+->->-> Moved to new URL: https://epicrex.github.io/3d-artists-handbook <-<-<-
 
-I've migrated this handbook to to [GitHub Pages](https://epicrex.github.io/3DArtistsHandbook), and will be discontinuing this wiki here in the GitHub UI. I did this for a couple of reasons, one was to make the process of writing this doc easier, which it now definitely is as I can write the pages from within Obsidian.
+I've migrated this handbook to to [GitHub Pages](https://epicrex.github.io/3d-artists-handbook), and will be discontinuing this wiki here in the GitHub UI. I did this for a couple of reasons, one was to make the process of writing this doc easier, which it now definitely is as I can write the pages from within Obsidian.
 
 
 >Q: What does this mean for everyone viewing it?
